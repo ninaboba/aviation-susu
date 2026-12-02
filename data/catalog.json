@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "id": "caat",
+      "name": "CAAT / CATC Question Bank",
+      "shortName": "CAAT Bank",
+      "badge": "TCAR PEL Part-FCL Rev. 2025",
+      "description": "คลังข้อสอบแนว CAAT / CATC ครบทั้ง 5 รายวิชา พร้อมรหัส Learning Objective และคำอธิบายละเอียด",
+      "storagePrefix": "",
+      "accent": "cyan",
+      "passMark": 75,
+      "banks": [
+        {
+          "subjectKey": "pof",
+          "code": "081",
+          "title": "Subject 081 - Principles of Flight (Aeroplanes)",
+          "shortTitle": "Principles of Flight",
+          "description": "200 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank",
+          "icon": "plane",
+          "file": "./data/subjects/pof.json",
+          "questionCount": 200,
+          "status": "ready",
+          "suggestedKeywords": [
+            "stall",
+            "Mach",
+            "propeller",
+            "boundary layer",
+            "induced drag",
+            "aspect ratio",
+            "density",
+            "stability",
+            "adverse yaw",
+            "kg/m³"
+          ]
+        },
+        {
+          "subjectKey": "human_factors",
+          "code": "040",
+          "title": "Subject 040 - Human Performance & Limitations",
+          "shortTitle": "Human Performance",
+          "description": "271 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Human Factors, Deduplicated)",
+          "icon": "activity",
+          "file": "./data/subjects/human_factors.json",
+          "questionCount": 271,
+          "status": "ready",
+          "suggestedKeywords": [
+            "hypoxia",
+            "oxygen",
+            "alcohol",
+            "stress",
+            "illusion",
+            "vestibular",
+            "CRM",
+            "cabin",
+            "cornea",
+            "hyperventilation"
+          ]
+        },
+        {
+          "subjectKey": "air_law",
+          "code": "010",
+          "title": "Subject 010 - Air Law",
+          "shortTitle": "Air Law",
+          "description": "200 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Air Law & Operational Regulations)",
+          "icon": "scale",
+          "file": "./data/subjects/air_law.json",
+          "questionCount": 200,
+          "status": "ready",
+          "suggestedKeywords": [
+            "ICAO",
+            "Annex",
+            "clearance",
+            "IFR",
+            "VFR",
+            "NOTAM",
+            "Chicago",
+            "PCN",
+            "ACN",
+            "RVSM"
+          ]
+        },
+        {
+          "subjectKey": "meteorology",
+          "code": "050",
+          "title": "Subject 050 - Meteorology",
+          "shortTitle": "Meteorology",
+          "description": "200 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Meteorology)",
+          "icon": "cloud-sun",
+          "file": "./data/subjects/meteorology.json",
+          "questionCount": 200,
+          "status": "ready",
+          "suggestedKeywords": [
+            "front",
+            "lapse rate",
+            "fog",
+            "icing",
+            "inversion",
+            "METAR",
+            "TAF",
+            "jet stream",
+            "cumulonimbus",
+            "coriolis"
+          ]
+        },
+        {
+          "subjectKey": "mass_and_balance",
+          "code": "031",
+          "title": "Subject 031 - Mass & Balance",
+          "shortTitle": "Mass & Balance",
+          "description": "106 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Mass & Balance)",
+          "icon": "weight",
+          "file": "./data/subjects/mass_and_balance.json",
+          "questionCount": 106,
+          "status": "ready",
+          "suggestedKeywords": [
+            "fuel",
+            "arm",
+            "moment",
+            "datum",
+            "DOM",
+            "MAC",
+            "MLM",
+            "MZFM",
+            "MTOM",
+            "underload"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cae_oxford",
+      "name": "ATPL CAE Oxford Textbook Bank",
+      "shortName": "CAE Oxford ATPL",
+      "badge": "ATPL Ground Training Series",
+      "description": "ข้อสอบทบทวนท้ายบทจากหนังสือ ATPL CAE Oxford (แยกประวัติและสถิติจากคลัง CAAT พร้อมรองรับรูปแผนภูมิและอ้างอิงหน้าหนังสือ)",
+      "storagePrefix": "cae_oxford__",
+      "accent": "indigo",
+      "passMark": 75,
+      "banks": [
+        {
+          "subjectKey": "pof",
+          "code": "081",
+          "title": "Subject 081 - Principles of Flight (CAE Oxford)",
+          "shortTitle": "Principles of Flight",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "plane",
+          "file": "./data/cae_oxford/pof.json",
+          "assetsDir": "./data/cae_oxford/assets/pof",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "lift",
+            "drag",
+            "stall",
+            "Mach",
+            "stability",
+            "propeller"
+          ]
+        },
+        {
+          "subjectKey": "human_factors",
+          "code": "040",
+          "title": "Subject 040 - Human Performance (CAE Oxford)",
+          "shortTitle": "Human Performance",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "activity",
+          "file": "./data/cae_oxford/human_factors.json",
+          "assetsDir": "./data/cae_oxford/assets/human_factors",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "hypoxia",
+            "vision",
+            "vestibular",
+            "fatigue",
+            "stress",
+            "CRM"
+          ]
+        },
+        {
+          "subjectKey": "air_law",
+          "code": "010",
+          "title": "Subject 010 - Air Law (CAE Oxford)",
+          "shortTitle": "Air Law",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "scale",
+          "file": "./data/cae_oxford/air_law.json",
+          "assetsDir": "./data/cae_oxford/assets/air_law",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "ICAO",
+            "Annex",
+            "VFR",
+            "IFR",
+            "ATC",
+            "aerodrome"
+          ]
+        },
+        {
+          "subjectKey": "meteorology",
+          "code": "050",
+          "title": "Subject 050 - Meteorology (CAE Oxford)",
+          "shortTitle": "Meteorology",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "cloud-sun",
+          "file": "./data/cae_oxford/meteorology.json",
+          "assetsDir": "./data/cae_oxford/assets/meteorology",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "ISA",
+            "lapse rate",
+            "front",
+            "jet stream",
+            "icing",
+            "METAR"
+          ]
+        },
+        {
+          "subjectKey": "mass_and_balance",
+          "code": "031",
+          "title": "Subject 031 - Mass & Balance (CAE Oxford)",
+          "shortTitle": "Mass & Balance",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "weight",
+          "file": "./data/cae_oxford/mass_and_balance.json",
+          "assetsDir": "./data/cae_oxford/assets/mass_and_balance",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "datum",
+            "moment",
+            "MAC",
+            "DOM",
+            "MTOM",
+            "traffic load"
+          ]
+        }
+      ]
+    }
+  ]
+}

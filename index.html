@@ -1,1045 +1,1013 @@
 <!DOCTYPE html>
-<html lang="th" class="dark">
+<html lang="th" class="dark" data-section-accent="cyan">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Aviation MCQ Examination Training Platform</title>
-  <meta name="description" content="Interactive aviation MCQ training application with Study & Exam modes, dynamic subject loading, LO traceability, and detailed performance analytics.">
-  <meta name="theme-color" content="#060913" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f4f7fb" media="(prefers-color-scheme: light)">
+  <title>Aviation MCQ Training Platform — CAAT &amp; ATPL CAE Oxford</title>
+  <meta name="description" content="Multi-section aviation MCQ training platform supporting CAAT/CATC and ATPL CAE Oxford question banks with Study & Exam modes, countdown timer, offline KaTeX, and detailed analytics.">
+  <meta name="theme-color" content="#090d16" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
-  <!-- Anti-FOUC theme & font size detector -->
+  <!-- Anti-FOUC Theme, Font Scale & Section Accent Detector -->
   <script>
-    (function() {
-      const savedTheme = localStorage.getItem('quiz_theme') || localStorage.getItem('pof_theme');
-      if (savedTheme === 'light' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches)) {
-        document.documentElement.classList.remove('dark');
-        document.documentElement.classList.add('light');
-      } else {
-        document.documentElement.classList.remove('light');
-        document.documentElement.classList.add('dark');
-      }
-
-      const savedFontSize = localStorage.getItem('quiz_font_size') || localStorage.getItem('pof_font_size') || 'normal';
-      document.documentElement.classList.add('font-size-' + savedFontSize);
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('quiz_theme') || localStorage.getItem('pof_theme');
+        var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.classList.add('light');
+        } else {
+          document.documentElement.classList.remove('light');
+          document.documentElement.classList.add('dark');
+        }
+        var savedFont = localStorage.getItem('quiz_font_size') || localStorage.getItem('pof_font_size') || 'normal';
+        document.documentElement.classList.add('font-size-' + savedFont);
+        var savedSection = localStorage.getItem('quiz_active_section_id');
+        if (savedSection === 'cae_oxford') {
+          document.documentElement.setAttribute('data-section-accent', 'indigo');
+        }
+      } catch (e) {}
     })();
   </script>
 
-  <!-- Google Fonts -->
+  <!-- Progressive-Enhancement Google Fonts (Graceful local system fallback when offline) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'Sarabun', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            cockpit: {
-              950: 'var(--bg-cockpit-950)',
-              900: 'var(--bg-cockpit-900)',
-              850: 'var(--bg-cockpit-850)',
-              800: 'var(--bg-cockpit-800)',
-              700: 'var(--bg-cockpit-700)',
-              border: 'var(--border-cockpit)',
-              cyan: '#00d2ff',
-              emerald: '#10b981',
-              amber: '#f59e0b',
-              rose: '#f43f5e',
-            }
-          },
-          boxShadow: {
-            'glow-cyan': '0 0 25px -5px rgba(0, 210, 255, 0.3)',
-            'glow-emerald': '0 0 25px -5px rgba(16, 185, 129, 0.3)',
-            'glow-rose': '0 0 25px -5px rgba(244, 63, 94, 0.3)',
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Local Vendored KaTeX (100% Offline Ready) -->
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css">
+  <script defer src="./vendor/katex/katex.min.js"></script>
+  <script defer src="./vendor/katex/contrib/auto-render.min.js"></script>
 
-  <!-- KaTeX for Math Equations -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
-
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <!-- Canvas Confetti CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-
-  <!-- Custom Modular CSS (Strict Relative Path) -->
-  <link rel="stylesheet" href="./css/style.css">
+  <!-- Pre-Compiled Tailwind + Semantic EFB Theme Stylesheet -->
+  <link rel="stylesheet" href="./css/app.css?v=3.0.0">
 </head>
 
-<body class="bg-cockpit-950 text-slate-100 min-h-screen font-sans antialiased grid-pattern selection:bg-cyan-500 selection:text-white flex flex-col justify-between transition-colors duration-200">
+<body class="min-h-screen font-sans antialiased flex flex-col justify-between selection:bg-cyan-500/30">
 
-  <!-- APP HEADER -->
-  <header class="sticky top-0 z-40 border-b border-cockpit-border glass-panel transition-colors duration-200">
-    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
-      
-      <!-- Logo & Subject Selector -->
-      <div class="flex items-center space-x-2 sm:space-x-3 min-w-0">
-        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-cyan-600 to-blue-500 flex items-center justify-center shadow-glow-cyan text-white cursor-pointer shrink-0" onclick="app.goHome()">
-          <i data-lucide="plane" class="w-5 h-5"></i>
-        </div>
-        <div class="min-w-0">
-          <div class="flex items-center space-x-1.5 sm:space-x-2">
-            <span id="headerSubjectCode" class="font-mono font-bold text-xs sm:text-base tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-blue-300 shrink-0">SUBJECT 081</span>
-            <!-- Header Subject Dropdown -->
-            <div class="relative inline-block min-w-0">
-              <select id="headerSubjectSelect" onchange="app.handleSubjectChange(this.value)" class="text-[11px] font-mono font-bold bg-cockpit-850 hover:bg-cockpit-800 text-cyan-300 border border-cockpit-border rounded-lg pl-2 pr-6 py-1 focus:outline-none focus:ring-1 focus:ring-cyan-500 cursor-pointer appearance-none transition max-w-[125px] xs:max-w-[160px] sm:max-w-[200px] md:max-w-[280px] lg:max-w-none truncate" title="สลับรายวิชา (Select Subject)">
-              </select>
-              <i data-lucide="chevron-down" class="w-3 h-3 text-cyan-400 absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-            </div>
+  <!-- ====================================================================== -->
+  <!-- GLOBAL MINIMALIST EFB HEADER (h-14 / 3-Zone Layout)                    -->
+  <!-- ====================================================================== -->
+  <header class="efb-header sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2 sm:gap-4">
+
+      <!-- Left: Brand + Active Section & Subject Switcher -->
+      <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+        <button type="button" data-action="go-home" aria-label="กลับหน้าหลัก"
+          class="w-9 h-9 rounded-xl btn-accent flex items-center justify-center shrink-0 shadow-efb-sm touch-target">
+          <i data-lucide="plane" class="w-4 h-4"></i>
+        </button>
+
+        <div class="flex items-center gap-1.5 min-w-0">
+          <span id="headerSectionPill" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-md status-accent font-mono text-[10px] font-bold uppercase tracking-wide shrink-0">
+            CAAT Bank
+          </span>
+          <div class="relative min-w-0">
+            <select id="headerSubjectSelect" aria-label="เลือกรายวิชา"
+              class="efb-input rounded-lg pl-2.5 pr-7 py-1.5 text-xs font-semibold cursor-pointer appearance-none max-w-[165px] xs:max-w-[215px] sm:max-w-[240px] md:max-w-[260px] truncate">
+            </select>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-ink-muted absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none"></i>
           </div>
-          <p class="text-xs text-slate-400 font-medium hidden sm:block truncate">CAAT / EASA MCQ Training Platform</p>
         </div>
       </div>
 
-      <!-- Right Controls: Search, Theme Toggle, Font Size, Coffee Button, Overflow Menu -->
-      <div class="flex items-center space-x-1 sm:space-x-1.5 md:space-x-2 shrink-0">
-        <!-- Search Button in Header -->
-        <button onclick="app.openSearchModal()" aria-label="Search Questions" class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-cockpit-850 hover:bg-cockpit-800 text-slate-300 hover:text-cyan-400 border border-cockpit-border transition text-xs font-mono flex items-center space-x-1.5 shadow-sm group" title="Search Questions (Ctrl + K)">
-          <i data-lucide="search" class="w-3.5 h-3.5 text-cyan-400 group-hover:scale-110 transition-transform" aria-hidden="true"></i>
-          <span class="font-sans font-medium text-slate-200 hidden md:inline">Search</span>
-          <span class="hidden lg:inline-block px-1.5 py-0.2 rounded bg-cockpit-900 border border-cockpit-border text-[10px] text-slate-400 font-mono">Ctrl+K</span>
+      <!-- Center (md+): Spotlight Command Search Bar -->
+      <button type="button" data-action="open-search" aria-label="ค้นหาคลังข้อสอบ (Ctrl+K)"
+        class="hidden md:flex items-center justify-between gap-3 flex-1 max-w-md px-3.5 py-1.5 rounded-xl btn-surface text-xs text-ink-muted">
+        <span class="flex items-center gap-2 truncate">
+          <i data-lucide="search" class="w-3.5 h-3.5 text-accent-ink"></i>
+          <span class="truncate">ค้นหาโจทย์ คำตอบ เฉลย หรือรหัส LO...</span>
+        </span>
+        <kbd class="px-1.5 py-0.5 rounded bg-muted border border-line font-mono text-[10px] text-ink-muted shrink-0">Ctrl+K</kbd>
+      </button>
+
+      <!-- Right: Minimal Utilities (Search mobile, Theme, Coffee, Overflow Menu) -->
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button type="button" data-action="open-search" aria-label="ค้นหาข้อสอบ"
+          class="md:hidden p-2 rounded-xl btn-surface touch-target flex items-center justify-center" title="ค้นหาข้อสอบ">
+          <i data-lucide="search" class="w-4 h-4 text-accent-ink"></i>
         </button>
 
-        <!-- Light / Dark Theme Toggle Button -->
-        <button id="themeToggleBtn" onclick="app.toggleTheme()" aria-label="Toggle Light or Dark Mode" class="p-2 rounded-lg bg-cockpit-850 hover:bg-cockpit-800 text-slate-300 hover:text-amber-400 border border-cockpit-border transition text-xs flex items-center justify-center shrink-0" title="Toggle Light / Dark Mode">
-          <i id="themeIcon" data-lucide="sun" class="w-4 h-4 text-amber-400" aria-hidden="true"></i>
+        <button type="button" id="themeToggleBtn" data-action="toggle-theme" aria-label="สลับโหมดสว่าง/มืด"
+          class="p-2 rounded-xl btn-surface touch-target flex items-center justify-center" title="สลับโหมดสว่าง/มืด">
+          <i id="themeIcon" data-lucide="sun" class="w-4 h-4 text-amber-500"></i>
         </button>
 
-        <!-- Font Size Cycle Button -->
-        <button id="fontSizeHeaderBtn" onclick="app.cycleFontSize()" aria-label="Adjust Font Size" class="px-2 sm:px-2.5 py-1.5 rounded-lg bg-cockpit-850 hover:bg-cockpit-800 text-slate-300 hover:text-cyan-400 border border-cockpit-border transition text-xs font-mono flex items-center space-x-1 sm:space-x-1.5 shadow-sm active:scale-95 shrink-0" title="ปรับขนาดตัวอักษร (คลิกเพื่อเปลี่ยนขนาด: 90% / 100% / 115% / 130%)">
-          <i data-lucide="type" class="w-3.5 h-3.5 text-cyan-400" aria-hidden="true"></i>
-          <span id="fontSizeHeaderBadge" class="text-[11px] font-bold text-cyan-300">100%</span>
+        <button type="button" data-action="open-donate" aria-label="สนับสนุนผู้พัฒนา"
+          class="btn-donate px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-1.5 touch-target" title="เลี้ยงกาแฟผู้พัฒนา">
+          <i data-lucide="coffee" class="w-3.5 h-3.5"></i>
+          <span class="hidden lg:inline">สนับสนุน</span>
         </button>
 
-        <!-- Coffee / Donate Button in Header (Opens Coffee Modal) -->
-        <button onclick="app.openDonationModal()" aria-label="เลี้ยงกาแฟ & ช่วยค่าสอบแก้ Air Law กัปตัน" class="px-2 sm:px-2.5 md:px-3 py-1.5 rounded-lg bg-gradient-to-r from-amber-500/20 to-orange-500/20 hover:from-amber-500/30 hover:to-orange-500/30 text-amber-300 border border-amber-500/40 hover:border-amber-400 transition text-xs font-semibold flex items-center space-x-1.5 shadow-sm active:scale-95 group shrink-0" title="เลี้ยงกาแฟ & ช่วยค่าสอบแก้ Air Law กัปตัน ☕✈️">
-          <span class="text-sm group-hover:rotate-12 transition-transform" aria-hidden="true">☕</span>
-          <span class="hidden md:inline font-sans font-medium text-amber-200">เลี้ยงกาแฟ</span>
-        </button>
-
-        <!-- Overflow Menu (...) for Sound, Mistakes, Bookmarks, Donate -->
-        <div class="relative shrink-0" id="headerOverflowMenuWrap">
-          <button id="headerOverflowBtn" onclick="app.toggleHeaderMenu()" aria-label="More Options" aria-haspopup="true" aria-expanded="false" class="p-2 rounded-lg bg-cockpit-850 hover:bg-cockpit-800 text-slate-300 hover:text-white border border-cockpit-border transition text-xs flex items-center justify-center relative" title="More Options">
-            <i data-lucide="more-horizontal" class="w-4 h-4" aria-hidden="true"></i>
-            <span id="headerMenuDot" class="w-2 h-2 rounded-full bg-rose-500 absolute -top-0.5 -right-0.5 hidden" aria-hidden="true"></span>
+        <!-- Utilities Overflow Popover (...) -->
+        <div class="relative" id="headerOverflowMenuWrap">
+          <button type="button" id="headerOverflowBtn" data-action="toggle-header-menu"
+            aria-label="เมนูเพิ่มเติม" aria-haspopup="true" aria-expanded="false"
+            class="p-2 rounded-xl btn-surface touch-target flex items-center justify-center relative" title="เมนูและตั้งค่า">
+            <i data-lucide="more-horizontal" class="w-4 h-4"></i>
+            <span id="headerMenuDot" class="w-2 h-2 rounded-full bg-rose-500 absolute top-1 right-1 hidden" aria-hidden="true"></span>
           </button>
 
-          <!-- Dropdown Menu -->
-          <div id="headerOverflowDropdown" role="menu" aria-orientation="vertical" class="hidden absolute right-0 mt-2 w-52 rounded-xl bg-cockpit-900 border border-cockpit-border shadow-2xl p-1.5 z-50 space-y-1">
-            <!-- Audio Toggle Item -->
-            <button id="soundToggleBtn" onclick="app.toggleSound()" role="menuitem" aria-label="Toggle Sound Effects" class="w-full px-3 py-2 rounded-lg hover:bg-cockpit-800 text-slate-300 hover:text-cyan-400 transition text-xs flex items-center justify-between" title="Toggle Sound">
-              <span class="flex items-center space-x-2">
-                <i id="soundIcon" data-lucide="volume-2" class="w-4 h-4" aria-hidden="true"></i>
-                <span>Sound Effects</span>
+          <div id="headerOverflowDropdown" role="menu" aria-orientation="vertical"
+            class="hidden absolute right-0 mt-2 w-64 rounded-2xl efb-panel shadow-efb-lg p-2 z-50 space-y-1.5 animate-fadeIn">
+
+            <!-- Inline Font Size Segmented Switcher -->
+            <div class="px-2.5 py-2 rounded-xl bg-elevated border border-line space-y-1.5">
+              <div class="flex items-center justify-between text-[11px] font-medium text-ink-muted">
+                <span class="flex items-center gap-1.5">
+                  <i data-lucide="type" class="w-3.5 h-3.5 text-accent-ink"></i>
+                  <span>ขนาดตัวอักษร</span>
+                </span>
+              </div>
+              <div class="grid grid-cols-4 gap-1">
+                <button type="button" data-action="set-font-size" data-size="sm" data-active="false" class="chip-btn py-1 rounded-lg font-mono text-[11px]">90%</button>
+                <button type="button" data-action="set-font-size" data-size="normal" data-active="true" class="chip-btn py-1 rounded-lg font-mono text-[11px]">100%</button>
+                <button type="button" data-action="set-font-size" data-size="lg" data-active="false" class="chip-btn py-1 rounded-lg font-mono text-[11px]">115%</button>
+                <button type="button" data-action="set-font-size" data-size="xl" data-active="false" class="chip-btn py-1 rounded-lg font-mono text-[11px]">130%</button>
+              </div>
+            </div>
+
+            <!-- Sound Effects Toggle -->
+            <button type="button" id="soundToggleBtn" data-action="toggle-sound" role="menuitem"
+              class="w-full px-3 py-2 rounded-xl hover:bg-muted text-ink-secondary hover:text-ink transition text-xs flex items-center justify-between touch-target">
+              <span class="flex items-center gap-2.5">
+                <i id="soundIcon" data-lucide="volume-2" class="w-4 h-4 text-accent-ink"></i>
+                <span>เสียงเอฟเฟกต์ (Sound)</span>
               </span>
+              <span id="soundStateLabel" class="font-mono text-[10px] font-bold px-1.5 py-0.5 rounded status-ok">ON</span>
             </button>
-            <div class="border-t border-cockpit-border/60 my-1"></div>
-            <!-- Mistake Bank Item -->
-            <button onclick="app.closeHeaderMenu(); app.openMistakesManager()" role="menuitem" aria-label="View Mistake Bank" class="w-full px-3 py-2 rounded-lg hover:bg-cockpit-800 text-slate-300 hover:text-rose-400 transition text-xs flex items-center justify-between" title="View Mistake Bank">
-              <span class="flex items-center space-x-2">
-                <span class="w-2 h-2 rounded-full bg-rose-500" aria-hidden="true"></span>
-                <span>Mistake Bank</span>
+
+            <div class="border-t border-line my-1"></div>
+
+            <!-- Mistake Bank -->
+            <button type="button" data-action="open-mistakes" role="menuitem"
+              class="w-full px-3 py-2 rounded-xl hover:bg-muted text-ink-secondary hover:text-ink transition text-xs flex items-center justify-between touch-target">
+              <span class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-rose-500"></span>
+                <span>คลังข้อที่ตอบผิด (Mistakes)</span>
               </span>
-              <span id="headerMistakeCount" class="text-rose-400 font-bold font-mono">0</span>
+              <span id="headerMistakeCount" class="font-mono text-xs font-bold text-rose-500 tabular-nums">0</span>
             </button>
-            <!-- Bookmarks Item -->
-            <button onclick="app.closeHeaderMenu(); app.openBookmarksManager()" role="menuitem" aria-label="View Bookmarks" class="w-full px-3 py-2 rounded-lg hover:bg-cockpit-800 text-slate-300 hover:text-amber-400 transition text-xs flex items-center justify-between" title="View Flagged Questions">
-              <span class="flex items-center space-x-2">
-                <i data-lucide="bookmark" class="w-3.5 h-3.5 text-amber-400" aria-hidden="true"></i>
-                <span>Bookmarks</span>
+
+            <!-- Bookmarks -->
+            <button type="button" data-action="open-bookmarks" role="menuitem"
+              class="w-full px-3 py-2 rounded-xl hover:bg-muted text-ink-secondary hover:text-ink transition text-xs flex items-center justify-between touch-target">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="bookmark" class="w-4 h-4 text-amber-500"></i>
+                <span>ข้อที่บุ๊กมาร์ก (Bookmarks)</span>
               </span>
-              <span id="headerBookmarkCount" class="text-amber-400 font-bold font-mono">0</span>
+              <span id="headerBookmarkCount" class="font-mono text-xs font-bold text-amber-500 tabular-nums">0</span>
             </button>
-            <!-- Exam History Item -->
-            <button onclick="app.closeHeaderMenu(); app.openHistoryModal()" role="menuitem" aria-label="View Exam History" class="w-full px-3 py-2 rounded-lg hover:bg-cockpit-800 text-slate-300 hover:text-cyan-400 transition text-xs flex items-center justify-between" title="View Exam History (ประวัติการสอบ 20 ครั้งล่าสุด)">
-              <span class="flex items-center space-x-2">
-                <i data-lucide="history" class="w-3.5 h-3.5 text-cyan-400" aria-hidden="true"></i>
-                <span>Exam History</span>
+
+            <!-- Exam History -->
+            <button type="button" data-action="open-history" role="menuitem"
+              class="w-full px-3 py-2 rounded-xl hover:bg-muted text-ink-secondary hover:text-ink transition text-xs flex items-center justify-between touch-target">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="history" class="w-4 h-4 text-accent-ink"></i>
+                <span>ประวัติการสอบ (History)</span>
               </span>
-              <span id="headerHistoryCount" class="text-cyan-400 font-bold font-mono">0</span>
+              <span id="headerHistoryCount" class="font-mono text-xs font-bold text-accent-ink tabular-nums">0</span>
             </button>
-            <div class="border-t border-cockpit-border/60 my-1"></div>
-            <!-- Q-Search Item -->
-            <button onclick="app.closeHeaderMenu(); app.openQSearch()" role="menuitem" aria-label="Q-Search Quick Answer Lookup" class="w-full px-3 py-2 rounded-lg hover:bg-cockpit-800 text-slate-300 hover:text-violet-400 transition text-xs flex items-center justify-between" title="Q-Search: ค้นหาคำตอบด่วน">
-              <span class="flex items-center space-x-2">
-                <i data-lucide="zap" class="w-3.5 h-3.5 text-violet-400" aria-hidden="true"></i>
-                <span class="font-bold text-violet-300">Q-Search</span>
+
+            <div class="border-t border-line my-1"></div>
+
+            <!-- Q-Search Quick Bottom Sheet -->
+            <button type="button" data-action="open-qsearch" role="menuitem"
+              class="w-full px-3 py-2 rounded-xl hover:bg-muted text-ink-secondary hover:text-ink transition text-xs flex items-center justify-between touch-target">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="zap" class="w-4 h-4 text-accent-ink"></i>
+                <span class="font-semibold text-ink">Q-Search ค้นหาคำตอบด่วน</span>
               </span>
-              <span class="text-[10px] text-violet-400 font-mono bg-violet-950/60 px-1.5 py-0.5 rounded border border-violet-800/50">Quick</span>
+              <span class="font-mono text-[10px] px-1.5 py-0.5 rounded status-accent font-bold">Quick</span>
             </button>
           </div>
         </div>
       </div>
+
     </div>
   </header>
 
-  <!-- MAIN VIEWPORT CONTAINER -->
-  <main id="mainContainer" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-grow w-full">
+  <!-- ====================================================================== -->
+  <!-- MAIN APPLICATION CONTAINER                                             -->
+  <!-- ====================================================================== -->
+  <main id="mainContainer" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 sm:py-6 flex-grow w-full">
 
-    <!-- ============================================================ -->
-    <!-- VIEW 1: SETUP / DASHBOARD SCREEN -->
-    <!-- ============================================================ -->
-    <section id="viewSetup" class="space-y-6">
+    <!-- ==================================================================== -->
+    <!-- VIEW 1: MODERN EFB DASHBOARD & PRACTICE WORKBENCH                    -->
+    <!-- ==================================================================== -->
+    <section id="viewSetup" class="space-y-5">
 
-      <!-- RESUME ACTIVE SESSION BANNER (Auto-detects saved progress) -->
-      <div id="resumeSessionBanner" class="hidden relative overflow-hidden rounded-2xl p-5 border border-cyan-500/50 bg-gradient-to-r from-cyan-950/40 via-cockpit-900 to-blue-950/40 backdrop-blur-md shadow-glow-cyan flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 animate-fadeIn">
-        <div class="flex items-center space-x-3.5">
-          <div class="p-3 rounded-xl bg-cyan-500/20 text-cyan-400 shrink-0">
-            <i data-lucide="play-circle" class="w-6 h-6"></i>
-          </div>
-          <div>
-            <div class="flex items-center space-x-2">
-              <span class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30" id="resumeModeBadge">EXAM</span>
-              <h4 class="font-bold text-white text-sm">พบแบบทดสอบที่ทำค้างไว้</h4>
+      <!-- TOP BAR: SECTION / QUESTION BANK SWITCHER + INLINE TELEMETRY -->
+      <div class="efb-panel rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+
+          <!-- Section Switcher Tabs (CAAT Bank vs ATPL CAE Oxford) -->
+          <div class="space-y-2 min-w-0">
+            <div class="inline-flex items-center p-1 rounded-2xl bg-muted border border-line overflow-x-auto max-w-full" id="sectionSwitcherTabs" role="tablist" aria-label="เลือกคลังข้อสอบ">
+              <!-- Rendered by QuizDashboardView.renderSectionSwitcher -->
             </div>
-            <p class="text-xs text-slate-300 mt-1">
-              วิชา: <span class="text-cyan-300 font-semibold" id="resumeSubjectName">Subject 081</span> • 
-              ทำค้างไว้ข้อที่ <span class="text-white font-mono font-bold" id="resumeCurrentIndex">1</span>/<span id="resumeTotalCount">20</span> • 
-              ตอบแล้ว <span class="text-emerald-400 font-mono font-bold" id="resumeAnsweredCount">0</span> ข้อ • 
-              ใช้เวลาไปแล้ว <span class="text-slate-300 font-mono" id="resumeTimeSpent">0 นาที</span>
-            </p>
+            <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs">
+              <span id="activeSectionBadge" class="font-mono text-[11px] font-semibold text-accent-ink">TCAR PEL Part-FCL Rev. 2025</span>
+              <span class="text-line-strong hidden sm:inline">•</span>
+              <span id="activeSectionDesc" class="text-ink-muted truncate">คลังข้อสอบแนว CAAT / CATC</span>
+            </div>
           </div>
-        </div>
-        <div class="flex items-center space-x-2 shrink-0 w-full sm:w-auto">
-          <button onclick="app.resumeSession()" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-slate-950 font-bold text-xs flex items-center justify-center space-x-1.5 shadow-glow-cyan transition">
-            <i data-lucide="play" class="w-4 h-4 fill-current"></i>
-            <span>ทำต่อจากจุดเดิม</span>
-          </button>
-          <button onclick="app.discardSession()" class="flex-1 sm:flex-initial px-3.5 py-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 text-slate-300 hover:text-white font-medium text-xs border border-cockpit-border transition">
-            <span>เริ่มทำใหม่</span>
-          </button>
+
+          <!-- Compact Readiness Telemetry Strip -->
+          <div class="grid grid-cols-3 gap-2.5 shrink-0">
+            <div class="efb-card px-3.5 py-2.5 rounded-xl text-center">
+              <span class="text-[10px] font-medium text-ink-muted block uppercase tracking-wide">ความคืบหน้า</span>
+              <span id="heroAttemptedPct" class="text-base sm:text-lg font-extrabold font-mono text-accent-ink tabular-nums">0%</span>
+              <span id="heroAttemptedFrac" class="text-[10px] font-mono text-ink-muted block tabular-nums">0/200 ข้อ</span>
+            </div>
+
+            <button type="button" data-action="open-history" title="คลิกเพื่อดูประวัติการสอบ 20 ครั้งล่าสุด"
+              class="efb-card hover:border-accent-border px-3.5 py-2.5 rounded-xl text-center transition group">
+              <span class="text-[10px] font-medium text-ink-muted group-hover:text-accent-ink flex items-center justify-center gap-1 uppercase tracking-wide">
+                <span>คะแนนเฉลี่ย</span>
+                <i data-lucide="history" class="w-3 h-3"></i>
+              </span>
+              <span id="heroAvgScore" class="text-base sm:text-lg font-extrabold font-mono text-emerald-500 tabular-nums">-%</span>
+              <span id="heroExamCount" class="text-[10px] font-mono text-ink-muted block tabular-nums">0 ครั้ง</span>
+            </button>
+
+            <button type="button" data-action="open-mistakes" title="คลิกเพื่อฝึกทบทวนข้อที่เคยตอบผิดทันที"
+              class="efb-card hover:border-rose-500/40 px-3.5 py-2.5 rounded-xl text-center transition group">
+              <span class="text-[10px] font-medium text-ink-muted group-hover:text-rose-500 block uppercase tracking-wide">ข้อที่ผิดสะสม</span>
+              <span id="heroMistakeTotal" class="text-base sm:text-lg font-extrabold font-mono text-rose-500 tabular-nums">0</span>
+              <span class="text-[10px] font-mono text-ink-muted block">Bank <strong id="heroBankTotal">200</strong></span>
+            </button>
+          </div>
+
         </div>
       </div>
-      
-      <!-- HERO BANNER -->
-      <div class="relative overflow-hidden rounded-2xl glass-panel p-6 sm:p-8 border border-cockpit-border">
-        <div class="absolute -right-12 -top-12 w-64 h-64 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -left-12 -bottom-12 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
-        
-        <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div class="space-y-2">
-            <div class="flex flex-wrap items-center gap-2">
-              <div class="inline-flex items-center space-x-2 px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-mono">
-                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
-                <span>CAAT LO Traceability (TCAR PEL Part-FCL Revision 2025)</span>
+
+      <!-- RESUME ACTIVE SESSION BANNER -->
+      <div id="resumeSessionBanner" class="hidden efb-panel rounded-2xl p-4 sm:p-5 border-accent-border bg-accent-soft/40 animate-fadeIn">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-start gap-3.5 min-w-0">
+            <div class="w-10 h-10 rounded-xl status-accent flex items-center justify-center shrink-0">
+              <i data-lucide="play-circle" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0 flex-1 space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="resumeModeBadge" class="px-2 py-0.5 rounded font-mono text-[10px] font-bold uppercase status-accent">EXAM</span>
+                <h3 class="text-sm font-bold text-ink">พบแบบทดสอบที่ทำค้างไว้</h3>
               </div>
-              <div class="inline-flex items-center space-x-1.5 px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span id="heroAppVersion">v2.4.0 (28 Sep 2026, 16:45)</span>
+              <p class="text-xs text-ink-secondary">
+                <strong id="resumeSubjectName" class="text-ink">081 · Principles of Flight</strong> •
+                ข้อที่ <span id="resumeCurrentIndex" class="font-mono font-bold text-ink">1</span>/<span id="resumeTotalCount" class="font-mono">20</span> •
+                ตอบแล้ว <span id="resumeAnsweredCount" class="font-mono font-bold text-emerald-500">0</span> ข้อ •
+                <span id="resumeTimeSpent" class="font-mono">0 นาที</span>
+              </p>
+              <div class="h-1.5 w-full max-w-xs rounded-full bg-muted overflow-hidden pt-0">
+                <div id="resumeProgressFill" class="h-full rounded-full transition-all" style="width:0%; background-color: var(--accent-primary);"></div>
               </div>
             </div>
-            <h1 id="heroSubjectTitle" class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-              Principles of Flight — Examination Trainer
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" data-action="resume-session" class="btn-accent flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs inline-flex items-center justify-center gap-1.5">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+              <span>ทำต่อจากจุดเดิม</span>
+            </button>
+            <button type="button" data-action="discard-session" class="btn-surface flex-1 sm:flex-initial px-3.5 py-2.5 rounded-xl text-xs font-semibold">
+              <span>เริ่มใหม่</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUBJECT DECK (5-col balanced Flight Deck row on xl:) -->
+      <div class="space-y-2.5">
+        <div class="flex items-center justify-between gap-2 px-0.5">
+          <div class="flex items-center gap-2 min-w-0">
+            <i data-lucide="compass" class="w-4 h-4 text-accent-ink shrink-0"></i>
+            <h1 id="heroSubjectTitle" class="text-sm sm:text-base font-bold text-ink truncate">
+              Subject 081 - Principles of Flight (Aeroplanes)
             </h1>
-            <p id="heroSubjectDescription" class="text-sm text-slate-300 max-w-2xl leading-relaxed">
-              ชุดข้อสอบ 200 ข้อพร้อมระบบสุ่มคำตอบแบบ <span class="text-cyan-400 font-medium">Fisher-Yates Shuffle</span>, เฉลยละเอียดแยกตามบทเรียน (081 01 ถึง 081 08), ระบบจับเวลา และการวิเคราะห์ผลลัพธ์เพื่อเตรียมสอบอย่างมั่นใจ
-            </p>
           </div>
+          <!-- Compact select for mobile accessibility -->
+          <div class="relative sm:hidden shrink-0">
+            <select id="dashboardSubjectSelect" aria-label="สลับรายวิชา"
+              class="efb-input rounded-lg pl-2 pr-6 py-1 text-[11px] font-mono font-semibold appearance-none max-w-[140px] truncate">
+            </select>
+            <i data-lucide="chevron-down" class="w-3 h-3 text-ink-muted absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          </div>
+        </div>
 
-          <!-- Overall Quick Metric Cards -->
-          <div class="grid grid-cols-3 gap-3 shrink-0">
-            <div class="bg-cockpit-850/80 p-3.5 rounded-xl border border-cockpit-border text-center">
-              <span class="text-xs text-slate-400 block font-medium">Bank Total</span>
-              <span id="heroBankTotal" class="text-xl font-bold font-mono text-cyan-400">200</span>
-              <span class="text-[10px] text-slate-500 block">Questions</span>
-            </div>
-            <div class="bg-cockpit-850/80 p-3.5 rounded-xl border border-cockpit-border text-center">
-              <span class="text-xs text-slate-400 block font-medium">Pass Mark</span>
-              <span class="text-xl font-bold font-mono text-emerald-400">75%</span>
-              <span class="text-[10px] text-slate-500 block">CAAT Standard</span>
-            </div>
-            <div onclick="app.openHistoryModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ') app.openHistoryModal()" title="คลิกเพื่อดูประวัติการสอบ 20 ครั้งล่าสุด (Exam History)" class="bg-cockpit-850/80 hover:bg-cockpit-800/90 hover:border-cyan-500/50 p-3.5 rounded-xl border border-cockpit-border text-center cursor-pointer transition shadow-sm group">
-              <span class="text-xs text-slate-400 block font-medium group-hover:text-cyan-300 transition-colors flex items-center justify-center gap-1">
-                <span>Avg Score</span>
-                <i data-lucide="history" class="w-3 h-3 text-slate-500 group-hover:text-cyan-400 transition-colors"></i>
-              </span>
-              <span id="heroAvgScore" class="text-xl font-bold font-mono text-amber-400">-%</span>
-              <span id="heroExamCount" class="text-[10px] text-slate-500 block group-hover:text-slate-400">0 Tests</span>
-            </div>
-          </div>
+        <div id="subjectCardsDeck" class="grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3">
+          <!-- Rendered dynamically by QuizDashboardView.renderSubjectSelectors -->
         </div>
       </div>
 
-      <!-- PRACTICE CONFIGURATION FORM -->
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        
-        <!-- LEFT 2 COLUMNS: FILTERS & SETTINGS -->
-        <div class="lg:col-span-2 space-y-6">
+      <!-- COMING SOON PANEL (Displayed for ATPL CAE Oxford subjects awaiting PDF import) -->
+      <div id="comingSoonPanel" class="hidden"></div>
 
-          <!-- 0. SELECT SUBJECT (VISUAL COCKPIT SUBJECT DECK & QUICK START) -->
-          <div class="glass-panel p-5 sm:p-6 rounded-2xl border border-cockpit-border space-y-4">
-            <div class="flex items-center justify-between">
-              <label class="text-sm font-semibold text-slate-200 flex items-center space-x-2">
-                <i data-lucide="compass" class="w-4 h-4 text-cyan-400"></i>
-                <span>เลือกรายวิชา (Active Subject Deck)</span>
-              </label>
-              <!-- Dropdown for compact selector / accessibility -->
-              <div class="relative sm:hidden">
-                <select id="dashboardSubjectSelect" onchange="app.handleSubjectChange(this.value)" class="bg-cockpit-850 text-cyan-300 font-mono text-xs border border-cockpit-border rounded-lg pl-2 pr-6 py-1 focus:outline-none focus:border-cyan-500 cursor-pointer appearance-none transition">
-                  <!-- Rendered dynamically -->
-                </select>
-                <i data-lucide="chevron-down" class="w-3 h-3 text-cyan-400 absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-              </div>
-            </div>
+      <!-- MAIN PRACTICE WORKBENCH (2-Column Asymmetric Split: 8 + 4 Sticky) -->
+      <div id="dashboardWorkbench" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
 
-            <!-- Subject Cards Grid Deck -->
-            <div id="subjectCardsDeck" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <!-- Dynamically rendered by app.renderSubjectSelectors() -->
-            </div>
+        <!-- LEFT COLUMN (8/12): QUICK LAUNCH + UNIFIED CONFIGURATOR -->
+        <div class="lg:col-span-8 space-y-5">
 
-            <!-- Hidden select on tablet/desktop to maintain DOM ID compatibility -->
-            <select id="dashboardSubjectSelectDesktop" onchange="app.handleSubjectChange(this.value)" class="hidden">
-            </select>
-
-            <!-- Quick Start Action Bar (1-Click Start) -->
-            <div class="pt-3 border-t border-cockpit-border/60">
-              <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-mono font-semibold text-slate-400 flex items-center gap-1.5">
-                  <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-400"></i>
-                  <span>QUICK START (เริ่มฝึกใน 1 คลิก):</span>
-                </span>
-              </div>
-              <div class="grid grid-cols-1 xs:grid-cols-3 gap-2">
-                <button type="button" onclick="app.startQuickSession(10, 'study')" class="p-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border hover:border-cyan-500/50 transition flex items-center justify-center gap-2 group shadow-sm text-left">
-                  <span class="w-7 h-7 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <i data-lucide="zap" class="w-3.5 h-3.5"></i>
-                  </span>
-                  <div>
-                    <div class="text-xs font-bold text-white group-hover:text-cyan-300 transition-colors">10 ข้อด่วน</div>
-                    <div class="text-[10px] text-slate-400 font-mono">Study Mode</div>
-                  </div>
-                </button>
-                <button type="button" onclick="app.startQuickSession(20, 'exam')" class="p-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border hover:border-blue-500/50 transition flex items-center justify-center gap-2 group shadow-sm text-left">
-                  <span class="w-7 h-7 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <i data-lucide="timer" class="w-3.5 h-3.5"></i>
-                  </span>
-                  <div>
-                    <div class="text-xs font-bold text-white group-hover:text-blue-300 transition-colors">สอบจับเวลา 20 ข้อ</div>
-                    <div class="text-[10px] text-slate-400 font-mono">Exam Mode</div>
-                  </div>
-                </button>
-                <button type="button" onclick="app.openMistakesManager()" class="p-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border hover:border-rose-500/50 transition flex items-center justify-center gap-2 group shadow-sm text-left">
-                  <span class="w-7 h-7 rounded-lg bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-                    <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
-                  </span>
-                  <div>
-                    <div class="text-xs font-bold text-white group-hover:text-rose-300 transition-colors">ทวนข้อที่ผิด</div>
-                    <div class="text-[10px] text-rose-400 font-mono font-semibold"><span id="quickMistakesCount">0</span> ข้อสะสม</div>
-                  </div>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- 1. MODE SELECTION CARDS -->
-          <div class="glass-panel p-6 rounded-2xl border border-cockpit-border space-y-4">
-            <label class="text-sm font-semibold text-slate-200 flex items-center justify-between">
-              <span class="flex items-center space-x-2">
-                <i data-lucide="sliders" class="w-4 h-4 text-cyan-400"></i>
-                <span>1. เลือกระบบการทำข้อสอบ (Practice Mode)</span>
+          <!-- 1-Click Quick Launch Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            <button type="button" data-action="quick-start" data-count="10" data-mode="study"
+              class="efb-panel hover:border-accent-border rounded-2xl p-3.5 text-left transition flex items-center gap-3 group">
+              <span class="w-9 h-9 rounded-xl status-accent flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="zap" class="w-4 h-4"></i>
               </span>
-            </label>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <!-- Study Mode Option -->
-              <div id="modeCardStudy" onclick="app.setMode('study')" class="cursor-pointer p-4 rounded-xl border-2 transition-all relative glass-card hover:border-cyan-500 border-cyan-500 bg-cyan-950/20 shadow-glow-cyan">
-                <div class="flex items-start justify-between">
-                  <div class="p-2 rounded-lg bg-cyan-500/20 text-cyan-300 mb-2">
-                    <i data-lucide="book-open" class="w-5 h-5"></i>
-                  </div>
-                  <span id="badgeModeStudy" class="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-cyan-500 text-slate-950 font-bold">Selected</span>
-                </div>
-                <h3 class="font-bold text-white text-base">Study Mode (โหมดเรียนรู้)</h3>
-                <p class="text-xs text-slate-300 mt-1 leading-relaxed">
-                  ตรวจคำตอบได้ทันทีทีละข้อ พร้อมอ่านคำอธิบาย (Explanation) และ Learning Objective ละเอียด เหมาะสำหรับการทบทวนเนื้อหา
-                </p>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-ink truncate">10 ข้อด่วน</div>
+                <div class="text-[10px] font-mono text-ink-muted">Study Mode</div>
               </div>
+            </button>
 
-              <!-- Exam Mode Option -->
-              <div id="modeCardExam" onclick="app.setMode('exam')" class="cursor-pointer p-4 rounded-xl border-2 transition-all relative glass-card hover:border-blue-500 border-cockpit-border bg-cockpit-850/40">
-                <div class="flex items-start justify-between">
-                  <div class="p-2 rounded-lg bg-blue-500/20 text-blue-300 mb-2">
-                    <i data-lucide="timer" class="w-5 h-5"></i>
-                  </div>
-                  <span id="badgeModeExam" class="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-slate-700 text-slate-300 font-bold hidden">Selected</span>
-                </div>
-                <h3 class="font-bold text-white text-base">Exam Mode (โหมดสอบจริง)</h3>
-                <p class="text-xs text-slate-300 mt-1 leading-relaxed">
-                  จำลองการสอบแบบจับเวลา ไม่แสดงเฉลยระหว่างทำ สามารถ Flag ข้อที่ติดไว้ได้ แล้วสรุปคะแนนพร้อม Analytics เมื่อกดส่งข้อสอบ
-                </p>
+            <button type="button" data-action="quick-start" data-count="20" data-mode="exam"
+              class="efb-panel hover:border-accent-border rounded-2xl p-3.5 text-left transition flex items-center gap-3 group">
+              <span class="w-9 h-9 rounded-xl status-info flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="timer" class="w-4 h-4"></i>
+              </span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-ink truncate">สอบ 20 ข้อ</div>
+                <div class="text-[10px] font-mono text-ink-muted">Exam Mode</div>
               </div>
-            </div>
+            </button>
+
+            <button type="button" data-action="open-mistakes"
+              class="efb-panel hover:border-rose-500/40 rounded-2xl p-3.5 text-left transition flex items-center gap-3 group">
+              <span class="w-9 h-9 rounded-xl status-err flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+              </span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-ink truncate">ทวนข้อที่ผิด</div>
+                <div class="text-[10px] font-mono text-rose-500 font-semibold tabular-nums"><span id="quickMistakesCount">0</span> ข้อสะสม</div>
+              </div>
+            </button>
+
+            <button type="button" data-action="open-bookmarks"
+              class="efb-panel hover:border-amber-500/40 rounded-2xl p-3.5 text-left transition flex items-center gap-3 group">
+              <span class="w-9 h-9 rounded-xl status-warn flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="bookmark" class="w-4 h-4"></i>
+              </span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-ink truncate">บุ๊กมาร์ก</div>
+                <div class="text-[10px] font-mono text-amber-500 font-semibold tabular-nums"><span id="quickBookmarksCount">0</span> ข้อที่เก็บไว้</div>
+              </div>
+            </button>
           </div>
 
-          <!-- 2. TOPIC SELECTION -->
-          <div class="glass-panel p-6 rounded-2xl border border-cockpit-border space-y-4">
-            <div class="flex items-center justify-between flex-wrap gap-2">
-              <label class="text-sm font-semibold text-slate-200 flex items-center space-x-2">
-                <i data-lucide="layers" class="w-4 h-4 text-cyan-400"></i>
-                <span>2. เลือกหมวดวิชา (Subject Topics)</span>
-              </label>
-              <div class="flex items-center space-x-2">
-                <button type="button" onclick="app.selectAllTopics(true)" class="text-[11px] text-cyan-400 hover:underline">Select All</button>
-                <span class="text-slate-600">•</span>
-                <button type="button" onclick="app.selectAllTopics(false)" class="text-[11px] text-slate-400 hover:underline">Clear</button>
-                <span class="text-slate-600">•</span>
-                <button type="button" onclick="app.selectMistakeTopicsOnly()" class="text-[11px] text-rose-400 hover:underline flex items-center space-x-1" title="เลือกเฉพาะบทที่มีข้อสอบที่เคยตอบผิด">
-                  <span class="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse"></span>
-                  <span>เฉพาะบทที่ผิด (<span id="topicMistakeTotalCount">0</span>)</span>
+          <!-- Unified Custom Practice Configurator Card -->
+          <div class="efb-panel rounded-2xl divide-y divide-line overflow-hidden">
+
+            <!-- Section A: Practice Mode & Exam Timer Config -->
+            <div class="p-5 sm:p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <h2 class="text-sm font-bold text-ink flex items-center gap-2">
+                  <i data-lucide="sliders" class="w-4 h-4 text-accent-ink"></i>
+                  <span>1. โหมดการฝึกทำข้อสอบ</span>
+                </h2>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" id="modeCardStudy" data-action="set-mode" data-mode="study" data-active="true"
+                  class="mode-card rounded-xl p-4 text-left space-y-1.5">
+                  <div class="flex items-center justify-between">
+                    <span class="inline-flex items-center gap-2 font-bold text-sm text-ink">
+                      <i data-lucide="book-open" class="w-4 h-4 text-accent-ink"></i>
+                      <span>Study Mode</span>
+                    </span>
+                    <span class="font-mono text-[10px] px-2 py-0.5 rounded status-accent font-bold">Instant Reveal</span>
+                  </div>
+                  <p class="text-xs text-ink-secondary leading-relaxed">
+                    คลิกเลือกแล้วเฉลยทันทีพร้อมคำอธิบายละเอียดและสูตรคำนวณ เหมาะสำหรับทบทวนเนื้อหา
+                  </p>
+                </button>
+
+                <button type="button" id="modeCardExam" data-action="set-mode" data-mode="exam" data-active="false"
+                  class="mode-card rounded-xl p-4 text-left space-y-1.5">
+                  <div class="flex items-center justify-between">
+                    <span class="inline-flex items-center gap-2 font-bold text-sm text-ink">
+                      <i data-lucide="timer" class="w-4 h-4 text-accent-ink"></i>
+                      <span>Exam Mode</span>
+                    </span>
+                    <span class="font-mono text-[10px] px-2 py-0.5 rounded status-info font-bold">Simulation</span>
+                  </div>
+                  <p class="text-xs text-ink-secondary leading-relaxed">
+                    จำลองสนามสอบจริง ซ่อนเฉลยระหว่างทำ จับเวลาได้ทั้งเดินหน้าและนับถอยหลัง แล้วสรุปผลเมื่อส่ง
+                  </p>
                 </button>
               </div>
-            </div>
 
-            <!-- Topic Grid Checkboxes -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="topicGridContainer">
-              <!-- Rendered via JS -->
-            </div>
-          </div>
+              <!-- Exam Countdown Timer Config (Revealed in Exam Mode) -->
+              <div id="examTimerConfigBox" class="hidden rounded-xl efb-card p-3.5 space-y-3 animate-fadeIn">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-ink flex items-center gap-1.5">
+                    <i data-lucide="hourglass" class="w-3.5 h-3.5 text-accent-ink"></i>
+                    <span>รูปแบบการจับเวลา (Exam Timer)</span>
+                  </span>
+                  <div class="inline-flex p-0.5 rounded-lg bg-muted border border-line text-xs">
+                    <button type="button" id="btnTimerStopwatch" data-action="set-timer-mode" data-timer-mode="stopwatch" data-active="true"
+                      class="chip-btn px-2.5 py-1 rounded-md border-0 text-[11px]">จับเวลาเดินหน้า</button>
+                    <button type="button" id="btnTimerCountdown" data-action="set-timer-mode" data-timer-mode="countdown" data-active="false"
+                      class="chip-btn px-2.5 py-1 rounded-md border-0 text-[11px]">นับถอยหลัง (Countdown)</button>
+                  </div>
+                </div>
 
-          <!-- 3. QUESTION COUNT & SLIDER -->
-          <div class="glass-panel p-6 rounded-2xl border border-cockpit-border space-y-5">
-            <div class="flex items-center justify-between">
-              <label class="text-sm font-semibold text-slate-200 flex items-center space-x-2">
-                <i data-lucide="hash" class="w-4 h-4 text-cyan-400"></i>
-                <span>3. จำนวนข้อสอบ (Question Quantity)</span>
-              </label>
-              <span id="questionCountDisplay" class="font-mono text-cyan-400 font-bold text-lg bg-cyan-950/60 px-3 py-0.5 rounded-lg border border-cyan-800/60">
-                20 ข้อ
-              </span>
-            </div>
-
-            <!-- Slider -->
-            <div class="space-y-2">
-              <input type="range" id="countSlider" min="5" max="200" step="1" value="20" oninput="app.updateQuestionCount(this.value)" class="w-full h-2 bg-cockpit-800 rounded-lg appearance-none cursor-pointer accent-cyan-400">
-              <div class="flex justify-between text-[11px] font-mono text-slate-400">
-                <span>5 ข้อ</span>
-                <span>50 ข้อ</span>
-                <span>100 ข้อ</span>
-                <span id="maxAvailableLabel" onclick="app.setCountPreset('max')" class="cursor-pointer hover:text-cyan-400 transition" title="คลิกเพื่อเลือกจำนวนข้อทั้งหมด (Max)">200 ข้อ</span>
+                <div id="countdownOptionsRow" class="hidden flex flex-wrap items-center gap-2 pt-1">
+                  <button type="button" data-action="set-countdown-rate" data-rate="1" data-active="true" class="chip-btn px-2.5 py-1 rounded-lg font-mono text-[11px]">1 นาที/ข้อ</button>
+                  <button type="button" data-action="set-countdown-rate" data-rate="1.5" data-active="false" class="chip-btn px-2.5 py-1 rounded-lg font-mono text-[11px]">1.5 นาที/ข้อ</button>
+                  <button type="button" data-action="set-countdown-rate" data-rate="custom" data-active="false" class="chip-btn px-2.5 py-1 rounded-lg font-mono text-[11px]">กำหนดเอง</button>
+                  <div id="customCountdownWrap" class="hidden inline-flex items-center gap-1.5 ml-1">
+                    <input type="number" id="inputCustomCountdownMins" min="1" max="240" value="30"
+                      class="efb-input w-16 px-2 py-1 rounded-lg font-mono text-xs text-center font-bold">
+                    <span class="text-xs text-ink-muted">นาที</span>
+                  </div>
+                </div>
               </div>
             </div>
 
-            <!-- Preset Buttons -->
-            <div class="flex flex-wrap gap-2 pt-1">
-              <button type="button" onclick="app.setCountPreset(10)" class="px-3 py-1 text-xs rounded-lg bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 font-mono">10 ข้อ</button>
-              <button type="button" onclick="app.setCountPreset(20)" class="px-3 py-1 text-xs rounded-lg bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 font-mono">20 ข้อ (Quick)</button>
-              <button type="button" onclick="app.setCountPreset(50)" class="px-3 py-1 text-xs rounded-lg bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 font-mono">50 ข้อ (Medium)</button>
-              <button type="button" onclick="app.setCountPreset(60)" class="px-3 py-1 text-xs rounded-lg bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 font-mono">60 ข้อ (Standard Exam)</button>
-              <button type="button" onclick="app.setCountPreset('max')" class="px-3 py-1 text-xs rounded-lg bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 font-mono">Max (ทั้งหมด)</button>
-            </div>
-          </div>
+            <!-- Section B: Topics / Chapters Selector -->
+            <div class="p-5 sm:p-6 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-sm font-bold text-ink flex items-center gap-2">
+                  <i data-lucide="layers" class="w-4 h-4 text-accent-ink"></i>
+                  <span>2. เลือกบทเรียน / หมวดวิชา (Topics &amp; Chapters)</span>
+                </h2>
+                <div class="flex items-center gap-2.5 text-xs font-medium">
+                  <button type="button" data-action="select-all-topics" class="text-accent-ink hover:underline">เลือกทั้งหมด</button>
+                  <span class="text-line-strong">•</span>
+                  <button type="button" data-action="clear-all-topics" class="text-ink-muted hover:text-ink hover:underline">ล้าง</button>
+                  <span class="text-line-strong">•</span>
+                  <button type="button" data-action="select-mistake-topics" class="text-rose-500 hover:underline inline-flex items-center gap-1">
+                    <span>เฉพาะบทที่ผิด (<span id="topicMistakeTotalCount">0</span>)</span>
+                  </button>
+                </div>
+              </div>
 
+              <div id="topicGridContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <!-- Rendered by QuizDashboardView.renderTopicGrid -->
+              </div>
+            </div>
+
+            <!-- Section C: Question Quantity Slider & Presets -->
+            <div class="p-5 sm:p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <h2 class="text-sm font-bold text-ink flex items-center gap-2">
+                  <i data-lucide="hash" class="w-4 h-4 text-accent-ink"></i>
+                  <span>3. จำนวนข้อสอบ</span>
+                </h2>
+                <span id="questionCountDisplay" class="px-3 py-1 rounded-lg status-accent font-mono font-bold text-sm tabular-nums">20 ข้อ</span>
+              </div>
+
+              <div class="space-y-2">
+                <input type="range" id="countSlider" min="5" max="200" step="1" value="20" class="efb-range w-full cursor-pointer">
+                <div class="flex justify-between font-mono text-[11px] text-ink-muted tabular-nums">
+                  <span>5 ข้อ</span>
+                  <span>50 ข้อ</span>
+                  <span>100 ข้อ</span>
+                  <button type="button" data-action="set-count-preset" data-preset="max" id="maxAvailableLabel" class="hover:text-accent-ink transition">200 ข้อ</button>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-action="set-count-preset" data-preset="10" data-active="false" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">10 ข้อ</button>
+                <button type="button" data-action="set-count-preset" data-preset="20" data-active="true" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">20 ข้อ</button>
+                <button type="button" data-action="set-count-preset" data-preset="50" data-active="false" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">50 ข้อ</button>
+                <button type="button" data-action="set-count-preset" data-preset="60" data-active="false" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">60 ข้อ (Standard)</button>
+                <button type="button" data-action="set-count-preset" data-preset="max" data-active="false" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">ทั้งหมด (Max)</button>
+              </div>
+            </div>
+
+          </div>
         </div>
 
-        <!-- RIGHT 1 COLUMN: SPECIAL FILTERS & START ACTION -->
-        <div class="space-y-6">
+        <!-- RIGHT COLUMN (4/12): STICKY MISSION BRIEFING & LAUNCH PANEL -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-20 space-y-4">
+          <div class="efb-panel rounded-2xl p-5 space-y-5 shadow-efb-md">
 
-          <!-- SPECIAL MODES / FILTERS -->
-          <div class="glass-panel p-6 rounded-2xl border border-cockpit-border space-y-4">
-            <h3 class="text-sm font-semibold text-slate-200 flex items-center space-x-2">
-              <i data-lucide="target" class="w-4 h-4 text-cyan-400"></i>
-              <span>ตัวเลือกเสริม (Target Options)</span>
-            </h3>
-
-            <!-- Unattempted Only Toggle -->
-            <div class="p-3.5 rounded-xl border border-cockpit-border bg-cockpit-850/50 flex items-center justify-between">
-              <div>
-                <span class="text-xs font-semibold text-white block">Unattempted Only</span>
-                <span class="text-[11px] text-slate-400">ทำเฉพาะข้อที่ยังไม่ได้ทำ (<span id="panelUnattemptedCount" class="text-cyan-400 font-bold">0</span> ข้อ)</span>
+            <!-- Mission Summary Header -->
+            <div class="pb-4 border-b border-line space-y-2">
+              <div class="flex items-center justify-between text-[11px] font-mono">
+                <span id="briefSectionLabel" class="font-bold text-accent-ink uppercase tracking-wide">CAAT Bank</span>
+                <span id="briefModeLabel" class="text-ink-muted">Study Mode · เฉลยทันที</span>
               </div>
-              <label class="relative inline-flex items-center cursor-pointer">
-                <input type="checkbox" id="toggleUnattemptedOnly" onchange="app.toggleUnattemptedOnly()" class="sr-only peer">
-                <div class="w-9 h-5 bg-cockpit-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-cyan-500"></div>
-              </label>
+              <div id="briefBankTitle" class="text-sm font-bold text-ink truncate">081 · Principles of Flight</div>
+              <div class="flex items-baseline justify-between pt-1">
+                <span id="matchingCountNotice" class="text-2xl font-black font-mono text-ink tabular-nums">20 ข้อ</span>
+                <span id="briefTopicsCount" class="text-xs font-mono text-ink-muted tabular-nums">8 / 8 บท</span>
+              </div>
+              <p id="estimatedTimeNotice" class="text-xs text-ink-muted">เวลาแนะนำ ~20 นาที (1 นาที/ข้อ)</p>
             </div>
 
-            <!-- Retry Mistakes Only Toggle & Min Threshold -->
-            <div class="p-3.5 rounded-xl border border-cockpit-border bg-cockpit-850/50 space-y-2.5 transition">
-              <div class="flex items-center justify-between">
-                <div>
-                  <span class="text-xs font-semibold text-white block">Retry Mistakes Only</span>
-                  <span class="text-[11px] text-slate-400">ทำเฉพาะข้อที่เคยตอบผิด (<span id="panelMistakeCount" class="text-rose-400 font-bold">0</span> ข้อ)</span>
+            <!-- Target Filters -->
+            <div class="space-y-2.5">
+              <div class="text-xs font-bold text-ink-secondary flex items-center gap-1.5">
+                <i data-lucide="target" class="w-3.5 h-3.5 text-accent-ink"></i>
+                <span>ตัวกรองเป้าหมาย (Target Options)</span>
+              </div>
+
+              <!-- Unattempted Only -->
+              <div class="efb-card rounded-xl p-3 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="text-xs font-semibold text-ink block">เฉพาะข้อที่ยังไม่เคยทำ</span>
+                  <span class="text-[11px] text-ink-muted">เหลืออีก <strong id="panelUnattemptedCount" class="font-mono text-accent-ink">0</strong> ข้อ</span>
                 </div>
-                <label class="relative inline-flex items-center cursor-pointer">
-                  <input type="checkbox" id="toggleMistakesOnly" onchange="app.toggleMistakesOnly()" class="sr-only peer">
-                  <div class="w-9 h-5 bg-cockpit-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-rose-500"></div>
+                <label class="efb-switch">
+                  <input type="checkbox" id="toggleUnattemptedOnly">
+                  <span class="efb-switch-track"></span>
                 </label>
               </div>
 
-              <!-- Min Mistakes Threshold Selector (ตั้งแต่ n ครั้ง) -->
-              <div id="minMistakesContainer" class="hidden pt-2.5 border-t border-cockpit-border/60 space-y-1.5">
-                <div class="flex items-center justify-between">
-                  <span class="text-[11px] font-medium text-slate-300 flex items-center space-x-1">
-                    <i data-lucide="filter" class="w-3 h-3 text-rose-400"></i>
-                    <span>เคยตอบผิดตั้งแต่:</span>
-                  </span>
-                  <span id="minMistakesLabel" class="text-xs font-mono font-bold text-rose-300 bg-rose-950/60 px-2 py-0.5 rounded border border-rose-800/60">≥ 1 ครั้ง</span>
+              <!-- Retry Mistakes Only + Threshold -->
+              <div class="efb-card rounded-xl p-3 space-y-2.5">
+                <div class="flex items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <span class="text-xs font-semibold text-ink block">เฉพาะข้อที่เคยตอบผิด</span>
+                    <span class="text-[11px] text-ink-muted">สะสม <strong id="panelMistakeCount" class="font-mono text-rose-500">0</strong> ข้อ</span>
+                  </div>
+                  <label class="efb-switch" data-tone="rose">
+                    <input type="checkbox" id="toggleMistakesOnly">
+                    <span class="efb-switch-track"></span>
+                  </label>
                 </div>
-                <div class="flex items-center gap-1.5 flex-wrap">
-                  <button type="button" onclick="app.setMinMistakes(1)" id="btnMistakeThreshold1" class="flex-1 min-w-[42px] py-1 rounded-lg text-[11px] font-mono font-bold border border-rose-500 bg-rose-500/20 text-rose-300 shadow-glow-rose transition">≥1x</button>
-                  <button type="button" onclick="app.setMinMistakes(2)" id="btnMistakeThreshold2" class="flex-1 min-w-[42px] py-1 rounded-lg text-[11px] font-mono font-semibold border border-cockpit-border bg-cockpit-800 text-slate-400 hover:text-white transition">≥2x</button>
-                  <button type="button" onclick="app.setMinMistakes(3)" id="btnMistakeThreshold3" class="flex-1 min-w-[42px] py-1 rounded-lg text-[11px] font-mono font-semibold border border-cockpit-border bg-cockpit-800 text-slate-400 hover:text-white transition">≥3x</button>
-                  <button type="button" onclick="app.setMinMistakes(5)" id="btnMistakeThreshold5" class="flex-1 min-w-[42px] py-1 rounded-lg text-[11px] font-mono font-semibold border border-cockpit-border bg-cockpit-800 text-slate-400 hover:text-white transition">≥5x</button>
-                  <div class="flex items-center space-x-1 border border-cockpit-border rounded-lg bg-cockpit-800 px-2 py-0.5 shrink-0">
-                    <span class="text-[10px] text-slate-400 font-mono">≥</span>
-                    <input type="number" id="inputMinMistakes" min="1" max="99" value="1" oninput="app.setMinMistakes(this.value)" class="w-7 bg-transparent text-center text-[11px] font-mono font-bold text-white focus:outline-none" title="ระบุจำนวนครั้งที่เคยตอบผิดขั้นต่ำ">
-                    <span class="text-[10px] text-slate-400 font-mono">x</span>
+
+                <div id="minMistakesContainer" class="hidden pt-2.5 border-t border-line space-y-2">
+                  <div class="flex items-center justify-between text-[11px]">
+                    <span class="text-ink-muted">ผิดตั้งแต่:</span>
+                    <span id="minMistakesLabel" class="font-mono font-bold status-err px-2 py-0.5 rounded">≥ 1 ครั้ง</span>
+                  </div>
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <button type="button" data-action="set-min-mistakes" data-value="1" data-active="true" class="chip-btn flex-1 py-1 rounded-lg font-mono text-[11px]">≥1x</button>
+                    <button type="button" data-action="set-min-mistakes" data-value="2" data-active="false" class="chip-btn flex-1 py-1 rounded-lg font-mono text-[11px]">≥2x</button>
+                    <button type="button" data-action="set-min-mistakes" data-value="3" data-active="false" class="chip-btn flex-1 py-1 rounded-lg font-mono text-[11px]">≥3x</button>
+                    <button type="button" data-action="set-min-mistakes" data-value="5" data-active="false" class="chip-btn flex-1 py-1 rounded-lg font-mono text-[11px]">≥5x</button>
+                    <input type="number" id="inputMinMistakes" min="1" max="99" value="1" aria-label="จำนวนครั้งที่ผิดขั้นต่ำ"
+                      class="efb-input w-12 py-1 rounded-lg text-center font-mono text-[11px] font-bold">
                   </div>
                 </div>
               </div>
-            </div>
 
-            <!-- Bookmarked Only Toggle -->
-            <div class="p-3.5 rounded-xl border border-cockpit-border bg-cockpit-850/50 flex items-center justify-between">
-              <div>
-                <span class="text-xs font-semibold text-white block">Bookmarked Only</span>
-                <span class="text-[11px] text-slate-400">ทำเฉพาะข้อที่ติดดาวไว้ (<span id="panelBookmarkCount" class="text-amber-400 font-bold">0</span> ข้อ)</span>
+              <!-- Bookmarked Only -->
+              <div class="efb-card rounded-xl p-3 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="text-xs font-semibold text-ink block">เฉพาะข้อที่บุ๊กมาร์กไว้</span>
+                  <span class="text-[11px] text-ink-muted">เก็บไว้ <strong id="panelBookmarkCount" class="font-mono text-amber-500">0</strong> ข้อ</span>
+                </div>
+                <label class="efb-switch" data-tone="amber">
+                  <input type="checkbox" id="toggleBookmarksOnly">
+                  <span class="efb-switch-track"></span>
+                </label>
               </div>
-              <label class="relative inline-flex items-center cursor-pointer">
-                <input type="checkbox" id="toggleBookmarksOnly" onchange="app.toggleBookmarksOnly()" class="sr-only peer">
-                <div class="w-9 h-5 bg-cockpit-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-amber-500"></div>
+
+              <!-- Shuffle Questions -->
+              <label class="efb-card rounded-xl p-3 flex items-center justify-between gap-3 cursor-pointer">
+                <span class="text-xs text-ink-secondary font-medium">สลับลำดับข้อสอบ (Shuffle)</span>
+                <input type="checkbox" id="toggleShuffleQuestions" checked class="w-4 h-4 rounded accent-[var(--accent-primary)]">
               </label>
             </div>
 
-            <!-- Shuffle Question Sequence -->
-            <div class="p-3 rounded-xl border border-cockpit-border bg-cockpit-850/50 flex items-center justify-between">
-              <span class="text-xs text-slate-300">สลับลำดับข้อ (Shuffle Questions)</span>
-              <input type="checkbox" id="toggleShuffleQuestions" checked class="w-4 h-4 rounded text-cyan-500 bg-cockpit-700 border-cockpit-border focus:ring-cyan-500">
-            </div>
-
-          </div>
-
-          <!-- SUMMARY & START BUTTON -->
-          <div class="glass-panel p-6 rounded-2xl border border-cyan-500/40 bg-gradient-to-b from-cyan-950/20 to-cockpit-900 space-y-4">
-            <div class="space-y-1 text-center">
-              <span class="text-xs text-cyan-400 font-mono tracking-wider uppercase font-semibold">Ready to test</span>
-              <div class="text-2xl font-black text-white font-mono" id="matchingCountNotice">20 Questions Selected</div>
-              <p class="text-[11px] text-slate-400" id="estimatedTimeNotice">Estimated time: ~20 mins (1 min/Q)</p>
-            </div>
-
-            <!-- Big Start Button -->
-            <button id="btnStartExam" onclick="app.startPracticeSession()" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold text-base shadow-glow-cyan transition-all transform active:scale-95 flex items-center justify-center space-x-2">
-              <i data-lucide="play" class="w-5 h-5 fill-current"></i>
-              <span>START PRACTICE</span>
-            </button>
-
-            <div class="text-[11px] text-center text-slate-400 font-mono flex items-center justify-center space-x-1">
-              <i data-lucide="shuffle" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span>Fisher-Yates option shuffle active</span>
-            </div>
-          </div>
-
-          <!-- SEARCH BANK QUICK ACTION CARD -->
-          <div onclick="app.openSearchModal()" class="cursor-pointer glass-card p-4 rounded-xl border border-cyan-500/30 hover:border-cyan-400 hover:bg-cyan-950/20 transition-all flex items-center justify-between group shadow-sm">
-            <div class="flex items-center space-x-3">
-              <div class="w-9 h-9 rounded-lg bg-cyan-500/20 text-cyan-300 flex items-center justify-center group-hover:bg-cyan-500 group-hover:text-slate-950 transition">
-                <i data-lucide="search" class="w-4 h-4"></i>
-              </div>
-              <div>
-                <div class="text-xs font-bold text-white group-hover:text-cyan-300 transition">ค้นหาคลังข้อสอบ (Search Bank)</div>
-                <div class="text-[11px] text-slate-400">ค้นหาจากโจทย์ เฉลย หรือคำอธิบาย</div>
-              </div>
-            </div>
-            <div class="flex items-center space-x-1 text-xs font-mono text-cyan-400 bg-cockpit-900 px-2 py-1 rounded border border-cockpit-border">
-              <span>Ctrl+K</span>
-              <i data-lucide="arrow-right" class="w-3 h-3"></i>
-            </div>
-          </div>
-
-          <!-- STATS & STORAGE ACTIONS -->
-          <div class="glass-card p-4 rounded-xl text-center space-y-2 text-xs text-slate-400">
-            <div class="flex justify-between items-center px-2">
-              <button onclick="app.openHistoryModal()" class="text-slate-300 hover:text-cyan-400 transition flex items-center gap-1.5 font-medium group text-left" title="คลิกดูประวัติการสอบ 20 ครั้งล่าสุด">
-                <i data-lucide="history" class="w-3.5 h-3.5 text-cyan-400 group-hover:scale-110 transition-transform"></i>
-                <span>Exam History: <strong class="text-slate-100 group-hover:text-cyan-300 underline underline-offset-2" id="historyCountText">0</strong> records</span>
+            <!-- Primary Start CTA -->
+            <div class="space-y-2.5 pt-1">
+              <button type="button" id="btnStartExam" data-action="start-practice"
+                class="btn-accent w-full py-3.5 px-5 rounded-xl text-sm flex items-center justify-center gap-2 shadow-efb-md">
+                <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+                <span id="btnStartExamLabel">เริ่มโหมดเรียนรู้ (20 ข้อ)</span>
               </button>
-              <button onclick="app.clearAllData()" class="text-rose-400 hover:underline">Reset Progress</button>
+              <div class="text-[11px] font-mono text-ink-muted flex items-center justify-center gap-1.5">
+                <i data-lucide="shuffle" class="w-3.5 h-3.5 text-accent-ink"></i>
+                <span>Fisher-Yates Option Shuffle Active</span>
+              </div>
             </div>
+
           </div>
 
-        </div>
+          <!-- Compact Storage Links -->
+          <div class="flex items-center justify-between px-2 text-xs text-ink-muted">
+            <button type="button" data-action="open-history" class="hover:text-accent-ink transition inline-flex items-center gap-1.5">
+              <i data-lucide="history" class="w-3.5 h-3.5"></i>
+              <span>ประวัติสอบ (<strong id="historyCountText" class="text-ink font-mono">0</strong>)</span>
+            </button>
+            <button type="button" data-action="clear-all-data" class="text-rose-500 hover:underline">
+              ล้างข้อมูลวิชานี้
+            </button>
+          </div>
+        </aside>
 
       </div>
-
     </section>
 
-    <!-- ============================================================ -->
-    <!-- VIEW 2: EXAM / PRACTICE ACTIVE SCREEN -->
-    <!-- ============================================================ -->
-    <section id="viewExam" class="hidden space-y-6">
+    <!-- ==================================================================== -->
+    <!-- VIEW 2: EXAM & STUDY STUDIO (Distraction-Free Reading Workspace)     -->
+    <!-- ==================================================================== -->
+    <section id="viewExam" class="hidden space-y-5">
 
-      <!-- TOP CONTROL & STATUS BAR -->
-      <div class="glass-panel p-4 rounded-2xl border border-cockpit-border flex flex-wrap items-center justify-between gap-4">
-        
-        <!-- Left: Question Tracker & Mode Badge -->
-        <div class="flex items-center space-x-3">
-          <button onclick="app.confirmExitExam()" class="p-2 rounded-lg bg-cockpit-850 hover:bg-cockpit-800 text-slate-300 hover:text-rose-400 transition" title="Exit to Menu">
-            <i data-lucide="arrow-left" class="w-4 h-4"></i>
-          </button>
-          <div>
-            <div class="flex items-center space-x-2">
-              <span id="currentQuestionNumBadge" class="text-lg font-bold font-mono text-cyan-400">Q 1 / 20</span>
-              <span id="examActiveModeBadge" class="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-cyan-950 border border-cyan-800 text-cyan-300 font-semibold">STUDY MODE</span>
+      <!-- SLIM EXAM HUD BAR -->
+      <div class="efb-panel rounded-2xl overflow-hidden">
+        <div class="px-3.5 sm:px-5 py-3 flex flex-wrap items-center justify-between gap-3">
+
+          <!-- Left: Exit + Question Counter + Mode -->
+          <div class="flex items-center gap-2.5 min-w-0">
+            <button type="button" data-action="confirm-exit" aria-label="ออกไปยังหน้าหลัก"
+              class="p-2 rounded-xl btn-surface touch-target flex items-center justify-center shrink-0" title="กลับหน้าหลัก">
+              <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            </button>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span id="currentQuestionNumBadge" class="font-mono font-extrabold text-sm sm:text-base text-ink tabular-nums">Q 1 / 20</span>
+                <span id="examActiveModeBadge" class="px-2 py-0.5 rounded-md font-mono text-[10px] font-bold uppercase status-accent">STUDY</span>
+                <span id="examActiveSectionBadge" class="hidden sm:inline font-mono text-[10px] text-ink-muted truncate">CAAT Bank · 081</span>
+              </div>
+              <div id="topicBreadcrumb" class="text-[11px] font-mono text-ink-muted truncate max-w-[220px] sm:max-w-md">081 01</div>
             </div>
-            <div class="text-[11px] text-slate-400 font-mono" id="topicBreadcrumb">081 01 Subsonic Aerodynamics</div>
+          </div>
+
+          <!-- Center (md+): Answered Progress Bar -->
+          <div class="hidden md:block flex-1 max-w-xs lg:max-w-sm px-2">
+            <div class="flex justify-between font-mono text-[10px] text-ink-muted mb-1 tabular-nums">
+              <span>ความคืบหน้าการตอบ</span>
+              <span id="progressPercentText">0/20 ตอบแล้ว (0%)</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-muted overflow-hidden">
+              <div id="progressBarFill" class="h-full rounded-full transition-all duration-300" style="width: 0%; background-color: var(--accent-primary);"></div>
+            </div>
+          </div>
+
+          <!-- Right: Timer, Quick Font Size, Bookmark, Submit -->
+          <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <div id="examTimerPill" class="efb-card px-2.5 sm:px-3 py-1.5 rounded-xl flex items-center gap-1.5 font-mono text-xs sm:text-sm font-bold text-ink tabular-nums">
+              <i data-lucide="clock" class="w-3.5 h-3.5 text-accent-ink"></i>
+              <span id="liveTimerText">00:00</span>
+            </div>
+
+            <!-- Compact Reading Font Size Stepper (sm+) -->
+            <div class="hidden sm:inline-flex items-center efb-card rounded-xl p-0.5 font-mono text-xs" title="ปรับขนาดตัวอักษร">
+              <button type="button" data-action="font-step" data-delta="-1" class="w-7 h-7 rounded-lg hover:bg-muted text-ink-secondary hover:text-ink font-bold">A-</button>
+              <span id="fontSizeExamIndicator" class="px-1.5 text-[10px] font-bold text-accent-ink tabular-nums select-none">100%</span>
+              <button type="button" data-action="font-step" data-delta="1" class="w-7 h-7 rounded-lg hover:bg-muted text-ink-secondary hover:text-ink font-bold">A+</button>
+            </div>
+
+            <button type="button" id="btnBookmark" data-action="toggle-bookmark" aria-label="บุ๊กมาร์กข้อนี้ (กด F)" aria-pressed="false"
+              class="hidden lg:flex p-2 rounded-xl btn-surface touch-target items-center justify-center" title="บุ๊กมาร์กข้อนี้ (F)">
+              <i id="bookmarkIcon" data-lucide="bookmark" class="w-4 h-4"></i>
+            </button>
+
+            <button type="button" id="btnFinishExam" data-action="confirm-finish"
+              class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs inline-flex items-center gap-1.5 transition touch-target">
+              <i data-lucide="check-circle" class="w-4 h-4"></i>
+              <span>ส่งข้อสอบ</span>
+            </button>
           </div>
         </div>
 
-        <!-- Center: Progress Bar -->
-        <div class="flex-grow max-w-md hidden md:block">
-          <div class="flex justify-between text-[11px] font-mono text-slate-400 mb-1">
-            <span>Progress</span>
-            <span id="progressPercentText">5%</span>
-          </div>
-          <div class="w-full bg-cockpit-800 rounded-full h-2 overflow-hidden border border-cockpit-border">
-            <div id="progressBarFill" class="bg-gradient-to-r from-cyan-500 to-blue-500 h-full transition-all duration-300" style="width: 5%"></div>
-          </div>
+        <!-- Mobile Slim Answered Progress Line -->
+        <div class="md:hidden h-1 w-full bg-muted">
+          <div id="mobileProgressBarFill" class="h-full transition-all duration-300" style="width: 0%; background-color: var(--accent-primary);"></div>
         </div>
-
-        <!-- Right: Timer, Bookmark Button, Question Grid Launcher, Finish Button -->
-        <div class="flex items-center space-x-2 sm:space-x-3">
-          
-          <!-- Timer Box -->
-          <div class="px-3 py-1.5 rounded-lg bg-cockpit-850 border border-cockpit-border flex items-center space-x-2 font-mono text-sm">
-            <i data-lucide="clock" class="w-4 h-4 text-cyan-400"></i>
-            <span id="liveTimerText" class="font-bold text-slate-100">00:00</span>
-          </div>
-
-          <!-- Flag / Bookmark Button -->
-          <button id="btnBookmark" onclick="app.toggleBookmarkCurrent()" class="p-2 rounded-lg bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-400 transition" title="Flag / Bookmark this question (Shortcut: Space in Exam mode)">
-            <i id="bookmarkIcon" data-lucide="bookmark" class="w-4 h-4"></i>
-          </button>
-
-          <!-- Question Grid Modal Launcher -->
-          <button onclick="app.toggleGridDrawer(true)" class="p-2 rounded-lg bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 hover:text-cyan-400 transition" title="Open Question Palette">
-            <i data-lucide="grid" class="w-4 h-4"></i>
-          </button>
-
-          <!-- Submit / Finish Button -->
-          <button id="btnFinishExam" onclick="app.confirmFinishExam()" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-glow-emerald transition flex items-center space-x-1">
-            <i data-lucide="check-circle" class="w-4 h-4"></i>
-            <span>SUBMIT</span>
-          </button>
-
-        </div>
-
       </div>
 
-      <!-- MAIN EXAM LAYOUT: 2-COLUMN ON IPAD LANDSCAPE & DESKTOP (lg:), 1-COLUMN ON MOBILE/PORTRAIT -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <!-- 2-COLUMN EXAM WORKSPACE (Reading Canvas 8 + Sticky Flight Navigator 4) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
 
-        <!-- LEFT COLUMN: QUESTION CARD & EXPLANATION -->
-        <div class="lg:col-span-8 space-y-6 min-w-0">
-          <div id="questionCardContainer" class="glass-panel p-6 sm:p-8 rounded-2xl border border-cockpit-border relative space-y-6">
-            
-            <!-- Metadata Badges -->
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-cockpit-border/60">
-              <div class="flex flex-wrap items-center gap-2">
-                <span id="badgeQuestionId" class="px-2.5 py-1 rounded-md bg-cockpit-850 border border-cockpit-border text-slate-300 text-xs font-mono font-semibold">Bank ID: #1</span>
-                <span id="badgeLO" class="px-2.5 py-1 rounded-md bg-blue-950/60 border border-blue-800/60 text-blue-300 text-xs font-mono font-medium">LO: 081 01 01 01</span>
-                <span id="badgeDifficulty" class="px-2.5 py-1 rounded-md bg-emerald-950/60 border border-emerald-800/60 text-emerald-300 text-xs font-mono font-medium">Easy</span>
-                <span id="badgeCognitive" class="px-2.5 py-1 rounded-md bg-purple-950/60 border border-purple-800/60 text-purple-300 text-xs font-mono font-medium">KNOW</span>
-                <!-- Mistake History Counter Badge -->
-                <span id="badgeMistakeCount" class="hidden px-2.5 py-1 rounded-md bg-rose-950/80 border border-rose-500/60 text-rose-300 text-xs font-mono font-bold flex items-center space-x-1.5 shadow-sm" title="จำนวนครั้งที่เคยตอบข้อนี้ผิดในเครื่องนี้">
-                  <span class="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse"></span>
-                  <span id="badgeMistakeCountText">เคยตอบผิด 1 ครั้ง</span>
-                </span>
+        <!-- LEFT: READING CANVAS -->
+        <div class="lg:col-span-8 min-w-0">
+          <article id="questionCardContainer" class="efb-panel rounded-2xl p-5 sm:p-7 space-y-5">
+
+            <!-- Question Metadata Badges -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-line">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span id="badgeQuestionId" class="px-2 py-0.5 rounded-md bg-muted text-ink font-mono text-[11px] font-bold">#1</span>
+                <span id="badgeLO" class="px-2 py-0.5 rounded-md status-info font-mono text-[11px] font-medium">LO: -</span>
+                <span id="badgeSource" class="hidden px-2 py-0.5 rounded-md status-accent font-mono text-[11px] font-semibold"></span>
+                <span id="badgeDifficulty" class="px-2 py-0.5 rounded-md status-ok font-mono text-[11px] font-semibold">Easy</span>
+                <span id="badgeCognitive" class="px-2 py-0.5 rounded-md efb-card text-ink-secondary font-mono text-[11px]">KNOW</span>
               </div>
 
-              <div class="flex items-center space-x-2">
-                <!-- Answer Status Pill in Study Mode -->
-                <div id="studyAnswerStatusPill" class="hidden text-xs font-mono px-3 py-0.5 rounded-full font-bold"></div>
+              <span id="badgeMistakeCount" class="hidden px-2.5 py-0.5 rounded-md status-err font-mono text-[11px] font-bold inline-flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+                <span id="badgeMistakeCountText">เคยตอบผิด 1 ครั้ง</span>
+              </span>
+            </div>
 
-                <!-- In-card Quick Font Size Controller -->
-                <div class="flex items-center space-x-1 bg-cockpit-900 border border-cockpit-border rounded-lg p-0.5 text-xs font-mono" title="ปรับขนาดตัวอักษรของโจทย์และคำตอบ">
-                  <button type="button" onclick="app.adjustFontSizeStep(-1)" class="w-6 h-6 rounded flex items-center justify-center hover:bg-cockpit-800 text-slate-400 hover:text-white transition font-bold" title="ลดขนาดตัวอักษร (A-)">A-</button>
-                  <span id="fontSizeExamIndicator" class="px-1 text-[10px] text-cyan-400 font-bold select-none min-w-[32px] text-center">100%</span>
-                  <button type="button" onclick="app.adjustFontSizeStep(1)" class="w-6 h-6 rounded flex items-center justify-center hover:bg-cockpit-800 text-slate-400 hover:text-white transition font-bold" title="เพิ่มขนาดตัวอักษร (A+)">A+</button>
+            <!-- Question Prompt -->
+            <h2 id="questionPromptText" class="reading-prompt font-semibold text-ink max-w-3xl">
+              Question Prompt
+            </h2>
+
+            <!-- Optional Textbook Figure / Diagram Gallery (CAE Oxford Ready) -->
+            <div id="questionFiguresContainer" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+
+            <!-- Answer Options (A, B, C, D...) -->
+            <div id="optionsContainer" role="radiogroup" aria-labelledby="questionPromptText" class="space-y-2.5 pt-1">
+              <!-- Rendered dynamically by QuizExamView.renderQuestion -->
+            </div>
+
+            <!-- STUDY MODE INSTANT-REVEAL EXPLANATION DRAWER -->
+            <div id="explanationBox" class="hidden rounded-2xl efb-card p-4 sm:p-5 space-y-4 animate-fadeIn">
+              <!-- Verdict Header + Immediate Next Button -->
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-line">
+                <div id="studyAnswerStatusPill" class="px-3 py-1 rounded-lg font-mono text-xs font-bold status-ok">
+                  ถูกต้อง · CORRECT
+                </div>
+                <button type="button" id="btnNextQBottom" data-action="next-question"
+                  class="btn-accent px-4 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
+                  <span id="btnNextQBottomLabel">ข้อถัดไป</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <!-- Quick Take -->
+              <div id="explanationQuickBox" class="p-3.5 rounded-xl status-accent flex items-start gap-2.5">
+                <i data-lucide="zap" class="w-4 h-4 mt-0.5 shrink-0"></i>
+                <div class="min-w-0 space-y-0.5">
+                  <div class="font-mono text-[10px] font-bold uppercase tracking-wider">Quick Take · สรุปสั้นจำเร็ว</div>
+                  <p id="explanationQuickText" class="reading-explanation font-medium"></p>
                 </div>
               </div>
+
+              <!-- Detailed Breakdown (KaTeX) -->
+              <div id="explanationDetailWrap" class="space-y-1.5">
+                <div class="text-[11px] font-mono font-semibold text-accent-ink flex items-center gap-1.5">
+                  <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+                  <span>คำอธิบายละเอียด</span>
+                </div>
+                <div id="explanationText" class="reading-explanation text-ink-secondary whitespace-pre-line"></div>
+              </div>
+
+              <!-- Graceful Fallback when PDF-extracted question has no explanation yet -->
+              <div id="explanationEmptyNote" class="hidden text-xs text-ink-muted flex items-center gap-2">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                <span>ข้อนี้ยังไม่มีคำอธิบายเพิ่มเติม (แสดงเฉลยที่ถูกต้องจากคลังข้อสอบแล้ว)</span>
+              </div>
+
+              <!-- Metadata Footer (LO / Cognitive / Textbook Source) -->
+              <div id="explanationMetaRow" class="pt-2.5 border-t border-line flex flex-wrap gap-x-4 gap-y-1 text-[11px] font-mono text-ink-secondary"></div>
             </div>
 
-            <!-- Question Prompt Text -->
-            <div class="space-y-2">
-              <h2 id="questionPromptText" class="text-lg sm:text-xl md:text-2xl font-bold text-white leading-relaxed">
-                Question Prompt
-              </h2>
-            </div>
+            <!-- DESKTOP-ONLY NAVIGATION FOOTER (Hidden on < lg so Mobile Dock is never duplicated!) -->
+            <div class="hidden lg:flex items-center justify-between pt-4 border-t border-line">
+              <button type="button" id="btnPrevQ" data-action="prev-question"
+                class="btn-surface px-4 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                <span>ข้อก่อนหน้า</span>
+              </button>
 
-            <!-- Multiple Choice Options (A, B, C, D) -->
-            <div id="optionsContainer" role="radiogroup" aria-labelledby="questionPromptText" class="space-y-3 pt-2">
-              <!-- Rendered dynamically -->
-            </div>
+              <div class="flex items-center gap-3 text-[11px] font-mono text-ink-muted">
+                <span><kbd class="px-1.5 py-0.5 rounded bg-muted border border-line">1-4</kbd> เลือก</span>
+                <span><kbd class="px-1.5 py-0.5 rounded bg-muted border border-line">F</kbd> บุ๊กมาร์ก</span>
+                <span><kbd class="px-1.5 py-0.5 rounded bg-muted border border-line">←/→</kbd> เปลี่ยนข้อ</span>
+              </div>
 
-            <!-- Quick Next Button (Directly below options, revealed when answered) -->
-            <div class="flex justify-end pt-1">
-              <button id="btnNextQBottom" onclick="app.nextQuestion()" class="hidden px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-bold text-xs shadow-glow-cyan transition flex items-center space-x-1.5 animate-fadeIn">
-                <span id="btnNextQBottomLabel">Next</span>
+              <button type="button" id="btnNextQ" data-action="next-question"
+                class="btn-accent px-5 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
+                <span id="btnNextQLabel">ข้อถัดไป</span>
                 <i data-lucide="chevron-right" class="w-4 h-4"></i>
               </button>
             </div>
 
-            <!-- EXPLANATION PANEL (Visible in Study Mode after answer check, or review) -->
-            <div id="explanationBox" class="hidden rounded-xl p-5 bg-cockpit-900 border border-cyan-500/40 space-y-3.5 animate-fadeIn">
-              <div class="flex items-center justify-between border-b border-cockpit-border/60 pb-2.5">
-                <div class="flex items-center space-x-2 text-cyan-400 font-bold text-sm">
-                  <i data-lucide="info" class="w-4 h-4"></i>
-                  <span>EXPLANATION & CAAT PRINCIPLE</span>
-                </div>
-                <span id="expBadgeTag" class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/30">HIGH-YIELD</span>
-              </div>
-
-              <!-- QUICK TAKE / SHORT SUMMARY FOR RAPID READING -->
-              <div id="explanationQuickBox" class="p-3 rounded-lg bg-cyan-950/40 border border-cyan-500/30 text-xs text-cyan-100 flex items-start space-x-2.5 shadow-sm">
-                <div class="p-1 rounded bg-cyan-500/20 text-cyan-400 shrink-0 mt-0.5">
-                  <i data-lucide="zap" class="w-3.5 h-3.5 fill-current"></i>
-                </div>
-                <div>
-                  <div class="font-bold text-cyan-300 text-[11px] font-mono tracking-wider mb-0.5">QUICK TAKE / สรุปสั้นจำเร็ว:</div>
-                  <p id="explanationQuickText" class="leading-relaxed font-sans text-slate-100">Quick summary</p>
-                </div>
-              </div>
-
-              <!-- DETAILED EXPLANATION -->
-              <div class="space-y-1.5">
-                <div class="text-[11px] font-mono font-semibold text-slate-400 flex items-center space-x-1.5">
-                  <i data-lucide="book-open" class="w-3.5 h-3.5 text-cyan-400"></i>
-                  <span>DETAILED BREAKDOWN / คำอธิบายละเอียด:</span>
-                </div>
-                <p id="explanationText" class="text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line">
-                  Explanation text
-                </p>
-              </div>
-
-              <div class="pt-2 border-t border-cockpit-border/60 flex flex-wrap gap-4 text-xs font-mono text-slate-400">
-                <div><span class="text-slate-500">Learning Objective:</span> <span id="expLODisplay" class="text-cyan-300">-</span></div>
-                <div><span class="text-slate-500">Cognitive Demand:</span> <span id="expCognitiveDisplay" class="text-slate-300">-</span></div>
-                <div><span class="text-slate-500">Action Verb:</span> <span id="expVerbDisplay" class="text-slate-300">-</span></div>
-              </div>
-            </div>
-
-            <!-- BOTTOM NAV CONTROLS -->
-            <div class="pt-4 border-t border-cockpit-border/60 flex flex-wrap items-center justify-between gap-3">
-              <!-- Keyboard shortcut guide helper -->
-              <div class="hidden sm:flex items-center space-x-3 text-xs text-slate-400 font-mono">
-                <span>Keys: <kbd class="px-1.5 py-0.5 rounded bg-cockpit-850 border border-cockpit-border text-slate-300">1-4</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-cockpit-850 border border-cockpit-border text-slate-300">A-D</kbd> Select</span>
-                <span><kbd class="px-1.5 py-0.5 rounded bg-cockpit-850 border border-cockpit-border text-slate-300">Space</kbd> Check</span>
-                <span><kbd class="px-1.5 py-0.5 rounded bg-cockpit-850 border border-cockpit-border text-slate-300">Enter</kbd> Next</span>
-              </div>
-
-              <div class="flex items-center space-x-2 ml-auto">
-                <button id="btnPrevQ" onclick="app.prevQuestion()" class="px-4 py-2 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-200 text-xs font-semibold transition flex items-center space-x-1.5">
-                  <i data-lucide="chevron-left" class="w-4 h-4"></i>
-                  <span>Prev</span>
-                </button>
-
-                <!-- In Study mode: Check Answer / Next Question Button -->
-                <button id="btnCheckStudy" onclick="app.checkCurrentStudyAnswer()" class="px-5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-slate-950 font-bold text-xs shadow-glow-cyan transition flex items-center space-x-1.5">
-                  <i data-lucide="eye" class="w-4 h-4"></i>
-                  <span>Check Answer</span>
-                </button>
-
-                <button id="btnNextQ" onclick="app.nextQuestion()" class="px-5 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-bold text-xs shadow-glow-cyan transition flex items-center space-x-1.5">
-                  <span>Next</span>
-                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- MOBILE STICKY BOTTOM ACTION BAR (Touch-friendly on mobile/iPad portrait) -->
-          <div id="mobileExamBottomBar" class="lg:hidden sticky bottom-3 z-30 p-2.5 rounded-2xl glass-panel border border-cyan-500/40 shadow-2xl flex items-center justify-between gap-2 mt-4 bg-cockpit-900/95 backdrop-blur-lg">
-            <button onclick="app.prevQuestion()" class="p-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-200 font-semibold text-xs flex items-center gap-1 active:scale-95 transition">
-              <i data-lucide="chevron-left" class="w-4 h-4"></i>
-              <span class="hidden xs:inline">Prev</span>
-            </button>
-            <div class="flex items-center gap-1.5">
-              <button id="btnMobileCheckStudy" onclick="app.checkCurrentStudyAnswer()" class="px-4 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-slate-950 font-bold text-xs shadow-glow-cyan transition flex items-center gap-1.5 active:scale-95">
-                <i data-lucide="eye" class="w-4 h-4"></i>
-                <span>Check</span>
-              </button>
-              <button onclick="app.toggleBookmarkCurrent()" class="p-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 hover:text-amber-400 active:scale-95 transition" title="Flag / Bookmark">
-                <i data-lucide="bookmark" class="w-4 h-4"></i>
-              </button>
-            </div>
-            <button onclick="app.nextQuestion()" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-bold text-xs shadow-glow-cyan transition flex items-center gap-1.5 active:scale-95">
-              <span id="btnMobileNextLabel">Next</span>
-              <i data-lucide="chevron-right" class="w-4 h-4"></i>
-            </button>
-          </div>
+          </article>
         </div>
 
-        <!-- RIGHT COLUMN: COCKPIT FLIGHT NAVIGATOR SIDEBAR (PERSISTENT ON lg:) -->
-        <aside id="examSidebar" class="hidden lg:flex flex-col lg:col-span-4 sticky top-20 glass-panel p-5 rounded-2xl border border-cockpit-border space-y-4 shadow-xl">
-          
-          <!-- Sidebar Header -->
-          <div class="flex items-center justify-between border-b border-cockpit-border/70 pb-3">
-            <div class="flex items-center space-x-2 text-white font-bold text-sm">
-              <i data-lucide="compass" class="w-4 h-4 text-cyan-400"></i>
+        <!-- RIGHT (lg+): STICKY FLIGHT NAVIGATOR SIDEBAR -->
+        <aside id="examSidebar" class="hidden lg:flex flex-col lg:col-span-4 sticky top-20 efb-panel rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between pb-3 border-b border-line">
+            <div class="flex items-center gap-2 font-bold text-sm text-ink">
+              <i data-lucide="compass" class="w-4 h-4 text-accent-ink"></i>
               <span>Flight Navigator</span>
             </div>
-            <span id="sidebarProgressCount" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/30">1 / 20</span>
+            <span id="sidebarProgressCount" class="font-mono text-xs font-bold px-2 py-0.5 rounded status-accent tabular-nums">1 / 20</span>
           </div>
 
-          <!-- Mini Legend -->
-          <div class="grid grid-cols-2 gap-y-1.5 gap-x-2 text-[11px] font-mono text-slate-300 bg-cockpit-900/60 p-2.5 rounded-xl border border-cockpit-border">
-            <div class="flex items-center space-x-1.5">
-              <span class="w-2.5 h-2.5 rounded bg-emerald-500 shrink-0"></span>
-              <span>Correct</span>
+          <!-- Live Counters -->
+          <div class="grid grid-cols-3 gap-2 text-center font-mono">
+            <div class="efb-card rounded-xl py-2 px-1">
+              <span class="text-[10px] text-ink-muted block">ตอบแล้ว</span>
+              <span id="sidebarAnsweredCount" class="text-sm font-bold text-ink tabular-nums">0</span>
             </div>
-            <div class="flex items-center space-x-1.5">
-              <span class="w-2.5 h-2.5 rounded bg-rose-500 shrink-0"></span>
-              <span>Incorrect</span>
+            <div class="efb-card rounded-xl py-2 px-1">
+              <span class="text-[10px] text-ink-muted block">Flagged</span>
+              <span id="sidebarFlaggedCount" class="text-sm font-bold text-amber-500 tabular-nums">0</span>
             </div>
-            <div class="flex items-center space-x-1.5">
-              <span class="w-2.5 h-2.5 rounded bg-cockpit-800 border border-cockpit-border shrink-0"></span>
-              <span>Unanswered</span>
-            </div>
-            <div class="flex items-center space-x-1.5">
-              <span class="w-2.5 h-2.5 rounded border-2 border-cyan-400 shrink-0"></span>
-              <span>Current</span>
-            </div>
-            <div class="flex items-center space-x-1.5">
-              <span class="relative w-2.5 h-2.5 rounded bg-emerald-500 shrink-0">
-                <span class="absolute -top-1 -right-1 w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-              </span>
-              <span class="text-amber-300">Flag ✓</span>
-            </div>
-            <div class="flex items-center space-x-1.5">
-              <span class="relative w-2.5 h-2.5 rounded bg-rose-500 shrink-0">
-                <span class="absolute -top-1 -right-1 w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-              </span>
-              <span class="text-amber-300">Flag ✗</span>
-            </div>
-            <div class="col-span-2 flex items-center space-x-1.5">
-              <span class="w-2.5 h-2.5 rounded bg-amber-500 shrink-0"></span>
-              <span class="text-amber-300">Flagged (Unanswered)</span>
+            <div class="efb-card rounded-xl py-2 px-1">
+              <span class="text-[10px] text-ink-muted block">คงเหลือ</span>
+              <span id="sidebarRemainingCount" class="text-sm font-bold text-ink-secondary tabular-nums">20</span>
             </div>
           </div>
 
-          <!-- Question Grid Numbers (Live Sync) -->
-          <div class="space-y-1.5">
-            <div class="flex justify-between text-[11px] font-mono text-slate-400 px-0.5">
-              <span>Question Palette</span>
-              <span class="text-cyan-400 text-[10px]">Tap to jump</span>
-            </div>
-            <div id="sidebarPaletteButtons" class="grid grid-cols-5 gap-2 overflow-y-auto max-h-[46vh] pr-1 py-1">
-              <!-- Rendered dynamically by JS -->
-            </div>
+          <!-- Question Palette Grid -->
+          <div id="sidebarPaletteButtons" class="grid grid-cols-5 gap-2 overflow-y-auto max-h-[42vh] p-1 scroll-contain">
+            <!-- Rendered by QuizExamView.renderPalette -->
           </div>
 
-          <!-- Sidebar Quick Action Buttons -->
-          <div class="pt-2 border-t border-cockpit-border/70 flex items-center gap-2">
-            <button onclick="app.toggleBookmarkCurrent()" class="flex-1 py-2 px-3 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-xs font-semibold text-slate-300 hover:text-amber-400 transition flex items-center justify-center space-x-1.5" title="Flag this question">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5 text-amber-400"></i>
-              <span>Flag Q</span>
+          <!-- Complete Palette Legend (Includes Exam Answered Sky-Blue!) -->
+          <div class="grid grid-cols-2 gap-x-2 gap-y-1.5 text-[11px] font-mono text-ink-muted efb-card p-3 rounded-xl">
+            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-emerald-500 shrink-0"></span><span>ถูก (Correct)</span></div>
+            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-rose-500 shrink-0"></span><span>ผิด (Incorrect)</span></div>
+            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-sky-600 shrink-0"></span><span>ตอบแล้ว (Exam)</span></div>
+            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-amber-500 shrink-0"></span><span>Flagged</span></div>
+            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-muted border border-line-strong shrink-0"></span><span>ยังไม่ตอบ</span></div>
+            <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded border-2 border-[var(--accent-primary)] shrink-0"></span><span>ข้อปัจจุบัน</span></div>
+          </div>
+
+          <!-- Synced Quick Actions -->
+          <div class="flex items-center gap-2 pt-1">
+            <button type="button" id="btnSidebarBookmark" data-action="toggle-bookmark" aria-pressed="false"
+              class="flex-1 py-2.5 px-3 rounded-xl btn-surface text-xs font-semibold inline-flex items-center justify-center gap-1.5">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+              <span>Flag ข้อนี้</span>
             </button>
-            <button onclick="app.confirmFinishExam()" class="flex-1 py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition flex items-center justify-center space-x-1.5 shadow-sm" title="Submit Exam">
+            <button type="button" data-action="confirm-finish"
+              class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold inline-flex items-center justify-center gap-1.5 transition">
               <i data-lucide="check-circle" class="w-3.5 h-3.5"></i>
-              <span>Submit</span>
+              <span>ส่งข้อสอบ</span>
             </button>
           </div>
-
         </aside>
-
       </div>
 
+      <!-- SINGLE CLEAN MOBILE BOTTOM DOCK (< lg only, zero duplicate controls!) -->
+      <nav id="mobileExamBottomBar" aria-label="ตัวควบคุมข้อสอบ"
+        class="lg:hidden sticky bottom-2 z-30 efb-panel rounded-2xl p-2 shadow-efb-lg flex items-center justify-between gap-2 safe-bottom">
+        <button type="button" id="btnMobilePrev" data-action="prev-question"
+          class="btn-surface px-3.5 py-2.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1 touch-target">
+          <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          <span class="hidden xs:inline">ก่อนหน้า</span>
+        </button>
+
+        <div class="flex items-center gap-1.5">
+          <button type="button" data-action="open-grid"
+            class="btn-surface px-3 py-2.5 rounded-xl text-xs font-mono font-bold inline-flex items-center gap-1.5 touch-target">
+            <i data-lucide="grid" class="w-4 h-4 text-accent-ink"></i>
+            <span id="mobilePaletteLabel" class="tabular-nums">1/20</span>
+          </button>
+
+          <button type="button" id="btnMobileBookmark" data-action="toggle-bookmark" aria-label="บุ๊กมาร์กข้อนี้" aria-pressed="false"
+            class="btn-surface p-2.5 rounded-xl inline-flex items-center justify-center touch-target">
+            <i data-lucide="bookmark" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <button type="button" id="btnMobileNext" data-action="next-question"
+          class="btn-accent px-4 py-2.5 rounded-xl text-xs inline-flex items-center gap-1 touch-target">
+          <span id="btnMobileNextLabel">ถัดไป</span>
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </nav>
     </section>
 
-    <!-- ============================================================ -->
-    <!-- VIEW 3: SUMMARY & DETAILED ANALYTICS SCREEN -->
-    <!-- ============================================================ -->
+    <!-- ==================================================================== -->
+    <!-- VIEW 3: EXECUTIVE PERFORMANCE SUMMARY & ANALYTICS                    -->
+    <!-- ==================================================================== -->
     <section id="viewSummary" class="hidden space-y-6">
 
-      <!-- HERO SCORE CARD -->
-      <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-cockpit-border text-center relative overflow-hidden space-y-6">
-        <div id="summaryHeroGlow" class="absolute inset-0 bg-emerald-500/10 blur-3xl pointer-events-none"></div>
-
-        <div class="relative z-10 space-y-3 max-w-xl mx-auto">
-          <!-- Pass/Fail Badge -->
-          <div id="summaryPassBadge" class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full text-sm font-bold font-mono uppercase tracking-wider">
-            <!-- Rendered by JS -->
+      <!-- EXECUTIVE SCORE CARD WITH SVG RING GAUGE -->
+      <div class="efb-panel rounded-2xl p-6 sm:p-8 text-center space-y-6">
+        <div class="space-y-3">
+          <div id="summaryPassBadge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full font-mono text-xs font-bold status-ok">
+            PASS
           </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">สรุปผลการทดสอบ (Performance Summary)</h2>
+        </div>
 
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Performance Summary</h2>
-          <p id="summarySubtitle" class="text-sm text-slate-300">
-            เกณฑ์ผ่านการทดสอบตามมาตรฐาน CAAT คือ 75%
-          </p>
-
-          <!-- Big Circle Percentage -->
-          <div class="py-4">
-            <div class="inline-flex flex-col items-center justify-center w-36 h-36 rounded-full border-4 border-emerald-500 bg-cockpit-900/90 shadow-glow-emerald" id="summaryScoreCircle">
-              <span id="summaryPercentScore" class="text-4xl font-black font-mono text-white">85%</span>
-              <span id="summaryFractionScore" class="text-xs font-mono text-slate-400">17 / 20 Correct</span>
+        <!-- Animated SVG Score Ring -->
+        <div class="flex justify-center">
+          <div class="relative w-36 h-36 flex items-center justify-center">
+            <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="var(--bg-muted)" stroke-width="8"></circle>
+              <circle id="summaryScoreRingFill" class="score-ring-progress" cx="60" cy="60" r="54" fill="none"
+                stroke="var(--ok-solid)" stroke-width="8" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29"></circle>
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="summaryPercentScore" class="text-3xl font-black font-mono text-ink tabular-nums">0%</span>
+              <span id="summaryFractionScore" class="text-xs font-mono text-ink-muted tabular-nums">0 / 0 ข้อ</span>
             </div>
           </div>
         </div>
 
-        <!-- Key Metrics Grid -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto pt-2">
-          <div class="bg-cockpit-850/80 p-3 rounded-xl border border-cockpit-border">
-            <span class="text-xs text-slate-400 block font-medium">Time Taken</span>
-            <span id="summaryTimeTaken" class="text-lg font-bold font-mono text-cyan-400">12:45</span>
+        <!-- 4 Crisp KPI Tiles -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto">
+          <div class="efb-card p-3.5 rounded-xl">
+            <span class="text-[11px] text-ink-muted block">เวลาที่ใช้</span>
+            <span id="summaryTimeTaken" class="text-lg font-bold font-mono text-accent-ink tabular-nums">00:00</span>
+            <span id="summaryAvgPerQ" class="text-[10px] font-mono text-ink-muted block">0 วิ/ข้อ</span>
           </div>
-          <div class="bg-cockpit-850/80 p-3 rounded-xl border border-cockpit-border">
-            <span class="text-xs text-slate-400 block font-medium">Correct</span>
-            <span id="summaryCorrectCount" class="text-lg font-bold font-mono text-emerald-400">17</span>
+          <div class="efb-card p-3.5 rounded-xl">
+            <span class="text-[11px] text-ink-muted block">ตอบถูก</span>
+            <span id="summaryCorrectCount" class="text-lg font-bold font-mono text-emerald-500 tabular-nums">0</span>
+            <span class="text-[10px] text-ink-muted block">Correct</span>
           </div>
-          <div class="bg-cockpit-850/80 p-3 rounded-xl border border-cockpit-border">
-            <span class="text-xs text-slate-400 block font-medium">Incorrect</span>
-            <span id="summaryIncorrectCount" class="text-lg font-bold font-mono text-rose-400">3</span>
+          <div class="efb-card p-3.5 rounded-xl">
+            <span class="text-[11px] text-ink-muted block">ตอบผิด</span>
+            <span id="summaryIncorrectCount" class="text-lg font-bold font-mono text-rose-500 tabular-nums">0</span>
+            <span class="text-[10px] text-ink-muted block">Incorrect</span>
           </div>
-          <div class="bg-cockpit-850/80 p-3 rounded-xl border border-cockpit-border">
-            <span class="text-xs text-slate-400 block font-medium">Unanswered</span>
-            <span id="summaryUnansweredCount" class="text-lg font-bold font-mono text-slate-400">0</span>
+          <div class="efb-card p-3.5 rounded-xl">
+            <span class="text-[11px] text-ink-muted block">ไม่ได้ตอบ</span>
+            <span id="summaryUnansweredCount" class="text-lg font-bold font-mono text-ink-secondary tabular-nums">0</span>
+            <span class="text-[10px] text-ink-muted block">Skipped</span>
           </div>
         </div>
 
-        <!-- Action Buttons -->
-        <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
-          <button onclick="app.retakeCurrentConfig()" class="px-5 py-2.5 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-slate-950 font-bold text-xs shadow-glow-cyan transition flex items-center space-x-1.5">
-            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-            <span>Retake Practice</span>
-          </button>
-          
-          <button id="btnRetrySessionMistakes" onclick="app.practiceSessionMistakes()" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs shadow-glow-rose transition flex items-center space-x-1.5">
+        <!-- Primary Summary Actions -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 pt-2">
+          <button type="button" id="btnRetrySessionMistakes" data-action="practice-session-mistakes"
+            class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs inline-flex items-center gap-1.5 transition">
             <i data-lucide="alert-circle" class="w-4 h-4"></i>
-            <span>Practice Session Mistakes (<span id="sessionMistakesBtnCount">0</span>)</span>
+            <span>ฝึกซ่อมข้อที่ผิดรอบนี้ (<span id="sessionMistakesBtnCount">0</span>)</span>
           </button>
 
-          <button onclick="app.openHistoryModal()" class="px-4 py-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-200 hover:text-cyan-300 font-semibold text-xs transition flex items-center space-x-1.5" title="ดูประวัติและแนวโน้มคะแนน 20 ครั้งล่าสุด">
-            <i data-lucide="history" class="w-4 h-4 text-cyan-400"></i>
-            <span>View History</span>
+          <button type="button" data-action="retake-config"
+            class="btn-accent px-5 py-2.5 rounded-xl text-xs inline-flex items-center gap-1.5">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+            <span>ทำชุดใหม่อีกครั้ง</span>
           </button>
 
-          <button onclick="app.goHome()" class="px-5 py-2.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-200 font-semibold text-xs transition flex items-center space-x-1.5">
+          <button type="button" data-action="open-history"
+            class="btn-surface px-4 py-2.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+            <i data-lucide="history" class="w-4 h-4 text-accent-ink"></i>
+            <span>ดูประวัติสอบ</span>
+          </button>
+
+          <button type="button" data-action="go-home"
+            class="btn-surface px-4 py-2.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
             <i data-lucide="home" class="w-4 h-4"></i>
-            <span>Return to Menu</span>
+            <span>กลับหน้าหลัก</span>
           </button>
         </div>
-
       </div>
 
-
-
-      <!-- TOPIC BREAKDOWN ACCURACY -->
-      <div class="glass-panel p-6 rounded-2xl border border-cockpit-border space-y-4">
-        <h3 class="text-base font-bold text-white flex items-center space-x-2">
-          <i data-lucide="bar-chart-2" class="w-5 h-5 text-cyan-400"></i>
-          <span>Accuracy Breakdown by Subject Topics</span>
-        </h3>
-        <p class="text-xs text-slate-400">
-          ตรวจสอบความแม่นยำรายหมวดวิชาเพื่อระบุจุดที่ควรทบทวนเพิ่มเติม
-        </p>
-
-        <div id="topicAccuracyGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
-          <!-- Rendered by JS -->
+      <!-- TOPIC / CHAPTER MASTERY BREAKDOWN (Sorted Weakest-First) -->
+      <div class="efb-panel rounded-2xl p-5 sm:p-6 space-y-4">
+        <div>
+          <h3 class="text-base font-bold text-ink flex items-center gap-2">
+            <i data-lucide="bar-chart-2" class="w-5 h-5 text-accent-ink"></i>
+            <span>วิเคราะห์ความแม่นยำรายบท (เรียงจากบทที่ควรทบทวนก่อน)</span>
+          </h3>
         </div>
+        <div id="topicAccuracyGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
       </div>
 
       <!-- DETAILED QUESTION REVIEW LIST -->
-      <div id="reviewSectionWrapper" class="glass-panel p-6 rounded-2xl border border-cockpit-border space-y-4">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-cockpit-border">
+      <div id="reviewSectionWrapper" class="efb-panel rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-line">
           <div>
-            <h3 class="text-base font-bold text-white flex items-center space-x-2">
-              <i data-lucide="list-checks" class="w-5 h-5 text-cyan-400"></i>
-              <span>Question Review & Explanations</span>
+            <h3 class="text-base font-bold text-ink flex items-center gap-2">
+              <i data-lucide="list-checks" class="w-5 h-5 text-accent-ink"></i>
+              <span>ทบทวนคำตอบและคำอธิบายรายข้อ</span>
             </h3>
-            <p class="text-xs text-slate-400">ตรวจสอบคำตอบที่เลือก พร้อมเฉลยและคำอธิบายฉบับสมบูรณ์</p>
           </div>
 
-          <!-- Filter Review Tabs -->
-          <div class="flex flex-wrap gap-1 bg-cockpit-900 p-1 rounded-xl border border-cockpit-border text-xs font-mono">
-            <button onclick="app.filterReviewList('all')" id="tabReviewAll" class="px-3 py-1 rounded-lg bg-cyan-600 text-slate-950 font-bold">All</button>
-            <button onclick="app.filterReviewList('incorrect')" id="tabReviewIncorrect" class="px-3 py-1 rounded-lg text-slate-300 hover:text-white">Incorrect Only</button>
-            <button onclick="app.filterReviewList('correct')" id="tabReviewCorrect" class="px-3 py-1 rounded-lg text-slate-300 hover:text-white">Correct Only</button>
-            <button onclick="app.filterReviewList('flagged')" id="tabReviewFlagged" class="px-3 py-1 rounded-lg text-slate-300 hover:text-white">Flagged</button>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" id="tabReviewAll" data-action="filter-review" data-filter="all" data-active="true" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">All (0)</button>
+            <button type="button" id="tabReviewIncorrect" data-action="filter-review" data-filter="incorrect" data-active="false" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">Incorrect (0)</button>
+            <button type="button" id="tabReviewCorrect" data-action="filter-review" data-filter="correct" data-active="false" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">Correct (0)</button>
+            <button type="button" id="tabReviewFlagged" data-action="filter-review" data-filter="flagged" data-active="false" class="chip-btn px-3 py-1.5 rounded-lg font-mono text-xs">Flagged (0)</button>
           </div>
         </div>
 
-        <!-- Top Pagination Info Bar -->
-        <div id="reviewPaginationTop" class="hidden flex-wrap items-center justify-between gap-2 py-2 px-1 text-xs font-mono text-slate-300 border-b border-cockpit-border/40">
-          <!-- Rendered by JS -->
-        </div>
-
-        <div id="reviewQuestionsContainer" class="space-y-4 pt-2">
-          <!-- Rendered by JS -->
-        </div>
-
-        <!-- Bottom Pagination Controls -->
-        <div id="reviewPaginationBottom" class="hidden pt-4 border-t border-cockpit-border/60">
-          <!-- Rendered by JS -->
-        </div>
+        <div id="reviewPaginationTop" class="hidden flex-wrap items-center justify-between gap-2 text-xs font-mono text-ink-muted"></div>
+        <div id="reviewQuestionsContainer" class="space-y-4"></div>
+        <div id="reviewPaginationBottom" class="hidden pt-3 border-t border-line"></div>
       </div>
 
-      <!-- ============================================================ -->
-      <!-- DONATION CARD: MAYDAY AIR LAW & COFFEE FUND (moved to bottom) -->
-      <!-- ============================================================ -->
-      <div id="donationCard" class="glass-panel p-5 sm:p-7 rounded-2xl border border-amber-500/40 relative overflow-hidden bg-gradient-to-br from-cockpit-900 via-cockpit-850 to-amber-950/25 shadow-lg">
-        <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="flex flex-col md:flex-row items-center gap-6 relative z-10">
-          
-          <!-- Left / Text Info -->
-          <div class="flex-1 text-center md:text-left space-y-3">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-400 text-xs font-mono font-bold tracking-wide">
-              <span class="animate-pulse" aria-hidden="true">🚨</span>
-              <span>MAYDAY MAYDAY! กัปตันต้องการความช่วยเหลือฉุกเฉิน</span>
+      <!-- TASTEFUL COMPACT COFFEE / SUPPORT CARD -->
+      <div id="donationCard" class="efb-panel rounded-2xl p-5 sm:p-6 border-amber-500/35">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-5">
+          <div class="flex-1 text-center md:text-left space-y-2.5">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full status-warn font-mono text-[11px] font-bold">
+              <i data-lucide="coffee" class="w-3.5 h-3.5"></i>
+              <span>MAYDAY AIR LAW &amp; COFFEE FUND</span>
             </div>
-
-            <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight flex flex-wrap items-center justify-center md:justify-start gap-2">
-              <span>กองทุนต่อชีวิตกัปตัน: ช่วยค่าสอบแก้ Air Law</span>
-              <span class="text-lg" aria-hidden="true">✈️☕</span>
-            </h3>
-
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">
-              คนทำเว็บก็ยังไม่ได้สอบ POF แถม <strong class="text-amber-300">Air Law ก็ส่อแววได้ไปบินรอบสอง... 💀</strong><br class="hidden sm:inline">
-              หากเว็บฝึกข้อสอบนี้มีประโยชน์กับคุณ ร่วมสมทบทุนค่าลงทะเบียนสอบซ่อม Air Law (หรือค่ากาแฟแก้ง่วงตอนนั่งอ่าน Annex) ให้ผู้พัฒนาได้นะค้าบ เพื่อไม่ให้กัปตันโดน Ground ถาวร 🥺
+            <h3 class="text-lg font-bold text-ink">กองทุนต่อชีวิตกัปตัน: เลี้ยงกาแฟ &amp; ช่วยค่าสอบแก้ ✈️☕</h3>
+            <p class="text-xs sm:text-sm text-ink-secondary max-w-xl leading-relaxed">
+              หากเว็บฝึกข้อสอบนี้ช่วยให้คุณเตรียมสอบได้มั่นใจขึ้น สามารถร่วมสนับสนุนค่ากาแฟผู้พัฒนาได้ผ่านพร้อมเพย์ (ไม่สะดวกไม่เป็นไรครับ แค่สอบผ่านกัปตันก็ดีใจแล้ว!)
             </p>
-
-            <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-1 text-xs">
-              <div class="bg-cockpit-900/90 border border-cockpit-border px-3.5 py-2 rounded-xl flex items-center gap-2 font-mono shadow-inner">
-                <span class="text-slate-400 text-xs">พร้อมเพย์:</span>
-                <span class="text-cyan-400 font-bold text-sm tracking-wider select-all">082-574-3651</span>
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5 pt-1">
+              <div class="efb-card px-3 py-1.5 rounded-xl font-mono text-xs flex items-center gap-2">
+                <span class="text-ink-muted">พร้อมเพย์:</span>
+                <span class="font-bold text-ink select-all">082-574-3651</span>
               </div>
-              <button type="button" onclick="app.copyPromptPay('0825743651')" id="btnCopyPromptPay" aria-label="คัดลอกเบอร์พร้อมเพย์ 082-574-3651" class="px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-slate-950 font-bold font-mono transition flex items-center gap-1.5 shadow-glow-cyan active:scale-95">
-                <i data-lucide="copy" class="w-4 h-4" aria-hidden="true"></i>
-                <span id="btnCopyPromptPayText">คัดลอกเบอร์พร้อมเพย์</span>
+              <button type="button" id="btnCopyPromptPay" data-action="copy-promptpay"
+                class="btn-accent px-3.5 py-2 rounded-xl text-xs font-mono inline-flex items-center gap-1.5">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>คัดลอกเบอร์พร้อมเพย์</span>
               </button>
             </div>
-
-            <p class="text-[11px] text-slate-400 italic">
-              *ไม่สะดวกเปย์ไม่เป็นไรเลยครับ แค่คุณสอบผ่านกัปตันก็ดีใจแล้ว! (แต่ถ้าเลี้ยงกาแฟจะแฮปปี้มาก 😆)
-            </p>
           </div>
 
-          <!-- Right / QR Box (Strict Relative Path) -->
           <div class="shrink-0 flex flex-col items-center">
-            <div class="p-2.5 bg-white rounded-2xl shadow-2xl border-2 border-amber-400/70 transition transform hover:scale-105">
-              <img src="./donate_qr.jpg" alt="PromptPay QR Code สำหรับโอนเงินสนับสนุน 082-574-3651" class="w-36 h-36 sm:w-44 sm:h-44 object-contain rounded-xl block">
+            <div class="p-2 bg-white rounded-2xl border border-line shadow-efb-sm">
+              <img src="./donate_qr.jpg" alt="PromptPay QR Code 082-574-3651" class="w-32 h-32 sm:w-36 sm:h-36 object-contain rounded-xl block">
             </div>
-            <span class="text-[10px] font-mono text-amber-300/90 mt-2 flex items-center gap-1">
-              <i data-lucide="scan-line" class="w-3 h-3" aria-hidden="true"></i>
+            <span class="text-[10px] font-mono text-ink-muted mt-1.5 inline-flex items-center gap-1">
+              <i data-lucide="scan-line" class="w-3 h-3"></i>
               <span>Scan via Mobile Banking</span>
             </span>
           </div>
-
         </div>
       </div>
 
@@ -1047,136 +1015,74 @@
 
   </main>
 
-  <!-- ============================================================ -->
-  <!-- ============================================================ -->
-  <!-- Q-SEARCH: MOBILE QUICK ANSWER LOOKUP (BOTTOM SHEET)         -->
-  <!-- ============================================================ -->
-  <div id="modalQSearch" onclick="if(event.target===this) app.closeQSearch()" class="fixed inset-0 z-[60] hidden" aria-modal="true" role="dialog" aria-label="Q-Search Quick Lookup">
-    <!-- Dark backdrop -->
-    <div class="absolute inset-0 bg-cockpit-950/70 backdrop-blur-sm"></div>
-
-    <!-- Bottom Sheet Panel -->
-    <div id="qsearchPanel" class="absolute bottom-0 left-0 right-0 flex flex-col rounded-t-2xl border-t border-x border-violet-500/30 shadow-2xl"
-      style="background: var(--bg-cockpit-900, #0f1629); max-height: 85dvh; transform: translateY(100%); transition: transform 0.28s cubic-bezier(0.32,0.72,0,1);">
-
-      <!-- Drag Handle -->
-      <div class="flex justify-center pt-3 pb-1 shrink-0 cursor-grab">
-        <div class="w-10 h-1 rounded-full bg-slate-600"></div>
-      </div>
-
-      <!-- Header Row -->
-      <div class="flex items-center justify-between px-4 pb-2 shrink-0">
-        <div class="flex items-center space-x-2">
-          <div class="w-7 h-7 rounded-lg bg-violet-500/20 flex items-center justify-center">
-            <i data-lucide="zap" class="w-3.5 h-3.5 text-violet-400"></i>
-          </div>
-          <div>
-            <span class="text-sm font-bold text-white">Q-Search</span>
-            <span class="text-[10px] text-slate-400 ml-1.5">ค้นหาคำตอบด่วน</span>
-          </div>
-        </div>
-        <div class="flex items-center space-x-2">
-          <span id="qsearchCount" class="text-[11px] font-mono text-violet-300 hidden"></span>
-          <button onclick="app.closeQSearch()" class="p-1.5 rounded-lg hover:bg-cockpit-800 text-slate-400 hover:text-white transition" aria-label="Close Q-Search">
-            <i data-lucide="x" class="w-4 h-4"></i>
-          </button>
-        </div>
-      </div>
-
-      <!-- Results Area (scrolls UP, above the keyboard) -->
-      <div id="qsearchResults" class="flex-1 overflow-y-auto px-3 pb-2 space-y-2 min-h-0"
-        style="overscroll-behavior: contain; -webkit-overflow-scrolling: touch;">
-        <!-- Initial state -->
-        <div id="qsearchEmptyState" class="flex flex-col items-center justify-center py-8 text-center space-y-2">
-          <div class="w-12 h-12 rounded-2xl bg-violet-500/10 flex items-center justify-center">
-            <i data-lucide="search" class="w-6 h-6 text-violet-400"></i>
-          </div>
-          <p class="text-sm font-semibold text-white">พิมพ์คำ เห็นคำตอบทันที</p>
-          <p class="text-xs text-slate-400">ค้นหาจากโจทย์ และเฉลยที่ถูกต้อง<br>เห็นคำตอบทันทีโดยไม่ต้องเปิด modal ใหม่</p>
-        </div>
-      </div>
-
-      <!-- Input Bar — pinned to bottom, sits ABOVE the keyboard -->
-      <div class="shrink-0 px-3 pb-3 pt-2 border-t border-cockpit-border/60"
-        style="padding-bottom: max(12px, env(safe-area-inset-bottom, 12px));">
-        <div class="relative flex items-center">
-          <i data-lucide="zap" class="w-4 h-4 text-violet-400 absolute left-3 pointer-events-none"></i>
-          <input
-            type="search"
-            id="qsearchInput"
-            autocomplete="off"
-            autocorrect="off"
-            autocapitalize="off"
-            spellcheck="false"
-            inputmode="search"
-            placeholder="พิมพ์ keyword เช่น density, Mach, stall..."
-            oninput="app.handleQSearchInput(this.value)"
-            class="w-full rounded-xl pl-9 pr-10 py-3 text-sm text-white placeholder-slate-500 focus:outline-none border-2 border-cockpit-border focus:border-violet-500 transition"
-            style="background: var(--bg-cockpit-850, #161d35);"
-          >
-          <button id="qsearchClearBtn" onclick="app.clearQSearch()" class="hidden absolute right-2.5 p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-cockpit-800 transition" aria-label="Clear">
-            <i data-lucide="x" class="w-3.5 h-3.5"></i>
-          </button>
-        </div>
-        <p class="text-[10px] text-center text-slate-500 mt-1.5">พิมพ์อย่างน้อย 2 ตัวอักษร · แสดงสูงสุด 30 ผลลัพธ์</p>
+  <!-- ====================================================================== -->
+  <!-- FOOTER                                                                 -->
+  <!-- ====================================================================== -->
+  <footer class="border-t border-line py-4 text-xs text-ink-muted mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div>Aviation MCQ Platform • CAAT / EASA &amp; ATPL CAE Oxford Ready • Offline Capable</div>
+      <div class="inline-flex items-center gap-2 font-mono text-[11px] efb-card px-3 py-1 rounded-lg">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+        <span id="footerAppVersion" class="font-bold text-ink">v3.0.0</span>
+        <span>•</span>
+        <span id="footerAppDate">Updated 02 Dec 2026</span>
       </div>
     </div>
-  </div>
+  </footer>
 
-  <!-- SEARCH MODAL / QUESTION BANK EXPLORER -->
-  <!-- ============================================================ -->
-  <div id="modalSearch" onclick="if (event.target === this) app.closeSearchModal()" class="fixed inset-0 z-50 bg-cockpit-950/85 backdrop-blur-md hidden flex items-center justify-center p-3 sm:p-4">
-    <div class="glass-panel max-w-4xl w-full h-[90vh] rounded-2xl border border-cockpit-border p-4 sm:p-6 flex flex-col space-y-4 shadow-2xl overflow-hidden animate-fadeIn">
-      
-      <!-- Modal Header -->
-      <div class="flex items-center justify-between border-b border-cockpit-border pb-3 shrink-0">
-        <div class="flex items-center space-x-2.5">
-          <div class="w-8 h-8 rounded-lg bg-cyan-500/20 text-cyan-300 flex items-center justify-center">
+  <!-- ====================================================================== -->
+  <!-- MODALS & OVERLAYS (Accessible, Scroll-Locked, ESC Stack)               -->
+  <!-- ====================================================================== -->
+
+  <!-- 1. SPOTLIGHT QUESTION BANK SEARCH MODAL (Ctrl+K) -->
+  <div id="modalSearch" data-action="close-modal-backdrop" role="dialog" aria-modal="true" aria-label="ค้นหาคลังข้อสอบ"
+    class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-3 sm:p-5">
+    <div class="efb-panel max-w-4xl w-full h-[88vh] rounded-2xl shadow-efb-lg p-4 sm:p-6 flex flex-col gap-4 overflow-hidden animate-fadeIn">
+      <div class="flex items-center justify-between pb-3 border-b border-line shrink-0">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-xl status-accent flex items-center justify-center">
             <i data-lucide="search" class="w-4 h-4"></i>
           </div>
           <div>
-            <h3 class="text-base font-bold text-white flex items-center space-x-2">
-              <span>Question Bank Search</span>
-            </h3>
-            <p class="text-[11px] text-slate-400">ค้นหาจากคำในคำถาม คำตอบที่ถูกต้อง คำอธิบาย หรือรหัส LO</p>
+            <h3 class="text-sm sm:text-base font-bold text-ink">ค้นหาคลังข้อสอบ (Question Bank Search)</h3>
+            <p class="text-[11px] text-ink-muted">ค้นหาจากโจทย์ ตัวเลือก เฉลย คำอธิบาย รหัส LO หรือบทเรียน</p>
           </div>
         </div>
-        <div class="flex items-center space-x-2">
-          <kbd class="hidden sm:inline-block px-2 py-1 rounded bg-cockpit-900 border border-cockpit-border text-[10px] font-mono text-slate-400">ESC to close</kbd>
-          <button onclick="app.closeSearchModal()" class="p-1.5 rounded-lg hover:bg-cockpit-800 text-slate-400 hover:text-white transition">
-            <i data-lucide="x" class="w-5 h-5"></i>
+        <div class="flex items-center gap-2">
+          <kbd class="hidden sm:inline-block px-2 py-0.5 rounded bg-muted border border-line font-mono text-[10px] text-ink-muted">ESC</kbd>
+          <button type="button" data-action="close-search" aria-label="ปิดหน้าต่างค้นหา" class="p-1.5 rounded-xl btn-surface touch-target">
+            <i data-lucide="x" class="w-4 h-4"></i>
           </button>
         </div>
       </div>
 
-      <!-- Search Input Bar & Filter Controls -->
+      <!-- Search Controls -->
       <div class="space-y-3 shrink-0">
         <div class="relative flex items-center">
-          <i data-lucide="search" class="w-5 h-5 text-cyan-400 absolute left-3.5 pointer-events-none"></i>
-          <input type="text" id="searchInputField" oninput="app.handleSearchInput(this.value)" placeholder="พิมพ์คำค้นหา เช่น &quot;density&quot;, &quot;Mach&quot;, &quot;dihedral&quot;, &quot;kg/m³&quot;... (ขั้นต่ำ 3 ตัวอักษร)" class="w-full bg-cockpit-900 border-2 border-cockpit-border hover:border-cockpit-700 focus:border-cyan-500 rounded-xl pl-11 pr-10 py-3 text-sm text-white placeholder-slate-500 focus:outline-none transition font-sans shadow-inner">
-          <button id="searchClearBtn" onclick="app.clearSearchQuery()" class="hidden absolute right-3 p-1 rounded-md text-slate-400 hover:text-white hover:bg-cockpit-800" title="Clear Search">
+          <i data-lucide="search" class="w-4 h-4 text-accent-ink absolute left-3.5 pointer-events-none"></i>
+          <input type="text" id="searchInputField" autocomplete="off"
+            placeholder="ค้นหาโจทย์ คำตอบ หรือคำอธิบาย... (ขั้นต่ำ 3 ตัวอักษร)"
+            class="efb-input w-full rounded-xl pl-10 pr-10 py-2.5 text-sm">
+          <button type="button" id="searchClearBtn" data-action="clear-search" aria-label="ล้างคำค้นหา"
+            class="hidden absolute right-2.5 p-1 rounded-lg hover:bg-muted text-ink-muted hover:text-ink">
             <i data-lucide="x" class="w-4 h-4"></i>
           </button>
         </div>
 
-        <!-- Scope Tabs & Secondary Filters -->
-        <div class="flex flex-wrap items-center justify-between gap-2.5 pt-1">
-          <!-- Search Scope Tabs -->
-          <div class="flex flex-wrap gap-1 bg-cockpit-900/90 p-1 rounded-xl border border-cockpit-border text-xs font-mono">
-            <button type="button" id="searchScopeTab_all" onclick="app.setSearchScope('all')" class="px-2.5 py-1 rounded-lg bg-cyan-600 text-slate-950 font-bold transition">All Fields</button>
-            <button type="button" id="searchScopeTab_question" onclick="app.setSearchScope('question')" class="px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition">Question Only</button>
-            <button type="button" id="searchScopeTab_correct" onclick="app.setSearchScope('correct')" class="px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition">Correct Answer Only</button>
-            <button type="button" id="searchScopeTab_explanation" onclick="app.setSearchScope('explanation')" class="px-2.5 py-1 rounded-lg text-slate-300 hover:text-white transition">Explanation & LO</button>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap gap-1">
+            <button type="button" id="searchScopeTab_all" data-action="set-search-scope" data-scope="all" data-active="true" class="chip-btn px-2.5 py-1 rounded-lg font-mono text-xs">All Fields</button>
+            <button type="button" id="searchScopeTab_question" data-action="set-search-scope" data-scope="question" data-active="false" class="chip-btn px-2.5 py-1 rounded-lg font-mono text-xs">Question</button>
+            <button type="button" id="searchScopeTab_correct" data-action="set-search-scope" data-scope="correct" data-active="false" class="chip-btn px-2.5 py-1 rounded-lg font-mono text-xs">Correct Answer</button>
+            <button type="button" id="searchScopeTab_explanation" data-action="set-search-scope" data-scope="explanation" data-active="false" class="chip-btn px-2.5 py-1 rounded-lg font-mono text-xs">Explanation / LO</button>
           </div>
 
-          <!-- Secondary Filters: Topic & Difficulty -->
-          <div class="flex items-center space-x-2">
-            <select id="searchFilterTopic" onchange="app.executeSearch()" class="bg-cockpit-900 border border-cockpit-border rounded-lg px-2.5 py-1 text-xs text-slate-200 focus:outline-none focus:border-cyan-500 max-w-[140px] sm:max-w-[180px] truncate">
-              <option value="all">All Topics (ทุกหมวด)</option>
+          <div class="flex items-center gap-2">
+            <select id="searchFilterTopic" aria-label="กรองตามบทเรียน" class="efb-input rounded-lg px-2.5 py-1 text-xs max-w-[160px] truncate">
+              <option value="all">ทุกหมวด / All Topics</option>
             </select>
-
-            <select id="searchFilterDifficulty" onchange="app.executeSearch()" class="bg-cockpit-900 border border-cockpit-border rounded-lg px-2.5 py-1 text-xs text-slate-200 focus:outline-none focus:border-cyan-500">
-              <option value="all">All Diff</option>
+            <select id="searchFilterDifficulty" aria-label="กรองตามระดับความยาก" class="efb-input rounded-lg px-2.5 py-1 text-xs">
+              <option value="all">ทุกระดับ</option>
               <option value="Easy">Easy</option>
               <option value="Medium">Medium</option>
               <option value="Hard">Hard</option>
@@ -1184,17 +1090,14 @@
           </div>
         </div>
 
-        <!-- Result Stats & Quick Action Bar -->
-        <div id="searchMetaBar" class="flex flex-wrap items-center justify-between gap-2 px-1 py-1 text-xs">
-          <div id="searchResultsCountText" class="font-mono text-slate-400">
-            พิมพ์อย่างน้อย 3 ตัวอักษรเพื่อค้นหา (Min 3 characters)
-          </div>
-          <div id="searchActionButtons" class="hidden items-center space-x-2">
-            <button onclick="app.startPracticeFromSearch('study')" class="px-3 py-1 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-slate-950 font-bold font-mono text-xs flex items-center space-x-1 shadow-glow-cyan transition">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div id="searchResultsCountText" class="font-mono text-ink-muted"></div>
+          <div id="searchActionButtons" class="hidden items-center gap-2">
+            <button type="button" data-action="practice-search" data-mode="study" class="btn-accent px-3 py-1.5 rounded-lg font-mono text-xs inline-flex items-center gap-1.5">
               <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
-              <span>Study These (<span id="searchStudyCount">0</span>)</span>
+              <span>Study (<span id="searchStudyCount">0</span>)</span>
             </button>
-            <button onclick="app.startPracticeFromSearch('exam')" class="px-3 py-1 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-bold font-mono text-xs flex items-center space-x-1 shadow-sm transition">
+            <button type="button" data-action="practice-search" data-mode="exam" class="btn-surface px-3 py-1.5 rounded-lg font-mono text-xs font-semibold inline-flex items-center gap-1.5">
               <i data-lucide="timer" class="w-3.5 h-3.5"></i>
               <span>Exam Mode</span>
             </button>
@@ -1202,299 +1105,275 @@
         </div>
       </div>
 
-      <!-- Results Scrollable List -->
-      <div id="searchResultsContainer" class="flex-grow overflow-y-auto pr-1 space-y-3.5 min-h-0">
-        <!-- Dynamic Result Cards or Empty / Initial State -->
-      </div>
-
-      <!-- Search Pagination Controls (when > 10) -->
-      <div id="searchPaginationBottom" class="hidden shrink-0 pt-2 border-t border-cockpit-border/60">
-        <!-- Rendered by JS -->
-      </div>
-
-      <!-- Modal Footer -->
-      <div class="pt-2 border-t border-cockpit-border flex items-center justify-between text-xs text-slate-400 shrink-0">
-        <div class="font-mono text-[11px] hidden sm:block">
-          💡 ทิป: สามารถคลิกคำค้นหาแนะนำ หรือกดปุ่ม Flag เพื่อติดดาวข้อสอบได้ทันที
-        </div>
-        <button onclick="app.closeSearchModal()" class="px-4 py-1.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-xs text-slate-200 font-semibold ml-auto">
-          Close
-        </button>
-      </div>
-
+      <div id="searchResultsContainer" class="flex-1 overflow-y-auto space-y-3.5 pr-1 min-h-0 scroll-contain"></div>
+      <div id="searchPaginationBottom" class="hidden shrink-0 pt-2 border-t border-line"></div>
     </div>
   </div>
 
-  <!-- QUESTION PALETTE / GRID MODAL -->
-  <div id="modalQuestionGrid" onclick="if (event.target === this) app.toggleGridDrawer(false)" class="fixed inset-0 z-50 bg-cockpit-950/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
-    <div class="glass-panel max-w-2xl w-full max-h-[85vh] rounded-2xl border border-cockpit-border p-6 flex flex-col space-y-4 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-cockpit-border pb-3">
-        <h3 class="text-base font-bold text-white flex items-center space-x-2">
-          <i data-lucide="grid" class="w-5 h-5 text-cyan-400"></i>
-          <span>Question Navigator Palette</span>
+  <!-- 2. Q-SEARCH MOBILE QUICK LOOKUP BOTTOM SHEET -->
+  <div id="modalQSearch" data-action="close-modal-backdrop" role="dialog" aria-modal="true" aria-label="Q-Search ค้นหาคำตอบด่วน"
+    class="hidden fixed inset-0 z-[60] modal-backdrop">
+    <div id="qsearchPanel" class="efb-panel absolute bottom-0 left-0 right-0 flex flex-col rounded-t-3xl shadow-efb-lg max-h-[85dvh] max-w-2xl mx-auto"
+      style="transform: translateY(100%); transition: transform 0.26s cubic-bezier(0.32,0.72,0,1);">
+      <div id="qsearchDragHandle" class="flex justify-center pt-3 pb-1.5 shrink-0 cursor-grab">
+        <div class="w-10 h-1 rounded-full bg-line-strong"></div>
+      </div>
+
+      <div class="flex items-center justify-between px-4 pb-2.5 border-b border-line shrink-0">
+        <div class="flex items-center gap-2">
+          <div class="w-7 h-7 rounded-lg status-accent flex items-center justify-center">
+            <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+          </div>
+          <span class="text-sm font-bold text-ink">Q-Search</span>
+          <span class="text-xs text-ink-muted">ค้นหาคำตอบด่วน</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="qsearchCount" class="hidden font-mono text-xs font-bold text-accent-ink"></span>
+          <button type="button" data-action="close-qsearch" aria-label="ปิด Q-Search" class="p-1.5 rounded-lg btn-surface">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="qsearchResults" class="flex-1 overflow-y-auto px-3.5 py-3 space-y-2.5 min-h-0 scroll-contain"></div>
+
+      <div class="shrink-0 px-3.5 pt-2.5 border-t border-line safe-bottom">
+        <div class="relative flex items-center">
+          <i data-lucide="zap" class="w-4 h-4 text-accent-ink absolute left-3 pointer-events-none"></i>
+          <input type="search" id="qsearchInput" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="search"
+            placeholder="พิมพ์คำค้นหา เช่น stall, Mach, ICAO..."
+            class="efb-input w-full rounded-xl pl-9 pr-10 py-2.5 text-sm">
+          <button type="button" id="qsearchClearBtn" data-action="clear-qsearch" aria-label="ล้างคำค้นหา"
+            class="hidden absolute right-2.5 p-1 rounded-lg hover:bg-muted text-ink-muted">
+            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+        <p class="text-[10px] text-center text-ink-muted mt-1.5">พิมพ์อย่างน้อย 2 ตัวอักษร · แสดงสูงสุด 30 รายการ</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. QUESTION NAVIGATOR PALETTE MODAL (Mobile / Tablet Portrait) -->
+  <div id="modalQuestionGrid" data-action="close-modal-backdrop" role="dialog" aria-modal="true" aria-label="เลือกข้อสอบ"
+    class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4">
+    <div class="efb-panel max-w-xl w-full max-h-[85vh] rounded-2xl p-5 flex flex-col gap-4 shadow-efb-lg animate-fadeIn">
+      <div class="flex items-center justify-between pb-3 border-b border-line">
+        <h3 class="text-sm font-bold text-ink flex items-center gap-2">
+          <i data-lucide="grid" class="w-4 h-4 text-accent-ink"></i>
+          <span>Flight Navigator Palette</span>
         </h3>
-        <button onclick="app.toggleGridDrawer(false)" class="p-1 rounded-lg hover:bg-cockpit-800 text-slate-400 hover:text-white">
-          <i data-lucide="x" class="w-5 h-5"></i>
+        <button type="button" data-action="close-grid" aria-label="ปิดหน้าต่าง" class="p-1.5 rounded-lg btn-surface">
+          <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
 
-      <!-- Legend -->
-      <div class="flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-mono text-slate-300 bg-cockpit-900/60 p-2.5 rounded-xl border border-cockpit-border">
-        <div class="flex items-center space-x-1.5">
-          <span class="w-3.5 h-3.5 rounded bg-emerald-500"></span>
-          <span>Correct</span>
-        </div>
-        <div class="flex items-center space-x-1.5">
-          <span class="w-3.5 h-3.5 rounded bg-rose-500"></span>
-          <span>Incorrect</span>
-        </div>
-        <div class="flex items-center space-x-1.5">
-          <span class="w-3.5 h-3.5 rounded bg-cockpit-800 border border-cockpit-border"></span>
-          <span>Unanswered</span>
-        </div>
-        <div class="flex items-center space-x-1.5">
-          <span class="w-3.5 h-3.5 rounded border-2 border-cyan-400"></span>
-          <span>Current</span>
-        </div>
-        <div class="flex items-center space-x-1.5">
-          <span class="relative w-3.5 h-3.5 rounded bg-emerald-500 shrink-0 inline-flex items-center justify-center">
-            <span class="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-amber-400"></span>
-          </span>
-          <span class="text-amber-300">Flag ✓</span>
-        </div>
-        <div class="flex items-center space-x-1.5">
-          <span class="relative w-3.5 h-3.5 rounded bg-rose-500 shrink-0 inline-flex items-center justify-center">
-            <span class="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-amber-400"></span>
-          </span>
-          <span class="text-amber-300">Flag ✗</span>
-        </div>
-        <div class="flex items-center space-x-1.5">
-          <span class="w-3.5 h-3.5 rounded bg-amber-500 shrink-0"></span>
-          <span class="text-amber-300">Flagged (Unanswered)</span>
-        </div>
+      <!-- Complete Legend (Includes Exam Answered Blue) -->
+      <div class="flex flex-wrap gap-x-4 gap-y-1.5 text-[11px] font-mono text-ink-muted efb-card p-3 rounded-xl">
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-emerald-500"></span>ถูก</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-rose-500"></span>ผิด</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-sky-600"></span>ตอบแล้ว (Exam)</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-amber-500"></span>Flagged</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-muted border border-line-strong"></span>ยังไม่ตอบ</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded border-2 border-[var(--accent-primary)]"></span>ข้อปัจจุบัน</span>
       </div>
 
-      <!-- Grid Buttons -->
-      <div id="paletteGridButtons" class="grid grid-cols-5 sm:grid-cols-8 md:grid-cols-10 gap-2 overflow-y-auto py-2 flex-grow pr-1 max-h-[50vh]">
-        <!-- Rendered by JS -->
-      </div>
+      <div id="paletteGridButtons" class="grid grid-cols-5 sm:grid-cols-8 gap-2 overflow-y-auto py-1 flex-1 scroll-contain"></div>
 
-      <div class="pt-2 border-t border-cockpit-border flex justify-end">
-        <button onclick="app.toggleGridDrawer(false)" class="px-4 py-2 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-xs text-slate-200 font-semibold">
-          Close Navigator
-        </button>
+      <div class="pt-2 border-t border-line flex justify-end">
+        <button type="button" data-action="close-grid" class="btn-surface px-4 py-2 rounded-xl text-xs font-semibold">ปิดหน้าต่าง</button>
       </div>
     </div>
   </div>
 
-  <!-- GENERIC CONFIRMATION MODAL -->
-  <div id="modalConfirm" onclick="if (event.target === this) app.closeConfirmModal(false)" class="fixed inset-0 z-50 bg-cockpit-950/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
-    <div class="glass-panel max-w-md w-full rounded-2xl border border-cockpit-border p-6 space-y-4 shadow-2xl">
-      <div class="flex items-center space-x-3 text-cyan-400">
-        <i id="confirmModalIcon" data-lucide="alert-triangle" class="w-6 h-6 text-amber-400"></i>
-        <h3 id="confirmModalTitle" class="text-base font-bold text-white">Confirm Action</h3>
-      </div>
-      <p id="confirmModalMessage" class="text-sm text-slate-300 leading-relaxed font-sans">
-        Are you sure you want to proceed?
-      </p>
-      <div class="flex justify-end space-x-2 pt-2">
-        <button id="confirmModalCancelBtn" class="px-4 py-2 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-xs text-slate-300 font-semibold">
-          Cancel
-        </button>
-        <button id="confirmModalOkBtn" class="px-5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-slate-950 font-bold text-xs">
-          Confirm
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- COFFEE & DONATION POPUP MODAL -->
-  <div id="modalDonate" class="fixed inset-0 z-50 bg-cockpit-950/85 backdrop-blur-md hidden flex items-center justify-center p-4 animate-fadeIn" onclick="if (event.target === this) app.closeDonationModal()">
-    <div class="glass-panel max-w-lg w-full rounded-2xl border border-amber-500/40 p-5 sm:p-6 space-y-4 shadow-2xl relative overflow-hidden bg-gradient-to-br from-cockpit-900 via-cockpit-850 to-amber-950/30">
-      <div class="absolute -right-12 -bottom-12 w-48 h-48 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
-
-      <!-- Header with Close Button -->
-      <div class="flex items-center justify-between pb-3 border-b border-cockpit-border/70 relative z-10">
-        <div class="flex items-center space-x-2.5">
-          <div class="w-8 h-8 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-base border border-amber-500/30">
-            ☕
+  <!-- 4. EXAM HISTORY MODAL (Overview + Attempt Detail) -->
+  <div id="modalExamHistory" data-action="close-modal-backdrop" role="dialog" aria-modal="true" aria-label="ประวัติการสอบ"
+    class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-3 sm:p-5">
+    <div class="efb-panel max-w-3xl w-full max-h-[90vh] rounded-2xl p-4 sm:p-6 flex flex-col gap-4 shadow-efb-lg overflow-hidden animate-fadeIn">
+      <div class="flex items-center justify-between pb-3 border-b border-line shrink-0">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-xl status-accent flex items-center justify-center">
+            <i data-lucide="history" class="w-4 h-4"></i>
           </div>
           <div>
-            <h3 class="text-base font-bold text-white leading-tight">กองทุนต่อชีวิตกัปตัน: เลี้ยงกาแฟ & ช่วยค่าสอบแก้</h3>
-            <span class="text-[11px] font-mono text-amber-400 font-semibold">MAYDAY! AIR LAW RETAKE FUND</span>
+            <h3 class="text-sm sm:text-base font-bold text-ink flex items-center gap-2">
+              <span>ประวัติการสอบ</span>
+              <span id="historySubjectBadge" class="font-mono text-[11px] font-semibold px-2 py-0.5 rounded status-accent">CAAT · 081</span>
+            </h3>
+            <p class="text-[11px] text-ink-muted">บันทึกผลการทดสอบ 20 ครั้งล่าสุดแยกตามคลังและรายวิชา</p>
           </div>
         </div>
-        <button onclick="app.closeDonationModal()" class="p-1.5 rounded-lg hover:bg-cockpit-800 text-slate-400 hover:text-white transition">
-          <i data-lucide="x" class="w-5 h-5"></i>
+        <button type="button" data-action="close-history" aria-label="ปิดประวัติการสอบ" class="p-1.5 rounded-xl btn-surface">
+          <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
 
-      <!-- Content -->
-      <div class="flex flex-col sm:flex-row items-center gap-5 relative z-10 py-1">
-        <!-- QR Code -->
-        <div class="shrink-0 flex flex-col items-center">
-          <div class="p-2 bg-white rounded-2xl shadow-xl border-2 border-amber-400/60 transition hover:scale-105">
-            <img src="./donate_qr.jpg" alt="PromptPay QR Code 0825743651" class="w-36 h-36 object-contain rounded-xl block">
+      <!-- History View 1: Overview & List -->
+      <div id="historyMainView" class="flex flex-col gap-4 flex-1 overflow-hidden">
+        <div id="historyStatsBar" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 shrink-0"></div>
+        <div id="historyTrendContainer" class="efb-card rounded-xl p-3.5 shrink-0"></div>
+        <div id="historyListContainer" class="flex-1 overflow-y-auto space-y-2 pr-1 min-h-[140px] scroll-contain"></div>
+
+        <div class="flex items-center justify-between pt-3 border-t border-line shrink-0 text-xs">
+          <button type="button" id="btnClearHistoryBtn" data-action="clear-history"
+            class="px-3 py-1.5 rounded-xl status-err font-mono text-xs font-semibold inline-flex items-center gap-1.5">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            <span>ล้างประวัติวิชานี้</span>
+          </button>
+          <button type="button" data-action="close-history" class="btn-surface px-4 py-1.5 rounded-xl text-xs font-semibold">ปิดหน้าต่าง</button>
+        </div>
+      </div>
+
+      <!-- History View 2: Attempt Question Detail -->
+      <div id="historyDetailView" class="hidden flex flex-col gap-3.5 flex-1 overflow-hidden">
+        <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-line shrink-0">
+          <button type="button" data-action="back-history-list" class="btn-surface px-3 py-1.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-accent-ink"></i>
+            <span>กลับหน้ารวมประวัติ</span>
+          </button>
+          <div id="historyDetailAttemptBadge" class="font-mono text-xs font-bold text-ink-secondary"></div>
+        </div>
+
+        <div id="historyDetailBanner" class="efb-card rounded-xl p-3.5 shrink-0"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 shrink-0">
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" id="historyTabAll" data-action="filter-history-detail" data-filter="all" data-active="true" class="chip-btn px-3 py-1 rounded-lg font-mono text-xs">All (<span id="historyDetailCountAll">0</span>)</button>
+            <button type="button" id="historyTabIncorrect" data-action="filter-history-detail" data-filter="incorrect" data-active="false" class="chip-btn px-3 py-1 rounded-lg font-mono text-xs">Incorrect (<span id="historyDetailCountIncorrect">0</span>)</button>
+            <button type="button" id="historyTabCorrect" data-action="filter-history-detail" data-filter="correct" data-active="false" class="chip-btn px-3 py-1 rounded-lg font-mono text-xs">Correct (<span id="historyDetailCountCorrect">0</span>)</button>
           </div>
-          <span class="text-[10px] font-mono text-amber-300/90 mt-1.5 flex items-center gap-1">
+          <div id="historyDetailActionWrapper"></div>
+        </div>
+
+        <div id="historyDetailQuestionsList" class="flex-1 overflow-y-auto space-y-3 pr-1 min-h-[200px] scroll-contain"></div>
+
+        <div class="flex items-center justify-between pt-3 border-t border-line shrink-0">
+          <button type="button" data-action="back-history-list" class="btn-surface px-3 py-1.5 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+            <span>ย้อนกลับ</span>
+          </button>
+          <button type="button" data-action="close-history" class="btn-surface px-4 py-1.5 rounded-xl text-xs font-semibold">ปิดหน้าต่าง</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. IMAGE LIGHTBOX MODAL (Zoomable Viewer for ATPL CAE Oxford Figures) -->
+  <div id="modalImageLightbox" data-action="close-modal-backdrop" role="dialog" aria-modal="true" aria-label="ขยายรูปภาพประกอบโจทย์"
+    class="hidden fixed inset-0 z-[70] modal-backdrop flex items-center justify-center p-3 sm:p-6">
+    <div class="efb-panel max-w-5xl w-full max-h-[92vh] rounded-2xl shadow-efb-lg overflow-hidden flex flex-col animate-fadeIn">
+      <div class="px-4 py-3 border-b border-line flex items-center justify-between gap-2 shrink-0">
+        <span id="lightboxCaption" class="text-xs sm:text-sm font-semibold text-ink truncate">แผนภูมิประกอบโจทย์</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" data-action="lightbox-zoom" data-step="-1" aria-label="ซูมออก" class="p-1.5 rounded-lg btn-surface">
+            <i data-lucide="zoom-out" class="w-4 h-4"></i>
+          </button>
+          <button type="button" data-action="lightbox-zoom" data-step="reset" id="lightboxZoomLabel"
+            class="px-2 py-1 rounded-lg btn-surface font-mono text-xs font-bold tabular-nums">100%</button>
+          <button type="button" data-action="lightbox-zoom" data-step="1" aria-label="ซูมเข้า" class="p-1.5 rounded-lg btn-surface">
+            <i data-lucide="zoom-in" class="w-4 h-4"></i>
+          </button>
+          <button type="button" data-action="close-lightbox" aria-label="ปิดรูปภาพ" class="p-1.5 rounded-lg btn-surface ml-1">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+      <div class="flex-1 overflow-auto bg-white p-4 flex items-center justify-center min-h-[300px] scroll-contain">
+        <img id="lightboxImage" data-action="lightbox-zoom" src="" alt="Question Figure"
+          class="max-w-full max-h-[76vh] object-contain transition-transform duration-200 origin-center">
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. CONFIRMATION MODAL (Safe Backdrop Dismissal) -->
+  <div id="modalConfirm" data-action="close-confirm-backdrop" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle"
+    class="hidden fixed inset-0 z-[65] modal-backdrop flex items-center justify-center p-4">
+    <div class="efb-panel max-w-md w-full rounded-2xl p-6 space-y-4 shadow-efb-lg animate-fadeIn">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl status-warn flex items-center justify-center shrink-0">
+          <i id="confirmModalIcon" data-lucide="alert-triangle" class="w-5 h-5"></i>
+        </div>
+        <h3 id="confirmModalTitle" class="text-base font-bold text-ink">ยืนยันการทำรายการ</h3>
+      </div>
+      <p id="confirmModalMessage" class="text-sm text-ink-secondary leading-relaxed"></p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" id="confirmModalCancelBtn" class="btn-surface px-4 py-2 rounded-xl text-xs font-semibold">ยกเลิก</button>
+        <button type="button" id="confirmModalOkBtn" class="btn-accent px-4 py-2 rounded-xl text-xs">ยืนยัน</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. COFFEE & DONATION MODAL -->
+  <div id="modalDonate" data-action="close-modal-backdrop" role="dialog" aria-modal="true" aria-label="สนับสนุนผู้พัฒนา"
+    class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4">
+    <div class="efb-panel max-w-lg w-full rounded-2xl p-5 sm:p-6 space-y-4 shadow-efb-lg animate-fadeIn">
+      <div class="flex items-center justify-between pb-3 border-b border-line">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-xl status-warn flex items-center justify-center">
+            <i data-lucide="coffee" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-ink">กองทุนต่อชีวิตกัปตัน: เลี้ยงกาแฟ &amp; ค่าสอบแก้</h3>
+            <span class="font-mono text-[10px] font-bold text-amber-500 uppercase">MAYDAY AIR LAW RETAKE FUND</span>
+          </div>
+        </div>
+        <button type="button" data-action="close-donate" aria-label="ปิดหน้าต่าง" class="p-1.5 rounded-lg btn-surface">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center gap-5 py-1">
+        <div class="shrink-0 flex flex-col items-center">
+          <div class="p-2 bg-white rounded-2xl border border-line shadow-efb-sm">
+            <img src="./donate_qr.jpg" alt="PromptPay QR Code 082-574-3651" class="w-36 h-36 object-contain rounded-xl block">
+          </div>
+          <span class="text-[10px] font-mono text-ink-muted mt-1.5 inline-flex items-center gap-1">
             <i data-lucide="scan-line" class="w-3 h-3"></i>
             <span>Scan via Banking App</span>
           </span>
         </div>
 
-        <!-- Copy & Description -->
-        <div class="flex-1 text-center sm:text-left space-y-2.5">
-          <p class="text-xs text-slate-300 leading-relaxed">
-            คนทำเว็บก็ยังไม่ได้สอบ POF แถม <strong class="text-amber-300">Air Law ก็ส่อแววได้ไปบินรอบสอง... 💀</strong><br>
-            ร่วมสมทบทุนค่าลงทะเบียนสอบซ่อม หรือค่ากาแฟแก้ง่วงให้ผู้พัฒนาได้นะค้าบ เพื่อไม่ให้กัปตันโดน Ground ถาวร 🥺
+        <div class="flex-1 text-center sm:text-left space-y-3">
+          <p class="text-xs text-ink-secondary leading-relaxed">
+            หากแพลตฟอร์มฝึกข้อสอบนี้มีประโยชน์ต่อการเตรียมสอบของคุณ ร่วมสมทบทุนค่ากาแฟหรือค่าลงทะเบียนสอบให้ผู้พัฒนาได้นะครับ ✈️☕
           </p>
-
-          <div class="space-y-2 pt-1">
-            <div class="bg-cockpit-900/90 border border-cockpit-border px-3 py-1.5 rounded-xl flex items-center justify-between font-mono text-xs">
-              <span class="text-slate-400">พร้อมเพย์:</span>
-              <span class="text-cyan-400 font-bold tracking-wider select-all text-sm">082-574-3651</span>
+          <div class="space-y-2">
+            <div class="efb-card px-3 py-2 rounded-xl flex items-center justify-between font-mono text-xs">
+              <span class="text-ink-muted">พร้อมเพย์:</span>
+              <span class="font-bold text-ink select-all text-sm">082-574-3651</span>
             </div>
-
-            <button type="button" onclick="app.copyPromptPay('0825743651')" id="btnCopyPromptPayModal" class="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-bold text-xs font-mono transition flex items-center justify-center gap-1.5 shadow-md active:scale-95">
-              <i data-lucide="copy" class="w-4 h-4"></i>
-              <span id="btnCopyPromptPayModalText">คัดลอกเบอร์พร้อมเพย์</span>
+            <button type="button" id="btnCopyPromptPayModal" data-action="copy-promptpay"
+              class="btn-accent w-full py-2.5 px-3 rounded-xl text-xs font-mono inline-flex items-center justify-center gap-1.5">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>คัดลอกเบอร์พร้อมเพย์</span>
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Footer Note -->
-      <div class="pt-2 border-t border-cockpit-border/60 text-center text-[11px] text-slate-400 italic relative z-10">
-        *ไม่สะดวกเปย์ไม่เป็นไรเลยครับ แค่คุณสอบผ่านกัปตันก็ดีใจแล้ว! (แต่ถ้าเลี้ยงกาแฟจะแฮปปี้มาก 😆)*
+      <div class="pt-2 border-t border-line text-center text-[11px] text-ink-muted italic">
+        *ไม่สะดวกสนับสนุนไม่เป็นไรเลยครับ แค่คุณสอบผ่านกัปตันก็ดีใจแล้ว!*
       </div>
     </div>
   </div>
 
-  <!-- ============================================================ -->
-  <!-- EXAM HISTORY MODAL (Last 20 attempts)                        -->
-  <!-- ============================================================ -->
-  <div id="modalExamHistory" onclick="if (event.target === this) app.closeHistoryModal()" class="fixed inset-0 z-50 bg-cockpit-950/85 backdrop-blur-md hidden flex items-center justify-center p-3 sm:p-4" aria-modal="true" role="dialog" aria-label="Exam History">
-    <div class="glass-panel max-w-3xl w-full max-h-[90vh] rounded-2xl border border-cockpit-border p-4 sm:p-6 flex flex-col space-y-4 shadow-2xl overflow-hidden animate-fadeIn">
-      
-      <!-- Modal Header -->
-      <div class="flex items-center justify-between border-b border-cockpit-border pb-3 shrink-0">
-        <div class="flex items-center space-x-2.5">
-          <div class="w-8 h-8 rounded-lg bg-cyan-500/20 text-cyan-300 flex items-center justify-center">
-            <i data-lucide="history" class="w-4 h-4"></i>
-          </div>
-          <div>
-            <h3 class="text-base font-bold text-white flex items-center space-x-2">
-              <span>Exam History</span>
-              <span class="text-xs font-mono font-normal text-cyan-300 bg-cyan-950/70 border border-cyan-800/60 px-2 py-0.5 rounded-full" id="historySubjectBadge">Subject 081</span>
-            </h3>
-            <p class="text-[11px] text-slate-400">ประวัติและพัฒนาการการทำแบบทดสอบ 20 ครั้งล่าสุด</p>
-          </div>
-        </div>
-        <div class="flex items-center space-x-2">
-          <kbd class="hidden sm:inline-block px-2 py-1 rounded bg-cockpit-900 border border-cockpit-border text-[10px] font-mono text-slate-400">ESC to close</kbd>
-          <button onclick="app.closeHistoryModal()" class="p-1.5 rounded-lg hover:bg-cockpit-800 text-slate-400 hover:text-white transition" title="Close (ESC)">
-            <i data-lucide="x" class="w-5 h-5"></i>
-          </button>
-        </div>
-      </div>
-
-      <!-- VIEW 1: HISTORY LIST & PROGRESSION TREND -->
-      <div id="historyMainView" class="space-y-4 flex flex-col flex-1 overflow-hidden">
-        <!-- Quick Metrics Overview Cards -->
-        <div id="historyStatsBar" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 shrink-0">
-          <!-- Rendered by JS -->
-        </div>
-
-        <!-- Visual Trend Strip (Mini Bar Chart of last 20 tests) -->
-        <div id="historyTrendContainer" class="bg-cockpit-900/80 border border-cockpit-border/80 rounded-xl p-3 shrink-0">
-          <!-- Rendered by JS -->
-        </div>
-
-        <!-- History List Container (Scrollable) -->
-        <div id="historyListContainer" class="flex-1 overflow-y-auto space-y-2 pr-1 custom-scrollbar min-h-[160px]">
-          <!-- Rendered by JS -->
-        </div>
-
-        <!-- Modal Footer -->
-        <div class="flex items-center justify-between border-t border-cockpit-border pt-3 shrink-0 text-xs">
-          <button id="btnClearHistoryBtn" onclick="app.clearHistory()" class="px-3 py-1.5 rounded-xl hover:bg-rose-500/15 text-rose-400 hover:text-rose-300 border border-rose-500/30 hover:border-rose-500/60 transition flex items-center gap-1.5 font-mono">
-            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
-            <span>ล้างประวัติวิชานี้</span>
-          </button>
-          <button onclick="app.closeHistoryModal()" class="px-4 py-1.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-200 font-semibold transition">
-            ปิดหน้าต่าง
-          </button>
-        </div>
-      </div>
-
-      <!-- VIEW 2: ATTEMPT DETAILED QUESTION REVIEW (ดูข้อที่ถูก/ผิด) -->
-      <div id="historyDetailView" class="hidden space-y-3.5 flex flex-col flex-1 overflow-hidden">
-        <!-- Top Nav / Back Button -->
-        <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-cockpit-border/60 shrink-0">
-          <button onclick="app.backToHistoryList()" class="px-3 py-1.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 text-slate-300 hover:text-cyan-300 border border-cockpit-border transition text-xs flex items-center gap-1.5 font-medium group">
-            <i data-lucide="arrow-left" class="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform text-cyan-400"></i>
-            <span>ย้อนกลับไปหน้ารวมประวัติ</span>
-          </button>
-          <div id="historyDetailAttemptBadge" class="text-xs font-mono font-bold text-slate-300">
-            <!-- Attempt #X • Date -->
-          </div>
-        </div>
-
-        <!-- Performance Mini Summary Banner -->
-        <div id="historyDetailBanner" class="p-3 sm:p-4 rounded-xl border border-cockpit-border bg-cockpit-900/80 flex flex-wrap items-center justify-between gap-3 shrink-0">
-          <!-- Rendered by JS -->
-        </div>
-
-        <!-- Filter Tabs & Actions Bar -->
-        <div class="flex flex-wrap items-center justify-between gap-2 shrink-0">
-          <div class="flex flex-wrap gap-1 bg-cockpit-900 p-1 rounded-xl border border-cockpit-border text-xs font-mono">
-            <button id="historyTabAll" onclick="app.filterHistoryDetail('all')" class="px-3 py-1 rounded-lg bg-cyan-600 text-slate-950 font-bold transition">All (<span id="historyDetailCountAll">0</span>)</button>
-            <button id="historyTabIncorrect" onclick="app.filterHistoryDetail('incorrect')" class="px-3 py-1 rounded-lg text-slate-300 hover:text-white transition">Incorrect (<span id="historyDetailCountIncorrect">0</span>)</button>
-            <button id="historyTabCorrect" onclick="app.filterHistoryDetail('correct')" class="px-3 py-1 rounded-lg text-slate-300 hover:text-white transition">Correct (<span id="historyDetailCountCorrect">0</span>)</button>
-          </div>
-          <div id="historyDetailActionWrapper" class="flex items-center gap-2">
-            <!-- Practice Mistakes Button or Re-take Button rendered by JS -->
-          </div>
-        </div>
-
-        <!-- Question List Container -->
-        <div id="historyDetailQuestionsList" class="flex-1 overflow-y-auto space-y-3 pr-1 custom-scrollbar min-h-[220px]">
-          <!-- Rendered by JS: Cards with user's answer, correct answer, explanation, LO, Topic, Flag -->
-        </div>
-
-        <!-- Detail View Footer -->
-        <div class="flex items-center justify-between border-t border-cockpit-border pt-3 shrink-0 text-xs">
-          <button onclick="app.backToHistoryList()" class="px-3 py-1.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-300 hover:text-white transition flex items-center gap-1.5 font-medium">
-            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
-            <span>ย้อนกลับ</span>
-          </button>
-          <button onclick="app.closeHistoryModal()" class="px-4 py-1.5 rounded-xl bg-cockpit-850 hover:bg-cockpit-800 border border-cockpit-border text-slate-200 font-semibold transition">
-            ปิดหน้าต่าง
-          </button>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer class="border-t border-cockpit-border py-4 text-xs text-slate-500 font-mono">
-    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
-      <div class="space-y-1">
-        <div class="text-slate-400 font-medium">Aviation MCQ Training Platform • Modular Static Web Application</div>
-        <div class="text-[11px] text-slate-500">Designed for CAAT / EASA Exam Readiness • Ready for GitHub Pages</div>
-      </div>
-      <div class="flex items-center space-x-2 bg-cockpit-850 px-3 py-1.5 rounded-lg border border-cockpit-border shrink-0">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="text-cyan-300 font-bold" id="footerAppVersion">v2.4.0</span>
-        <span class="text-slate-600">•</span>
-        <span class="text-slate-400 text-[11px]" id="footerAppDate">Updated: 28 Sep 2026, 16:45 ICT</span>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Modular ES6 Scripts with Cache Buster -->
-  <script src="./js/storage.js?v=20260928_1645"></script>
-  <script src="./js/app.js?v=20260928_1645"></script>
+  <!-- ====================================================================== -->
+  <!-- MODULAR APPLICATION SCRIPTS (Inlined in exact order by build_html.js)  -->
+  <!-- ====================================================================== -->
+  <script src="./js/config.js?v=3.0.0"></script>
+  <script src="./js/icons.js?v=3.0.0"></script>
+  <script src="./js/utils.js?v=3.0.0"></script>
+  <script src="./js/storage.js?v=3.0.0"></script>
+  <script src="./js/sound.js?v=3.0.0"></script>
+  <script src="./js/catalog.js?v=3.0.0"></script>
+  <script src="./js/components/toast.js?v=3.0.0"></script>
+  <script src="./js/components/modals.js?v=3.0.0"></script>
+  <script src="./js/components/pagination.js?v=3.0.0"></script>
+  <script src="./js/components/question-card.js?v=3.0.0"></script>
+  <script src="./js/views/dashboard.js?v=3.0.0"></script>
+  <script src="./js/views/exam.js?v=3.0.0"></script>
+  <script src="./js/views/summary.js?v=3.0.0"></script>
+  <script src="./js/views/history.js?v=3.0.0"></script>
+  <script src="./js/views/search.js?v=3.0.0"></script>
+  <script src="./js/app.js?v=3.0.0"></script>
 </body>
 </html>
