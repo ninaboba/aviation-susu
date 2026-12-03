@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "033-CH01-Q05",
+    "chapter": 1,
+    "page": 25,
+    "references": [
+      "chart by"
+    ],
+    "questionSnippet": "Details of temporary danger areas are published:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch01-q05.png"
+  },
+  {
+    "id": "033-CH04-Q01",
+    "chapter": 4,
+    "page": 63,
+    "references": [
+      "fig 2.1"
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP1, fig 2.1 Given: Aerodrome elevation 2500 ft, OAT +10°C Initial weight 3500 lb Climb to FL140 OAT -5°C What is the clim",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch04-q01.png"
+  },
+  {
+    "id": "033-CH04-Q02",
+    "chapter": 4,
+    "page": 63,
+    "references": [
+      "fig 2.2.3"
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP1, fig 2.2.3 Given FL75 OAT +10°C Lean mixture 2300 rpm Find fuel flow (GPH) gallons per hour and TAS.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch04-q02.png"
+  },
+  {
+    "id": "033-CH04-Q03",
+    "chapter": 4,
+    "page": 63,
+    "references": [
+      "fig 2.4"
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP1 fig 2.4 Given: Aeroplane mass at start up 3663 lb Fuel load (density 6 lb/gal) 74 gal Take-off altitude sea level Head",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch04-q03.png"
+  },
+  {
+    "id": "033-CH04-Q04",
+    "chapter": 4,
+    "page": 63,
+    "references": [
+      "fig 2.5"
+    ],
+    "questionSnippet": "Refer to CAP 697, SEP1, fig 2.5 Given FL75 Lean mixture Full throttle / 2300 rpm Take-off fuel 444 lb Take-off from MSL Find endurance in ho",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch04-q04.png"
+  },
+  {
+    "id": "033-CH05-Q01",
+    "chapter": 5,
+    "page": 75,
+    "references": [
+      "Fig 3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697, MEP, Fig 3.1. A flight is to be made from an airfield (elevation 3000 ft) to another. The cruising level is FL120, temp IS",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch05-q01.png"
+  },
+  {
+    "id": "033-CH05-Q02",
+    "chapter": 5,
+    "page": 75,
+    "references": [
+      "Fig 3.6."
+    ],
+    "questionSnippet": "Refer to CAP 697 MEP Fig 3.6. A flight is to be made to an airfield, pressure altitude 3000 ft, in a MEP aircraft. The forecast OAT for the ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch05-q02.png"
+  },
+  {
+    "id": "033-CH05-Q03",
+    "chapter": 5,
+    "page": 75,
+    "references": [
+      "Fig 3.2."
+    ],
+    "questionSnippet": "Refer to CAP 697 MEP1 Fig 3.2. Given: Cruising level 11 000 ft OAT in the cruise -15°C Usable fuel 123 US gallons The power is set to econom",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch05-q03.png"
+  },
+  {
+    "id": "033-CH06-Q09",
+    "chapter": 6,
+    "page": 87,
+    "references": [
+      "Figure 4.1"
+    ],
+    "questionSnippet": "Refer CAP 697 Figure 4.1 and 4.3.3 Given: Landing mass of 47 500 kg Cruise mass of 58 000 kg Distance 1750 NGM ISA +10°C Cruise using M 0.78",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch06-q09.png"
+  },
+  {
+    "id": "033-CH06-Q10",
+    "chapter": 6,
+    "page": 87,
+    "references": [
+      "Figure 4.1"
+    ],
+    "questionSnippet": "Refer CAP 697 Figure 4.1 and 4.3.1 Given: Landing mass of 50 000 kg Cruise mass of 54 000 kg Distance 800 NGM ISA +20°C Cruise using LRC 50 ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch06-q10.png"
+  },
+  {
+    "id": "033-CH06-Q11",
+    "chapter": 6,
+    "page": 87,
+    "references": [
+      "Figure 4.1",
+      "Table 4.1"
+    ],
+    "questionSnippet": "Refer CAP 697 Figure 4.1, 4.3.1 and Table 4.1 Given: Landing mass of 45 000 kg Brake release mass of 60 000 kg Distance 2000 NGM ISA -10°C C",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch06-q11.png"
+  },
+  {
+    "id": "033-CH07-Q04",
+    "chapter": 7,
+    "page": 98,
+    "references": [
+      "Figure 4.3.6.",
+      "Figure 4.4",
+      "table with"
+    ],
+    "questionSnippet": "Aircraft mass at “A” is 55 500 kg OAT -59°C Wind light & variable Cruising using LRC @ FL310 The aircraft is to fly for 35 minutes What is t",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch07-q04.png"
+  },
+  {
+    "id": "033-CH11-Q01",
+    "chapter": 11,
+    "page": 195,
+    "references": [
+      "chart 5AT"
+    ],
+    "questionSnippet": "The boundary surrounding the islands at N71 15 E/W180 is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch11-q01.png"
+  },
+  {
+    "id": "033-CH11-Q09",
+    "chapter": 11,
+    "page": 195,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "Given. Longitude W30 Variation 30°W True bearing 337° The Grid Bearing is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch11-q09.png"
+  },
+  {
+    "id": "033-CH11-Q14",
+    "chapter": 11,
+    "page": 195,
+    "references": [
+      "chart",
+      "graph when"
+    ],
+    "questionSnippet": "What does MNPS means? 11Questions Example 4 On the CENTRAL NORTH ATLANTIC BLOW-UP AREA chart:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch11-q14.png"
+  },
+  {
+    "id": "033-CH15-Q32",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 2.5."
+    ],
+    "questionSnippet": "CAP 697 SEP1 Fig 2.5. For a flight departing from MSL at 3663 lb, cruising at FL80 @2300 rpm, 20°C lean of peak EGT, in 40 kt headwind, calc",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q32.png"
+  },
+  {
+    "id": "033-CH15-Q34",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.4"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT Fig 4.4 Given: DOM - 35 000 kg Expected Load - 12 000 kg Contingency, approach and hold fuel - 2500 kg Departure aerod",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q34.png"
+  },
+  {
+    "id": "033-CH15-Q35",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 2.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP1, Fig 2.1. Aerodrome elevation 2500 ft, OAT +10°C. Initial weight 3500 lb. Climb to FL140, OAT -5°C. What are the climb",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q35.png"
+  },
+  {
+    "id": "033-CH15-Q36",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 2.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP1, Fig 2.1. Given: FL75, OAT +5°C, during climb, average headwind component 20 kt, take-off from MSL with initial mass o",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q36.png"
+  },
+  {
+    "id": "033-CH15-Q37",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 2.2.3."
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP1, Fig 2.2.3. Given: FL75, OAT +10°C, Lean mixture, 2300 rpm. Find fuel flow (GPH) gallons per hour and TAS.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q37.png"
+  },
+  {
+    "id": "033-CH15-Q38",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 2.4"
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP1 Fig 2.4 Given: Aeroplane mass at start up 3663 lb fuel load (density 6 lb/gal) 74 gal Take-off altitude sea level Head",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q38.png"
+  },
+  {
+    "id": "033-CH15-Q39",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 2.5."
+    ],
+    "questionSnippet": "Refer to CAP 697, SEP1, Fig 2.5. Given: FL75; Lean mixture; Full throttle/2300 rpm; Take-off fuel 444 lb; Take-off from MSL. Find endurance ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q39.png"
+  },
+  {
+    "id": "033-CH15-Q45",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 3.2."
+    ],
+    "questionSnippet": "Refer to CAP 697 MEP1 Fig 3.2. A flight is to be made in a multi-engine piston aeroplane. Given: Cruising level 11 000 ft OAT in the cruise ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q45.png"
+  },
+  {
+    "id": "033-CH15-Q46",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.2"
+    ],
+    "questionSnippet": "CAP 697 MRJT1 Fig 4.5.2 & 4.5.3.2 For a flight from B to C at FL310. M 0.74, ISA - 12°C, 957 NGM, 40 kt tailwind; weight 50 100 kg. How much",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q46.png"
+  },
+  {
+    "id": "033-CH15-Q47",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.7.2."
+    ],
+    "questionSnippet": "CAP 697 MRJT1 Fig 4.7.2. ETOPS - a/c can not travel more than 120 minutes from a suitable (sic, should read “Adequate”) airfield. Assume LRC",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q47.png"
+  },
+  {
+    "id": "033-CH15-Q48",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.2"
+    ],
+    "questionSnippet": "Ref CAP 697 MRJT1 Fig 4.2 & 4.5.3.2 Estimated take-off mass 57 000 kg. Trip distance 150 NM. Temperature ISA-10°C. Cruise at M 0.74. What is",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q48.png"
+  },
+  {
+    "id": "033-CH15-Q49",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.3.1."
+    ],
+    "questionSnippet": "Ref CAP 697 MRJT1, Fig 4.5.3.1. Aircraft mass at top of climb 61 500 kg. Distance 385 NM. FL350, OAT -54.3°C. Tailwind of 40 kt. Using Long ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q49.png"
+  },
+  {
+    "id": "033-CH15-Q50",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.5"
+    ],
+    "questionSnippet": "Refer CAP 697 MRJT Fig 4.3.5 Tailwind component 10 kt Temp ISA -10°C Break release 63 000 kg Trip fuel overall 20 000 kg What is the maximum",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q50.png"
+  },
+  {
+    "id": "033-CH15-Q51",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.4"
+    ],
+    "questionSnippet": "Refer CAP 697 MRJT Fig 4.4 Given: Mean gross mass 47 000 kg The fuel required for a 45 min holding at racetrack pattern at 5000 ft is: a 109",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q51.png"
+  },
+  {
+    "id": "033-CH15-Q52",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.1"
+    ],
+    "questionSnippet": "Refer to CAP 697 Fig 4.1 Given: Cruise weight 53 000 kg; LRC/ M 0.74; cruise at FL310. What is the fuel penalty? a 0%",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q52.png"
+  },
+  {
+    "id": "033-CH15-Q53",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 Fig 4.5.1. Given: aerodrome at MSL; cruise at FL280; ISA-10°C; Brake release mass 57 500 kg. What is the climb fuel require",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q53.png"
+  },
+  {
+    "id": "033-CH15-Q54",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 Fig 4.5.1. Given: Track 340(T); W/V 280/40 kt; aerodrome elevation 387 ft; ISA -10°C; Brake release mass 52 000 kg; cruise ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q54.png"
+  },
+  {
+    "id": "033-CH15-Q55",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT Fig 4.3.1. Trip distance 1900 NM, fuel on board 15 000 kg, landing weight 50 000 kg. What is the minimum pressure alti",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q55.png"
+  },
+  {
+    "id": "033-CH15-Q56",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.2"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.2 and 4.5.3.2. Given: Brake release weight 45 000 kg, trip distance 120 NM, temperature ISA-10°C, cruise at M 0",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q56.png"
+  },
+  {
+    "id": "033-CH15-Q57",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.1."
+    ],
+    "questionSnippet": "Refer to CAP 697, MRJT1 Fig 4.1. Find the OPTIMUM ALTITUDE for the twin-jet aeroplane. Given: Cruise mass = 54 000 kg, Long Range Cruise or ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q57.png"
+  },
+  {
+    "id": "033-CH15-Q58",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.2."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, Fig 4.2. Find the SHORT DISTANCE CRUISE ALTITUDE for the twin-jet aeroplane. Given: Brake release mass = 45 000 kt, ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q58.png"
+  },
+  {
+    "id": "033-CH15-Q59",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.3.1. Given: Tailwind component 45 kt Temperature ISA -10°C Cruise altitiude 29 000 ft Landing mass 55 000 kg Fo",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q59.png"
+  },
+  {
+    "id": "033-CH15-Q60",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.1c."
+    ],
+    "questionSnippet": "Refer to CAP 697, MRJT1 Fig 4.3.1c. For a flight of 2400 nautical ground miles the following apply: Temperature ISA -10°C Cruise altitude 29",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q60.png"
+  },
+  {
+    "id": "033-CH15-Q61",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.3a"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.3.3a Given: Cruise M 0.78, FL280, 50 000 kg, 200 NM, wind component 30 kt head. Find the fuel required. a 1700 ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q61.png"
+  },
+  {
+    "id": "033-CH15-Q62",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.6."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, Fig 4.3.6. In order to find ALTERNATE FUEL and TIME TO ALTERNATE, the AEROPLANE OPERATING MANUAL shall be entered wi",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q62.png"
+  },
+  {
+    "id": "033-CH15-Q63",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.1."
+    ],
+    "questionSnippet": "Refer to CAP 697, MRJT1, Fig 4.5.1. Given: Brake release mass = 58 000 kg, Temperature = ISA + 15°C. The fuel required to climb from an airf",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q63.png"
+  },
+  {
+    "id": "033-CH15-Q64",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.2"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.5.2 & 4.5.3.1. Given: Long range cruise at FL340 Distance C-D 3200 NM Temperature deviation from ISA +12°C Tail",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q64.png"
+  },
+  {
+    "id": "033-CH15-Q65",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.2"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, Fig 4.5.2 and 4.5.3.4. Given: Distance C - D 540 NM Low Level Cruise 300 KIAS at FL210, Temperature Deviation from I",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q65.png"
+  },
+  {
+    "id": "033-CH15-Q66",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.5.3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, Fig 4.5.3.1. Given : flight time from top of climb to the en route point in FL280 is 48 min. Cruise procedure is lon",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q66.png"
+  },
+  {
+    "id": "033-CH15-Q67",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.1."
+    ],
+    "questionSnippet": "Refer to CAP 697, MRJT1, Fig 4.1. Given: Brake release weight 55 500 kg; LRC/M 0.74. Find optimum altitude.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q67.png"
+  },
+  {
+    "id": "033-CH15-Q68",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, Fig 4.3.1. Given: estimated zero fuel mass 50 t; estimated landing mass at destination 52 t ; final reserve fuel 2 t",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q68.png"
+  },
+  {
+    "id": "033-CH15-Q69",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.1c."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.3.1c. Within the limits of the data given, a mean temperature increase of 30°C will affect the trip time by app",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q69.png"
+  },
+  {
+    "id": "033-CH15-Q70",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.2a."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.3.2a. Planning a flight from Paris (Charles de Gaulle) to London (Heathrow) for a twin-jet aeroplane. Power set",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q70.png"
+  },
+  {
+    "id": "033-CH15-Q71",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.3c"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.3.3c Given: Twin-jet aeroplane, ground distance to destination 1600 NM, headwind component 50 kt, FL330, cruise",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q71.png"
+  },
+  {
+    "id": "033-CH15-Q72",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.5."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.3.5. Given: Headwind 50 kt; Temperature ISA+10°C; Brake release mass 65 000 kg; Trip fuel 18 000 kg. What is th",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q72.png"
+  },
+  {
+    "id": "033-CH15-Q73",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.6."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.3.6. Given: Distance to alternate 400 NM Landing mass at alternate 50 000 kg Headwind component 25 kt The alter",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q73.png"
+  },
+  {
+    "id": "033-CH15-Q74",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.6."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, Fig 4.3.6. Given: DOM 35 500 kg, estimated load 14 500 kg, final reserve fuel 1200 kg, distance to alternate 95 NM, ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q74.png"
+  },
+  {
+    "id": "033-CH15-Q75",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.4."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 Fig 4.4. Given: Mean gross mass 47 000 kg The fuel required for 50 minutes holding in a racetrack pattern at 5000 ft ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q75.png"
+  },
+  {
+    "id": "033-CH15-Q76",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.4.",
+      "table for"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, Fig 4.4. The final reserve fuel taken from the HOLDING PLANNING table for the twin-jet aeroplane is based on the fol",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q76.png"
+  },
+  {
+    "id": "033-CH15-Q77",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "fig 4.5.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, fig 4.5.1. Given: Brake release mass 57 500 kg, temperature ISA - 10°C, headwind component 16 kt initial FL280, Find",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q77.png"
+  },
+  {
+    "id": "033-CH15-Q78",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "fig 4.5.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1, fig 4.5.1. Planning an IFR flight from Paris (Charles de Gaulle) to London (Heathrow) for the twin-jet aeroplane. Gi",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q78.png"
+  },
+  {
+    "id": "033-CH15-Q79",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "fig 4.5.3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 fig 4.5.3.1. Given: FL330; COAT -63°C; Weight 50 500 kg What is TAS? a 411 kt",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q79.png"
+  },
+  {
+    "id": "033-CH15-Q80",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "fig 4.5.3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 fig 4.5.3.1. Given: Long Range Cruise at FL350 OAT -45°C Gross mass at the beginning of the leg 40 000 kg Gross mass ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q80.png"
+  },
+  {
+    "id": "033-CH15-Q81",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "fig 4.5.3.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 fig 4.5.3.1. LRC FL330 Temp -63°C Mass 54 100 kg time 29 min Find the fuel consumed. a 1207 kg",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q81.png"
+  },
+  {
+    "id": "033-CH15-Q82",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "fig 4.5.4."
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 fig 4.5.4. A descent is planned at M 0.74/250 KIAS from 35 000 ft to 5000 ft. How much fuel will be consumed during t",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q82.png"
+  },
+  {
+    "id": "033-CH15-Q83",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "fig 4.5.4a"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT1 fig 4.5.4a and Jeppesen Manual LONDON Heathrow 10-2 STAR Aircraft mass 49 700 kg, FL280. Plan a descent to Heathrow e",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q83.png"
+  },
+  {
+    "id": "033-CH15-Q100",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Annex A"
+    ],
+    "questionSnippet": "Refer to Annex A and Jeppesen E(HI)4 SID Paris (Charles de Gaulle) 20-3. Planning an IFR flight from Paris to London (Heathrow) for the MRJT",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q100.png"
+  },
+  {
+    "id": "033-CH15-Q104",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart for"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual, any SID chart for London Heathrow. Which of the following is the correct Minimum Safe Altitude (MSA) for the airpo",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q104.png"
+  },
+  {
+    "id": "033-CH15-Q105",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(HI) 4 FOR EXAMS. An aeroplane has to fly from about 10 NM south east of Salzburg (N4800 E01254) to Klagenfu",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q105.png"
+  },
+  {
+    "id": "033-CH15-Q106",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(HI)4 FOR EXAMS. An appropriate flight level for flight on airway UG1 from ERLANGEN ERL 114.9 (4939N 01109E)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q106.png"
+  },
+  {
+    "id": "033-CH15-Q107",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(HI)4 FOR EXAMS. The magnetic course and distance from ST PREX SPR 113.9 (N4628 E00627) to FRIBOURG FRI 115.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q107.png"
+  },
+  {
+    "id": "033-CH15-Q108",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(HI)4 FOR EXAMS. The radio aid at STAD (N5145 E00415) is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q108.png"
+  },
+  {
+    "id": "033-CH15-Q109",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(HI)4 FOR EXAMS. The radio aid at ZURICH (N4735.6 E00849.1) is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q109.png"
+  },
+  {
+    "id": "033-CH15-Q110",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(HI)5 FOR EXAMS. An appropriate FL for flight along airway UG5 from MENDE-NASBINALS MEN 115.3 (N4436 E00310)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q110.png"
+  },
+  {
+    "id": "033-CH15-Q111",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(HI)5. The magnetic course and distance from LIMOGES LMG 114.5 (N4549 E00102) to CLERMONT FERRAND CMF 117.5 ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q111.png"
+  },
+  {
+    "id": "033-CH15-Q112",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(LO)1. The magnetic course / distance from WALLASEY WAL 114.1 (N5324 W00308) to LIFFY (N5329 W00530) on airw",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q112.png"
+  },
+  {
+    "id": "033-CH15-Q113",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(LO)5. The airway intersection at RONNEBY (N5618 E01516) is marked by:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q113.png"
+  },
+  {
+    "id": "033-CH15-Q114",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart E"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart E(LO)5. The magnetic course/ distance from EELDE EEL 112.4 (N5310 E00640) to WELGO (N5418 E00725) on airway A",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q114.png"
+  },
+  {
+    "id": "033-CH15-Q137",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual instrument approach chart: LONDON HEATHROW ILS DME Rwy 09R (11-1). The Minimum Descent Altitude (MDA) for an ILS ap",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q137.png"
+  },
+  {
+    "id": "033-CH15-Q138",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart ZURICH"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual instrument approach chart ZURICH ILS Rwy 16 (11-2). The lowest published authorized RVR for an ILS approach, glide ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q138.png"
+  },
+  {
+    "id": "033-CH15-Q148",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart for"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual SID chart for AMSTERDAM ARNEM (10-3B). The route distance from take-off runway 27 to ARNEM is: a 67 NM",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q148.png"
+  },
+  {
+    "id": "033-CH15-Q149",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart for"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual SID chart for AMSTERDAM SCHIPOL (10-3). Which statement is correct for ANDIK departures from runway 19L?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q149.png"
+  },
+  {
+    "id": "033-CH15-Q150",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual, SID charts for Paris Charles-de-Gaulle. What is the distance to Abbeville on SID ABB 8 A? a 72 NM",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q150.png"
+  },
+  {
+    "id": "033-CH15-Q151",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart 11-4"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual STAR 10-2 and instrument approach chart 11-4 ILS/DME Rwy 27R for London Heathrow. Planning an IFR flight from Paris",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q151.png"
+  },
+  {
+    "id": "033-CH15-Q152",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual STAR charts PARIS (Charles-de-Gaulle) (20-2). The route distance from CHIEVRES (CIV) to BOURSONNE (BSN) is: a 73 NM",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q152.png"
+  },
+  {
+    "id": "033-CH15-Q155",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "Unless otherwise stated on charts for standard instrument departures the routes shown are given with: a magnetic headings",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q155.png"
+  },
+  {
+    "id": "033-CH15-Q157",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart 5AT"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart 5AT(HI). The initial true course from A (65N 006E) to C (62N 020W) is: a 272",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q157.png"
+  },
+  {
+    "id": "033-CH15-Q158",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart 5AT"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart 5AT(HI). What is the initial grid track from Stornoway (N5812.4 W00611.0) to Keflavik (N6400 W02240)? a 320",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q158.png"
+  },
+  {
+    "id": "033-CH15-Q159",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart 5AT"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart 5AT(HI). Route PTS P from VIGRA (N6233.2 E00602.2) to ADOBI (N6830.0 E00300.0). What is the grid track? a 353",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q159.png"
+  },
+  {
+    "id": "033-CH15-Q160",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart NAP."
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual chart NAP. The initial magnetic course from A (64N 006E) to C (62N 020W) is: a 275",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q160.png"
+  },
+  {
+    "id": "033-CH15-Q161",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart."
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual North Atlantic Plotting chart. Flying from A (N58 E004) to B (N62W020). What is the great circle distance? a 775 NM",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q161.png"
+  },
+  {
+    "id": "033-CH15-Q163",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chartered"
+    ],
+    "questionSnippet": "A repetitive flight plan (RPL) is filed for a scheduled flight: Paris-Orly to Angouleme, Paris-Orly as alternate. Following heavy snow falls",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q163.png"
+  },
+  {
+    "id": "033-CH15-Q176",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "annex 2"
+    ],
+    "questionSnippet": "In flight, it is possible to: i) file an IFR flight plan. ii) modify an active flight plan. iii) cancel a VFR flight plan. iv) close a VFR f",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q176.png"
+  },
+  {
+    "id": "033-CH15-Q198",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart 6"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual - VFR Section Athinai Hellinikon 29-1 What is the variation?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q198.png"
+  },
+  {
+    "id": "033-CH15-Q207",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "APPENDIX C",
+      "Annex A"
+    ],
+    "questionSnippet": "Refer to Jeppesen Manual - VFR Section Athinai 29-1 What are the call sign and frequency for start-up?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q207.png"
+  },
+  {
+    "id": "033-CH15-Q04",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 2.1."
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP Figure 2.1. Given : Airfield elevation 6000 ft OAT 15°C Initial Weight 3525 lb Cruise altitude 14 000 ft OAT -13°C Wind",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q04.png"
+  },
+  {
+    "id": "033-CH15-Q05",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 2.2."
+    ],
+    "questionSnippet": "Refer to CAP 697 SEP Figure 2.2. Given: Pressure Altitude 10 000 ft OAT -15°C Power 23 inHg @ 2300rpm The fuel flow and KIAS are:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q05.png"
+  },
+  {
+    "id": "033-CH15-Q06",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 3.4."
+    ],
+    "questionSnippet": "Refer to CAP 697 MEP Figure 3.4. An aircraft is flying at a High Speed Cruise at a pressure altitude of 12 000 ft, temperature ISA +15°C. Th",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q06.png"
+  },
+  {
+    "id": "033-CH15-Q07",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 3.5"
+    ],
+    "questionSnippet": "Refer to CAP 697 MEP Figure 3.5 The endurance “With 45 Min. Reserve at 45% Power” for an Economy Cruise at 13 000 ft is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q07.png"
+  },
+  {
+    "id": "033-CH15-Q10",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "chart the",
+      "figures"
+    ],
+    "questionSnippet": "On a Jeppesen chart the figures “FL80 2700a” are displayed below an airway. What does the “FL80” indicate?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q10.png"
+  },
+  {
+    "id": "033-CH15-Q12",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figures"
+    ],
+    "questionSnippet": "Refer to CAP 697 SIMPLIFIED LRC (use Figures 4.5.3.1 & 4.3.1B) Given : Distance 997 NGM tailwind component 160 kt landing weight 45 000 kg C",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q12.png"
+  },
+  {
+    "id": "033-CH15-Q13",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.4"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT Figure 4.4 Given: Aircraft mass 43 000 kg Destination airfield elevation = 3500 ft Alternate airfield elevation = 10 f",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q13.png"
+  },
+  {
+    "id": "033-CH15-Q14",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.5.4"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT Figure 4.5.4 An aircraft with an estimated landing weight of 55 000 kg plans a descent from FL310 through turbulence; ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q14.png"
+  },
+  {
+    "id": "033-CH15-Q15",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.2b"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT Fig 4.3.2b Given : 5000 kg fuel available Cruise at FL210 50 kt headwind Landing weight 45 000 kg How far could you fl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q15.png"
+  },
+  {
+    "id": "033-CH15-Q16",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.3.1b"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT Figure 4.3.1b Given Trip Distance 1000 NM Nil wind FL290 For a temperature increase of 30°C the approximate change in ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q16.png"
+  },
+  {
+    "id": "033-CH15-Q17",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.1"
+    ],
+    "questionSnippet": "Refer to CAP 697 MRJT Figure 4.1 If an aircraft’s cruise weight is 50 000 kg the Optimum Altitude for a 0.78 Mach flight is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q17.png"
+  },
+  {
+    "id": "033-CH15-Q18",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.5.3.2"
+    ],
+    "questionSnippet": "Reference CAP 697 MRJT Figure 4.5.3.2 Given: Brake Release Mass 62 800 kg Fuel to TOC 1400 kg 0.74 Mach Cruise at FL310 ISA -10°C Wind compo",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q18.png"
+  },
+  {
+    "id": "033-CH15-Q20",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.5.1"
+    ],
+    "questionSnippet": "Reference CAP 697 MRJT Figure 4.5.1 Given: Climb to FL350 ISA+6°C MSL airfield Brake Release Weight 57 500 kg The time, fuel, TAS and distan",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q20.png"
+  },
+  {
+    "id": "033-CH15-Q21",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.3.6"
+    ],
+    "questionSnippet": "Reference CAP 697 MRJT Figure 4.3.6 Give: Time to alternate 54 min Landing weight 55 000 kg Wind component 50 kt tail The alternate fuel and",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q21.png"
+  },
+  {
+    "id": "033-CH15-Q22",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.5.3.1"
+    ],
+    "questionSnippet": "Reference CAP 697 MRJT Figure 4.5.3.1 Given: Pressure altitude 33 000 ft LRC OAT -61°C Cruise time 29 min Zero wind Initial gross weight 54 ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q22.png"
+  },
+  {
+    "id": "033-CH15-Q23",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.3.1"
+    ],
+    "questionSnippet": "Refer CAP 697 MRJT Fig 4.3.1 Given: FL370 @ LRC ISA +20°C Distance 800 NGM 50 kt headwind Landing weight 50 000 kg What is the trip fuel and",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q23.png"
+  },
+  {
+    "id": "033-CH15-Q29",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Chart 5AT"
+    ],
+    "questionSnippet": "Refer to Jeppesen Polar High Altitude Chart 5AT(HI). What is the Grid track from Stornoway (N58 W006) to Kulusuk (N6530 W03710)?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q29.png"
+  },
+  {
+    "id": "033-CH15-Q35",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.3.6"
+    ],
+    "questionSnippet": "Refer CAP 697 MRJT Figure 4.3.6 Flight from Paris to London with Manchester being the alternate. Given: London - Manchester 160 NM Mean trac",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q35.png"
+  },
+  {
+    "id": "033-CH15-Q36",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Fig 4.7.2"
+    ],
+    "questionSnippet": "Refer CAP 697 MRJT Fig 4.7.2 Given: ETOPS approval for 120 minutes Weight at diversion 50 000 kg Long Range Cruise Your diversion airfield s",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q36.png"
+  },
+  {
+    "id": "033-CH15-Q40",
+    "chapter": 15,
+    "page": 277,
+    "references": [
+      "Figure 4.3.2c"
+    ],
+    "questionSnippet": "Refer CAP 697 MRJT Figure 4.3.2c Given: Mach 0.74 cruise Trip fuel available 17 000 kg FL280 Estimated landing mass 52 000 kg Trip distance ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/033-ch15-q40.png"
+  }
+]

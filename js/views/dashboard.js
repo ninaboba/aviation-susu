@@ -90,11 +90,35 @@
       headerSecPill.textContent = section.shortName || section.id.toUpperCase();
     }
 
+    // Subject Deck Filter Bar (shown when section has coming_soon entries, e.g. CAAT 5 ready / 13 total)
+    const readyBanks = banks.filter((b) => b.status === 'ready');
+    const hasComingSoon = readyBanks.length > 0 && readyBanks.length < banks.length;
+    const filterBar = document.getElementById('subjectDeckFilterBar');
+    if (filterBar) {
+      filterBar.classList.toggle('hidden', !hasComingSoon);
+      const btnReady = document.getElementById('btnDeckFilterReady');
+      const btnAll = document.getElementById('btnDeckFilterAll');
+      const deckFilter = app.deckFilter || 'ready';
+      if (btnReady) {
+        btnReady.textContent = `พร้อมฝึก (${readyBanks.length})`;
+        btnReady.setAttribute('data-active', String(deckFilter === 'ready'));
+      }
+      if (btnAll) {
+        btnAll.textContent = `ทั้งหมด (${banks.length})`;
+        btnAll.setAttribute('data-active', String(deckFilter === 'all'));
+      }
+    }
+
     // Visual Subject Deck
     const deck = document.getElementById('subjectCardsDeck');
     if (!deck) return;
 
-    deck.innerHTML = banks
+    const visibleBanks = (hasComingSoon && (app.deckFilter || 'ready') === 'ready')
+      ? readyBanks
+      : banks;
+    const isDense = visibleBanks.length > 6;
+
+    deck.innerHTML = visibleBanks
       .map((b) => {
         const isActive = b.subjectKey === activeKey;
         const isReady = b.status === 'ready';
@@ -107,9 +131,9 @@
         return `
           <button type="button" data-action="select-bank" data-subject-key="${esc(b.subjectKey)}"
             data-active="${isActive}" data-status="${esc(b.status)}"
-            class="subject-card rounded-2xl p-3.5 text-left flex flex-col justify-between gap-3 w-full">
+            class="subject-card rounded-2xl ${isDense ? 'p-3 gap-2' : 'p-3.5 gap-3'} text-left flex flex-col justify-between w-full">
             <div class="flex items-start justify-between gap-2">
-              <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
+              <div class="${isDense ? 'w-8 h-8' : 'w-9 h-9'} rounded-xl flex items-center justify-center shrink-0 ${
                 isActive ? 'status-accent' : 'bg-muted text-ink-secondary'
               }">
                 <i data-lucide="${esc(b.icon || 'book')}" class="w-4 h-4"></i>
@@ -123,13 +147,13 @@
             </div>
 
             <div class="min-w-0">
-              <div class="text-sm font-bold text-ink truncate leading-snug">${esc(b.shortTitle || b.title)}</div>
+              <div class="${isDense ? 'text-xs' : 'text-sm'} font-bold text-ink truncate leading-snug">${esc(b.shortTitle || b.title)}</div>
               <div class="mt-1 flex items-center justify-between text-[11px] font-mono text-ink-muted tabular-nums">
                 <span>${isReady ? `${total} ข้อ` : 'รอ Import PDF'}</span>
                 ${mistakesCount > 0 ? `<span class="text-rose-500 font-semibold">ผิด ${mistakesCount}</span>` : (isReady ? `<span>${pct}%</span>` : '')}
               </div>
               ${isReady ? `
-                <div class="mt-2 h-1.5 w-full rounded-full bg-muted overflow-hidden">
+                <div class="mt-1.5 h-1.5 w-full rounded-full bg-muted overflow-hidden">
                   <div class="h-full rounded-full transition-all duration-300" style="width:${pct}%; background-color: var(--accent-primary);"></div>
                 </div>
               ` : `

@@ -282,25 +282,36 @@
         </div>
       </div>
 
-      <!-- SUBJECT DECK (5-col balanced Flight Deck row on xl:) -->
+      <!-- SUBJECT DECK (Supports 5 CAAT or 13 ATPL Subjects cleanly) -->
       <div class="space-y-2.5">
-        <div class="flex items-center justify-between gap-2 px-0.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 px-0.5">
           <div class="flex items-center gap-2 min-w-0">
             <i data-lucide="compass" class="w-4 h-4 text-accent-ink shrink-0"></i>
             <h1 id="heroSubjectTitle" class="text-sm sm:text-base font-bold text-ink truncate">
               Subject 081 - Principles of Flight (Aeroplanes)
             </h1>
           </div>
-          <!-- Compact select for mobile accessibility -->
-          <div class="relative sm:hidden shrink-0">
-            <select id="dashboardSubjectSelect" aria-label="สลับรายวิชา"
-              class="efb-input rounded-lg pl-2 pr-6 py-1 text-[11px] font-mono font-semibold appearance-none max-w-[140px] truncate">
-            </select>
-            <i data-lucide="chevron-down" class="w-3 h-3 text-ink-muted absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <!-- Ready / All 13 Subjects Toggle (visible when section has coming_soon entries) -->
+            <div id="subjectDeckFilterBar" class="hidden inline-flex items-center p-0.5 rounded-lg bg-muted border border-line text-[11px] font-medium">
+              <button type="button" id="btnDeckFilterReady" data-action="set-deck-filter" data-filter="ready" data-active="true"
+                class="chip-btn px-2.5 py-1 rounded-md border-0 text-[11px]">พร้อมฝึก</button>
+              <button type="button" id="btnDeckFilterAll" data-action="set-deck-filter" data-filter="all" data-active="false"
+                class="chip-btn px-2.5 py-1 rounded-md border-0 text-[11px]">ทั้งหมด (13)</button>
+            </div>
+
+            <!-- Compact select for mobile accessibility -->
+            <div class="relative sm:hidden shrink-0">
+              <select id="dashboardSubjectSelect" aria-label="สลับรายวิชา"
+                class="efb-input rounded-lg pl-2 pr-6 py-1 text-[11px] font-mono font-semibold appearance-none max-w-[140px] truncate">
+              </select>
+              <i data-lucide="chevron-down" class="w-3 h-3 text-ink-muted absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            </div>
           </div>
         </div>
 
-        <div id="subjectCardsDeck" class="grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3">
+        <div id="subjectCardsDeck" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-2.5">
           <!-- Rendered dynamically by QuizDashboardView.renderSubjectSelectors -->
         </div>
       </div>

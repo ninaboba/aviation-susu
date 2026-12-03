@@ -1,0 +1,104 @@
+[
+  {
+    "id": "031-CH01-Q04",
+    "chapter": 1,
+    "page": 21,
+    "references": [
+      "charters"
+    ],
+    "questionSnippet": "holiday flights and holiday charters attract the same mass values",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch01-q04.png"
+  },
+  {
+    "id": "031-CH01-Q24",
+    "chapter": 1,
+    "page": 21,
+    "references": [
+      "Table value"
+    ],
+    "questionSnippet": "On any flight identified as carrying a significant number of passengers whose masses, including hand baggage, are expected to exceed the sta",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch01-q24.png"
+  },
+  {
+    "id": "031-CH01-Q25",
+    "chapter": 1,
+    "page": 21,
+    "references": [
+      "Table value",
+      "tables"
+    ],
+    "questionSnippet": "If standard mass tables are being used for checked baggage and a number of passengers check in baggage that is expected to exceed the standa",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch01-q25.png"
+  },
+  {
+    "id": "031-CH02-Q36",
+    "chapter": 2,
+    "page": 84,
+    "references": [
+      "Figure 4.13"
+    ],
+    "questionSnippet": "Between 44 000 kg and 63 000 kg the rear CG limit as a percentage of the MAC:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch02-q36.png"
+  },
+  {
+    "id": "031-CH02-Q42",
+    "chapter": 2,
+    "page": 84,
+    "references": [
+      "figures"
+    ],
+    "questionSnippet": "From the figures given, if the actual take-off fuel mass (14 500 kg) was added to the Maximum Zero Fuel Mass the aircraft would be:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch02-q42.png"
+  },
+  {
+    "id": "031-CH02-Q48",
+    "chapter": 2,
+    "page": 84,
+    "references": [
+      "graph would",
+      "table."
+    ],
+    "questionSnippet": "When adjusting the CG index for the fuel load, why is the line moved to the left as a minus index?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch02-q48.png"
+  },
+  {
+    "id": "031-CH03-Q04",
+    "chapter": 3,
+    "page": 101,
+    "references": [
+      "fig 4.9."
+    ],
+    "questionSnippet": "Use CAP 696, MRJT1, fig 4.9. What is the balance arm, the maximum compartment load and the running load for the most aft compartment of the ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch03-q04.png"
+  },
+  {
+    "id": "031-CH03-Q07",
+    "chapter": 3,
+    "page": 101,
+    "references": [
+      "fig 4.13."
+    ],
+    "questionSnippet": "Use CAP 696, fig 4.13. Assuming the fuel index moves minus 5.7 from the ZFM index, what is the take-off CG as a percentage of the MAC?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch03-q07.png"
+  },
+  {
+    "id": "031-CH03-Q25",
+    "chapter": 3,
+    "page": 101,
+    "references": [
+      "figure 4.9"
+    ],
+    "questionSnippet": "With reference to CAP 696 figure 4.9, the centroid of the forward hold is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch03-q25.png"
+  },
+  {
+    "id": "031-CH03-Q04",
+    "chapter": 3,
+    "page": 101,
+    "references": [
+      "fig 4.9."
+    ],
+    "questionSnippet": "Use CAP 696, MRJT 1, fig 4.9. What is the balance arm, the maximum compartment load and the running load for the most aft compartment of the",
+    "suggestedAssetPath": "./data/cae_oxford/assets/031-ch03-q04.png"
+  }
+]

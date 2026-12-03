@@ -1,0 +1,4692 @@
+[
+  {
+    "id": "061-CH01-Q01",
+    "topic": "CH01",
+    "topicName": "Direction, Latitude and Longitude",
+    "question": "What is the approximate compression of the Earth?",
+    "options": [
+      "3%",
+      "0.03%",
+      "0.3%",
+      "1/3000"
+    ],
+    "answer": 0,
+    "correct": "3%",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "Direction, Latitude and Longitude",
+      "page": 24,
+      "questionNumber": "1.1"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH01-Q02",
+    "topic": "CH01",
+    "topicName": "Direction, Latitude and Longitude",
+    "question": "A Graticule is the name given to:",
+    "options": [
+      "a series of lines drawn on a chart",
+      "a series of Latitude and Longitude lines drawn on a chart or map",
+      "a selection of small circles as you get nearer to either pole"
+    ],
+    "answer": 0,
+    "correct": "a series of lines drawn on a chart",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "Direction, Latitude and Longitude",
+      "page": 24,
+      "questionNumber": "1.2"
+    },
+    "needsAnswerReview": true,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH01-Q04",
+    "topic": "CH01",
+    "topicName": "Direction, Latitude and Longitude",
+    "question": "In Question 3, at what longitudes and in what direction would the Great Circle cross the Equator assuming:",
+    "options": [
+      "initial direction is east from the northern vertex?",
+      "initial direction is west from the northern vertex?"
+    ],
+    "answer": 0,
+    "correct": "initial direction is east from the northern vertex?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "Direction, Latitude and Longitude",
+      "page": 24,
+      "questionNumber": "1.4"
+    }
+  },
+  {
+    "id": "061-CH01-Q05",
+    "topic": "CH01",
+    "topicName": "Direction, Latitude and Longitude",
+    "question": "Given that the compression value of the Earth is 1/297 and that the semi-major axis of the Earth, measured at the axis of the Equator, is 6378.4 km, what is the semi-minor (i.e. radius) axis of the Earth measured at the axis of the Poles?",
+    "options": [
+      "6399.9 km",
+      "6356.9 km",
+      "6378.4 km",
+      "6367.0 km"
+    ],
+    "answer": 2,
+    "correct": "6378.4 km",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "Direction, Latitude and Longitude",
+      "page": 24,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "061-CH02-Q01",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "What is the change of latitude between the following positions:-",
+    "options": [
+      "52°15’N to 39°35’N",
+      "49°35’N to 60°20’S",
+      "74°20’S to 34°30’S",
+      "71°20’N to 86°45’N over the North Pole."
+    ],
+    "answer": 0,
+    "correct": "52°15’N to 39°35’N",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.1"
+    }
+  },
+  {
+    "id": "061-CH02-Q03",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "What is the change of longitude between the following positions:-",
+    "options": [
+      "075°40’W to 125°35’W",
+      "001°20’E to 004°20’W",
+      "150°40’E to 179°30’E",
+      "162°36’W to 140°42’E"
+    ],
+    "answer": 0,
+    "correct": "075°40’W to 125°35’W",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.3"
+    }
+  },
+  {
+    "id": "061-CH02-Q04",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "Give the direction and change of latitude and longitude from X to Y in each case: X Y",
+    "options": [
+      "50°31’N 006°30’W to 52°00’N 008°35’W",
+      "47°32’N 002°46’W to 43°56’N 001°33’W",
+      "61°47’N 003°46’W to 62°13’N 001°36’E",
+      "31°27’S 091°47’E to 35°57’N 096°31’E e. 51°05’N 177°42’E to 51°06’N 167°42’W"
+    ],
+    "answer": 0,
+    "correct": "50°31’N 006°30’W to 52°00’N 008°35’W",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.4"
+    }
+  },
+  {
+    "id": "061-CH02-Q05",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "Give the shortest distance in nautical miles and kilometres between the following positions:",
+    "options": [
+      "52°06’N 002°32’E and 53°36’N 002°32’E",
+      "04°41’S 163°36’W and 03°21’N 163°36’W",
+      "62°00’N 093°00’E and 62°00’N 087°00’W",
+      "00°00’N 176°00’E and 00°00’N 173°00’W e. 43°57’N 071°37’W and 43°57’S 108°23’E"
+    ],
+    "answer": 0,
+    "correct": "52°06’N 002°32’E and 53°36’N 002°32’E",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.5"
+    }
+  },
+  {
+    "id": "061-CH02-Q06",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "An aircraft is to fly from position 72°00’N 002°30’E to position 72°00’N 177°30’W on the shortest possible route.",
+    "options": [
+      "Give the initial (True) track direction",
+      "Will the track direction remain the same for the whole flight?",
+      "Give a reason for the answer given in b above."
+    ],
+    "answer": 0,
+    "correct": "Give the initial (True) track direction",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.6"
+    }
+  },
+  {
+    "id": "061-CH02-Q09",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "What is the position of the Rhumb Line between 2 points relative to the Great Circle between the same points if the points are:",
+    "options": [
+      "In the Northern hemisphere?",
+      "In the Southern hemisphere?"
+    ],
+    "answer": 0,
+    "correct": "In the Northern hemisphere?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.9"
+    }
+  },
+  {
+    "id": "061-CH02-Q10",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "Any Meridian Line is a:",
+    "options": [
+      "Rhumb Line",
+      "Semi Great Circle",
+      "Rhumb Line and a semi Great Circle"
+    ],
+    "answer": 2,
+    "correct": "Rhumb Line and a semi Great Circle",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.10"
+    }
+  },
+  {
+    "id": "061-CH02-Q11",
+    "topic": "CH02",
+    "topicName": "Great Circles, Rhumb Lines & Directions on the Earth",
+    "question": "A Rhumb Line cuts all meridians at the same angle. This gives:",
+    "options": [
+      "The shortest distance between two points.",
+      "A line which could never be a Great Circle track",
+      "A line of constant direction"
+    ],
+    "answer": 2,
+    "correct": "A line of constant direction",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Great Circles, Rhumb Lines & Directions on the Earth",
+      "page": 44,
+      "questionNumber": "2.11"
+    }
+  },
+  {
+    "id": "061-CH03-Q01",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "The sensitivity of a direct reading magnetic compass is:",
+    "options": [
+      "inversely proportional to the horizontal component of the Earth’s magnetic field",
+      "proportional to the horizontal component of the Earth’s magnetic field",
+      "inversely proportional to the vertical component of the Earth’s magnetic field",
+      "inversely proportional to the vertical and horizontal components of the Earth’s magnetic field"
+    ],
+    "answer": 1,
+    "correct": "proportional to the horizontal component of the Earth’s magnetic field",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.1"
+    }
+  },
+  {
+    "id": "061-CH03-Q02",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "What is the definition of magnetic variation?",
+    "options": [
+      "The angle between the direction indicated by a compass and Magnetic North",
+      "The angle between True North and Compass North",
+      "The angle between Magnetic North and True North",
+      "The angle between Magnetic Heading and Magnetic North"
+    ],
+    "answer": 2,
+    "correct": "The angle between Magnetic North and True North",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.2"
+    }
+  },
+  {
+    "id": "061-CH03-Q03",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "At the magnetic equator:",
+    "options": [
+      "Dip is zero",
+      "Variation is zero",
+      "Deviation is zero",
+      "The isogonal is an agonic line"
+    ],
+    "answer": 0,
+    "correct": "Dip is zero",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.3"
+    }
+  },
+  {
+    "id": "061-CH03-Q04",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "Which of these is a correct statement about the Earth’s magnetic field?",
+    "options": [
+      "It acts as though there is a large blue magnetic pole in Northern Canada",
+      "The angle of dip is the angle between the vertical and the total magnetic force",
+      "It may be temporary, transient, or permanent",
+      "It has no effect on aircraft deviation"
+    ],
+    "answer": 0,
+    "correct": "It acts as though there is a large blue magnetic pole in Northern Canada",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.4"
+    }
+  },
+  {
+    "id": "061-CH03-Q05",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "Where is a compass most effective?",
+    "options": [
+      "About midway between the Earth’s magnetic poles",
+      "In the region of the magnetic South Pole",
+      "In the region of the magnetic North Pole",
+      "On the geographic equator"
+    ],
+    "answer": 0,
+    "correct": "About midway between the Earth’s magnetic poles",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.5"
+    }
+  },
+  {
+    "id": "061-CH03-Q06",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "The value of variation:",
+    "options": [
+      "is zero at the magnetic equator",
+      "has a maximum value of 180°",
+      "has a maximum value of 45°E or 45°W",
+      "cannot exceed 90°"
+    ],
+    "answer": 1,
+    "correct": "has a maximum value of 180°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.6"
+    }
+  },
+  {
+    "id": "061-CH03-Q07",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "The agonic line:",
+    "options": [
+      "is midway between the magnetic North and South poles",
+      "follows the geographic equator",
+      "is the shorter distance between the respective True and Magnetic North and South poles",
+      "follows separate paths out of the North polar regions, one currently running through Western Europe and the other through the USA 3Questions"
+    ],
+    "answer": 3,
+    "correct": "follows separate paths out of the North polar regions, one currently running through Western Europe and the other through the USA 3Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.7"
+    }
+  },
+  {
+    "id": "061-CH03-Q08",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "The angle between True North and Magnetic North is known as:",
+    "options": [
+      "deviation",
+      "variation",
+      "alignment error",
+      "dip"
+    ],
+    "answer": 1,
+    "correct": "variation",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.8"
+    }
+  },
+  {
+    "id": "061-CH03-Q09",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "The value of magnetic variation on a chart changes with time. This is due to:",
+    "options": [
+      "Movement of the magnetic poles, causing an increase",
+      "Increase in the magnetic field, causing an increase",
+      "Reduction in the magnetic field, causing a decrease",
+      "Movement of the magnetic poles, which can cause either an increase or a decrease"
+    ],
+    "answer": 3,
+    "correct": "Movement of the magnetic poles, which can cause either an increase or a decrease",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.9"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH03-Q10",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "Isogonal lines converge as follows:",
+    "options": [
+      "At the North Magnetic Pole",
+      "At the North and South Magnetic and Geographical Poles",
+      "At the North and South Magnetic Poles",
+      "At the Magnetic equator"
+    ],
+    "answer": 1,
+    "correct": "At the North and South Magnetic and Geographical Poles",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.10"
+    }
+  },
+  {
+    "id": "061-CH03-Q11",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "What is the maximum possible value of dip angle?",
+    "options": [
+      "66°",
+      "180°",
+      "90°",
+      "45°"
+    ],
+    "answer": 2,
+    "correct": "90°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.11"
+    }
+  },
+  {
+    "id": "061-CH03-Q12",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "What is the dip angle at the South Magnetic Pole?",
+    "options": [
+      "0°",
+      "90°",
+      "180°",
+      "64°"
+    ],
+    "answer": 1,
+    "correct": "90°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.12"
+    }
+  },
+  {
+    "id": "061-CH03-Q13",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "What is a line of equal magnetic variation?",
+    "options": [
+      "An isocline",
+      "An isogonal",
+      "An isogriv",
+      "An isovar"
+    ],
+    "answer": 1,
+    "correct": "An isogonal",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.13"
+    }
+  },
+  {
+    "id": "061-CH03-Q14",
+    "topic": "CH03",
+    "topicName": "Earth Magnetism",
+    "question": "If variation is West, then:",
+    "options": [
+      "True North is West of Magnetic North",
+      "Compass North is West of Magnetic North",
+      "True North is East of Magnetic North",
+      "Magnetic North is West of Compass North"
+    ],
+    "answer": 2,
+    "correct": "True North is East of Magnetic North",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Earth Magnetism",
+      "page": 69,
+      "questionNumber": "3.14"
+    }
+  },
+  {
+    "id": "061-CH12-Q05",
+    "topic": "CH12",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Using the detail in questions 2 - 4, what rates of descent (ROD) are required to maintain the glide slopes in:",
+    "options": [
+      "question 2 if ground speed is 120 kt",
+      "question 3 if ground speed is 180 kt",
+      "question 4 if ground speed is 150 kt."
+    ],
+    "answer": 0,
+    "correct": "question 2 if ground speed is 120 kt",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 12,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 223,
+      "questionNumber": "12.5"
+    }
+  },
+  {
+    "id": "061-CH12-Q07",
+    "topic": "CH12",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "You are flying an aircraft into Gioia Del Colle, Italy, on a glide slope of 2.5°. Having had a hydraulic failure, you cannot select any flaps. You approach at 220 kt TAS and have a headwind component of 10 kt.",
+    "options": [
+      "What rate of descent do you need to maintain the glide slope? On the approach, you regain some hydraulic power and can select ‘mid’ flaps position. This enables you to reduce your approach speed to 190 kt TAS.",
+      "What change in the ROD is required to continue to maintain the glide slope?",
+      "What is your new ROD?"
+    ],
+    "answer": 0,
+    "correct": "What rate of descent do you need to maintain the glide slope? On the approach, you regain some hydraulic power and can select ‘mid’ flaps position. This enables you to reduce your approach speed to 190 kt TAS.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 12,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 223,
+      "questionNumber": "12.7"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH12-Q08",
+    "topic": "CH12",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "You are flying an airway with a centre line QDM of 137 °(M) towards VOR/DME ‘A’. Your RMI reads 141°(M)/DME 90 NM.",
+    "options": [
+      "Are you left or right of centre line?",
+      "What is your distance off the airway centre line?",
+      "Are you in trouble with ATC? (Airways normally extend 5 NM either side of the centre line)."
+    ],
+    "answer": 0,
+    "correct": "Are you left or right of centre line?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 12,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 223,
+      "questionNumber": "12.8"
+    }
+  },
+  {
+    "id": "061-CH13-Q01",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "You are flying a VFR route and have become uncertain of your position. Which is the best course of action?",
+    "options": [
+      "set heading towards a line feature - coastline, river or motorway",
+      "turn round and fly your flight plan tracks in reverse until you see something you recognised before",
+      "fly a series of ever-expanding circles from your present position till you find your next checkpoint",
+      "turn round and fly your flight plan in reverse back to base"
+    ],
+    "answer": 0,
+    "correct": "set heading towards a line feature - coastline, river or motorway",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.1"
+    }
+  },
+  {
+    "id": "061-CH13-Q02",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Please refer to Appendix A (Page 233). What is the symbol for an unlighted obstacle?",
+    "options": [
+      "9",
+      "10",
+      "12",
+      "15"
+    ],
+    "answer": 3,
+    "correct": "15",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.2"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH13-Q03",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Using the Jeppesen E(LO)1, position 5211N 00931W, which of the following denotes all the symbols?",
+    "options": [
+      "military airport, ILS, NDB",
+      "civil airport, VOR, ILS",
+      "military airport, VOR, ILS",
+      "civil airport, ILS, NDB"
+    ],
+    "answer": 3,
+    "correct": "civil airport, ILS, NDB",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.3"
+    }
+  },
+  {
+    "id": "061-CH13-Q04",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Using the Jeppesen E(LO)1 chart, what are the symbols at Galway Carnmore (5318.1N 00856.5W)?",
+    "options": [
+      "VOR, NDB, DME, compulsory reporting point",
+      "civil airport, NDB, DME, non-compulsory reporting point",
+      "civil airport, VOR, DME, non-compulsory reporting point",
+      "VOR, NDB, DME, non-compulsory reporting point For the following questions please refer to Appendix A."
+    ],
+    "answer": 1,
+    "correct": "civil airport, NDB, DME, non-compulsory reporting point",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.4"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH13-Q05",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Which of the following is the symbol for an exceptionally high (over 1000 feet AGL) lighted obstruction?",
+    "options": [
+      "6",
+      "9",
+      "10",
+      "15"
+    ],
+    "answer": 2,
+    "correct": "10",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.5"
+    }
+  },
+  {
+    "id": "061-CH13-Q06",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "What symbol is used to show a VORTAC on a map/chart?",
+    "options": [
+      "5",
+      "7",
+      "13",
+      "14 13Questions"
+    ],
+    "answer": 3,
+    "correct": "14 13Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.6"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH13-Q07",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Which is the symbol for a VOR?",
+    "options": [
+      "4",
+      "5",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "correct": "13",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.7"
+    }
+  },
+  {
+    "id": "061-CH13-Q08",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "What does symbol 3 represent?",
+    "options": [
+      "lit obstacle",
+      "lighthouse",
+      "VRP",
+      "aeronautical ground light"
+    ],
+    "answer": 3,
+    "correct": "aeronautical ground light",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.8"
+    }
+  },
+  {
+    "id": "061-CH13-Q09",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "An aircraft flying VFR using visual navigation crosses two parallel roads at right angles to the track. For what purpose could that information be used?",
+    "options": [
+      "Tracking check",
+      "Ground speed check",
+      "Heading check",
+      "Deviation check"
+    ],
+    "answer": 1,
+    "correct": "Ground speed check",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.9"
+    }
+  },
+  {
+    "id": "061-CH13-Q10",
+    "topic": "CH13",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Which of the following would be most useful as a visual checkpoint when planning a flight?",
+    "options": [
+      "A small copse",
+      "A large wood",
+      "A large motorway junction",
+      "A bend in a river Questions 13 Appendix A to Questions"
+    ],
+    "answer": 2,
+    "correct": "A large motorway junction",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 13,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 239,
+      "questionNumber": "13.10"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH14-Q01",
+    "topic": "CH14",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "The convergency of the meridians through M and N which are in the Southern hemisphere is 12°. If the rhumb line track from M to N is 249°(T), what is the great circle track:",
+    "options": [
+      "from M to N?",
+      "from N to M?"
+    ],
+    "answer": 0,
+    "correct": "from M to N?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 14,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 250,
+      "questionNumber": "14.1"
+    }
+  },
+  {
+    "id": "061-CH14-Q02",
+    "topic": "CH14",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "The great circle bearing of position B in latitude 30°00’S from position A (30°00’S 165°00’E) is 100°(T). What is:",
+    "options": [
+      "The great circle track from B to A?",
+      "The longitude of position B ?"
+    ],
+    "answer": 0,
+    "correct": "The great circle track from B to A?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 14,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 250,
+      "questionNumber": "14.2"
+    }
+  },
+  {
+    "id": "061-CH14-Q03",
+    "topic": "CH14",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "The rhumb line from position D (30°00’N 179°00’W) to position C is 090°(T). The initial great circle track from C to D is 287°(T). What is:",
+    "options": [
+      "The great circle track from D to C?",
+      "The approximate latitude and longitude of position C ?"
+    ],
+    "answer": 0,
+    "correct": "The great circle track from D to C?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 14,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 250,
+      "questionNumber": "14.3"
+    }
+  },
+  {
+    "id": "061-CH14-Q07",
+    "topic": "CH14",
+    "topicName": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+    "question": "Position X 64°00’S 11°50’W. Position Y 64°00’S 05°10’W. Give:",
+    "options": [
+      "The convergency between the meridians of X and Y.",
+      "The approximate initial great circle track from Y to X.",
+      "The rhumb line track from X to Y. Questions 14"
+    ],
+    "answer": 0,
+    "correct": "The convergency between the meridians of X and Y.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 14,
+      "chapterTitle": "Other Applications of the 1 in 60 Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211",
+      "page": 250,
+      "questionNumber": "14.7"
+    }
+  },
+  {
+    "id": "061-CH15-Q11",
+    "topic": "CH15",
+    "topicName": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+    "question": "An aircraft starts at position 0410S 17822W and heads true north for 2950 NM, then turns 90 degrees left, and maintains a rhumb line track for 314 kilometres. What is its final position?",
+    "options": [
+      "5500N 17422W",
+      "4500N 17422W",
+      "5500N 17738E",
+      "4500N 17738E"
+    ],
+    "answer": 3,
+    "correct": "4500N 17738E",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 15,
+      "chapterTitle": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+      "page": 273,
+      "questionNumber": "15.11"
+    }
+  },
+  {
+    "id": "061-CH15-Q12",
+    "topic": "CH15",
+    "topicName": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+    "question": "An aircraft at position 50N 006E travels 300 NM due South, then travels 300 NM due East, then 300 NM due North and then 300 NM due West. What is the aircraft’s final position relative to its start point?",
+    "options": [
+      "North",
+      "East",
+      "West",
+      "South"
+    ],
+    "answer": 2,
+    "correct": "West",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 15,
+      "chapterTitle": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+      "page": 273,
+      "questionNumber": "15.12"
+    }
+  },
+  {
+    "id": "061-CH15-Q13",
+    "topic": "CH15",
+    "topicName": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+    "question": "An aircraft departs a point 0400N 17000W and flies 600 NM South, followed by 600 NM East, then 600 NM North, then 600 NM West. What is its final position?",
+    "options": [
+      "0400N 17000W",
+      "0600S 17000W",
+      "0400N 169°58.1’W",
+      "0400N 170°01.8’W"
+    ],
+    "answer": 2,
+    "correct": "0400N 169°58.1’W",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 15,
+      "chapterTitle": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+      "page": 273,
+      "questionNumber": "15.13"
+    }
+  },
+  {
+    "id": "061-CH15-Q14",
+    "topic": "CH15",
+    "topicName": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+    "question": "An aircraft is flying around the Earth eastwards along the 60N parallel of latitude at a ground speed of 240 knots. At what ground speed would another aircraft have to fly eastwards along the Equator to fly once round the Earth in the same journey time?",
+    "options": [
+      "600 knots",
+      "240 knots",
+      "480 knots",
+      "120 knots"
+    ],
+    "answer": 2,
+    "correct": "480 knots",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 15,
+      "chapterTitle": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+      "page": 273,
+      "questionNumber": "15.14"
+    }
+  },
+  {
+    "id": "061-CH15-Q15",
+    "topic": "CH15",
+    "topicName": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+    "question": "Your position is 5833N 17400W. You fly exactly 6 NM eastwards. What is your new position?",
+    "options": [
+      "5833N 17411.5W",
+      "5833N 17355W",
+      "5833N 17340W",
+      "5833N 17348.5W Questions 15"
+    ],
+    "answer": 3,
+    "correct": "5833N 17348.5W Questions 15",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 15,
+      "chapterTitle": "Definition of Departure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261",
+      "page": 273,
+      "questionNumber": "15.15"
+    }
+  },
+  {
+    "id": "061-CH16-Q01",
+    "topic": "CH16",
+    "topicName": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+    "question": "Give the scale, as a representative fraction, of the following charts:-",
+    "options": [
+      "One centimetre represents five kilometres",
+      "one centimetre represents 5.4 nautical miles",
+      "one inch represents 15.4 kilometres",
+      "3.5 inches represents 70 kilometres e. five inches represents eight nautical miles"
+    ],
+    "answer": 0,
+    "correct": "One centimetre represents five kilometres",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 16,
+      "chapterTitle": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+      "page": 285,
+      "questionNumber": "16.1"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH16-Q02",
+    "topic": "CH16",
+    "topicName": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+    "question": "The representative fraction of a chart is given as 1: 500 000 (Half Mil Chart)",
+    "options": [
+      "how many (1) centimetres and (2) inches would represent 30 kilometres on the ground?",
+      "how many (1) inches and (2) centimetres would represent 30 nautical miles on the ground?"
+    ],
+    "answer": 0,
+    "correct": "how many (1) centimetres and (2) inches would represent 30 kilometres on the ground?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 16,
+      "chapterTitle": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+      "page": 285,
+      "questionNumber": "16.2"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH16-Q03",
+    "topic": "CH16",
+    "topicName": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+    "question": "The representative fraction of a chart is given as 1: 1 000 000",
+    "options": [
+      "What is the chart length of a line representing an Earth distance of 50 kilometres on this chart? give your answer in both centimetres and inches",
+      "is this scale larger or smaller than the one used in question two above?"
+    ],
+    "answer": 0,
+    "correct": "What is the chart length of a line representing an Earth distance of 50 kilometres on this chart? give your answer in both centimetres and inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 16,
+      "chapterTitle": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+      "page": 285,
+      "questionNumber": "16.3"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH16-Q04",
+    "topic": "CH16",
+    "topicName": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+    "question": "On a chart 5 centimetres represents 7 nautical miles",
+    "options": [
+      "Give the scale of this chart as a representative fraction",
+      "Determine the distance in inches on this chart which would represent the distance flown by an aircraft in 5 minutes at a groundspeed of 156 knots."
+    ],
+    "answer": 0,
+    "correct": "Give the scale of this chart as a representative fraction",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 16,
+      "chapterTitle": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+      "page": 285,
+      "questionNumber": "16.4"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH16-Q05",
+    "topic": "CH16",
+    "topicName": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+    "question": "On a chart 14.8 centimetres represents 20 nautical miles on the ground",
+    "options": [
+      "Give the chart scale as a representative fraction",
+      "Determine the length in inches on this chart which would represent the distance flown by an aircraft in 9 minutes at a ground speed of 185 Knots."
+    ],
+    "answer": 0,
+    "correct": "Give the chart scale as a representative fraction",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 16,
+      "chapterTitle": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+      "page": 285,
+      "questionNumber": "16.5"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH16-Q06",
+    "topic": "CH16",
+    "topicName": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+    "question": "On a chart, one centimetre represents 3.5 kilometres",
+    "options": [
+      "Give the scale as a representative fraction",
+      "What is the length in inches on the chart which would represent the distance flown in 4 minutes at a ground speed of 204 kilometres per hour?"
+    ],
+    "answer": 0,
+    "correct": "Give the scale as a representative fraction",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 16,
+      "chapterTitle": "Scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275",
+      "page": 285,
+      "questionNumber": "16.6"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH18-Q01",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "A normal Mercator chart is a ________________ projection? (i) Cylindrical (ii) Perspective (iii) Non-perspective (iv) Conformal (v) Conical (vi) Azimuthal The correct combination of the above statements is:",
+    "options": [
+      "(i), (ii) and (iii)",
+      "(ii), (iv) and (v)",
+      "(i), (iii) and (iv)",
+      "(iii), (iv) and (vi)"
+    ],
+    "answer": 2,
+    "correct": "(i), (iii) and (iv)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.1"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH18-Q02",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "A direct Mercator graticule is:",
+    "options": [
+      "Rectangular",
+      "Square",
+      "Circular",
+      "Convergent"
+    ],
+    "answer": 0,
+    "correct": "Rectangular",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.2"
+    }
+  },
+  {
+    "id": "061-CH18-Q03",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "On a normal Mercator chart, rhumb lines are represented as:",
+    "options": [
+      "Curves concave to the Equator",
+      "Curves convex to the Equator",
+      "Complex curves",
+      "Straight lines"
+    ],
+    "answer": 3,
+    "correct": "Straight lines",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.3"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH18-Q04",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "On a direct Mercator, great circles can be represented as:",
+    "options": [
+      "Straight lines",
+      "Curves",
+      "Straight lines and curves"
+    ],
+    "answer": 2,
+    "correct": "Straight lines and curves",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.4"
+    }
+  },
+  {
+    "id": "061-CH18-Q05",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "On a direct Mercator, with the exception of the meridians and the Equator, great circles are represented as:",
+    "options": [
+      "Curves concave to the Nearer Pole",
+      "Curves convex to the Equator",
+      "Curves concave to the Equator",
+      "Straight lines"
+    ],
+    "answer": 2,
+    "correct": "Curves concave to the Equator",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.5"
+    }
+  },
+  {
+    "id": "061-CH18-Q06",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "The angle between a straight line on a Mercator chart and the corresponding great circle is:",
+    "options": [
+      "Zero",
+      "Earth convergency",
+      "Conversion angle",
+      "Chart convergence Questions 18"
+    ],
+    "answer": 2,
+    "correct": "Conversion angle",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.6"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH18-Q07",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "If the rhumb line track from Turin (45N 008E) to Khartoum (15N 032E) is 145°(T), what is the direction of the great circle track measured at Turin?",
+    "options": [
+      "133°(T)",
+      "139°(T)",
+      "145°(T)",
+      "151°(T)"
+    ],
+    "answer": 1,
+    "correct": "139°(T)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.7"
+    }
+  },
+  {
+    "id": "061-CH18-Q08",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "In Question 7, what is the direction of the great circle track from Khartoum to Turin?",
+    "options": [
+      "319°(T)",
+      "325°(T)",
+      "331°(T)",
+      "337°(T)"
+    ],
+    "answer": 2,
+    "correct": "331°(T)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.8"
+    }
+  },
+  {
+    "id": "061-CH18-Q09",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "On a Mercator chart, the rhumb line track from Durban (30S 032E) to Perth (30S 116E) is 090°(T). What is the great circle track from Perth to Durban?",
+    "options": [
+      "291°(T)",
+      "312°(T)",
+      "228°(T)",
+      "249°(T) Note: the examiner may not tell you the rhumb line track if, as in this case, the two points are on the same parallel of latitude"
+    ],
+    "answer": 3,
+    "correct": "249°(T) Note: the examiner may not tell you the rhumb line track if, as in this case, the two points are on the same parallel of latitude",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.9"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH18-Q10",
+    "topic": "CH18",
+    "topicName": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+    "question": "At 60S on a Mercator chart, chart convergence is:",
+    "options": [
+      "greater than Earth convergency",
+      "“correct”",
+      "less than Earth convergency",
+      "equal to ch.long × 0.866"
+    ],
+    "answer": 2,
+    "correct": "less than Earth convergency",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 18,
+      "chapterTitle": "Chart Projections - General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283",
+      "page": 310,
+      "questionNumber": "18.10"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH19-Q10",
+    "topic": "CH19",
+    "topicName": "Mercator Charts - Scale",
+    "question": "The scale of a Mercator chart is 1:5 107 200 in latitude 47N.",
+    "options": [
+      "What distance in NM does one inch on the chart represent in 47N ?",
+      "What is the spacing in cm between meridians 10° apart ?",
+      "Would the scale at 30N have a larger or smaller denominator than 5 107 000? Give a reason for your answer."
+    ],
+    "answer": 0,
+    "correct": "What distance in NM does one inch on the chart represent in 47N ?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 19,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 321,
+      "questionNumber": "19.10"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH19-Q11",
+    "topic": "CH19",
+    "topicName": "Mercator Charts - Scale",
+    "question": "On a Mercator chart a line drawn along the parallel of 60N, and measuring 4 inches, represents a distance of 200 km.",
+    "options": [
+      "Give the scale at 60N as a representative fraction.",
+      "How many nautical miles will be represented by a line drawn along the same parallel and measuring 7 cm in length ?"
+    ],
+    "answer": 0,
+    "correct": "Give the scale at 60N as a representative fraction.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 19,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 321,
+      "questionNumber": "19.11"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH19-Q12",
+    "topic": "CH19",
+    "topicName": "Mercator Charts - Scale",
+    "question": "The scale of a Mercator chart is 1:2 179 000 at the Equator.",
+    "options": [
+      "What is the spacing in centimetres between meridians 10° apart ?",
+      "In which latitude does one inch represent 18.4 NM ?"
+    ],
+    "answer": 0,
+    "correct": "What is the spacing in centimetres between meridians 10° apart ?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 19,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 321,
+      "questionNumber": "19.12"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH19-Q13",
+    "topic": "CH19",
+    "topicName": "Mercator Charts - Scale",
+    "question": "A Mercator chart has a scale of 1:3 000 000 at 60N.",
+    "options": [
+      "In what latitude is the scale: i. 1:6 000 000 ? ii. 1:5 300 000 ?",
+      "Is there a latitude on this chart where the scale is 1:6 500 000 ? 19Questions"
+    ],
+    "answer": 0,
+    "correct": "In what latitude is the scale: i. 1:6 000 000 ? ii. 1:5 300 000 ?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 19,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 321,
+      "questionNumber": "19.13"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH19-Q14",
+    "topic": "CH19",
+    "topicName": "Mercator Charts - Scale",
+    "question": "On a particular direct Mercator wall chart, the 180°W to 180°E parallel of latitude at 53°N is 133 cm long. What is the scale of the chart at 30°S?",
+    "options": [
+      "1:3 000 000",
+      "1:18 000 000",
+      "1:21 000 000",
+      "1:27 000 000 Answers 19"
+    ],
+    "answer": 3,
+    "correct": "1:27 000 000 Answers 19",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 19,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 321,
+      "questionNumber": "19.14"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q01",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "What is the shortest distance in kilometres between San Francisco (38N 123W) and Dubai (25N 057E)? (2 Marks)",
+    "options": [
+      "7020",
+      "8073",
+      "13001",
+      "11250"
+    ],
+    "answer": 2,
+    "correct": "13001",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.1"
+    }
+  },
+  {
+    "id": "061-CH20-Q02",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "A great circle has a northern vertex of 50N 100W. the southern vertex is: (1 Mark)",
+    "options": [
+      "40S 100W",
+      "40S 080E",
+      "50S 100W",
+      "50S 080E"
+    ],
+    "answer": 3,
+    "correct": "50S 080E",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.2"
+    }
+  },
+  {
+    "id": "061-CH20-Q03",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An ICAO nautical mile is defined as: (1 Mark)",
+    "options": [
+      "6080 feet",
+      "1852 metres",
+      "1863 feet",
+      "6062 feet"
+    ],
+    "answer": 1,
+    "correct": "1852 metres",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.3"
+    }
+  },
+  {
+    "id": "061-CH20-Q04",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "How much is the polar diameter of the Earth different from the equatorial diameter? (2 Marks)",
+    "options": [
+      "less by 40 km",
+      "greater by 27 statute miles",
+      "less by 27 statute miles",
+      "greater by 27 nautical miles"
+    ],
+    "answer": 2,
+    "correct": "less by 27 statute miles",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.4"
+    }
+  },
+  {
+    "id": "061-CH20-Q05",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "The maximum difference between geodetic and geocentric latitude occurs at about? (1 Mark)",
+    "options": [
+      "45° North and South",
+      "90° North and South",
+      "60° North and South",
+      "0° (Equator) 20Questions"
+    ],
+    "answer": 0,
+    "correct": "45° North and South",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.5"
+    }
+  },
+  {
+    "id": "061-CH20-Q06",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Required course 045°(T), W/V = 190°(T)/30, FL=55@ISA, Variation = 15°E. CAS = 120 knots. What is magnetic heading and G/S? (3 Marks)",
+    "options": [
+      "052°(M) 154",
+      "067°(M) 154",
+      "037°(M) 154",
+      "037°(M) 113"
+    ],
+    "answer": 2,
+    "correct": "037°(M) 154",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.6"
+    }
+  },
+  {
+    "id": "061-CH20-Q07",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "What is the shortest distance in kilometres between Cairo (30°17’N 030°10’E) and Durban(29°48’S 030°10’E)? (2 Marks)",
+    "options": [
+      "3605",
+      "4146",
+      "4209",
+      "6676"
+    ],
+    "answer": 3,
+    "correct": "6676",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.7"
+    }
+  },
+  {
+    "id": "061-CH20-Q08",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An aircraft at latitude 02°20’N tracks 180°(T) for 685 km. What is its latitude at the end of the flight? (2 Marks)",
+    "options": [
+      "03°50’S",
+      "02°50’S",
+      "02°10’S",
+      "08°55’S"
+    ],
+    "answer": 0,
+    "correct": "03°50’S",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.8"
+    }
+  },
+  {
+    "id": "061-CH20-Q09",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An aircraft is at latitude 10N and is flying south at 444 km/hour. After 3 hours the latitude is: (2 Marks)",
+    "options": [
+      "10S",
+      "02N",
+      "02S",
+      "0N/S"
+    ],
+    "answer": 2,
+    "correct": "02S",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.9"
+    }
+  },
+  {
+    "id": "061-CH20-Q10",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "The circumference of the Earth is approximately? (1 Mark)",
+    "options": [
+      "43200 NM",
+      "10800 NM",
+      "21600 NM",
+      "5400 NM"
+    ],
+    "answer": 2,
+    "correct": "21600 NM",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.10"
+    }
+  },
+  {
+    "id": "061-CH20-Q11",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "SAT = +35°C. Pressure alt (corrected for barometric error) = 5000 feet. What is true alt? (2 Marks)",
+    "options": [
+      "4550 feet",
+      "5550 feet",
+      "4920 feet",
+      "5320 feet Questions 20"
+    ],
+    "answer": 1,
+    "correct": "5550 feet",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.11"
+    }
+  },
+  {
+    "id": "061-CH20-Q12",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Given that the value of ellipticity of the Earth is 1/297 and that the semi-major axis of the Earth, measured at the axis of the Equator is 6378.4 km, what is the semi- major axis of the Earth measured at the axis of the Poles? (2 Marks)",
+    "options": [
+      "6399.9 km",
+      "6356.9 km",
+      "6378.4 km",
+      "6367.0 km"
+    ],
+    "answer": 1,
+    "correct": "6356.9 km",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.12"
+    }
+  },
+  {
+    "id": "061-CH20-Q13",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You plan to fly a track (course) of 348°(T), Drift is 17°port, Variation is 32°W. Deviation is 4°E. What compass heading should you fly? (2 Marks)",
+    "options": [
+      "041°",
+      "033°",
+      "016°",
+      "359°"
+    ],
+    "answer": 1,
+    "correct": "033°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.13"
+    }
+  },
+  {
+    "id": "061-CH20-Q14",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "At a specific location, the value of magnetic variation: (1 Mark)",
+    "options": [
+      "depends on the value of magnetic heading",
+      "depends on the value of true heading",
+      "varies slowly over time",
+      "depends on the type of compass installed"
+    ],
+    "answer": 2,
+    "correct": "varies slowly over time",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.14"
+    }
+  },
+  {
+    "id": "061-CH20-Q15",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "At the magnetic equator: (1 Mark)",
+    "options": [
+      "dip is zero",
+      "variation is zero",
+      "deviation is zero",
+      "the isogonal is an agonic line"
+    ],
+    "answer": 0,
+    "correct": "dip is zero",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.15"
+    }
+  },
+  {
+    "id": "061-CH20-Q16",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "The value of magnetic variation on a chart changes with time. This is due to: (1 Mark)",
+    "options": [
+      "movement of the magnetic poles, causing an increase",
+      "increase in the magnetic field, causing an increase",
+      "reduction in the magnetic field, causing a decrease",
+      "movement of the magnetic poles, which can cause either an increase or a decrease"
+    ],
+    "answer": 3,
+    "correct": "movement of the magnetic poles, which can cause either an increase or a decrease",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.16"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q17",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "One purpose of a compass calibration is to reduce the difference, if any, between: (1 Mark)",
+    "options": [
+      "Compass North and True North",
+      "Compass North and Magnetic North",
+      "True North and Magnetic North",
+      "Compass North and the lubber line 20Questions"
+    ],
+    "answer": 1,
+    "correct": "Compass North and Magnetic North",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.17"
+    }
+  },
+  {
+    "id": "061-CH20-Q18",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Given: True Track = 352°(T) Variation = 11°W Deviation = - 5° Drift = 10°R What is heading °(C)? (1 Mark)",
+    "options": [
+      "078°(C)",
+      "346°(C)",
+      "358°(C)",
+      "025°(C)"
+    ],
+    "answer": 2,
+    "correct": "358°(C)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.18"
+    }
+  },
+  {
+    "id": "061-CH20-Q19",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Pressure altitude is 27 000 feet, OAT = -35°C, Mach No. = 0.45, W/V = 270/85, Track = 200°(T). What is drift and ground speed? (1 Mark)",
+    "options": [
+      "18L / 252 knots",
+      "15R / 310 knots",
+      "17L / 228 knots",
+      "17R / 287 knots"
+    ],
+    "answer": 2,
+    "correct": "17L / 228 knots",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.19"
+    }
+  },
+  {
+    "id": "061-CH20-Q20",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You plan to take off from Khamis Mushayt, Saudi Arabia, elevation 6500 ft. The ambient temperature is +25°C. What is your density altitude? (1 Mark)",
+    "options": [
+      "3500 ft",
+      "6500 ft",
+      "9500 ft",
+      "12 500 ft"
+    ],
+    "answer": 2,
+    "correct": "9500 ft",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.20"
+    }
+  },
+  {
+    "id": "061-CH20-Q21",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You are flying at 400 kt TAS, Indicated temperature -50°C. What is your COAT? (1 Mark)",
+    "options": [
+      "-67°C",
+      "-50°C",
+      "-33°C",
+      "-17°C"
+    ],
+    "answer": 0,
+    "correct": "-67°C",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.21"
+    }
+  },
+  {
+    "id": "061-CH20-Q22",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You are flying at FL330 at Mach No. 0.9. Ambient temperature is ISA +15. What is your TAS? (1 Mark)",
+    "options": [
+      "600 knots",
+      "595 knots",
+      "540 knots",
+      "505 knots"
+    ],
+    "answer": 2,
+    "correct": "540 knots",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.22"
+    }
+  },
+  {
+    "id": "061-CH20-Q23",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You plan to land on R/W 14. The met forecast wind velocity is 110/30. Variation is 30°W. What crosswind do you expect? (1 Mark)",
+    "options": [
+      "15 kt",
+      "0 kt",
+      "26 kt",
+      "30 kt Questions 20"
+    ],
+    "answer": 1,
+    "correct": "0 kt",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.23"
+    }
+  },
+  {
+    "id": "061-CH20-Q24",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Given: IAS 120 knots, FL80, OAT +20°C. What is the TAS? (1 Mark)",
+    "options": [
+      "132 kt",
+      "141 kt",
+      "102 kt",
+      "120 kt"
+    ],
+    "answer": 1,
+    "correct": "141 kt",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.24"
+    }
+  },
+  {
+    "id": "061-CH20-Q25",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Given: TAS 200 kt, Track 110°(T), W/V 015/40, calculate heading (°T) and ground speed. (2 Marks)",
+    "options": [
+      "097° - 201 kt",
+      "099° - 200 kt",
+      "121° - 207 kt",
+      "121° - 199 kt"
+    ],
+    "answer": 1,
+    "correct": "099° - 200 kt",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.25"
+    }
+  },
+  {
+    "id": "061-CH20-Q26",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Given: True Hdg 145°, TAS 240 kt, True Track 150°, G/S 210 kt, calculate the W/V. (2 Marks)",
+    "options": [
+      "360/35",
+      "295/35",
+      "180/35",
+      "115/35"
+    ],
+    "answer": 3,
+    "correct": "115/35",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.26"
+    }
+  },
+  {
+    "id": "061-CH20-Q27",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Given: TAS 140 kt, heading 005°(T), W/V 265/25, calculate the drift and ground speed. (2 Marks)",
+    "options": [
+      "11R - 140 kt",
+      "10R - 146 kt",
+      "9R - 140 kt",
+      "11R - 142 kt"
+    ],
+    "answer": 1,
+    "correct": "10R - 146 kt",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.27"
+    }
+  },
+  {
+    "id": "061-CH20-Q28",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An aircraft is maintaining a 5.2% gradient on a flat terrain. Its height at 7 NM from the runway is approximately: (2 Marks)",
+    "options": [
+      "3640 feet",
+      "1890 feet",
+      "2210 feet",
+      "680 feet"
+    ],
+    "answer": 2,
+    "correct": "2210 feet",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.28"
+    }
+  },
+  {
+    "id": "061-CH20-Q29",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "G/S = 240 knots, distance to go = 500 NM. What is time to go? (1 Mark)",
+    "options": [
+      "20 minutes",
+      "29 minutes",
+      "2h 05 m",
+      "2h 12 m 20Questions"
+    ],
+    "answer": 2,
+    "correct": "2h 05 m",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.29"
+    }
+  },
+  {
+    "id": "061-CH20-Q30",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Course 040°(T), TAS 120 kt, wind speed = 30 knots. From which direction will the wind give the greatest drift? (1 Mark)",
+    "options": [
+      "215°(T)",
+      "230°(T)",
+      "235°(T)",
+      "240°(T)"
+    ],
+    "answer": 3,
+    "correct": "240°(T)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.30"
+    }
+  },
+  {
+    "id": "061-CH20-Q31",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "X Y Z 30 NM 20 NM ATA X is 1420. ETA Y is 1447. ATA Y is 1450. What is new ETA Z? (1 Mark)",
+    "options": [
+      "1506",
+      "1512",
+      "1510",
+      "1515"
+    ],
+    "answer": 2,
+    "correct": "1510",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.31"
+    }
+  },
+  {
+    "id": "061-CH20-Q32",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Heading is 156°(T), TAS is 320 knots, W/V 130/45. What is your true track? (2 Marks)",
+    "options": [
+      "160",
+      "152",
+      "104",
+      "222"
+    ],
+    "answer": 0,
+    "correct": "160",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.32"
+    }
+  },
+  {
+    "id": "061-CH20-Q33",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You are flying at a True Mach No. of .72 in a SAT of -45°C. At 1000 hours you are 100 NM from the CPT DME and your ETA at CPT is 1012. ATC ask you to slow down to be at CPT at 1016. What should your new Mach No be if you reduce speed at 100 NM to go? (3 Marks)",
+    "options": [
+      ".67",
+      ".63",
+      ".54",
+      ".51"
+    ],
+    "answer": 3,
+    "correct": ".51",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.33"
+    }
+  },
+  {
+    "id": "061-CH20-Q34",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Track = 090°(T), TAS = 460 knots, W/V = 360°(T) / 100, Variation = 10°E, Deviation = -2. What is compass heading and ground speed? (2 Marks)",
+    "options": [
+      "079° - 470 kt",
+      "069° - 450 kt",
+      "068° - 460 kt",
+      "070° - 455 kt Questions 20"
+    ],
+    "answer": 1,
+    "correct": "069° - 450 kt",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.34"
+    }
+  },
+  {
+    "id": "061-CH20-Q35",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You leave A to fly to B, 475 NM away, at 1000 hours. Your ETA at B is 1130. At 1040, you are 190 NM from A. What ground speed is required to arrive on time at B? (2 Marks)",
+    "options": [
+      "317 knots",
+      "330 knots",
+      "342 knots",
+      "360 knots"
+    ],
+    "answer": 2,
+    "correct": "342 knots",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.35"
+    }
+  },
+  {
+    "id": "061-CH20-Q36",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "The wind velocity is 359/25. An aircraft is heading 180°(T)at a TAS of 198 knots. (All directions are True). What is its track and ground speed? (2 Marks)",
+    "options": [
+      "180° - 223 kt",
+      "179° - 220 kt",
+      "180° - 220 kt",
+      "179° - 223 kt"
+    ],
+    "answer": 0,
+    "correct": "180° - 223 kt",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.36"
+    }
+  },
+  {
+    "id": "061-CH20-Q37",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An aircraft is climbing at a constant CAS in ISA conditions. What will be the effect on TAS and Mach No.? (1 Mark)",
+    "options": [
+      "TAS increases and Mach No. decreases",
+      "Both increase",
+      "Both decrease",
+      "TAS decreases and Mach No. increases"
+    ],
+    "answer": 1,
+    "correct": "Both increase",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.37"
+    }
+  },
+  {
+    "id": "061-CH20-Q38",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Convert 70 metres/sec into knots. (1 Mark)",
+    "options": [
+      "136 knots",
+      "36 knots",
+      "146 knots",
+      "54 knots"
+    ],
+    "answer": 0,
+    "correct": "136 knots",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.38"
+    }
+  },
+  {
+    "id": "061-CH20-Q39",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Airfield elevation is 1000 feet. The QNH is 988. Use 27 feet per hectopascal. What is pressure altitude? (1 Mark)",
+    "options": [
+      "675 feet",
+      "325 feet",
+      "1675 feet",
+      "825 feet"
+    ],
+    "answer": 2,
+    "correct": "1675 feet",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.39"
+    }
+  },
+  {
+    "id": "061-CH20-Q40",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You are flying from A to B, planned track 245°(M), distance 225 NM. Your ground speed is 180 knots. After 15 minutes flying, you fix your position as 3 NM left of planned track. Which of the following statements is correct? (2 Marks)",
+    "options": [
+      "Your drift is 2P",
+      "Your drift is 4P",
+      "You should turn 5 right to go direct to B",
+      "You should turn 8 right to go direct to B 20Questions"
+    ],
+    "answer": 2,
+    "correct": "You should turn 5 right to go direct to B",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.40"
+    }
+  },
+  {
+    "id": "061-CH20-Q41",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "A pilot receives the following signals from a VOR DME station. Radial = 180° +/- 1°, distance = 200 NM What is the approximate maximum error? (1 Mark)",
+    "options": [
+      "+/- 2 NM",
+      "+/- 3.5 NM",
+      "+/- 7 NM",
+      "+/- 1 NM"
+    ],
+    "answer": 1,
+    "correct": "+/- 3.5 NM",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.41"
+    }
+  },
+  {
+    "id": "061-CH20-Q42",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An aircraft has planned to fly from A to B a total distance of 135 NM. After flying 45 NM the aircraft is 3 NM left of the planned track. Using the 1 in 60 Rule, what would be the alteration of heading to flying directly to B? (1 Mark)",
+    "options": [
+      "6˚ right",
+      "4˚ right",
+      "8˚ right",
+      "4˚ left"
+    ],
+    "answer": 0,
+    "correct": "6˚ right",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.42"
+    }
+  },
+  {
+    "id": "061-CH20-Q43",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "By what amount must you change your rate of descent given a 10 knot increase in headwind on a 3° glide slope? (1 Mark)",
+    "options": [
+      "50 feet per minute increase",
+      "30 feet per minute increase",
+      "50 feet per minute decrease",
+      "30 feet per minute decrease"
+    ],
+    "answer": 2,
+    "correct": "50 feet per minute decrease",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.43"
+    }
+  },
+  {
+    "id": "061-CH20-Q44",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "You are on an ILS 3-degree glide slope which passes over the runway threshold at 50 feet. Your DME range is 25 NM from the threshold. What is your height above the runway threshold elevation? (Use the 1 in 60 rule and 6000 feet = 1 nautical mile). (1 Mark)",
+    "options": [
+      "8010 feet",
+      "7450 feet",
+      "6450 feet",
+      "7550 feet"
+    ],
+    "answer": 3,
+    "correct": "7550 feet",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.44"
+    }
+  },
+  {
+    "id": "061-CH20-Q45",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An aircraft flies directly from 56N 020W to 56N 030W. The initial Great Circle track from 020W is: (2 Marks)",
+    "options": [
+      "086°(T)",
+      "082°(T)",
+      "274°(T)",
+      "278°(T) Questions 20"
+    ],
+    "answer": 2,
+    "correct": "274°(T)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.45"
+    }
+  },
+  {
+    "id": "061-CH20-Q46",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "An aircraft starts at position 0410S 17822W and tracks true north for 2950 NM, then turns 90 degrees left, and maintains a rhumb line track for 314 kilometres. What is the final position? (3 Marks)",
+    "options": [
+      "5500N 17422W",
+      "4500N 17422W",
+      "5500N 17738E",
+      "4500N 17738E"
+    ],
+    "answer": 3,
+    "correct": "4500N 17738E",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.46"
+    }
+  },
+  {
+    "id": "061-CH20-Q47",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "On a chart, 49 nautical miles is represented by 7.0 centimetres. What is the scale? (1 Mark)",
+    "options": [
+      "1 / 700 000",
+      "1 / 2 015 396",
+      "1 / 1 296 400",
+      "1 / 1 156 600"
+    ],
+    "answer": 2,
+    "correct": "1 / 1 296 400",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.47"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q48",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "On a particular direct Mercator wall chart, the 180W to 180E parallel of latitude at 53N is 133 cm long. What is the scale of the chart at 30S? (2 Marks)",
+    "options": [
+      "1:30 000 000",
+      "1:15 000 000",
+      "1:13 000 000",
+      "1:26 000 000"
+    ],
+    "answer": 3,
+    "correct": "1:26 000 000",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.48"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q49",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Which of the following differences in latitude will give the biggest difference in the initial great circle track and the mean great circle track between 2 points separated by 10° change of longitude? (1 Mark)",
+    "options": [
+      "60N and 60S",
+      "60N and 55N",
+      "30S and 30N",
+      "30S and 25S"
+    ],
+    "answer": 1,
+    "correct": "60N and 55N",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.49"
+    }
+  },
+  {
+    "id": "061-CH20-Q50",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "On a chart, meridians at 43N are shown every 10 degrees apart. This is shown on the chart by a distance of 14 cm. What is the approximate scale? (2 Marks)",
+    "options": [
+      "1 / 2 00 000",
+      "1 / 4 000 000",
+      "1 / 5 000 000",
+      "1 / 6 000 000"
+    ],
+    "answer": 3,
+    "correct": "1 / 6 000 000",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.50"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q51",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "A non-perspective chart: (1 Mark)",
+    "options": [
+      "is produced directly from a light projection of a Reduced Earth",
+      "cannot be used for navigation",
+      "is produced by mathematically adjusting a light projection of the Reduced Earth",
+      "is used for a polar stereographic projection 20Questions"
+    ],
+    "answer": 2,
+    "correct": "is produced by mathematically adjusting a light projection of the Reduced Earth",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.51"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q52",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "On a Mercator chart, a rhumb line appears as a: (1 Mark)",
+    "options": [
+      "small circle concave to the nearer pole",
+      "curve convex to the nearer pole",
+      "complex curve",
+      "straight line"
+    ],
+    "answer": 3,
+    "correct": "straight line",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.52"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q53",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "Mercator charts use ................... projections. (1 Mark)",
+    "options": [
+      "cylindrical",
+      "conical",
+      "plane/azimuthal",
+      "complex"
+    ],
+    "answer": 0,
+    "correct": "cylindrical",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.53"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH20-Q54",
+    "topic": "CH20",
+    "topicName": "Mercator Charts - Scale",
+    "question": "How does scale change on a normal Mercator chart? (1 Mark)",
+    "options": [
+      "expands as the secant2 (½ co-latitude)",
+      "expands directly with the secant of the latitude",
+      "correct on the standard parallels, expands outside them, contracts within them",
+      "expands as the secant of the E/W great circle distance Answers 20"
+    ],
+    "answer": 1,
+    "correct": "expands directly with the secant of the latitude",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 20,
+      "chapterTitle": "Mercator Charts - Scale",
+      "page": 326,
+      "questionNumber": "20.54"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q02",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "Using the same chart as Question 1, a straight line track on this chart from A (40°N 12°E) to C which is at 18°W passes through B. The direction of this track is 292°(T) at A and 283°(T) at B.",
+    "options": [
+      "What is the longitude of B?",
+      "Give the approximate values of the rhumb line track angle on this route: i. at A ii. at B"
+    ],
+    "answer": 0,
+    "correct": "What is the longitude of B?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.2"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q03",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "A Lambert’s Conformal chart extends from 42°S to 64°S. Chart convergency is ch.Long × 0.8.(Convergency Factor). A straight line track on this chart from K (48°S 178°E) to M at longitude 152°W passes through L. The direction of this track at K is 102°(T) and at L is 096°(T).",
+    "options": [
+      "What is the longitude of position L?",
+      "What is the approximate value of the rhumb line track from K to M?",
+      "What is the approximate value of the rhumb line track from K to L?",
+      "What is the latitude of M?"
+    ],
+    "answer": 0,
+    "correct": "What is the longitude of position L?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.3"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q04",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "A Lambert’s conical conformal chart has standard parallels at 63N and 41N. What is the constant of the cone?",
+    "options": [
+      ".891",
+      ".788",
+      ".656",
+      ".707"
+    ],
+    "answer": 1,
+    "correct": ".788",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.4"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q05",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "Scale on a Lambert’s conformal conic chart",
+    "options": [
+      "is constant",
+      "is constant along a meridian of longitude",
+      "varies slightly as a function of latitude and longitude",
+      "is constant along a parallel of latitude"
+    ],
+    "answer": 3,
+    "correct": "is constant along a parallel of latitude",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.5"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q06",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "On a conformal chart, the standard parallels are 41°20’N and 11°40’N. What is the constant of the cone?",
+    "options": [
+      ".660",
+      ".202",
+      ".446",
+      ".895 Questions 22"
+    ],
+    "answer": 2,
+    "correct": ".446",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.6"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q07",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "Scale on a Lambert conformal chart is:",
+    "options": [
+      "constant along a line of latitude",
+      "constant along a line of longitude",
+      "constant everywhere",
+      "correct at the parallel of origin"
+    ],
+    "answer": 0,
+    "correct": "constant along a line of latitude",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.7"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q08",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "On a Lambert chart, the constant of the cone is .78585. What is the parallel of tangency?",
+    "options": [
+      "51°02’",
+      "51°36’",
+      "51°15’",
+      "51°48’"
+    ],
+    "answer": 3,
+    "correct": "51°48’",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.8"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH22-Q09",
+    "topic": "CH22",
+    "topicName": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+    "question": "On a Lambert’s chart the constant of the cone is 0.80. A is at 53N 04W. You plan to fly to B. The initial Lambert’s chart straight-line track is 070°(T) and the rhumb line track from A to B is 082°(T). What is the longitude of B?",
+    "options": [
+      "26E",
+      "34W",
+      "11E",
+      "15E"
+    ],
+    "answer": 0,
+    "correct": "26E",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 22,
+      "chapterTitle": "Constant Scale. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 351",
+      "page": 366,
+      "questionNumber": "22.9"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH24-Q01",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "When does perihelion occur?",
+    "options": [
+      "early January",
+      "mid March",
+      "early July",
+      "September 21"
+    ],
+    "answer": 0,
+    "correct": "early January",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.1"
+    }
+  },
+  {
+    "id": "061-CH24-Q02",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "When does aphelion occur?",
+    "options": [
+      "early January",
+      "mid March",
+      "early July",
+      "September 21"
+    ],
+    "answer": 2,
+    "correct": "early July",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.2"
+    }
+  },
+  {
+    "id": "061-CH24-Q03",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "Viewed from the North Celestial Pole (above the North Pole), the Earth orbits the Sun:",
+    "options": [
+      "clockwise in a circular orbit",
+      "anticlockwise in a circular orbit",
+      "clockwise in an elliptical orbit",
+      "anticlockwise in an elliptical orbit"
+    ],
+    "answer": 3,
+    "correct": "anticlockwise in an elliptical orbit",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.3"
+    }
+  },
+  {
+    "id": "061-CH24-Q04",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "When do the ‘equinoxes’ occur?",
+    "options": [
+      "December and June",
+      "February and November",
+      "March and September",
+      "January and July"
+    ],
+    "answer": 2,
+    "correct": "March and September",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.4"
+    }
+  },
+  {
+    "id": "061-CH24-Q05",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "When it is the Winter Solstice in the Southern hemisphere, the Declination of the Sun is:",
+    "options": [
+      "0°N/S",
+      "23½°N",
+      "66½°N",
+      "23½°S"
+    ],
+    "answer": 1,
+    "correct": "23½°N",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.5"
+    }
+  },
+  {
+    "id": "061-CH24-Q06",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "In the situation given above in Question 5, the Sun will be overhead:",
+    "options": [
+      "the Arctic Circle",
+      "the Tropic of Capricorn",
+      "the Equator",
+      "the Tropic of Cancer"
+    ],
+    "answer": 3,
+    "correct": "the Tropic of Cancer",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.6"
+    }
+  },
+  {
+    "id": "061-CH24-Q07",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "What is the angle between the Equinoctial and the Ecliptic?",
+    "options": [
+      "66½°",
+      "23½°",
+      "varies between 23½°N and 23½°S",
+      "varies between 66½°N and 66½°S 24Questions"
+    ],
+    "answer": 1,
+    "correct": "23½°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.7"
+    }
+  },
+  {
+    "id": "061-CH24-Q08",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "The declination of a celestial body (the Sun) measured on the Celestial Sphere is analogous (equivalent) to ________________ on the Earth?",
+    "options": [
+      "latitude",
+      "longitude",
+      "altitude of the body measured from the sensible horizon",
+      "co-latitude"
+    ],
+    "answer": 0,
+    "correct": "latitude",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.8"
+    }
+  },
+  {
+    "id": "061-CH24-Q09",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "‘The length of daylight/night depends upon the declination of the Sun and the latitude of the observer’. When is the rate of change of the length of daylight greatest?",
+    "options": [
+      "February/November",
+      "January/July",
+      "at the Equinoxes",
+      "at the Solstices"
+    ],
+    "answer": 2,
+    "correct": "at the Equinoxes",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.9"
+    }
+  },
+  {
+    "id": "061-CH24-Q10",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "A sidereal day is:",
+    "options": [
+      "longer than an apparent solar day",
+      "longer than a real solar day",
+      "shorter than an apparent solar day",
+      "equal to a real solar day"
+    ],
+    "answer": 2,
+    "correct": "shorter than an apparent solar day",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.10"
+    }
+  },
+  {
+    "id": "061-CH24-Q11",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "The maximum difference between mean noon (1200LMT) and real/apparent noon occurs in ________?",
+    "options": [
+      "January/July",
+      "March/September",
+      "November/February",
+      "December/June"
+    ],
+    "answer": 2,
+    "correct": "November/February",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.11"
+    }
+  },
+  {
+    "id": "061-CH24-Q12",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "The maximum difference between mean time and apparent time is:",
+    "options": [
+      "21 minutes",
+      "16 minutes",
+      "30 minutes",
+      "there is no difference"
+    ],
+    "answer": 1,
+    "correct": "16 minutes",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.12"
+    }
+  },
+  {
+    "id": "061-CH24-Q13",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "What is the length of a Sidereal Year?",
+    "options": [
+      "365 days",
+      "366 days",
+      "365 days 6 hrs",
+      "365 days 5 hrs 48.75 minutes"
+    ],
+    "answer": 2,
+    "correct": "365 days 6 hrs",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.13"
+    }
+  },
+  {
+    "id": "061-CH24-Q14",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "‘The Calendar Year and the Tropical Year are of different lengths. The difference is adjusted partly by using leap years every fourth calendar year. However, some years are not designated as leap years’. Which of the following years will be a leap year?",
+    "options": [
+      "2001",
+      "2100",
+      "2300",
+      "2400 Questions 24"
+    ],
+    "answer": 3,
+    "correct": "2400 Questions 24",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.14"
+    }
+  },
+  {
+    "id": "061-CH24-Q15",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "The Hour Angle (Greenwich Hour Angle) of a celestial body is analogous/ equivalent on the Earth to ________?",
+    "options": [
+      "latitude",
+      "longitude",
+      "co-latitude",
+      "UTC"
+    ],
+    "answer": 1,
+    "correct": "longitude",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.15"
+    }
+  },
+  {
+    "id": "061-CH24-Q16",
+    "topic": "CH24",
+    "topicName": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+    "question": "A star has a Greenwich Hour Angle (GHA) of 220°. Which meridian is the star transiting (crossing)?",
+    "options": [
+      "040W",
+      "040E",
+      "140W",
+      "140E"
+    ],
+    "answer": 3,
+    "correct": "140E",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 24,
+      "chapterTitle": "Time General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 379",
+      "page": 393,
+      "questionNumber": "24.16"
+    }
+  },
+  {
+    "id": "061-CH25-Q01",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "Without using the Air Almanac, convert 153°30’ of arc of longitude into time.",
+    "options": [
+      "10 hrs 24 min",
+      "10 hrs 22 min",
+      "10 hrs 14 min",
+      "10 hrs 8 min"
+    ],
+    "answer": 2,
+    "correct": "10 hrs 14 min",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.1"
+    }
+  },
+  {
+    "id": "061-CH25-Q02",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "The definition of Local Mean Time (LMT) is:",
+    "options": [
+      "time based upon the average movement of the Earth around the Sun.",
+      "when the mean Sun is transiting (crossing) your meridian, it is 1200hrs LMT.",
+      "when the mean Sun is transiting (crossing) your anti-meridian, it is 0000hrs LMT (2400 hrs LMT, previous day).",
+      "all of the above."
+    ],
+    "answer": 3,
+    "correct": "all of the above.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.2"
+    }
+  },
+  {
+    "id": "061-CH25-Q03",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "Local Mean Time (LMT) always changes by a day when crossing:",
+    "options": [
+      "the Greenwich Meridian",
+      "180°E/W",
+      "the International Date Line",
+      "the Equator"
+    ],
+    "answer": 1,
+    "correct": "180°E/W",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.3"
+    }
+  },
+  {
+    "id": "061-CH25-Q04",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "Zone Time (ZT) is used:",
+    "options": [
+      "by aircraft on trans-oceanic routes",
+      "as legal time in all countries",
+      "by ships at sea",
+      "in polar regions"
+    ],
+    "answer": 2,
+    "correct": "by ships at sea",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.4"
+    }
+  },
+  {
+    "id": "061-CH25-Q05",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "A ship at longitude 83E observes sunrise at a Zone Time of 0500 ZT on Zone Date 15th May. What is the UTC?",
+    "options": [
+      "2300 UTC 14th May",
+      "1100 UTC 15th May",
+      "2328 UTC 14th May",
+      "1032 UTC 15th May"
+    ],
+    "answer": 0,
+    "correct": "2300 UTC 14th May",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.5"
+    }
+  },
+  {
+    "id": "061-CH25-Q06",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "On Mid-summer Day in the Southern hemisphere, the Sun will be overhead:",
+    "options": [
+      "66½ S",
+      "23½ N",
+      "23½ S",
+      "the Equator"
+    ],
+    "answer": 2,
+    "correct": "23½ S",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.6"
+    }
+  },
+  {
+    "id": "061-CH25-Q07",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "On Mid-winter Day in the Northern hemisphere, the Sun will be overhead:",
+    "options": [
+      "66½ S",
+      "23½ N",
+      "23½ S",
+      "the Equator 25Questions Questions 2"
+    ],
+    "answer": 2,
+    "correct": "23½ S",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.7"
+    }
+  },
+  {
+    "id": "061-CH25-Q02-2",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "When LMT at 4600N 00830W is 2300 on the 9th May, what is the LMT and local date at:",
+    "options": [
+      "4600N 10830W?",
+      "4600N 10830E?"
+    ],
+    "answer": 0,
+    "correct": "4600N 10830W?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.2"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH25-Q03-2",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "The time is 1300 UTC on 1st April. Calculate the LMT and local date at:",
+    "options": [
+      "5430N 00715E",
+      "1627S 10743W",
+      "1846N 16835E"
+    ],
+    "answer": 1,
+    "correct": "1627S 10743W",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.3"
+    }
+  },
+  {
+    "id": "061-CH25-Q04-2",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "At 3000N 4630E the time is 0300 LMT. What is the time at 6000N 01615W in:",
+    "options": [
+      "UTC?",
+      "LMT?"
+    ],
+    "answer": 0,
+    "correct": "UTC?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.4"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH25-Q05-2",
+    "topic": "CH25",
+    "topicName": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+    "question": "At 1400 UTC on 6th November what is the Standard Time at the following locations:",
+    "options": [
+      "Iraq",
+      "Libya",
+      "Tonga",
+      "Canada, Labrador e. New York f. Ghana"
+    ],
+    "answer": 0,
+    "correct": "Iraq",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 25,
+      "chapterTitle": "Conversion of Arc (Angle) to Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 393",
+      "page": 413,
+      "questionNumber": "25.5"
+    }
+  },
+  {
+    "id": "061-CH26-Q01",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "On June 21, what is the lowest northerly latitude (listed in the Air Almanac) at which the Sun will be above the horizon for 24 hrs (all day)?",
+    "options": [
+      "64N",
+      "66N",
+      "68N",
+      "70N"
+    ],
+    "answer": 0,
+    "correct": "64N",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.1"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH26-Q02",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "On December 21, what is the lowest northerly latitude (listed in the Air Almanac) at which the Sun never rises (or sets)?",
+    "options": [
+      "64N",
+      "66N",
+      "68N",
+      "70N"
+    ],
+    "answer": 0,
+    "correct": "64N",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.2"
+    }
+  },
+  {
+    "id": "061-CH26-Q03",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "Civil twilight is:",
+    "options": [
+      "the period between sunset and the end of evening civil twilight (ECT)",
+      "the period between the start of morning civil twilight (MCT) and sunrise",
+      "related to the position of the centre of the Sun being 6° below the sensible horizon",
+      "a period when it is possible to carry out daylight tasks without artificial lighting e. used in the EU-OPS definition of day flying/night flying f. all of the above"
+    ],
+    "answer": 0,
+    "correct": "the period between sunset and the end of evening civil twilight (ECT)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.3"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH26-Q04",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "Nautical twilight and astronomic twilight are the twilight periods that follow civil twilight. Nautical twilight occurs when the Sun is between _________ and ____________ below the sensible horizon:",
+    "options": [
+      "0°/6°",
+      "6°/12°",
+      "12°/18°",
+      "18°/24°"
+    ],
+    "answer": 0,
+    "correct": "0°/6°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.4"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH26-Q05",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "Between 60N and 60S, the minimum duration of Civil Twilight is?",
+    "options": [
+      "21 minutes",
+      "16 minutes",
+      "14 minutes",
+      "30 minutes"
+    ],
+    "answer": 0,
+    "correct": "21 minutes",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.5"
+    }
+  },
+  {
+    "id": "061-CH26-Q06",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "Sunrise/sunset twilight tables in the Air Almanac are listed for a sea level situation. An aircraft flying at FL350 would experience sunrise _____________ , sunset ___________ and the length of twilight would ____________ Sunrise Sunset Duration of Twilight",
+    "options": [
+      "later earlier be longer",
+      "earlier later not change",
+      "later earlier not change",
+      "earlier later be shorter Questions 26 Questions 2 Answer required to the nearest minute for the date and position given in the question. All dates refer to the Air Almanac extract. Consider summer or daylight saving time only when indicated in the question."
+    ],
+    "answer": 1,
+    "correct": "earlier later not change",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.6"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH26-Q01-2",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "For position 3000S 12414E on 9th August, what is the LMT of:",
+    "options": [
+      "Sunrise",
+      "Sunset",
+      "Beginning of morning of civil twilight",
+      "End of evening of civil twilight"
+    ],
+    "answer": 0,
+    "correct": "Sunrise",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.1"
+    },
+    "needsAnswerReview": true
+  },
+  {
+    "id": "061-CH26-Q05-2",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "For PERTH (3157S 11557E) WESTERN AUSTRALIA on 3rd January:-",
+    "options": [
+      "What is the LMT of sunrise?",
+      "What is the UTC of sunset?",
+      "What is the Standard Time of the end of evening civil twilight?"
+    ],
+    "answer": 0,
+    "correct": "What is the LMT of sunrise?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.5"
+    }
+  },
+  {
+    "id": "061-CH26-Q06-2",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "For BUENOS AIRES (3500S 05229W) ARGENTINA:-",
+    "options": [
+      "Give the UTC of sunrise on 9th September",
+      "Give the Standard Time of sunset on 25th July"
+    ],
+    "answer": 1,
+    "correct": "Give the Standard Time of sunset on 25th July",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.6"
+    }
+  },
+  {
+    "id": "061-CH26-Q07",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "At 1500 UTC on 4th July, what is the Standard Time at the places listed below?",
+    "options": [
+      "NEW YORK, USA (Daylight Saving Time).",
+      "CHRISTMAS ISLAND, INDIAN OCEAN.",
+      "ALGERIA.",
+      "TONGA ISLAND."
+    ],
+    "answer": 0,
+    "correct": "NEW YORK, USA (Daylight Saving Time).",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.7"
+    }
+  },
+  {
+    "id": "061-CH26-Q08",
+    "topic": "CH26",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "What is the UTC and date at the times shown below?",
+    "options": [
+      "0400 Standard Time on 5th November in MADRID (4026N 00332W) SPAIN?",
+      "1215 LMT on 10th July in WELLINGTON (4100S 17446E) NEW ZEALAND?",
+      "2200 UTC on 18th September on the Flight Operations clock at SINGAPORE INTERNATIONAL? 26Questions"
+    ],
+    "answer": 0,
+    "correct": "0400 Standard Time on 5th November in MADRID (4026N 00332W) SPAIN?",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 26,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 436,
+      "questionNumber": "26.8"
+    }
+  },
+  {
+    "id": "061-CH27-Q01",
+    "topic": "CH27",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "A North Polar Stereographic chart is overprinted with a false grid aligned with the prime meridian. At position 80N 135E the grid track is 235°, will the true track be:",
+    "options": [
+      "010°",
+      "100°",
+      "190°",
+      "280°"
+    ],
+    "answer": 0,
+    "correct": "010°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 27,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 478,
+      "questionNumber": "27.1"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH27-Q02",
+    "topic": "CH27",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "A South Polar Stereographic chart is overprinted with a false grid aligned with the prime meridian. At position 87S 123W the true track of an aircraft is 179°. What will the grid track be?",
+    "options": [
+      "056°",
+      "123°",
+      "237°",
+      "302°"
+    ],
+    "answer": 0,
+    "correct": "056°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 27,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 478,
+      "questionNumber": "27.2"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH27-Q03",
+    "topic": "CH27",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "A South Polar Stereographic chart is overprinted with a false grid aligned with the anti-meridian of the prime meridian. At 78S 101E with a grid track of 180° the true track will be:",
+    "options": [
+      "079°",
+      "101°",
+      "259°",
+      "281°"
+    ],
+    "answer": 2,
+    "correct": "259°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 27,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 478,
+      "questionNumber": "27.3"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH27-Q04",
+    "topic": "CH27",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "A North Polar Stereographic chart is overprinted with a false grid. At 77N 37W the grid track is 175° and the true track is 093°. At which longitude is the false grid aligned?",
+    "options": [
+      "045W",
+      "045E",
+      "082E",
+      "119W"
+    ],
+    "answer": 1,
+    "correct": "045E",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 27,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 478,
+      "questionNumber": "27.4"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH27-Q05",
+    "topic": "CH27",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "Using the data in the diagram, the false grid datum is.......................... and we are in the....................... hemisphere",
+    "options": [
+      "180°E/W, Northern",
+      "180°E/W, Southern",
+      "000°E/W, Northern",
+      "000°E/W, Southern Heading 045°(T) 135°(G) Long. 090°E Grid North Pole"
+    ],
+    "answer": 3,
+    "correct": "000°E/W, Southern Heading 045°(T) 135°(G) Long. 090°E Grid North Pole",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 27,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 478,
+      "questionNumber": "27.5"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH27-Q06",
+    "topic": "CH27",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "A Southern Lambert’s conformal conic chart is overprinted with a false grid aligned with the 180°W meridian. The constant of the cone is 0.843. If the true track at 145°E is 333°, what will the grid track be?",
+    "options": [
+      "002.5°",
+      "029.5°",
+      "303.5°",
+      "360°"
+    ],
+    "answer": 2,
+    "correct": "303.5°",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 27,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 478,
+      "questionNumber": "27.6"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH28-Q01",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "What is the average magnetic course and distance between 6000N 02000W and Sumburgh VOR? (in the exam they gave an attached chart as an Annex - for revision practice use your Jeppesen Manual chart AT(H/L)1 or 5 AT(HI)) Course Distance",
+    "options": [
+      "095 562",
+      "095 468",
+      "105 562",
+      "105 468"
+    ],
+    "answer": 2,
+    "correct": "105 562",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.1"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH28-Q02",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "What is the average true track and distance between WTD NDB (5211.3N 00705.0W) and FOY NDB (5234.0N 00911.7W)? - use your Jeppesen E(LO)1 Track Distance",
+    "options": [
+      "294 76",
+      "286 76",
+      "294 81",
+      "286 81"
+    ],
+    "answer": 3,
+    "correct": "286 81",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.2"
+    }
+  },
+  {
+    "id": "061-CH28-Q03",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "You are on a heading of 105°(C), deviation 3°E. WTD NDB (5211.3N 00705.0W) bears 013°(R), CRK VOR (5150.4N 00829.7W) QDM is 211°. What is your position? (Use Jeppesen E(LO)1)",
+    "options": [
+      "5245N 00757W",
+      "5228N 00802W",
+      "5412N 00639W",
+      "5217N 00745W"
+    ],
+    "answer": 1,
+    "correct": "5228N 00802W",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.3"
+    }
+  },
+  {
+    "id": "061-CH28-Q04",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "The airport at 5211N 00932W is: (use Jeppesen E(LO)1)",
+    "options": [
+      "Kerry",
+      "Cork",
+      "Shannon",
+      "Waterford"
+    ],
+    "answer": 0,
+    "correct": "Kerry",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.4"
+    }
+  },
+  {
+    "id": "061-CH28-Q05",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "Reference Jeppesen E(LO)1, position 5211N 00931W, which of the following denotes all the symbols?",
+    "options": [
+      "military airport, ILS, NDB",
+      "civil airport, VOR, ILS",
+      "military airport, VOR, ILS",
+      "civil airport, ILS, NDB"
+    ],
+    "answer": 3,
+    "correct": "civil airport, ILS, NDB",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.5"
+    }
+  },
+  {
+    "id": "061-CH28-Q06",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "What is the aircraft position in lat and long given the following (use Jeppesen chart E(LO)1): CRN (5318N 00857W) 18 DME, SHA (5243N 00853W) 20 DME, Heading 270°(M) Both ranges DME decreasing",
+    "options": [
+      "5201N 00908W",
+      "5301N 00908W",
+      "5302N 00843W",
+      "5203N 00843W Chart For Questions 11 - 15."
+    ],
+    "answer": 2,
+    "correct": "5302N 00843W",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.6"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH28-Q07",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "What is at 5211N 00932W? - (use E(LO)1)",
+    "options": [
+      "Kerry VOR",
+      "Cork Airport",
+      "Waterford NDB",
+      "Kerry Airport"
+    ],
+    "answer": 3,
+    "correct": "Kerry Airport",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.7"
+    }
+  },
+  {
+    "id": "061-CH28-Q08",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "What is the mean true track and distance from the BAL VOR (5318N 00627W) to CFN NDB (5502N 00820W)? - (use E(LO)1)",
+    "options": [
+      "328° 125 NM",
+      "148° 125 NM",
+      "328° 134 NM",
+      "148° 134 NM"
+    ],
+    "answer": 0,
+    "correct": "328° 125 NM",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.8"
+    }
+  },
+  {
+    "id": "061-CH28-Q09",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "You are at position 5340N 00800W. What is the QDR from the SHA VOR (5243N 00853W)? - (use E(LO)1)",
+    "options": [
+      "217",
+      "037",
+      "209",
+      "029"
+    ],
+    "answer": 1,
+    "correct": "037",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.9"
+    }
+  },
+  {
+    "id": "061-CH28-Q10",
+    "topic": "CH28",
+    "topicName": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+    "question": "Your radial from the SHA VOR (5243N 00853W) is 120°(M). From the CRK VOR (5151N 00830W), the radial is 033°(M). What is your position? - (use E(LO)1)",
+    "options": [
+      "5320N 00800W",
+      "5240N 00821W",
+      "5220N 00821W",
+      "5230N 00800W For the following questions use the chart opposite. This is for practice only because the chart is not used in the EASA exams."
+    ],
+    "answer": 3,
+    "correct": "5230N 00800W For the following questions use the chart opposite. This is for practice only because the chart is not used in the EASA exams.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 28,
+      "chapterTitle": "Sunrise and Sunset . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421",
+      "page": 493,
+      "questionNumber": "28.10"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "061-CH30-Q01",
+    "topic": "CH30",
+    "topicName": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+    "question": "European regulations (CS Ops-1) state that the maximum permissible deviations after compensation for the DRC are:",
+    "options": [
+      "Ten degrees",
+      "Three degrees",
+      "One degree",
+      "Two degrees"
+    ],
+    "answer": 0,
+    "correct": "Ten degrees",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 30,
+      "chapterTitle": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+      "page": 513,
+      "questionNumber": "30.1"
+    }
+  },
+  {
+    "id": "061-CH30-Q02",
+    "topic": "CH30",
+    "topicName": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+    "question": "Compass swings should be carried out:",
+    "options": [
+      "on the apron.",
+      "only on the compass swinging base or site.",
+      "at the holding point.",
+      "on the active runway."
+    ],
+    "answer": 1,
+    "correct": "only on the compass swinging base or site.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 30,
+      "chapterTitle": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+      "page": 513,
+      "questionNumber": "30.2"
+    }
+  },
+  {
+    "id": "061-CH30-Q03",
+    "topic": "CH30",
+    "topicName": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+    "question": "Aircraft magnetism caused by vertical soft iron:",
+    "options": [
+      "varies with magnetic heading but not with magnetic latitude.",
+      "varies with magnetic latitude but not with heading.",
+      "it is not affected magnetic latitude or heading.",
+      "varies as the cosine of the compass heading."
+    ],
+    "answer": 1,
+    "correct": "varies with magnetic latitude but not with heading.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 30,
+      "chapterTitle": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+      "page": 513,
+      "questionNumber": "30.3"
+    }
+  },
+  {
+    "id": "061-CH30-Q04",
+    "topic": "CH30",
+    "topicName": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+    "question": "Aircraft magnetism caused by hard iron:",
+    "options": [
+      "is not usually influenced by the Earth’s magnetic field.",
+      "varies directly with magnetic latitude.",
+      "varies indirectly with magnetic latitude.",
+      "is maximum on east and west."
+    ],
+    "answer": 1,
+    "correct": "varies directly with magnetic latitude.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 30,
+      "chapterTitle": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+      "page": 513,
+      "questionNumber": "30.4"
+    }
+  },
+  {
+    "id": "061-CH30-Q03-2",
+    "topic": "CH30",
+    "topicName": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+    "question": "to record any residual deviation and to prepare a compass correction card.",
+    "options": [
+      "only answer 1 is correct.",
+      "answers 1 and 3 are correct.",
+      "answers 1, 2 and 3 are all correct.",
+      "none of the above answers are correct."
+    ],
+    "answer": 1,
+    "correct": "answers 1 and 3 are correct.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 30,
+      "chapterTitle": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+      "page": 513,
+      "questionNumber": "30.3"
+    }
+  },
+  {
+    "id": "061-CH30-Q06",
+    "topic": "CH30",
+    "topicName": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+    "question": "Deviation due to coefficient A is mainly caused by:",
+    "options": [
+      "hard iron force acting along the longitudinal axis.",
+      "hard and soft iron forces acting along the lateral axis.",
+      "vertical soft iron forces.",
+      "a misaligned lubber line."
+    ],
+    "answer": 3,
+    "correct": "a misaligned lubber line.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - General Navigation (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 30,
+      "chapterTitle": "Deviation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501",
+      "page": 513,
+      "questionNumber": "30.6"
+    }
+  }
+]

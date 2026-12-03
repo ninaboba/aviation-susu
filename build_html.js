@@ -11,8 +11,10 @@
  *   - Assets:      donate_qr.jpg, data/cae_oxford/assets/
  *
  * Usage:
- *   npm run build        (recommended: validate + sync vendor + build CSS + build offline)
- *   node build_html.js   (offline bundle step only)
+ *   npm run build                        (recommended: validate + sync vendor + build CSS + build offline)
+ *   node build_html.js                   (all sections -> PoF-QuestionBank-website.html)
+ *   node build_html.js --section caat    (CAAT only -> PoF-QuestionBank-caat.html)
+ *   node build_html.js --section cae_oxford (CAE Oxford only -> PoF-QuestionBank-cae-oxford.html)
  */
 
 const fs = require('fs');
@@ -20,7 +22,19 @@ const path = require('path');
 
 const ROOT = __dirname;
 const SOURCE = path.join(ROOT, 'index.html');
-const SINGLE_FILE = path.join(ROOT, 'PoF-QuestionBank-website.html');
+
+// Parse optional --section caat|cae_oxford|all
+let sectionFilter = 'all';
+const secArgIdx = process.argv.indexOf('--section');
+if (secArgIdx !== -1 && process.argv[secArgIdx + 1]) {
+  sectionFilter = process.argv[secArgIdx + 1].trim();
+}
+const OUT_MAP = {
+  all: 'PoF-QuestionBank-website.html',
+  caat: 'PoF-QuestionBank-caat.html',
+  cae_oxford: 'PoF-QuestionBank-cae-oxford.html'
+};
+const SINGLE_FILE = path.join(ROOT, OUT_MAP[sectionFilter] || OUT_MAP.all);
 
 const MIME_BY_EXT = {
   '.png': 'image/png',
@@ -117,7 +131,13 @@ if (!fs.existsSync(catalogPath)) {
   console.error('ERROR: data/catalog.json not found.');
   process.exit(1);
 }
-const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+const rawCatalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+const catalog = sectionFilter === 'all'
+  ? rawCatalog
+  : {
+      ...rawCatalog,
+      sections: (rawCatalog.sections || []).filter((s) => s.id === sectionFilter)
+    };
 const embeddedData = {};
 const embeddedAssets = {};
 let bankCount = 0;
@@ -209,4 +229,4 @@ console.log(`  Source  : index.html                    (${srcKB} KB)`);
 console.log(`  CSS     : css/app.css                   (${cssKB} KB)`);
 console.log(`  Modules : ${discoveredScripts.length} JS files inlined`);
 console.log(`  Data    : ${bankCount} ready bank(s), ${assetCount} figure asset(s)`);
-console.log(`  Output  : PoF-QuestionBank-website.html (${outKB} KB)`);
+console.log(`  Output  : ${path.basename(SINGLE_FILE)} (${outKB} KB)`);

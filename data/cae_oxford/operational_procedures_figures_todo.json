@@ -1,0 +1,93 @@
+[
+  {
+    "id": "070-070 GEN-Q01",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "Annex 6",
+      "Annex 8"
+    ],
+    "questionSnippet": "Which ICAO document concerns international Commercial Air Transport (CAT) for fixed wing aeroplanes?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q01.png"
+  },
+  {
+    "id": "070-070 GEN-Q01",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "Annex 18"
+    ],
+    "questionSnippet": "With regard to the transportation of dangerous goods by air, operators are required to comply with:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q01.png"
+  },
+  {
+    "id": "070-070 GEN-Q04",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "Annex 19"
+    ],
+    "questionSnippet": "The document that identifies the technical instructions for the classification and safe transport of dangerous goods by air is called:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q04.png"
+  },
+  {
+    "id": "070-070 GEN-Q08",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "Annex 18."
+    ],
+    "questionSnippet": "The requirements for packaging and labelling are to be found in:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q08.png"
+  },
+  {
+    "id": "070-070 GEN-Q12",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "Annex 18."
+    ],
+    "questionSnippet": "Operators are to establish Dangerous Goods training programmes. Where are details of the training required, published?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q12.png"
+  },
+  {
+    "id": "070-070 GEN-Q10",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "fights"
+    ],
+    "questionSnippet": "Supplemental oxygen is used to:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q10.png"
+  },
+  {
+    "id": "070-070 GEN-Q32",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "Annex 6"
+    ],
+    "questionSnippet": "The EU-OPS document is based on:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q32.png"
+  },
+  {
+    "id": "070-070 GEN-Q61",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "A copy of what info is to be left on the ground?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q61.png"
+  },
+  {
+    "id": "070-070 GEN-Q06",
+    "chapter": 0,
+    "page": 13,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "charts The combination regrouping all the correct statements is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/070-070 gen-q06.png"
+  }
+]

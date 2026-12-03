@@ -18,6 +18,7 @@
 
     // Setup / Practice Configuration State
     mode: 'study',
+    deckFilter: 'ready',          // 'ready' | 'all' for Subject Deck
     timerMode: 'stopwatch',       // 'stopwatch' | 'countdown'
     countdownRate: '1',           // '1' | '1.5' | 'custom' (minutes per question)
     customCountdownMins: 30,
@@ -1373,6 +1374,11 @@
             break;
           case 'select-bank':
             this.switchBank(target.getAttribute('data-subject-key'));
+            break;
+          case 'set-deck-filter':
+            this.deckFilter = target.getAttribute('data-filter') || 'ready';
+            global.QuizSound.click();
+            global.QuizDashboardView.renderSubjectSelectors(this);
             break;
           case 'set-mode':
             this.setMode(target.getAttribute('data-mode'));

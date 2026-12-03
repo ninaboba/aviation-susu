@@ -1,0 +1,4230 @@
+[
+  {
+    "id": "031-CH01-Q01",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "EASA Mass and Balance legislation can be found in:",
+    "options": [
+      "EU-OPS 1 subpart A",
+      "EU-OPS 1 subpart D",
+      "EU-OPS 1 subpart K",
+      "EU-OPS 1 subpart J"
+    ],
+    "answer": 3,
+    "correct": "EU-OPS 1 subpart J",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.1"
+    }
+  },
+  {
+    "id": "031-CH01-Q02",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The mass and centre of gravity of an aircraft must be established by actual weighing:",
+    "options": [
+      "by the pilot on entry of aircraft into service",
+      "by the engineers before commencing service",
+      "by the manufacturer prior to initial entry of aircraft into service",
+      "by the owner operator before the first flight of the day"
+    ],
+    "answer": 2,
+    "correct": "by the manufacturer prior to initial entry of aircraft into service",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.2"
+    }
+  },
+  {
+    "id": "031-CH01-Q03",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The operator must establish the mass of the traffic load:",
+    "options": [
+      "prior to initial entry into service",
+      "by actual weighing or determine the mass of the traffic load in accordance with standard masses as specified in EU-OPS subpart J",
+      "prior to embarking on the aircraft",
+      "by using an appropriate method of calculation as specified in the EU-OPS 1 subpart J"
+    ],
+    "answer": 1,
+    "correct": "by actual weighing or determine the mass of the traffic load in accordance with standard masses as specified in EU-OPS subpart J",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.3"
+    }
+  },
+  {
+    "id": "031-CH01-Q04",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The mass of the fuel load must be determined:",
+    "options": [
+      "by the operator using actual density or by density calculation specified in the Operations Manual",
+      "by the owner using actual density or by density calculation specified in EU- OPS 1 subpart J",
+      "by the pilot using actual density or by density calculation specified in the Operations Manual",
+      "by the fuel bowser operator using actual density or by density calculation specified in the Fuelling Manual"
+    ],
+    "answer": 0,
+    "correct": "by the operator using actual density or by density calculation specified in the Operations Manual",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.4"
+    }
+  },
+  {
+    "id": "031-CH01-Q05",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The dry operating mass is the total mass of the aeroplane ready for a specific type of operation and includes:",
+    "options": [
+      "Crew and passenger baggage, special equipment, water and chemicals b Crew and their hold baggage, special equipment, water and contingency fuel",
+      "Crew baggage, catering and other special equipment, potable water and lavatory chemicals",
+      "Crew and their baggage, catering and passenger service equipment, potable water and lavatory chemicals"
+    ],
+    "answer": 2,
+    "correct": "Crew and their baggage, catering and passenger service equipment, potable water and lavatory chemicals",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "031-CH01-Q06",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The maximum zero fuel mass is the maximum permissible mass of the aeroplane:",
+    "options": [
+      "with no usable fuel",
+      "with no usable fuel unless the Aeroplane Flight Manual Limitations explicitly include it",
+      "including the fuel taken up for take-off",
+      "including all usable fuel unless the Aeroplane Flight Operations Manual explicitly excludes it 1Questions"
+    ],
+    "answer": 1,
+    "correct": "with no usable fuel unless the Aeroplane Flight Manual Limitations explicitly include it",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.6"
+    }
+  },
+  {
+    "id": "031-CH01-Q07",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The maximum structural take-off mass is:",
+    "options": [
+      "the maximum permissible total aeroplane mass on completion of the refuelling operation",
+      "the maximum permissible total aeroplane mass for take-off subject to the limiting conditions at the departure airfield",
+      "the maximum permissible total aeroplane mass for take-off but excluding fuel",
+      "the maximum permissible total aeroplane mass at the start of the take-off run"
+    ],
+    "answer": 3,
+    "correct": "the maximum permissible total aeroplane mass at the start of the take-off run",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.7"
+    }
+  },
+  {
+    "id": "031-CH01-Q08",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The regulated take-off mass:",
+    "options": [
+      "is the lower of maximum structural take-off mass and the performance limited take-off mass",
+      "is the higher of the maximum structural zero fuel mass and the performance limited take-off mass",
+      "is the maximum structural take-off mass subject to any last minute mass changes",
+      "is the maximum performance limited take-off mass subject to any last minute mass changes"
+    ],
+    "answer": 0,
+    "correct": "is the lower of maximum structural take-off mass and the performance limited take-off mass",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.8"
+    }
+  },
+  {
+    "id": "031-CH01-Q09",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The take-off mass is:",
+    "options": [
+      "the maximum permissible total aeroplane mass on completion of the refuelling operation",
+      "the mass of the aeroplane including everyone and everything contained within it at the start of the take-off run",
+      "the maximum permissible total aeroplane mass for take-off but excluding fuel",
+      "the maximum permissible total aeroplane mass at the start of the take-off run"
+    ],
+    "answer": 1,
+    "correct": "the mass of the aeroplane including everyone and everything contained within it at the start of the take-off run",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.9"
+    }
+  },
+  {
+    "id": "031-CH01-Q10",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The operating mass:",
+    "options": [
+      "is the lower of the structural mass and the performance limited mass",
+      "is the higher of the structural mass and the performance limited mass",
+      "is the actual mass of the aircraft on take-off",
+      "is the dry operating mass and the fuel load"
+    ],
+    "answer": 3,
+    "correct": "is the dry operating mass and the fuel load",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.10"
+    }
+  },
+  {
+    "id": "031-CH01-Q11",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The basic empty mass is the mass of the aeroplane:",
+    "options": [
+      "plus non-standard items such as lubricating oil, fire extinguishers, emergency oxygen equipment etc.",
+      "minus non-standard items such as lubricating oil, fire extinguishers, emergency oxygen equipment etc.",
+      "plus standard items such as unusable fluids, fire extinguishers, emergency oxygen equipment, supplementary electronics etc.",
+      "minus non-standard items such as unusable fluids, fire extinguishers, emergency oxygen and supplementary electronic equipment etc. Questions 1"
+    ],
+    "answer": 2,
+    "correct": "plus standard items such as unusable fluids, fire extinguishers, emergency oxygen equipment, supplementary electronics etc.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.11"
+    }
+  },
+  {
+    "id": "031-CH01-Q12",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The traffic load:",
+    "options": [
+      "includes passenger masses and baggage masses but excludes any non-revenue load",
+      "includes passenger masses, baggage masses and cargo masses but excludes any non-revenue load",
+      "includes passenger masses, baggage masses, cargo masses and any non- revenue load",
+      "includes passenger masses, baggage masses and any non-revenue load but excludes cargo"
+    ],
+    "answer": 2,
+    "correct": "includes passenger masses, baggage masses, cargo masses and any non- revenue load",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.12"
+    }
+  },
+  {
+    "id": "031-CH01-Q13",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The operating mass:",
+    "options": [
+      "is the take-off mass minus the traffic load",
+      "is the landing mass minus the traffic load",
+      "is the maximum zero fuel mass less the traffic load",
+      "is the take-off mass minus the basic empty mass and crew mass"
+    ],
+    "answer": 0,
+    "correct": "is the take-off mass minus the traffic load",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.13"
+    }
+  },
+  {
+    "id": "031-CH01-Q14",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The traffic load is:",
+    "options": [
+      "the zero fuel mass minus the dry operating mass",
+      "the take-off mass minus the sum of the dry operating mass and the total fuel load",
+      "the landing mass minus the sum of the dry operating mass and the mass of the remaining fuel",
+      "all the above"
+    ],
+    "answer": 3,
+    "correct": "all the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.14"
+    }
+  },
+  {
+    "id": "031-CH01-Q15",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The basic empty mass is the:",
+    "options": [
+      "MZFM minus both traffic load and the fuel load",
+      "take-off mass minus the traffic load and the fuel load",
+      "operating mass minus the crew, special equipment and fuel load",
+      "landing mass less traffic load"
+    ],
+    "answer": 2,
+    "correct": "operating mass minus the crew, special equipment and fuel load",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.15"
+    }
+  },
+  {
+    "id": "031-CH01-Q16",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "Is it possible to fly a certified aircraft at a regulated take-off mass with both a full traffic load and a full fuel load?",
+    "options": [
+      "It might be possible on some aircraft providing the mass and CG remain within limits",
+      "Yes, all aircraft are able to do this",
+      "No, it is not possible on any aeroplane",
+      "Only if the performance limited take-off mass is less than the structural limited take-off mass"
+    ],
+    "answer": 0,
+    "correct": "It might be possible on some aircraft providing the mass and CG remain within limits",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.16"
+    }
+  },
+  {
+    "id": "031-CH01-Q17",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "It is intended to fly a certified aircraft loaded to the MZFM and MSTOM:",
+    "options": [
+      "the CG must be within limits during take-off and landing",
+      "the CG limits must be in limits throughout the flight, including loading/ unloading",
+      "the CG does not have to be within limits during the whole of the flight",
+      "the CG does not have to be within limits during loading and unloading the aeroplane 1Questions"
+    ],
+    "answer": 1,
+    "correct": "the CG limits must be in limits throughout the flight, including loading/ unloading",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.17"
+    }
+  },
+  {
+    "id": "031-CH01-Q18",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "The term ‘baggage’ means:",
+    "options": [
+      "excess freight",
+      "any non-human, non-animal cargo",
+      "any freight or cargo not carried on the person",
+      "personal belongings"
+    ],
+    "answer": 0,
+    "correct": "excess freight",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.18"
+    }
+  },
+  {
+    "id": "031-CH01-Q19",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "Certified transport category aircraft with less than 10 seats:",
+    "options": [
+      "may simply accept a verbal mass from or on behalf of each passenger",
+      "may estimate the total mass of the passengers and add a pre-determined constant to account for hand baggage and clothing",
+      "may compute the actual mass of passengers and checked baggage",
+      "all the above"
+    ],
+    "answer": 3,
+    "correct": "all the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.19"
+    }
+  },
+  {
+    "id": "031-CH01-Q05-2",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "weighing must be carried out immediately prior to boarding and at an adjacent location",
+    "options": [
+      "1, 2 and 5 only",
+      "2 and 4 only",
+      "1, 2, 3 and 5 only",
+      "all the above"
+    ],
+    "answer": 3,
+    "correct": "all the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "031-CH01-Q04-2",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "holiday flights and holiday charters attract the same mass values",
+    "options": [
+      "1, 3 and 4 only",
+      "1 and 2 only",
+      "3 and 4 only",
+      "all the above Questions 1"
+    ],
+    "answer": 0,
+    "correct": "1, 3 and 4 only",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.4"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH01-Q05-3",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "standard masses are not available for freight",
+    "options": [
+      "1 only",
+      "1, 2 and 4 only",
+      "3 and 5 only",
+      "all the above"
+    ],
+    "answer": 3,
+    "correct": "all the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "031-CH01-Q05-4",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "baggage mass is categorized by gender",
+    "options": [
+      "1, 3 and 4 only",
+      "2, 3 and 5 only",
+      "3 and 4 only",
+      "all the above"
+    ],
+    "answer": 3,
+    "correct": "all the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "031-CH01-Q24",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "On any flight identified as carrying a significant number of passengers whose masses, including hand baggage, are expected to exceed the standard passenger mass the operator:",
+    "options": [
+      "must determine the actual mass of such passengers",
+      "must add an adequate mass increment to each of such passengers",
+      "must determine the actual masses of such passengers or add a standard increment to the Standard Mass Table value for each of these passengers",
+      "need only determine the actual masses or apply an increment if the take-off mass is likely to be exceeded"
+    ],
+    "answer": 2,
+    "correct": "must determine the actual masses of such passengers or add a standard increment to the Standard Mass Table value for each of these passengers",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.24"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH01-Q25",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "If standard mass tables are being used for checked baggage and a number of passengers check in baggage that is expected to exceed the standard baggage mass, the operator:",
+    "options": [
+      "must determine the actual masses of such baggage",
+      "must determine the actual mass of such baggage by weighing or by deducting an adequate mass increment",
+      "need make no alterations if the take-off mass is not likely to be exceeded",
+      "must determine the actual mass of such baggage by weighing or adding an adequate mass increment to the Standard Mass Table value for each item of such baggage 1Questions"
+    ],
+    "answer": 3,
+    "correct": "must determine the actual mass of such baggage by weighing or adding an adequate mass increment to the Standard Mass Table value for each item of such baggage 1Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.25"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH01-Q05-5",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "must include the aircraft commander’s signature to signify acceptance of the document",
+    "options": [
+      "all the above",
+      "2, 4 and 5 only",
+      "1, 4 and 5 only",
+      "1 and 3 only"
+    ],
+    "answer": 3,
+    "correct": "1 and 3 only",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "031-CH01-Q27",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "Once the M & B documentation has been signed prior to flight:",
+    "options": [
+      "no load alterations are allowed",
+      "documented last minute changes to the load may be incorporated",
+      "the documentation is not signed prior to flight",
+      "acceptable last minute changes to the load must be documented"
+    ],
+    "answer": 3,
+    "correct": "acceptable last minute changes to the load must be documented",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.27"
+    }
+  },
+  {
+    "id": "031-CH01-Q05-6",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "whenever minor repairs have been carried out",
+    "options": [
+      "1 and 3 only",
+      "1, 2 and 4 only",
+      "1, 2 and 3 only",
+      "1, 3 and 5 only"
+    ],
+    "answer": 3,
+    "correct": "1, 3 and 5 only",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "031-CH01-Q05-7",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "must comply with the maximum mass per cargo compartment",
+    "options": [
+      "1 and 2 only",
+      "1, 2, 4 and 5 only",
+      "1, 2, 3, 4 and 5",
+      "3, 4 and 5 only Questions 1"
+    ],
+    "answer": 3,
+    "correct": "3, 4 and 5 only Questions 1",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.5"
+    }
+  },
+  {
+    "id": "031-CH01-Q30",
+    "topic": "CH01",
+    "topicName": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+    "question": "Aircraft are usually weighed only when they enter the hangar for deep maintenance. This is because:",
+    "options": [
+      "they have to be stripped down to the basic mass condition which is labour intensive and time consuming",
+      "they have to be stripped down to the DOM condition which is labour intensive and time costly",
+      "it is the only time the hangar doors are fully closed",
+      "there would not be sufficient aircraft for the program otherwise"
+    ],
+    "answer": 0,
+    "correct": "they have to be stripped down to the basic mass condition which is labour intensive and time consuming",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 1,
+      "chapterTitle": "EU-OPS 1 Subpart J - Extract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3",
+      "page": 21,
+      "questionNumber": "1.30"
+    }
+  },
+  {
+    "id": "031-CH02-Q01",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Where is the reference datum?",
+    "options": [
+      "74 inches aft of the fwd CG position",
+      "80.4 inches aft of the rear CG position",
+      "87.7 inches aft of the rear CG position",
+      "39 inches forward of the firewall"
+    ],
+    "answer": 2,
+    "correct": "87.7 inches aft of the rear CG position",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.1"
+    }
+  },
+  {
+    "id": "031-CH02-Q02",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What are the CG limits?",
+    "options": [
+      "fwd limit = 74 inches to 80.4 inches",
+      "fwd limit = 74 inches, aft limit = 80.4 inches",
+      "fwd limit = 74 inches, aft limit = 87.7 inches",
+      "fwd limit = 74 inches to 80.4 inches and aft limit = 87.7 inches"
+    ],
+    "answer": 1,
+    "correct": "fwd limit = 74 inches, aft limit = 80.4 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.2"
+    }
+  },
+  {
+    "id": "031-CH02-Q03",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the CG at the BEM?",
+    "options": [
+      "77 inches",
+      "87 inches",
+      "77.7 metres",
+      "77.7 inches"
+    ],
+    "answer": 1,
+    "correct": "87 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.3"
+    }
+  },
+  {
+    "id": "031-CH02-Q04",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the structural load limit for the floor at baggage zone ‘C’?",
+    "options": [
+      "50 lb per square foot",
+      "100 lb per cubic foot",
+      "100 lb per square foot",
+      "100 kg per square inch"
+    ],
+    "answer": 2,
+    "correct": "100 lb per square foot",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.4"
+    }
+  },
+  {
+    "id": "031-CH02-Q05",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the distance of the main undercarriage from the firewall?",
+    "options": [
+      "97 inches",
+      "58 inches",
+      "87.7 inches",
+      "39 inches"
+    ],
+    "answer": 3,
+    "correct": "39 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.5"
+    }
+  },
+  {
+    "id": "031-CH02-Q06",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The aircraft has six seats. Assuming no other cargo or baggage, what is the maximum fuel that can be carried if all six seats are occupied and the mass of each occupant is 180 lb?",
+    "options": [
+      "50 lb but the CG would be dangerously out of limits",
+      "155 lb but the CG would be dangerously out of limits",
+      "50 lb and the CG would be in limits",
+      "155 lb and the CG would be in limits"
+    ],
+    "answer": 2,
+    "correct": "50 lb and the CG would be in limits",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.6"
+    }
+  },
+  {
+    "id": "031-CH02-Q07",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Where is the centroid of baggage zone B?",
+    "options": [
+      "108 inches from the datum",
+      "120 inches from the datum",
+      "150 inches from the datum",
+      "180 inches from the datum"
+    ],
+    "answer": 3,
+    "correct": "180 inches from the datum",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.7"
+    }
+  },
+  {
+    "id": "031-CH02-Q08",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Assuming the weight and access is not a problem, where can a box of mass 500 lb be positioned if the dimensions are 0.75 ft × 1.5 ft × 5 ft?",
+    "options": [
+      "In any of the baggage zones if placed on its smallest area",
+      "In zones ‘B’ or ‘C’ if placed on its largest area",
+      "In zone ‘C’ only if placed on its middle area",
+      "In zone ‘A’ only if placed on its largest area"
+    ],
+    "answer": 1,
+    "correct": "In zones ‘B’ or ‘C’ if placed on its largest area",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.8"
+    }
+  },
+  {
+    "id": "031-CH02-Q09",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Assuming the weight and access is not a problem, where can a cubic box of mass 500 lb be positioned if the dimensions are 3.15 ft?",
+    "options": [
+      "In any of the baggage zones",
+      "In zone ‘B’ or ‘C’ only",
+      "In zone ‘A’ only",
+      "In zone ‘C’ only"
+    ],
+    "answer": 1,
+    "correct": "In zone ‘B’ or ‘C’ only",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.9"
+    }
+  },
+  {
+    "id": "031-CH02-Q10",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If the landing mass is 3155 lb and the trip fuel was 40 gallons, what was the ZFM if the fuel tanks held 60 gallons of fuel prior to take-off?",
+    "options": [
+      "3001 lb",
+      "3035 lb",
+      "3098 lb",
+      "3111 lb"
+    ],
+    "answer": 0,
+    "correct": "3001 lb",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.10"
+    }
+  },
+  {
+    "id": "031-CH02-Q11",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the maximum ramp mass?",
+    "options": [
+      "3650 lb",
+      "3663 lb",
+      "3780 lb",
+      "3870 lb"
+    ],
+    "answer": 2,
+    "correct": "3780 lb",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.11"
+    }
+  },
+  {
+    "id": "031-CH02-Q12",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "How far is the main wheel from the aft CG limit?",
+    "options": [
+      "0.7 inches behind the rear datum",
+      "0.7 inches forward of the rear datum",
+      "6.6 inches forward of the rear datum",
+      "9.3 inches aft of the rear datum"
+    ],
+    "answer": 1,
+    "correct": "0.7 inches forward of the rear datum",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.12"
+    }
+  },
+  {
+    "id": "031-CH02-Q13",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "How far is the firewall from the fuel tank centroid?",
+    "options": [
+      "36 inches",
+      "37 inches",
+      "38 inches",
+      "39 inches 2Questions"
+    ],
+    "answer": 3,
+    "correct": "39 inches 2Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.13"
+    }
+  },
+  {
+    "id": "031-CH02-Q14",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If the total moment is less than the minimum moment allowed:",
+    "options": [
+      "useful load items must be shifted aft",
+      "useful load items must be shifted forward",
+      "forward load items must be increased",
+      "aft load items must be reduced"
+    ],
+    "answer": 2,
+    "correct": "forward load items must be increased",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.14"
+    }
+  },
+  {
+    "id": "031-CH02-Q15",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The CG is on the lower of the fwd CG limits:",
+    "options": [
+      "at a mass of 2500 lb and moment of 185 000 lb in",
+      "at a moment of 175 000 lb in and a mass of 2365 lb",
+      "at a moment of 192 000 lb in and a mass of 2594 lb",
+      "all the above 2Questions Self-assessment Questions for MEP1"
+    ],
+    "answer": 0,
+    "correct": "at a mass of 2500 lb and moment of 185 000 lb in",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.15"
+    }
+  },
+  {
+    "id": "031-CH02-Q01-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What performance class does the aircraft belong to?",
+    "options": [
+      "Performance Class ‘A’",
+      "Performance Class ‘B’",
+      "Performance Class ‘C’",
+      "Performance Class ‘D’"
+    ],
+    "answer": 2,
+    "correct": "Performance Class ‘C’",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.1"
+    }
+  },
+  {
+    "id": "031-CH02-Q02-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Where is the reference datum?",
+    "options": [
+      "78.4 inches forward of the wing leading edge at the inboard edge of the inboard fuel tank",
+      "25.3 inches forward of the nose wheel",
+      "109.8 inches forward of the main wheel",
+      "All the above"
+    ],
+    "answer": 1,
+    "correct": "25.3 inches forward of the nose wheel",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.2"
+    }
+  },
+  {
+    "id": "031-CH02-Q03-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The main wheel is:",
+    "options": [
+      "19 inches forward of the fwd CG limit at the maximum take-off mass",
+      "27.8 inches behind the fwd CG limit at a take-off mass of 3400 lb",
+      "15.2 inches forward of the rear CG limit at the maximum take-off mass",
+      "all the above"
+    ],
+    "answer": 1,
+    "correct": "27.8 inches behind the fwd CG limit at a take-off mass of 3400 lb",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.3"
+    }
+  },
+  {
+    "id": "031-CH02-Q04-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The nose wheel is:",
+    "options": [
+      "56.7 inches forward of the fwd CG limit at maximum take-off mass",
+      "65.5 inches forward of the fwd CG limit at maximum take-off mass",
+      "69.3 inches aft of the rear CG limit at maximum take-off mass",
+      "all the above"
+    ],
+    "answer": 2,
+    "correct": "69.3 inches aft of the rear CG limit at maximum take-off mass",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.4"
+    }
+  },
+  {
+    "id": "031-CH02-Q05-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the minimum fuel mass that must be consumed if the aircraft, having become airborne at maximum weight, decides to abort the flight?",
+    "options": [
+      "1260 lb",
+      "280 lb",
+      "237 lb",
+      "202 lb"
+    ],
+    "answer": 3,
+    "correct": "202 lb",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.5"
+    }
+  },
+  {
+    "id": "031-CH02-Q06-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If the pilot has a mass of 200 lb, what is the maximum traffic load?",
+    "options": [
+      "1060 lb",
+      "1600 lb",
+      "1006 lb",
+      "6001 lb"
+    ],
+    "answer": 2,
+    "correct": "1006 lb",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.6"
+    }
+  },
+  {
+    "id": "031-CH02-Q07-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Assuming the maximum zero fuel mass and maximum take-off mass, what fuel load can be carried?",
+    "options": [
+      "38.9 imperial gallons",
+      "46.6 US gallons",
+      "176.8 litres",
+      "Any one of the above"
+    ],
+    "answer": 3,
+    "correct": "Any one of the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.7"
+    }
+  },
+  {
+    "id": "031-CH02-Q08-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "A box of mass 100 lb is to be transported. The box dimensions are 9 × 9 × 12 inches. Which zones can it be carried in?",
+    "options": [
+      "All zones, both the mass and structural loading are within limits",
+      "Zones 2 and 3 only",
+      "No zones, both the mass and structural loading would be exceeded",
+      "No zones, the structural loading would be exceeded"
+    ],
+    "answer": 1,
+    "correct": "Zones 2 and 3 only",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.8"
+    }
+  },
+  {
+    "id": "031-CH02-Q09-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "A box of mass 360 lb is to be transported. The dimensions of the box are 1.7 ft × 1.7 ft × 1.8 ft. Which zones can it be carried in?",
+    "options": [
+      "Zones 2 and 3 only but placed on the 1.7 × 1.7 face",
+      "Zones 2 and 3 only but placed on the 1.7 × 1.8 face",
+      "No zones, both the mass and structural loading would be exceeded",
+      "No zones, the structural loading would be exceeded"
+    ],
+    "answer": 1,
+    "correct": "Zones 2 and 3 only but placed on the 1.7 × 1.8 face",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.9"
+    }
+  },
+  {
+    "id": "031-CH02-Q10-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Assuming floor loading limits are acceptable, how much freight and fuel load can be carried for MSTOM if the pilot’s mass was 200 lb?",
+    "options": [
+      "A full load in each zone plus 380 lb of fuel",
+      "50 lb in zones 1 or 4 but full loads in each of the other zones, plus 280 lb of fuel",
+      "350 lb load in zone 4 but full loads in all the other zones, plus 280 lb of fuel d A full freight load in each zone plus 280 lb of fuel"
+    ],
+    "answer": 0,
+    "correct": "A full load in each zone plus 380 lb of fuel",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.10"
+    }
+  },
+  {
+    "id": "031-CH02-Q11-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the maximum fuel tank capacity?",
+    "options": [
+      "Not given",
+      "123 US gallons",
+      "46.6 US gallons",
+      "TOM minus ZFM"
+    ],
+    "answer": 2,
+    "correct": "46.6 US gallons",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.11"
+    }
+  },
+  {
+    "id": "031-CH02-Q12-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If the aircraft is at MSTOM with full fuel tanks and a pilot of mass 200 lb, what traffic load can be carried?",
+    "options": [
+      "Nil",
+      "579 lb providing at least 20.5 gallons of fuel are consumed in start, taxi and flight",
+      "625 lb providing at least 43.3 gallons of fuel are consumed in start, taxi and flight",
+      "759 lb providing at least 59.5 gallons of fuel are consumed in start, taxi and flight"
+    ],
+    "answer": 1,
+    "correct": "579 lb providing at least 20.5 gallons of fuel are consumed in start, taxi and flight",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.12"
+    }
+  },
+  {
+    "id": "031-CH02-Q13-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The CG when the TOM is 4300 lb and the corresponding moment is 408 500 lb in is:",
+    "options": [
+      "95 inches",
+      "59 inches",
+      "0.4 inches tail heavy",
+      "0.6 inches rear of the aft limit"
+    ],
+    "answer": 3,
+    "correct": "0.6 inches rear of the aft limit",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.13"
+    }
+  },
+  {
+    "id": "031-CH02-Q14-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If the CG is 86 inches and the TOM is 4100 lb the aircraft is:",
+    "options": [
+      "just on the forward CG limit",
+      "just outside the forward CG limit",
+      "just inside the aft CG limit",
+      "within the two forward limits 2Questions Self-assessment Questions for MRJT1"
+    ],
+    "answer": 2,
+    "correct": "just inside the aft CG limit",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.14"
+    }
+  },
+  {
+    "id": "031-CH02-Q01-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the total length of the fuselage?",
+    "options": [
+      "1365 inches",
+      "1375 inches",
+      "1387 inches",
+      "1395 inches"
+    ],
+    "answer": 2,
+    "correct": "1387 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.1"
+    }
+  },
+  {
+    "id": "031-CH02-Q02-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "How far is the front spar from the datum?",
+    "options": [
+      "562 inches",
+      "540 inches",
+      "500 inches",
+      "458 inches"
+    ],
+    "answer": 1,
+    "correct": "540 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.2"
+    }
+  },
+  {
+    "id": "031-CH02-Q03-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the distance between the two main access doors?",
+    "options": [
+      "940 inches",
+      "947 inches",
+      "974 inches",
+      "984 inches"
+    ],
+    "answer": 1,
+    "correct": "947 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.3"
+    }
+  },
+  {
+    "id": "031-CH02-Q04-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "How far is the leading edge of the mean aerodynamic chord from the datum?",
+    "options": [
+      "540 inches forward of the datum",
+      "589.5 inches forward of the datum",
+      "625.6 inches aft of the datum",
+      "627.5 inches aft of the datum"
+    ],
+    "answer": 2,
+    "correct": "625.6 inches aft of the datum",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.4"
+    }
+  },
+  {
+    "id": "031-CH02-Q05-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the length of the mean aerodynamic chord?",
+    "options": [
+      "104.5 inches",
+      "114.5 inches",
+      "124.5 inches",
+      "134.5 inches"
+    ],
+    "answer": 3,
+    "correct": "134.5 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.5"
+    }
+  },
+  {
+    "id": "031-CH02-Q06-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What moment change occurs when the flaps are fully retracted from the 15 degree position?",
+    "options": [
+      "A reduction of 14 kg.in",
+      "An increase of 14 kg.in",
+      "A reduction of 14 000 kg.in",
+      "An increase of 14 000 kg.in"
+    ],
+    "answer": 2,
+    "correct": "A reduction of 14 000 kg.in",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.6"
+    }
+  },
+  {
+    "id": "031-CH02-Q07-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What change in moment occurs when the flaps are retracted from 40 degrees to 5 degrees?",
+    "options": [
+      "A negative moment of 5 kg.in",
+      "A negative moment of 11 kg.in",
+      "A negative moment of 16 kg.in",
+      "A negative moment of 5000 kg.in"
+    ],
+    "answer": 3,
+    "correct": "A negative moment of 5000 kg.in",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.7"
+    }
+  },
+  {
+    "id": "031-CH02-Q08-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What stabilizer trim setting is required for take-off when the CG is 19% MAC for 5 degrees of take-off flap?",
+    "options": [
+      "2.75",
+      "3.75",
+      "4.75",
+      "5.75"
+    ],
+    "answer": 1,
+    "correct": "3.75",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.8"
+    }
+  },
+  {
+    "id": "031-CH02-Q09-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the maximum structural take-off mass?",
+    "options": [
+      "63 060 kg",
+      "62 800 kg",
+      "54 900 kg",
+      "51 300 kg"
+    ],
+    "answer": 1,
+    "correct": "62 800 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.9"
+    }
+  },
+  {
+    "id": "031-CH02-Q10-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the CG range for maximum zero fuel mass?",
+    "options": [
+      "8% MAC to 27% MAC",
+      "12%MAC to 20% MAC",
+      "7.5% MAC to 27.5% MAC",
+      "8.5% MAC to 26% MAC"
+    ],
+    "answer": 0,
+    "correct": "8% MAC to 27% MAC",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.10"
+    }
+  },
+  {
+    "id": "031-CH02-Q11-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Assuming the MZFM, what is the maximum allowable fuel mass for take-off?",
+    "options": [
+      "10 015 kg",
+      "10 150 kg",
+      "11 500 kg",
+      "15 000 kg"
+    ],
+    "answer": 2,
+    "correct": "11 500 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.11"
+    }
+  },
+  {
+    "id": "031-CH02-Q12-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Assuming the standard masses have been used for both passengers and baggage, what is the mass of a full passenger and baggage load?",
+    "options": [
+      "13 027 kg",
+      "13 677 kg",
+      "14 127 kg",
+      "15 127 kg"
+    ],
+    "answer": 1,
+    "correct": "13 677 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.12"
+    }
+  },
+  {
+    "id": "031-CH02-Q13-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the allowable hold baggage load for an aircraft with a full passenger complement?",
+    "options": [
+      "1533 kg",
+      "1633 kg",
+      "1733 kg",
+      "1833 kg"
+    ],
+    "answer": 3,
+    "correct": "1833 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.13"
+    }
+  },
+  {
+    "id": "031-CH02-Q14-3",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the underload if only maximum passenger hold baggage is carried?",
+    "options": [
+      "3305 kg - 1833 kg = 1472 kg",
+      "4187 kg - 1833 kg = 2354 kg",
+      "7492 kg - 1833 kg = 5659 kg",
+      "9247 kg - 1833 kg = 7414 kg 2Questions"
+    ],
+    "answer": 2,
+    "correct": "7492 kg - 1833 kg = 5659 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.14"
+    }
+  },
+  {
+    "id": "031-CH02-Q15-2",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If the crew mass is 450 kg and the Zero Fuel Mass is 51 300 kg, what is the Basic Empty Mass if a full traffic load is carried?",
+    "options": [
+      "31 514 kg",
+      "31 773 kg",
+      "37 713 kg",
+      "33 177 kg"
+    ],
+    "answer": 0,
+    "correct": "31 514 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.15"
+    }
+  },
+  {
+    "id": "031-CH02-Q16",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Using the values for the data given in the Loading Manual, would the aircraft be able to carry both a full fuel load and a full traffic load at take-off?",
+    "options": [
+      "No.",
+      "Yes, providing the BEM was not more than 31 145 kg.",
+      "Yes, providing the BEM was not less than 31 451 kg.",
+      "Yes, providing the BEM was not more than 31 514 kg."
+    ],
+    "answer": 0,
+    "correct": "No.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.16"
+    }
+  },
+  {
+    "id": "031-CH02-Q17",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If the DOM is given as 34 300 kg and the aircraft has a full load of passengers and baggage, what additional cargo mass could it carry i.e. what is the underload?",
+    "options": [
+      "None.",
+      "3123 kg.",
+      "3223 kg.",
+      "3323 kg."
+    ],
+    "answer": 3,
+    "correct": "3323 kg.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.17"
+    }
+  },
+  {
+    "id": "031-CH02-Q18",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the maximum usable fuel quantity?",
+    "options": [
+      "5311 US gallons.",
+      "5294 US gallons.",
+      "5123 US gallons.",
+      "5032 US gallons."
+    ],
+    "answer": 1,
+    "correct": "5294 US gallons.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.18"
+    }
+  },
+  {
+    "id": "031-CH02-Q19",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the maximum usable fuel mass?",
+    "options": [
+      "16 092 kg.",
+      "16 078 kg.",
+      "16 064 kg.",
+      "16 040 kg."
+    ],
+    "answer": 3,
+    "correct": "16 040 kg.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.19"
+    }
+  },
+  {
+    "id": "031-CH02-Q20",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the allowable start and taxi fuel?",
+    "options": [
+      "160 kg.",
+      "260 kg.",
+      "360 kg.",
+      "460 kg."
+    ],
+    "answer": 1,
+    "correct": "260 kg.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.20"
+    }
+  },
+  {
+    "id": "031-CH02-Q21",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What are the preferred zones for passenger loads if the pax load is low?",
+    "options": [
+      "Zones E, F and G.",
+      "Zones C, D and E.",
+      "Zones B, C and D.",
+      "A, B and C."
+    ],
+    "answer": 2,
+    "correct": "Zones B, C and D.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.21"
+    }
+  },
+  {
+    "id": "031-CH02-Q22",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "How many seats are there in zone B?",
+    "options": [
+      "15",
+      "18",
+      "21",
+      "24"
+    ],
+    "answer": 1,
+    "correct": "18",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.22"
+    }
+  },
+  {
+    "id": "031-CH02-Q23",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The leading edge of the MAC is given as 625.6 inches aft of the datum. What is the distance of the CG from the datum if it is found to be 16% of the MAC?",
+    "options": [
+      "547 inches.",
+      "647 inches.",
+      "747 inches.",
+      "674 inches."
+    ],
+    "answer": 1,
+    "correct": "647 inches.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.23"
+    }
+  },
+  {
+    "id": "031-CH02-Q24",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The CG is found to be 652.5 inches aft of the datum. What percentage is the CG of the MAC?",
+    "options": [
+      "10%.",
+      "15%.",
+      "20%.",
+      "25%."
+    ],
+    "answer": 2,
+    "correct": "20%.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.24"
+    }
+  },
+  {
+    "id": "031-CH02-Q25",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "If a passenger moves from a seat position corresponding to the balance arm at zone D to a position corresponding to the balance arm at zone F, what distance will the passenger have travelled and how many seat rows will he have passed?",
+    "options": [
+      "255 inches and 8 seat rows.",
+      "260 inches and 7 seat rows.",
+      "265 inches and 6 seat rows.",
+      "270 inches and 5 seat rows."
+    ],
+    "answer": 0,
+    "correct": "255 inches and 8 seat rows.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.25"
+    }
+  },
+  {
+    "id": "031-CH02-Q26",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The balance arm for each of the seat zones is measured from the datum to:",
+    "options": [
+      "the front border line of the zone.",
+      "the centre line of the zone.",
+      "the rear border line of the zone.",
+      "the front border line of the next zone in sequence."
+    ],
+    "answer": 1,
+    "correct": "the centre line of the zone.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.26"
+    }
+  },
+  {
+    "id": "031-CH02-Q27",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the maximum and minimum running load of a box of mass 500 kg and dimensions of 1 m × 1.2 m × 1.2 m?",
+    "options": [
+      "12.7 kg/in and 10.6 kg/in.",
+      "10 kg/in and 12.4 kg/in.",
+      "11 kg/in and 9.5 kg/in.",
+      "15 kg/in and 13.1 kg/in."
+    ],
+    "answer": 0,
+    "correct": "12.7 kg/in and 10.6 kg/in.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.27"
+    }
+  },
+  {
+    "id": "031-CH02-Q28",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the maximum and minimum distribution load intensity for a box of mass 500 kg and dimensions of 1 m × 1.2 m × 1.2 m?",
+    "options": [
+      "50.5 kg/sq ft and 40.6 kg/sq ft.",
+      "47.3 kg/sq ft and 37.7 kg/sq ft.",
+      "45.1 kg/sq ft and 35.8 kg/sq ft.",
+      "38.7 kg/sq ft and 32.3 kg/sq ft. 2Questions"
+    ],
+    "answer": 3,
+    "correct": "38.7 kg/sq ft and 32.3 kg/sq ft. 2Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.28"
+    }
+  },
+  {
+    "id": "031-CH02-Q29",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "All other parameters being acceptable, a box with a maximum and minimum running load of 12 kg/in and 7 kg/in and a mass of 800 kg can be fitted into:",
+    "options": [
+      "any compartment of either the forward or aft cargo compartment.",
+      "the front section of the aft cargo compartment or the rear section of the forward cargo compartment.",
+      "the rear section of the forward cargo compartment or the rear section of the aft cargo compartment.",
+      "the centre section of the forward cargo compartment only."
+    ],
+    "answer": 1,
+    "correct": "the front section of the aft cargo compartment or the rear section of the forward cargo compartment.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.29"
+    }
+  },
+  {
+    "id": "031-CH02-Q30",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "A box with a mass of 500 kg and dimensions 0.8 m and 0.9 m × 1.3 m has a maximum and minimum distribution load intensity of:",
+    "options": [
+      "64.6 kg/sq ft max and 39.7 kg/sq ft min.",
+      "39.7 kg/sq ft max and 64.6 kg/sq ft min.",
+      "44.7 kg/sq ft max and 39.7 kg/sq ft min.",
+      "64.6 kg/sq ft max and 44.7 kg/sq ft min."
+    ],
+    "answer": 0,
+    "correct": "64.6 kg/sq ft max and 39.7 kg/sq ft min.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.30"
+    }
+  },
+  {
+    "id": "031-CH02-Q31",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The maximum freight mass allowed is:",
+    "options": [
+      "17 017 lb.",
+      "16 520 lb.",
+      "16 017 lb.",
+      "15 517 lb."
+    ],
+    "answer": 1,
+    "correct": "16 520 lb.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.31"
+    }
+  },
+  {
+    "id": "031-CH02-Q32",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Assuming all other parameters are acceptable, a box with a mass of 500 kg and with equal sides of 8.5 ft would fit into:",
+    "options": [
+      "either the front or rear cargo compartment.",
+      "the forward cargo compartment only.",
+      "neither cargo compartment.",
+      "the aft cargo compartment only."
+    ],
+    "answer": 3,
+    "correct": "the aft cargo compartment only.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.32"
+    }
+  },
+  {
+    "id": "031-CH02-Q33",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The front compartment of the front cargo hold is situated below:",
+    "options": [
+      "passenger zone A.",
+      "passenger zone B.",
+      "passenger zone C.",
+      "passenger zone D."
+    ],
+    "answer": 0,
+    "correct": "passenger zone A.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.33"
+    }
+  },
+  {
+    "id": "031-CH02-Q34",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The balance arm of the centroid of the forward hold compartment is:",
+    "options": [
+      "228 inches.",
+      "midway between 228 inches and 286 inches.",
+      "midway between 286 inches and 343 inches.",
+      "367.9 inches."
+    ],
+    "answer": 3,
+    "correct": "367.9 inches.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.34"
+    }
+  },
+  {
+    "id": "031-CH02-Q35",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The maximum distribution load intensity for the cargo compartments is:",
+    "options": [
+      "68 lb per sq ft.",
+      "68 kg per sq metre.",
+      "68 kg per sq in.",
+      "68 kg per sq ft."
+    ],
+    "answer": 3,
+    "correct": "68 kg per sq ft.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.35"
+    }
+  },
+  {
+    "id": "031-CH02-Q36",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Between 44 000 kg and 63 000 kg the rear CG limit as a percentage of the MAC:",
+    "options": [
+      "is constant at 28%.",
+      "increases from 28% to 29.5%.",
+      "decreases from 28% to 26%.",
+      "decreases from 28% to 9%. Referring to CAP 696, Section 4 (MRJT1), in particular Figure 4.13, answe questions 37 to 49 inclusive:"
+    ],
+    "answer": 2,
+    "correct": "decreases from 28% to 26%.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.36"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH02-Q37",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The traffic load is:",
+    "options": [
+      "39 800 kg obtained from ZFM, 51 300 kg less fuel mass 11 500 kg.",
+      "obtained from the sum of pax mass plus baggage mass plus total cargo compartment mass.",
+      "13 370 kg obtained from 10 920 kg pax mass plus 2450 kg baggage mass plus 630 kg cargo mass.",
+      "13 370 kg obtained from 10 920 kg pax mass, 1820 kg baggage mass and 630 kg cargo mass."
+    ],
+    "answer": 3,
+    "correct": "13 370 kg obtained from 10 920 kg pax mass, 1820 kg baggage mass and 630 kg cargo mass.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.37"
+    }
+  },
+  {
+    "id": "031-CH02-Q38",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The cargo distribution in section 4 is:",
+    "options": [
+      "1220 kg.",
+      "630 kg.",
+      "1850 kg.",
+      "1820 kg plus 630 kg."
+    ],
+    "answer": 1,
+    "correct": "630 kg.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.38"
+    }
+  },
+  {
+    "id": "031-CH02-Q39",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The actual take-off mass is:",
+    "options": [
+      "51 300 kg ZFM plus 14 500 kg take-off fuel.",
+      "62 800 kg less 8500 kg trip fuel.",
+      "53 670 kg less 14 500 kg take-off fuel.",
+      "47 670 kg ZFM plus 14 500 kg take-off fuel mass."
+    ],
+    "answer": 3,
+    "correct": "47 670 kg ZFM plus 14 500 kg take-off fuel mass.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.39"
+    }
+  },
+  {
+    "id": "031-CH02-Q40",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The landing mass is:",
+    "options": [
+      "62 800 kg take-off mass less 8500 kg trip fuel.",
+      "62 170 kg take-off mass less 8500 kg trip fuel.",
+      "62 170 kg take-off mass plus 8500 kg trip fuel.",
+      "62 800 kg take-off mass plus 8500 kg trip fuel."
+    ],
+    "answer": 1,
+    "correct": "62 170 kg take-off mass less 8500 kg trip fuel.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.40"
+    }
+  },
+  {
+    "id": "031-CH02-Q41",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "In order to determine the underload the pilot starts by selecting the lowest mass from the three key masses given. The key masses are:",
+    "options": [
+      "dry operating mass, maximum zero fuel mass and take-off mass.",
+      "maximum zero fuel mass, take-off mass and landing mass.",
+      "dry operating mass, maximum zero fuel mass and landing mass.",
+      "traffic load, take-off mass and landing mass."
+    ],
+    "answer": 1,
+    "correct": "maximum zero fuel mass, take-off mass and landing mass.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.41"
+    }
+  },
+  {
+    "id": "031-CH02-Q42",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "From the figures given, if the actual take-off fuel mass (14 500 kg) was added to the Maximum Zero Fuel Mass the aircraft would be:",
+    "options": [
+      "below the maximum take-off mass by 350 kg.",
+      "over the maximum take-off mass by 530 kg.",
+      "over the maximum take-off mass by 3000 kg.",
+      "below the maximum take-off mass by 630 kg. 2Questions"
+    ],
+    "answer": 2,
+    "correct": "over the maximum take-off mass by 3000 kg.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.42"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH02-Q43",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "The actual underload for the aircraft after the traffic load and fuel load have been accounted for is:",
+    "options": [
+      "zero.",
+      "720 kg.",
+      "630 kg.",
+      "960 kg."
+    ],
+    "answer": 2,
+    "correct": "630 kg.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.43"
+    }
+  },
+  {
+    "id": "031-CH02-Q44",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the Dry Operating Index?",
+    "options": [
+      "45",
+      "12",
+      "54",
+      "10"
+    ],
+    "answer": 0,
+    "correct": "45",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.44"
+    }
+  },
+  {
+    "id": "031-CH02-Q45",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What are the seat row numbers in pax zone ‘Oc’?",
+    "options": [
+      "4 – 6",
+      "6 – 8",
+      "7 – 10",
+      "8 -13"
+    ],
+    "answer": 2,
+    "correct": "7 – 10",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.45"
+    }
+  },
+  {
+    "id": "031-CH02-Q46",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "What is the Take-off Mass as a percentage of the MAC?",
+    "options": [
+      "18.3%.",
+      "19.3%.",
+      "20.3%.",
+      "21.3%."
+    ],
+    "answer": 0,
+    "correct": "18.3%.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.46"
+    }
+  },
+  {
+    "id": "031-CH02-Q47",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "Prior to take-off there is a change in destination and so the pilot decides to take 2000 kg of fuel less. Using the Load and Trim Sheet, calculate the new Take-off Mass and CG position:",
+    "options": [
+      "can not be calculated because the landing mass will be too high.",
+      "60 800 kg take-off mass and CG 17.5% MAC.",
+      "60 170 kg take-off mass and CG 18.8% MAC.",
+      "60 170 kg take-off mass and 19.3% MAC."
+    ],
+    "answer": 3,
+    "correct": "60 170 kg take-off mass and 19.3% MAC.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.47"
+    }
+  },
+  {
+    "id": "031-CH02-Q48",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "When adjusting the CG index for the fuel load, why is the line moved to the left as a minus index?",
+    "options": [
+      "Because the fuel will be consumed in flight.",
+      "Because the fuel is given a minus index in the fuel index correction table.",
+      "Because the centroid of the tanks is behind the CG position.",
+      "Because the graph would run out of range."
+    ],
+    "answer": 1,
+    "correct": "Because the fuel is given a minus index in the fuel index correction table.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.48"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH02-Q49",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "For a fuel mass of 11 800 kg the index is:",
+    "options": [
+      "minus 4.5.",
+      "minus 5.7.",
+      "minus 6.3.",
+      "none of the above."
+    ],
+    "answer": 2,
+    "correct": "minus 6.3.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.49"
+    }
+  },
+  {
+    "id": "031-CH02-Q50",
+    "topic": "CH02",
+    "topicName": "Definitions and Calculations",
+    "question": "A scheduled flight of three hours estimated flight time, within Europe, is being planned. Calculate the maximum mass of freight that may be loaded in the following circumstances: Structural limited take-off mass 62 800 kg Structural limited landing mass 54 900 kg MZFM 51 300 kg Dry Operating Mass 34 960 kg Fuel on board at ramp 5 800 kg Taxi fuel 450 kg Trip fuel 10 200 kg Passengers (adults each 84 kg) 115 Passengers (children each 35 kg) 6 Flight crew (each 85 kg) 2 Cabin crew (each 75 kg) 3 Standard baggage for each passenger 13 kg",
+    "options": [
+      "4647 kg.",
+      "4102 kg.",
+      "1047 kg.",
+      "5545 kg."
+    ],
+    "answer": 2,
+    "correct": "1047 kg.",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 2,
+      "chapterTitle": "Definitions and Calculations",
+      "page": 84,
+      "questionNumber": "2.50"
+    }
+  },
+  {
+    "id": "031-CH03-Q01",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Define the useful load:",
+    "options": [
+      "traffic load plus dry operating mass",
+      "traffic load plus usable fuel mass",
+      "dry operating mass plus usable fuel load",
+      "that part of the traffic load which generates revenue"
+    ],
+    "answer": 1,
+    "correct": "traffic load plus usable fuel mass",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.1"
+    }
+  },
+  {
+    "id": "031-CH03-Q02",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Determine the position of the CG as a percentage of the MAC given that the balance arm of the CG is 724 and the MAC balance arms are 517 to 1706.",
+    "options": [
+      "14.2%",
+      "15.3%",
+      "16.3%",
+      "17.4%"
+    ],
+    "answer": 3,
+    "correct": "17.4%",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.2"
+    }
+  },
+  {
+    "id": "031-CH03-Q03",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The distance from the datum to the CG is:",
+    "options": [
+      "the index",
+      "the moment",
+      "the balance arm",
+      "the station"
+    ],
+    "answer": 2,
+    "correct": "the balance arm",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.3"
+    }
+  },
+  {
+    "id": "031-CH03-Q04",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Use CAP 696, MRJT1, fig 4.9. What is the balance arm, the maximum compartment load and the running load for the most aft compartment of the fwd cargo hold?",
+    "options": [
+      "421.5 cm 3305 kg 13.12 kg per inch",
+      "1046.5 inches 711 kg 7.18 kg per kg",
+      "421.5 inches 2059 kg 13.12 kg per inch",
+      "1046.5 m 711 kg 7.18 kg per in"
+    ],
+    "answer": 2,
+    "correct": "421.5 inches 2059 kg 13.12 kg per inch",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.4"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH03-Q05",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "If the maximum structural landing mass is exceeded:",
+    "options": [
+      "the aircraft will be unable to get airborne",
+      "the undercarriage could collapse on landing",
+      "no damage will occur providing the aircraft is within the regulated landing mass",
+      "no damage will occur providing the aircraft is within the performance limited landing mass"
+    ],
+    "answer": 3,
+    "correct": "no damage will occur providing the aircraft is within the performance limited landing mass",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.5"
+    }
+  },
+  {
+    "id": "031-CH03-Q06",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Use CAP 696, MRJT1 as appropriate. Prior to departure an MRJT is loaded with maximum fuel of 20 100 L at an SG of 0.78. Calculate the maximum allowable traffic load that can be carried given the following data: PLTOM 62 800 kg PLLM 54 200 kg DOM 34 930 kg Taxi fuel 250 kg Trip fuel 9 250 kg Contingency and holding fuel 850 kg Alternate fuel 700 kg",
+    "options": [
+      "13 092 kg",
+      "12 442 kg",
+      "16 370 kg",
+      "16 842 kg 3Questions"
+    ],
+    "answer": 3,
+    "correct": "16 842 kg 3Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.6"
+    }
+  },
+  {
+    "id": "031-CH03-Q07",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Use CAP 696, fig 4.13. Assuming the fuel index moves minus 5.7 from the ZFM index, what is the take-off CG as a percentage of the MAC?",
+    "options": [
+      "20.1%",
+      "19.1%",
+      "23.0%",
+      "18.2%"
+    ],
+    "answer": 1,
+    "correct": "19.1%",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.7"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH03-Q04-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "stalling speed will increase",
+    "options": [
+      "all statements are correct",
+      "statement 3 only is correct",
+      "statements 1 and 4 only are correct",
+      "statement 4 only is correct"
+    ],
+    "answer": 2,
+    "correct": "statements 1 and 4 only are correct",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.4"
+    }
+  },
+  {
+    "id": "031-CH03-Q09",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Due to a mistake in the load sheet the aeroplane is 1000 kg heavier than you believe it to be. As a consequence:",
+    "options": [
+      "V 1 will be later",
+      "V MU will be later",
+      "V R will be later",
+      "V 1, VMU, VR will all occur earlier"
+    ],
+    "answer": 2,
+    "correct": "V R will be later",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.9"
+    }
+  },
+  {
+    "id": "031-CH03-Q10",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "If the aeroplane was neutrally stable this would suggest that:",
+    "options": [
+      "the CG is forward",
+      "the CG is in mid range",
+      "the CG is on the rear limit",
+      "the CG is behind the rear limit"
+    ],
+    "answer": 1,
+    "correct": "the CG is in mid range",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.10"
+    }
+  },
+  {
+    "id": "031-CH03-Q11",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The CG position is:",
+    "options": [
+      "set by the pilot",
+      "set by the manufacturer",
+      "able to exist within a range",
+      "fixed"
+    ],
+    "answer": 3,
+    "correct": "fixed",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.11"
+    }
+  },
+  {
+    "id": "031-CH03-Q12",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Which of the following has the least effect on the CG?",
+    "options": [
+      "Cabin crew members performing their normal duties",
+      "Fuel usage",
+      "Stabilator trim setting",
+      "Mass added or removed at the neutral point"
+    ],
+    "answer": 2,
+    "correct": "Stabilator trim setting",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.12"
+    }
+  },
+  {
+    "id": "031-CH03-Q13",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Using the data for the MRJT 1 in CAP 696, what is the CG as a percentage of the MAC if the CG is 650 inches from the datum?",
+    "options": [
+      "17.03%",
+      "18.14%",
+      "19.25%",
+      "20.36%"
+    ],
+    "answer": 2,
+    "correct": "19.25%",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.13"
+    }
+  },
+  {
+    "id": "031-CH03-Q14",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The datum has to be along the longitudinal axis:",
+    "options": [
+      "between the nose and the tail",
+      "between the leading and trailing edge of the MAC",
+      "but does not have to be between the nose and the tail",
+      "at the firewall"
+    ],
+    "answer": 3,
+    "correct": "at the firewall",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.14"
+    }
+  },
+  {
+    "id": "031-CH03-Q15",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The CG is:",
+    "options": [
+      "the point on the aircraft where the datum is located",
+      "the point on the aircraft at which gravity appears to act",
+      "the point on the aircraft from where the dihedral angle is measured",
+      "the point on the aircraft where the lift acts through"
+    ],
+    "answer": 0,
+    "correct": "the point on the aircraft where the datum is located",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.15"
+    }
+  },
+  {
+    "id": "031-CH03-Q16",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The aircraft basic mass and CG position details are found on:",
+    "options": [
+      "the weighing schedule and the aeroplane must be re-weighed if equipment change causes a change in mass or balance",
+      "on the loading manifest and is DOM – traffic load",
+      "on the loading manifest and is ZFM – useful load",
+      "on the weighing schedule and in the aeroplane technical log, and are adjusted to take account of any mass changes"
+    ],
+    "answer": 2,
+    "correct": "on the loading manifest and is ZFM – useful load",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.16"
+    }
+  },
+  {
+    "id": "031-CH03-Q17",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "When determining the mass of fuel/oil and the value of the SG is not known, the value to use is:",
+    "options": [
+      "determined by the operator (and laid down in the aeroplane OPS Manual. A pilot simply has to look it up)",
+      "set out in EU-OPS Section 1 Subpart J",
+      "determined by the aviation authority",
+      "determined by the pilot"
+    ],
+    "answer": 2,
+    "correct": "determined by the aviation authority",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.17"
+    }
+  },
+  {
+    "id": "031-CH03-Q18",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "In mass and balance terms, what is an index?",
+    "options": [
+      "A cut down version of a force",
+      "A moment divided by a constant",
+      "A moment divided by a mass",
+      "A mass divided by a moment"
+    ],
+    "answer": 1,
+    "correct": "A moment divided by a constant",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.18"
+    }
+  },
+  {
+    "id": "031-CH03-Q19",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Standard masses for baggage can be used when there are:",
+    "options": [
+      "9 seats or more",
+      "20 seats or more",
+      "30 seats or more",
+      "less than 30 seats 3Questions"
+    ],
+    "answer": 1,
+    "correct": "20 seats or more",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.19"
+    }
+  },
+  {
+    "id": "031-CH03-Q20",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "What is the zero fuel mass?",
+    "options": [
+      "MSTOM minus fuel to destination minus fuel to alternative airfield",
+      "Maximum allowable mass of the aircraft with no usable fuel on board",
+      "Operating mass minus the fuel load",
+      "Actual loaded mass of the aircraft with no usable fuel on board"
+    ],
+    "answer": 2,
+    "correct": "Operating mass minus the fuel load",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.20"
+    }
+  },
+  {
+    "id": "031-CH03-Q05-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "brake fade could occur",
+    "options": [
+      "all the answers are correct",
+      "3 and 4 only are correct",
+      "2, 3, 4 and 5 only are correct",
+      "1, 3, 4 and 5 only are correct"
+    ],
+    "answer": 3,
+    "correct": "1, 3, 4 and 5 only are correct",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.5"
+    }
+  },
+  {
+    "id": "031-CH03-Q22",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "A twin engine aeroplane of mass 2500 kg is in balanced level flight. The CG limits are 82 in to 95 in from the nose position of the aeroplane and the CG is approximately mid range. A passenger of mass 85 kg, moves from the front seat 85.5 inches aft of the nose to the rear seat 157.6 inches from the nose. What is the new CG position approximately?",
+    "options": [
+      "2.5 inches",
+      "87.5 inches",
+      "91 inches",
+      "92.5 inches"
+    ],
+    "answer": 1,
+    "correct": "87.5 inches",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.22"
+    }
+  },
+  {
+    "id": "031-CH03-Q23",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Calculate the Basic Empty Mass and CG position for the MEP1 shown below: 6 in 103.6 in 25.3 in 3450 N Left Main = 5550 N Right Main = 5610 N Datum",
+    "options": [
+      "BEM = 1489 kg and CG is 20 inches forward of datum",
+      "BEM = 1456 kg and CG is 20 inches aft of the nose",
+      "BEM = 1489 kg and CG is 20 inches aft of datum",
+      "BEM = 1456 kg and CG is 89.6 inches aft of the nose"
+    ],
+    "answer": 0,
+    "correct": "BEM = 1489 kg and CG is 20 inches forward of datum",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.23"
+    }
+  },
+  {
+    "id": "031-CH03-Q24",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "A twin engine aeroplane is certified for a MSTOM and a MSLM of 58 000 kg and 55 000 kg respectfully. What is the limiting take-off mass for the aeroplane? PLTOM 61 000 kg PLLM 54 000 kg MZFM 36 000 kg Operating mass 55 000 kg Trip fuel 36 000 kg Alternative fuel 500 kg Final reserve 500 kg Flight duration 3 hours Fuel consumption 500 kg per hour per engine Useful load 41 500 kg",
+    "options": [
+      "58 000 kg",
+      "61 000 kg",
+      "56 145 kg",
+      "56 545 kg Refer to CAP 696 for answers to 25, 26 and 27."
+    ],
+    "answer": 0,
+    "correct": "58 000 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.24"
+    }
+  },
+  {
+    "id": "031-CH03-Q25",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "With reference to CAP 696 figure 4.9, the centroid of the forward hold is:",
+    "options": [
+      "half way between stations 228 and station 500",
+      "314.5 inches forward of the aft cargo bay centroid",
+      "367.9 inches from the datum",
+      "367.9 inches from the nose of the aeroplane"
+    ],
+    "answer": 2,
+    "correct": "367.9 inches from the datum",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.25"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH03-Q26",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The distance of the leading edge of the wing MAC from the datum is:",
+    "options": [
+      "undefined",
+      "525.6 m",
+      "625.6 in",
+      "525.6 in"
+    ],
+    "answer": 2,
+    "correct": "625.6 in",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.26"
+    }
+  },
+  {
+    "id": "031-CH03-Q27",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "What is the CG as a percentage of the MAC of the fully loaded aircraft? BEM 12 000 kg Arm 3 m CG 25% MAC MAC 2 m Item Balance arm Front seats 2.5 m Rear seats 3 m Fuel @ 0.74 410 L Fuel arm 2.5 m Rear seats Empty Pilot 80 kg Front seat Pax 80 kg",
+    "options": [
+      "16%",
+      "19%",
+      "21%",
+      "24% 3Questions"
+    ],
+    "answer": 3,
+    "correct": "24% 3Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.27"
+    }
+  },
+  {
+    "id": "031-CH03-Q28",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The maximum aircraft mass excluding all usable fuel is:",
+    "options": [
+      "fixed and listed in the aircraft’s Operations Manual",
+      "variable and is set by the payload for the trip",
+      "fixed by the physical size of the fuselage and cargo holds",
+      "variable and depends on the actual fuel load for the trip"
+    ],
+    "answer": 0,
+    "correct": "fixed and listed in the aircraft’s Operations Manual",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.28"
+    }
+  },
+  {
+    "id": "031-CH03-Q05-3",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The safe stopping distance will increase",
+    "options": [
+      "3, 4 and 5 only",
+      "2, 3 and 4 only",
+      "1 and 5 only.",
+      "all the above"
+    ],
+    "answer": 3,
+    "correct": "all the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.5"
+    }
+  },
+  {
+    "id": "031-CH03-Q30",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "What is the maximum take-off mass given: MSTOM 43 000 kg MSLM 35 000 kg PLLM 33 000 kg MZFM 31 000 kg DOM 19 000 kg Total Fuel capacity 12 500 kg Maximum Trip Fuel 9000 kg Contingency fuel 1000 kg Alternate fuel 500 kg Final reserve fuel 400 kg",
+    "options": [
+      "43 000 kg",
+      "42 000 kg",
+      "41 000 kg",
+      "40 000 kg"
+    ],
+    "answer": 1,
+    "correct": "42 000 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.30"
+    }
+  },
+  {
+    "id": "031-CH03-Q31",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "What is the maximum mass an aeroplane can be loaded to before it moves under its own power?",
+    "options": [
+      "Maximum structural ramp mass",
+      "Maximum structural take-off mass",
+      "Maximum regulated ramp mass",
+      "Maximum regulated take-off mass"
+    ],
+    "answer": 0,
+    "correct": "Maximum structural ramp mass",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.31"
+    }
+  },
+  {
+    "id": "031-CH03-Q32",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The weight of an aircraft in all flight conditions acts:",
+    "options": [
+      "parallel to the CG",
+      "at right angles to the aeroplane’s flight path",
+      "always through the MAC",
+      "vertically downwards"
+    ],
+    "answer": 3,
+    "correct": "vertically downwards",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.32"
+    }
+  },
+  {
+    "id": "031-CH03-Q33",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "With reference to MRJT1 Load and Trim Sheet (CAP 696 Section 4 Page 11). If the DOM is 35 000 kg and the CG is 14%, what is the DOI?",
+    "options": [
+      "41.5",
+      "33",
+      "40",
+      "30"
+    ],
+    "answer": 2,
+    "correct": "40",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.33"
+    }
+  },
+  {
+    "id": "031-CH03-Q34",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "If the CG moves rearwards during flight:",
+    "options": [
+      "range will decrease",
+      "range will increase",
+      "stability will increase",
+      "range will remain the same but stalling speed will decrease"
+    ],
+    "answer": 1,
+    "correct": "range will increase",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.34"
+    }
+  },
+  {
+    "id": "031-CH03-Q35",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The CG of an aeroplane is situated at 115.8 arm and the mass is 4750 kg. A weight of 160 kg is moved from a hold situated at 80 arm to a hold at 120 arm. What would be the new CG arm?",
+    "options": [
+      "117.14",
+      "118.33",
+      "118.50",
+      "120.01"
+    ],
+    "answer": 0,
+    "correct": "117.14",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.35"
+    }
+  },
+  {
+    "id": "031-CH03-Q36",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "What is the effect of moving the CG from the front to the rear limit at constant altitude, CAS and temperature?",
+    "options": [
+      "Reduced optimum cruise range",
+      "Reduced cruise range",
+      "Increased cruise range",
+      "Increased stall speed"
+    ],
+    "answer": 2,
+    "correct": "Increased cruise range",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.36"
+    }
+  },
+  {
+    "id": "031-CH03-Q37",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The baggage compartment floor-loading limit is 650 kg/m2. What is the maximum mass of baggage that can be placed in the baggage compartment on a pallet of dimensions 0.8 m by 0.8 m if the pallet has a mass of 6 kg?",
+    "options": [
+      "416 kg",
+      "1015 kg",
+      "650 kg",
+      "410 kg"
+    ],
+    "answer": 3,
+    "correct": "410 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.37"
+    }
+  },
+  {
+    "id": "031-CH03-Q38",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "An aeroplane of 110 000 kg has its CG at 22.6 m aft of the datum. The CG limits are 18 m to 22 m aft of the datum. How much mass must be removed from a hold 30 m aft of the datum to bring the CG to its mid point?",
+    "options": [
+      "26 800 kg",
+      "28 600 kg",
+      "86 200 kg",
+      "62 800 kg"
+    ],
+    "answer": 1,
+    "correct": "28 600 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.38"
+    }
+  },
+  {
+    "id": "031-CH03-Q39",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Where does the mass act through when the aircraft is stationary on the ground?",
+    "options": [
+      "The centre of gravity",
+      "The main wheels",
+      "It doesn’t act through anywhere",
+      "The aerodynamic centre 3Questions"
+    ],
+    "answer": 0,
+    "correct": "The centre of gravity",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.39"
+    }
+  },
+  {
+    "id": "031-CH03-Q40",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "If an aircraft is weighed prior to entry into service, who is responsible for doing the re-weigh to prepare the plane for operations?",
+    "options": [
+      "The manufacturer",
+      "The operator",
+      "The pilot",
+      "The flight engineer"
+    ],
+    "answer": 1,
+    "correct": "The operator",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.40"
+    }
+  },
+  {
+    "id": "031-CH03-Q41",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "An aeroplane has a tank capacity of 50 000 imperial gallons. It is loaded with fuel to a quantity of 165 000 kg (790 kg/m3). What is the specific gravity of the fuel and approximately how much more fuel could be taken up given that mass limits would not be exceeded?",
+    "options": [
+      "0.73 46 053 gallons",
+      "0.81 4050 gallons",
+      "0.72 46 000 gallons",
+      "0.79 4056 gallons"
+    ],
+    "answer": 3,
+    "correct": "0.79 4056 gallons",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.41"
+    }
+  },
+  {
+    "id": "031-CH03-Q42",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Define Balance Arm:",
+    "options": [
+      "BA = Mass / Moment",
+      "BA = Moment / Mass",
+      "BA = Mass / Distance",
+      "BA = Moment / Distance"
+    ],
+    "answer": 2,
+    "correct": "BA = Mass / Distance",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.42"
+    }
+  },
+  {
+    "id": "031-CH03-Q43",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "You have been given 16 500 litres of fuel at SG 0.78 but written down is 16 500 kg. As a result you will experience:",
+    "options": [
+      "heavier stick forces at rotation and improved climb performance",
+      "heavier stick forces on rotation and distance to take-off increases",
+      "lighter stick forces on rotation and calculated V1 will be too high",
+      "lighter stick forces on rotation and V2 will be too low Specimen Examination Paper"
+    ],
+    "answer": 2,
+    "correct": "lighter stick forces on rotation and calculated V1 will be too high",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.43"
+    }
+  },
+  {
+    "id": "031-CH03-Q01-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Define the useful load:",
+    "options": [
+      "traffic load plus dry operating mass",
+      "traffic load plus usable fuel mass",
+      "dry operating mass plus usable fuel load",
+      "that part of the traffic load which generates revenue"
+    ],
+    "answer": 1,
+    "correct": "traffic load plus usable fuel mass",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.1"
+    }
+  },
+  {
+    "id": "031-CH03-Q02-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Determine the position of the CG as a percentage of the MAC given that the balance arm of the CG is 724 and the MAC balance arms are 517 to 1706:",
+    "options": [
+      "14.2%",
+      "15.3%",
+      "16.3%",
+      "17.4%"
+    ],
+    "answer": 3,
+    "correct": "17.4%",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.2"
+    }
+  },
+  {
+    "id": "031-CH03-Q03-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The distance from the datum to the CG is:",
+    "options": [
+      "the index",
+      "the moment",
+      "the balance arm",
+      "the station"
+    ],
+    "answer": 2,
+    "correct": "the balance arm",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.3"
+    }
+  },
+  {
+    "id": "031-CH03-Q04-3",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Use CAP 696, MRJT 1, fig 4.9. What is the balance arm, the maximum compartment load and the running load for the most aft compartment of the fwd cargo hold?",
+    "options": [
+      "421.5 cm 3305 kg 13.12 kg per inch",
+      "1046.5 inches 711 kg 7.18 kg per kg",
+      "421.5 inches 2059 kg 13.12 kg per inch",
+      "1046.5 m 711 kg 7.18 kg per in"
+    ],
+    "answer": 2,
+    "correct": "421.5 inches 2059 kg 13.12 kg per inch",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.4"
+    },
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "031-CH03-Q05-4",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Individual aircraft should be weighed in an air conditioned hangar:",
+    "options": [
+      "on entry into service and subsequently every 4 years",
+      "when the effects of modifications or repairs are not known",
+      "with the hangar doors closed and the air conditioning off",
+      "all the above"
+    ],
+    "answer": 3,
+    "correct": "all the above",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.5"
+    }
+  },
+  {
+    "id": "031-CH03-Q04-4",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "125 cm × 135 cm × 144 cm",
+    "options": [
+      "Any one of the boxes if loaded with due care as to its positioning",
+      "Either of boxes 2, 3 and 4 in any configuration",
+      "Box 2 with its longest length perpendicular to the floor cross beam or box 3 in any configuration",
+      "Either of boxes 3 and 4 with their longest length parallel to the aircraft longitudinal axis 3Questions"
+    ],
+    "answer": 2,
+    "correct": "Box 2 with its longest length perpendicular to the floor cross beam or box 3 in any configuration",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.4"
+    }
+  },
+  {
+    "id": "031-CH03-Q07-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Use CAP 696, Section 4, MRJT1, as appropriate. Prior to departure an MRJT is loaded with maximum fuel of 20 100 L at an SG of 0.78. Calculate the maximum allowable traffic load that can be carried given the following data: PLTOM 67 200 kg PLLM 54 200 kg DOM 34 930 kg Taxi fuel 250 kg Trip fuel 9 250 kg Contingency and holding fuel 850 kg Alternate fuel 700 kg",
+    "options": [
+      "13 092 kg",
+      "12 442 kg",
+      "16 370 kg",
+      "16 842 kg"
+    ],
+    "answer": 1,
+    "correct": "12 442 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.7"
+    }
+  },
+  {
+    "id": "031-CH03-Q08",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "If the maximum structural landing mass is exceeded:",
+    "options": [
+      "the aircraft will be unable to get airborne",
+      "the undercarriage could collapse on landing",
+      "no damage will occur providing the aircraft is within the regulated landing mass",
+      "no damage will occur providing the aircraft is within the performance limited landing mass"
+    ],
+    "answer": 1,
+    "correct": "the undercarriage could collapse on landing",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.8"
+    }
+  },
+  {
+    "id": "031-CH03-Q04-5",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "stalling speed will increase.",
+    "options": [
+      "all statements are correct",
+      "statement 3 only is correct",
+      "statements 1 and 4 only are correct",
+      "statement 4 only is correct"
+    ],
+    "answer": 2,
+    "correct": "statements 1 and 4 only are correct",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.4"
+    }
+  },
+  {
+    "id": "031-CH03-Q10-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Due to a mistake in the load sheet the aeroplane is 1000 kg heavier than you believe it to be. As a consequence:",
+    "options": [
+      "V1 will be later",
+      "V MU will be later",
+      "VR will be later",
+      "V1, VMU, VR will all occur earlier"
+    ],
+    "answer": 1,
+    "correct": "V MU will be later",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.10"
+    }
+  },
+  {
+    "id": "031-CH03-Q11-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "If the aeroplane was neutrally stable this would suggest that:",
+    "options": [
+      "the CG is forward",
+      "the CG is in mid range",
+      "the CG is on the rear limit",
+      "the CG is behind the rear limit"
+    ],
+    "answer": 3,
+    "correct": "the CG is behind the rear limit",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.11"
+    }
+  },
+  {
+    "id": "031-CH03-Q12-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The CG position is:",
+    "options": [
+      "set by the pilot",
+      "set by the manufacturer",
+      "able to exist within a range",
+      "fixed"
+    ],
+    "answer": 2,
+    "correct": "able to exist within a range",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.12"
+    }
+  },
+  {
+    "id": "031-CH03-Q13-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Which of the following would not affect the CG position?",
+    "options": [
+      "Cabin crew members performing their normal duties",
+      "Fuel consumption during flight",
+      "Horizontal stabilator trim setting",
+      "Mass added or removed at the neutral point"
+    ],
+    "answer": 2,
+    "correct": "Horizontal stabilator trim setting",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.13"
+    }
+  },
+  {
+    "id": "031-CH03-Q14-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "An aircraft is about to depart on an oceanic sector from a high elevation airfield with an exceptionally long runway in the tropics at 1400 local time. The regulated take-off mass is likely to be limited by:",
+    "options": [
+      "MZFM",
+      "Obstacle clearance",
+      "Maximum certified take-off mass",
+      "Climb gradient"
+    ],
+    "answer": 3,
+    "correct": "Climb gradient",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.14"
+    }
+  },
+  {
+    "id": "031-CH03-Q15-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "An aircraft is flying at 1.3VS1g in order to provide an adequate margin above the low speed buffet and transonic speeds. If the 1.3VS1g speed is 180 kt CAS and the mass increases from 285 000 kg to 320 000 kg, what is the new 1g stalling speed?",
+    "options": [
+      "146.7 kt, drag will increase and nautical mile per kg fuel burn will decrease",
+      "191 kt, drag will increase and range NM/kg will increase",
+      "191 kt, drag will increase and NM/kg fuel burn will decrease",
+      "147 kt, drag will remain the same and NM/kg fuel burn will increase"
+    ],
+    "answer": 0,
+    "correct": "146.7 kt, drag will increase and nautical mile per kg fuel burn will decrease",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.15"
+    }
+  },
+  {
+    "id": "031-CH03-Q16-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The datum for the balance arms has to be along the longitudinal axis:",
+    "options": [
+      "between the nose and the tail",
+      "between the leading and trailing edge of the MAC",
+      "but does not have to be between the nose and the tail",
+      "at the fire wall"
+    ],
+    "answer": 2,
+    "correct": "but does not have to be between the nose and the tail",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.16"
+    }
+  },
+  {
+    "id": "031-CH03-Q17-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "The useful load is:",
+    "options": [
+      "TOM – fuel mass",
+      "BEM plus fuel load",
+      "TOM minus the DOM",
+      "TOM minus the operating mass"
+    ],
+    "answer": 2,
+    "correct": "TOM minus the DOM",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.17"
+    }
+  },
+  {
+    "id": "031-CH03-Q18-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "In Mass & Balance terms, what is an index?",
+    "options": [
+      "A cut down version of a force",
+      "A moment divided by a constant",
+      "A moment divided by a mass",
+      "A mass divided by a moment 3Questions"
+    ],
+    "answer": 1,
+    "correct": "A moment divided by a constant",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.18"
+    }
+  },
+  {
+    "id": "031-CH03-Q19-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Standard masses for baggage can be used for aircraft with:",
+    "options": [
+      "9 seats or more",
+      "20 seats or more",
+      "30 seats or more",
+      "less than 30 seats"
+    ],
+    "answer": 1,
+    "correct": "20 seats or more",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.19"
+    }
+  },
+  {
+    "id": "031-CH03-Q05-5",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "brake fade could occur",
+    "options": [
+      "1 and 5 only",
+      "3 and 4 only",
+      "2, 3, 4 and 5 only",
+      "1, 3, 4 and 5 only"
+    ],
+    "answer": 3,
+    "correct": "1, 3, 4 and 5 only",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.5"
+    }
+  },
+  {
+    "id": "031-CH03-Q21",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "What is the zero fuel mass?",
+    "options": [
+      "MSTOM minus fuel to destination minus fuel to alternative airfield",
+      "Maximum allowable mass of the aircraft with no usable fuel on board",
+      "Operating mass minus the fuel load",
+      "Actual loaded mass of the aircraft with no usable fuel on board"
+    ],
+    "answer": 3,
+    "correct": "Actual loaded mass of the aircraft with no usable fuel on board",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.21"
+    }
+  },
+  {
+    "id": "031-CH03-Q22-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "An aeroplane develops a serious maintenance problem shortly after take-off and has to return to its departure airfield. In order to land safely the aircraft must jettison fuel. How much fuel must be jettisoned?",
+    "options": [
+      "Sufficient to reduce the mass to the zero fuel mass",
+      "The pilot calculates the amount of fuel to jettison to reduce the mass to a safe level at or below the RLM",
+      "The fuel system automatically stops the jettison at the RLM",
+      "As much as the pilot feels is just insufficient to land safely"
+    ],
+    "answer": 1,
+    "correct": "The pilot calculates the amount of fuel to jettison to reduce the mass to a safe level at or below the RLM",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.22"
+    }
+  },
+  {
+    "id": "031-CH03-Q23-2",
+    "topic": "CH03",
+    "topicName": "Revision Questions",
+    "question": "Calculate the amount of cargo that could be loaded into the aircraft given the following information and using CAP 696, Section 4, MRJT1, as necessary: Dry Operating Mass 34 900 kg Performance Limited Landing Mass 55 000 kg Trip Fuel 9 700 kg Contingency Fuel 1200 kg Alternate Fuel 1400 kg 130 passengers at 84 kg each 10 920 kg 130 bags at 14 kg each 1820 kg",
+    "options": [
+      "2860 kg",
+      "3660 kg",
+      "4660 kg",
+      "5423 kg"
+    ],
+    "answer": 0,
+    "correct": "2860 kg",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Mass & Balance (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 3,
+      "chapterTitle": "Revision Questions",
+      "page": 101,
+      "questionNumber": "3.23"
+    }
+  }
+]

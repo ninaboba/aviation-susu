@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "090-CH08-Q01",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The abbreviation for the call sign CHEROKEE XY-ABC would be:",
+    "options": [
+      "XY- BC",
+      "CHEROKEE XY-BC",
+      "CHEROKEE BC",
+      "ABC"
+    ],
+    "answer": 2,
+    "correct": "CHEROKEE BC",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.1"
+    }
+  },
+  {
+    "id": "090-CH08-Q02",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The Q code for TRUE BEARING from a station is:",
+    "options": [
+      "QDR",
+      "QFE",
+      "QUJ",
+      "QTE"
+    ],
+    "answer": 1,
+    "correct": "QFE",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.2"
+    }
+  },
+  {
+    "id": "090-CH08-Q03",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The definition of the DISTRESS condition is that:",
+    "options": [
+      "there is concern for the safety of the aircraft or a person on board or other vehicle, but there is no need for immediate assistance",
+      "the aircraft is in imminent danger and requires immediate assistance",
+      "the aircraft has crashed",
+      "the aircraft is being hijacked"
+    ],
+    "answer": 0,
+    "correct": "there is concern for the safety of the aircraft or a person on board or other vehicle, but there is no need for immediate assistance",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.3"
+    }
+  },
+  {
+    "id": "090-CH08-Q04",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The words preceding an URGENCY message should be:",
+    "options": [
+      "Urgency Urgency Urgency",
+      "Pan Pan Pan Pan Pan Pan",
+      "Pan Pan Pan",
+      "Mayday Mayday Mayday"
+    ],
+    "answer": 3,
+    "correct": "Mayday Mayday Mayday",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.4"
+    }
+  },
+  {
+    "id": "090-CH08-Q05",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The Q code on which height is based on:",
+    "options": [
+      "QNH",
+      "QFF",
+      "QFE",
+      "QUJ"
+    ],
+    "answer": 2,
+    "correct": "QFE",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.5"
+    }
+  },
+  {
+    "id": "090-CH08-Q06",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The frequency on which ATIS can be found is:",
+    "options": [
+      "discrete VHF or VOR frequency",
+      "discrete VHF only",
+      "VOR frequency only",
+      "any ATC frequency"
+    ],
+    "answer": 3,
+    "correct": "any ATC frequency",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.6"
+    }
+  },
+  {
+    "id": "090-CH08-Q07",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call from an aircraft for a missed approach is:",
+    "options": [
+      "OVERSHOOTING",
+      "TOUCH AND GO",
+      "GOING AROUND",
+      "ABORTING 8Questions"
+    ],
+    "answer": 1,
+    "correct": "TOUCH AND GO",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.7"
+    }
+  },
+  {
+    "id": "090-CH08-Q08",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "When asking for a repeat of a message, you should say:",
+    "options": [
+      "WORDS TWICE",
+      "REPEAT MESSAGE",
+      "SPEAK SLOWER",
+      "SAY AGAIN"
+    ],
+    "answer": 2,
+    "correct": "SPEAK SLOWER",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.8"
+    }
+  },
+  {
+    "id": "090-CH08-Q09",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "When reporting a frequency, the use of the word “DECIMAL” can be omitted:",
+    "options": [
+      "when there is no likelihood of confusion",
+      "after the initial call",
+      "never",
+      "by the ground station only"
+    ],
+    "answer": 1,
+    "correct": "after the initial call",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.9"
+    }
+  },
+  {
+    "id": "090-CH08-Q10",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The selection of the code 7600 on a transponder indicates:",
+    "options": [
+      "loss of communications",
+      "distress",
+      "urgency",
+      "hijacking"
+    ],
+    "answer": 2,
+    "correct": "urgency",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.10"
+    }
+  },
+  {
+    "id": "090-CH08-Q11",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Your action in response to the instruction from ATC to “RESET SQUAWK” is to:",
+    "options": [
+      "set the numbers to 7000",
+      "reselect the numbers on the control unit",
+      "switch to STANDBY and back to ON",
+      "press the IDENT button"
+    ],
+    "answer": 0,
+    "correct": "set the numbers to 7000",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.11"
+    }
+  },
+  {
+    "id": "090-CH08-Q12",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If you are unable to contact a station on a designated frequency you should:",
+    "options": [
+      "try another appropriate frequency",
+      "start transmitting blind",
+      "land at the nearest suitable aerodrome",
+      "transmit words twice"
+    ],
+    "answer": 0,
+    "correct": "try another appropriate frequency",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.12"
+    }
+  },
+  {
+    "id": "090-CH08-Q13",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The minimum content of a readback of the message from ATC “X-CD CHANGE FREQUENCY TO STEPHENVILLE TOWER 118.7” is:",
+    "options": [
+      "118.7",
+      "CHANGING FREQUENCY X-CD",
+      "TO STEPHENVILLE X-CD",
+      "118.7 X-CD"
+    ],
+    "answer": 2,
+    "correct": "TO STEPHENVILLE X-CD",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.13"
+    }
+  },
+  {
+    "id": "090-CH08-Q14",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The best signals for VHF communications are obtained when the position of the aircraft is at:",
+    "options": [
+      "high altitude at long range",
+      "high altitude and in the vicinity of the aerodrome",
+      "low altitude and short range",
+      "low level and long range"
+    ],
+    "answer": 1,
+    "correct": "high altitude and in the vicinity of the aerodrome",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.14"
+    }
+  },
+  {
+    "id": "090-CH08-Q15",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The Q code for the magnetic bearing from a station is:",
+    "options": [
+      "QDM",
+      "QDR",
+      "QTE",
+      "QNH Questions 8"
+    ],
+    "answer": 1,
+    "correct": "QDR",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.15"
+    }
+  },
+  {
+    "id": "090-CH08-Q16",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The abbreviation for a control zone is:",
+    "options": [
+      "CTR",
+      "CTZ",
+      "ATZ",
+      "CTA"
+    ],
+    "answer": 2,
+    "correct": "ATZ",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.16"
+    }
+  },
+  {
+    "id": "090-CH08-Q17",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The condition that defines the state of an aircraft in imminent danger is:",
+    "options": [
+      "Mayday",
+      "Distress",
+      "Pan Pan",
+      "Urgency"
+    ],
+    "answer": 1,
+    "correct": "Distress",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.17"
+    }
+  },
+  {
+    "id": "090-CH08-Q18",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call sign of a station controlling surface vehicles in the manoeuvring area would be:",
+    "options": [
+      "TOWER",
+      "CLEARANCE",
+      "GROUND",
+      "APRON"
+    ],
+    "answer": 0,
+    "correct": "TOWER",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.18"
+    }
+  },
+  {
+    "id": "090-CH08-Q19",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The instruction “ORBIT” from ATC means that the aircraft should:",
+    "options": [
+      "carry out a go-around",
+      "continue with 360 degree turns",
+      "carry out one 360 degree turn only",
+      "reverse the direction of the turn"
+    ],
+    "answer": 0,
+    "correct": "carry out a go-around",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.19"
+    }
+  },
+  {
+    "id": "090-CH08-Q20",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The time given in aeronautical communications is:",
+    "options": [
+      "local mean time",
+      "in minutes only",
+      "UTC",
+      "daylight saving time"
+    ],
+    "answer": 0,
+    "correct": "local mean time",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.20"
+    }
+  },
+  {
+    "id": "090-CH08-Q21",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "In order to make a message effective you should:",
+    "options": [
+      "use words twice",
+      "speak slower",
+      "repeat the message",
+      "speak at a constant volume"
+    ],
+    "answer": 3,
+    "correct": "speak at a constant volume",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.21"
+    }
+  },
+  {
+    "id": "090-CH08-Q22",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "When making a blind transmission you should:",
+    "options": [
+      "transmit the message twice",
+      "transmit each word twice",
+      "repeat the message on 121.5 MHz",
+      "wait for visual signals"
+    ],
+    "answer": 2,
+    "correct": "repeat the message on 121.5 MHz",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.22"
+    }
+  },
+  {
+    "id": "090-CH08-Q23",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The abbreviation AFIS stands for:",
+    "options": [
+      "aerodrome flight information service",
+      "automatic flight information service",
+      "aircraft fire indication system",
+      "automatic flight instrument system 8Questions"
+    ],
+    "answer": 2,
+    "correct": "aircraft fire indication system",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.23"
+    }
+  },
+  {
+    "id": "090-CH08-Q24",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The full range of VHF frequencies used for communications is:",
+    "options": [
+      "3 to 30 MHz",
+      "88 to 108 MHz",
+      "108.0 to 139.95 MHz",
+      "118.0 to 136.975 MHz"
+    ],
+    "answer": 3,
+    "correct": "118.0 to 136.975 MHz",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.24"
+    }
+  },
+  {
+    "id": "090-CH08-Q25",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The message “READABILITY 3” means:",
+    "options": [
+      "readable now and then",
+      "unreadable",
+      "readable",
+      "readable but with difficulty"
+    ],
+    "answer": 0,
+    "correct": "readable now and then",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.25"
+    }
+  },
+  {
+    "id": "090-CH08-Q26",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The phrase to use when you want to say “yes” is:",
+    "options": [
+      "AFFIRMATIVE",
+      "ROGER",
+      "WILCO",
+      "AFFIRM"
+    ],
+    "answer": 2,
+    "correct": "WILCO",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.26"
+    }
+  },
+  {
+    "id": "090-CH08-Q27",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The definition of the phrase “STANDBY” is:",
+    "options": [
+      "consider the transmission as not sent",
+      "proceed with your message",
+      "wait and I will call you",
+      "hold your present position"
+    ],
+    "answer": 2,
+    "correct": "wait and I will call you",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.27"
+    }
+  },
+  {
+    "id": "090-CH08-Q28",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The correct readback of the frequency 123.725 on 25 kHz spacing is:",
+    "options": [
+      "123.725",
+      "123.7",
+      "12372",
+      "123.72"
+    ],
+    "answer": 2,
+    "correct": "12372",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.28"
+    }
+  },
+  {
+    "id": "090-CH08-Q29",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The correct reply to the instruction “HOLD SHORT AT RUNWAY” is:",
+    "options": [
+      "WILCO",
+      "ROGER",
+      "HOLDING SHORT",
+      "UNDERSTOOD"
+    ],
+    "answer": 2,
+    "correct": "HOLDING SHORT",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.29"
+    }
+  },
+  {
+    "id": "090-CH08-Q30",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The priority of the message “LINE UP” is:",
+    "options": [
+      "greater than “REQUEST QDM”",
+      "less than “CLEAR TO LAND”",
+      "same as “TAXI TO HOLDING POINT RUNWAY 20”",
+      "same as “WORK IN PROGRESS ON TAXIWAY” Questions 8"
+    ],
+    "answer": 3,
+    "correct": "same as “WORK IN PROGRESS ON TAXIWAY” Questions 8",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.30"
+    }
+  },
+  {
+    "id": "090-CH08-Q01-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Clearance limit is defined as:",
+    "options": [
+      "the flight level to which an aircraft is granted ATC clearance",
+      "the time at which the ATC clearance expires",
+      "the point to which aircraft is granted ATC clearance",
+      "the height below which you will hit the first obstacle"
+    ],
+    "answer": 2,
+    "correct": "the point to which aircraft is granted ATC clearance",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.1"
+    }
+  },
+  {
+    "id": "090-CH08-Q02-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The instruction from ATC to an aircraft to abandon its take-off includes the phrase:",
+    "options": [
+      "CANCEL TAKE-OFF",
+      "STOP IMMEDIATELY",
+      "ABORT ABORT",
+      "YOU WON’T LIKE THIS"
+    ],
+    "answer": 1,
+    "correct": "STOP IMMEDIATELY",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.2"
+    }
+  },
+  {
+    "id": "090-CH08-Q03-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The term “DISREGARD” means:",
+    "options": [
+      "ignore",
+      "cancel the last clearance",
+      "you have not been cleared",
+      "pay no attention to what I say"
+    ],
+    "answer": 0,
+    "correct": "ignore",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.3"
+    }
+  },
+  {
+    "id": "090-CH08-Q04-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The message “CHECK” to an aircraft means that you should:",
+    "options": [
+      "confirm that you received and understood the last message",
+      "pass the required information to ATC",
+      "stay where you are",
+      "examine a system or procedure"
+    ],
+    "answer": 3,
+    "correct": "examine a system or procedure",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.4"
+    }
+  },
+  {
+    "id": "090-CH08-Q05-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call sign suffix of a station providing clearance delivery would be:",
+    "options": [
+      "CLEARANCE",
+      "GROUND",
+      "DELIVERY",
+      "PRESTO"
+    ],
+    "answer": 2,
+    "correct": "DELIVERY",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.5"
+    }
+  },
+  {
+    "id": "090-CH08-Q06-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The term “CORRECTION” is used when:",
+    "options": [
+      "the readback of a message is incorrect",
+      "the readback of a message is correct",
+      "the message has to be deleted",
+      "an error has been made in the transmission and the correct version is ..."
+    ],
+    "answer": 3,
+    "correct": "an error has been made in the transmission and the correct version is ...",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.6"
+    }
+  },
+  {
+    "id": "090-CH08-Q07-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The state of urgency is defined as a condition:",
+    "options": [
+      "of being threatened by serious and/or imminent danger and of requiring immediate assistance",
+      "concerning the safety of an aircraft or other vehicle or of some person on board, but does not require immediate assistance",
+      "where an aircraft requires an immediate take-off",
+      "where the aircraft needs to land immediately because the crew are running out of duty time 8Questions"
+    ],
+    "answer": 1,
+    "correct": "concerning the safety of an aircraft or other vehicle or of some person on board, but does not require immediate assistance",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.7"
+    }
+  },
+  {
+    "id": "090-CH08-Q08-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The response to a general call from ATC is for the aircraft to:",
+    "options": [
+      "respond in alphabetical order",
+      "respond in numerical order",
+      "give no response",
+      "request a repeat of the message"
+    ],
+    "answer": 2,
+    "correct": "give no response",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.8"
+    }
+  },
+  {
+    "id": "090-CH08-Q09-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If a transponder is unserviceable before an IFR departure, then the pilot:",
+    "options": [
+      "has to cancel the flight",
+      "may proceed with the flight with ATC permission",
+      "has to fly low level only",
+      "should fly for another company"
+    ],
+    "answer": 1,
+    "correct": "may proceed with the flight with ATC permission",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.9"
+    }
+  },
+  {
+    "id": "090-CH08-Q10-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Following a communications failure, the time at which the aircraft should aim to leave the hold is:",
+    "options": [
+      "within 10 minutes of the EAT or ETA",
+      "within 30 minutes of the EAT or ETA",
+      "EAT or ETA",
+      "before it runs out of fuel"
+    ],
+    "answer": 2,
+    "correct": "EAT or ETA",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.10"
+    }
+  },
+  {
+    "id": "090-CH08-Q11-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call “PAN PAN MEDICAL” indicates that:",
+    "options": [
+      "the flight is concerning a protected medical transport pursuant to the 1949 Geneva Convention",
+      "there is concern about the safety of the aircraft or other vehicle or a person on board, but does not require immediate assistance",
+      "one of the flight crew has been taken ill",
+      "the crew require medical aid on the pan"
+    ],
+    "answer": 0,
+    "correct": "the flight is concerning a protected medical transport pursuant to the 1949 Geneva Convention",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.11"
+    }
+  },
+  {
+    "id": "090-CH08-Q12-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An urgency message should include the following information:",
+    "options": [
+      "name of station addressed, aircraft call sign, nature of urgency condition, intention of commander, position, level, heading",
+      "call sign, position, route, destination, endurance",
+      "name of station addressed, call sign, present position, level, ETA destination",
+      "captain’s number, rank and name"
+    ],
+    "answer": 0,
+    "correct": "name of station addressed, aircraft call sign, nature of urgency condition, intention of commander, position, level, heading",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.12"
+    }
+  },
+  {
+    "id": "090-CH08-Q13-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Readability 2 means that your transmission is:",
+    "options": [
+      "readable but with difficulty",
+      "readable",
+      "readable now and then",
+      "established with two way communication"
+    ],
+    "answer": 2,
+    "correct": "readable now and then",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.13"
+    }
+  },
+  {
+    "id": "090-CH08-Q14-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "How does ATC report RVR?",
+    "options": [
+      "In kilometres along the final approach",
+      "In metres at touchdown, midpoint and stop end of runway",
+      "In nautical miles along the runway",
+      "In feet and inches Questions 8"
+    ],
+    "answer": 1,
+    "correct": "In metres at touchdown, midpoint and stop end of runway",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.14"
+    }
+  },
+  {
+    "id": "090-CH08-Q15-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An aircraft departing on an IFR flight under radar vectors has a communication failure. What action should be taken in addition to squawking 7600?",
+    "options": [
+      "Maintain the heading last assigned by ATC for 3 minutes, then return to the flight path according to the flight plan",
+      "Return to the current flight plan route in the most direct manner",
+      "Maintain present heading for 1 minute then return to the flight plan route",
+      "Return by the shortest way to the flight plan route, regardless of any limitation issued by ATC"
+    ],
+    "answer": 1,
+    "correct": "Return to the current flight plan route in the most direct manner",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.15"
+    }
+  },
+  {
+    "id": "090-CH08-Q16-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An altitude of 13 500 ft would be spoken as:",
+    "options": [
+      "THIRTEEN THOUSAND FIVE HUNDRED FEET",
+      "ONE THREE THOUSAND FIVE ZERO ZERO FEET",
+      "ONE THREE THOUSAND FIVE HUNDRED FEET",
+      "ANGELS THIRTEEN POINT FIVE"
+    ],
+    "answer": 2,
+    "correct": "ONE THREE THOUSAND FIVE HUNDRED FEET",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.16"
+    }
+  },
+  {
+    "id": "090-CH08-Q17-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "What cannot be left out from a position report?",
+    "options": [
+      "Call sign, Flight level and Time",
+      "Call sign, Position and Time",
+      "Position, Time, Flight level, Next position and ETA",
+      "Your signature"
+    ],
+    "answer": 1,
+    "correct": "Call sign, Position and Time",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.17"
+    }
+  },
+  {
+    "id": "090-CH08-Q18-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call sign suffix for an airfield without radar would be:",
+    "options": [
+      "APPROACH",
+      "CENTRE",
+      "INFORMATION",
+      "RADIO"
+    ],
+    "answer": 0,
+    "correct": "APPROACH",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.18"
+    }
+  },
+  {
+    "id": "090-CH08-Q19-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The definition of the instruction “MONITOR …” is:",
+    "options": [
+      "listen out on frequency",
+      "establish communications on frequency",
+      "watch out for visual signals on frequency",
+      "you are being watched"
+    ],
+    "answer": 0,
+    "correct": "listen out on frequency",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.19"
+    }
+  },
+  {
+    "id": "090-CH08-Q20-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The phrase “BRAKING COEFFICIENT 20” from ATC means that the braking action is:",
+    "options": [
+      "poor",
+      "medium to poor",
+      "medium",
+      "slippery"
+    ],
+    "answer": 0,
+    "correct": "poor",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.20"
+    }
+  },
+  {
+    "id": "090-CH08-Q21-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Your reply to the message “REPORT FLIGHT CONDITIONS” should be:",
+    "options": [
+      "VFR / IFR",
+      "SMOOTH / TURBULENT",
+      "NOT BAD / SO SO",
+      "VMC / IMC 8Questions"
+    ],
+    "answer": 3,
+    "correct": "VMC / IMC 8Questions",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.21"
+    }
+  },
+  {
+    "id": "090-CH08-Q22-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "A waypoint is:",
+    "options": [
+      "a designated reporting point",
+      "a geographical point at which a change of level takes place",
+      "a geographical location relating to area navigation (RNAV)",
+      "a visual sign pointing the way"
+    ],
+    "answer": 2,
+    "correct": "a geographical location relating to area navigation (RNAV)",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.22"
+    }
+  },
+  {
+    "id": "090-CH08-Q23-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If you are repeating a word or a message for clarity then you should use the phrase:",
+    "options": [
+      "WORDS TWICE",
+      "I REPEAT",
+      "I SAY AGAIN",
+      "DITTO"
+    ],
+    "answer": 2,
+    "correct": "I SAY AGAIN",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.23"
+    }
+  },
+  {
+    "id": "090-CH08-Q24-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The condition that describes the state of an aircraft in serious and/or imminent danger and requiring immediate assistance is:",
+    "options": [
+      "urgency",
+      "flight safety",
+      "hopeless",
+      "distress"
+    ],
+    "answer": 3,
+    "correct": "distress",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.24"
+    }
+  },
+  {
+    "id": "090-CH08-Q25-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If you make a mistake in transmission you should use the phrase:",
+    "options": [
+      "CORRECTION",
+      "CORRECT",
+      "I SAY AGAIN",
+      "SORRY"
+    ],
+    "answer": 0,
+    "correct": "CORRECTION",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.25"
+    }
+  },
+  {
+    "id": "090-CH08-Q26-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An example of a general call is:",
+    "options": [
+      "STOP IMMEDIATELY I SAY AGAIN STOP IMMEDIATELY",
+      "BRAKING ACTION UNRELIABLE",
+      "ALL STATIONS",
+      "GOOD DAY"
+    ],
+    "answer": 2,
+    "correct": "ALL STATIONS",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.26"
+    }
+  },
+  {
+    "id": "090-CH08-Q27-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The frequency 121.5 MHz is the:",
+    "options": [
+      "international flight safety frequency",
+      "one way air to ground emergency frequency",
+      "international emergency frequency",
+      "air to air chat frequency"
+    ],
+    "answer": 2,
+    "correct": "international emergency frequency",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.27"
+    }
+  },
+  {
+    "id": "090-CH08-Q28-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The ATC message “DISTRESS TRAFFIC ENDED” signifies that:",
+    "options": [
+      "all aircraft are to end their transmissions",
+      "all aircraft on the frequency are to change to another frequency",
+      "normal ATC is resumed after an emergency",
+      "ATC is shutting shop"
+    ],
+    "answer": 2,
+    "correct": "normal ATC is resumed after an emergency",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.28"
+    }
+  },
+  {
+    "id": "090-CH08-Q29-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The phrase used to separate portions of a message is:",
+    "options": [
+      "BREAK BREAK",
+      "I SAY AGAIN",
+      "BREAK",
+      "UMM Questions 8"
+    ],
+    "answer": 2,
+    "correct": "BREAK",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.29"
+    }
+  },
+  {
+    "id": "090-CH08-Q30-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The term “RECLEARED” means that:",
+    "options": [
+      "your last clearance is confirmed",
+      "your last clearance has been cancelled",
+      "you may proceed as you please",
+      "a change has been made to your last clearance and this new clearance supersedes your previous clearance"
+    ],
+    "answer": 3,
+    "correct": "a change has been made to your last clearance and this new clearance supersedes your previous clearance",
+    "explanation": "",
+    "explanation_quick": "",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.30"
+    }
+  }
+]

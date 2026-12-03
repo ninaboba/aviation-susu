@@ -9,16 +9,18 @@
 
 A multi-section, multi-subject CAAT/EASA & ATPL CAE Oxford aviation exam practice web app hosted on GitHub Pages with a **100% self-contained offline single-file HTML bundle** (`PoF-QuestionBank-website.html`).
 
-### Question Bank Sections (`data/catalog.json`)
+### Question Bank Sections (`data/catalog.json` — 18 ready banks, `8,052` total questions)
 
-1. **`caat` — CAAT / CATC Question Bank** (`storagePrefix: ""` — preserves all legacy keys):
-   - **Subject 081** – Principles of Flight (Aeroplanes), 200 questions
-   - **Subject 040** – Human Performance & Limitations, 271 questions
+1. **`caat` — CAAT / CATC Question Bank** (`storagePrefix: ""` — preserves all legacy keys; 5 ready = `977` Qs + 8 `coming_soon` entries):
    - **Subject 010** – Air Law, 200 questions
-   - **Subject 050** – Meteorology, 200 questions
    - **Subject 031** – Mass & Balance, 106 questions
-2. **`cae_oxford` — ATPL CAE Oxford Textbook Bank** (`storagePrefix: "cae_oxford__"`):
-   - Ready-to-populate entries for Subjects 081, 040, 010, 050, 031 (Schema v2 supporting figures/diagrams + Lightbox, textbook chapter/page citations, and optional `LO`/explanations).
+   - **Subject 040** – Human Performance & Limitations, 271 questions
+   - **Subject 050** – Meteorology, 200 questions
+   - **Subject 081** – Principles of Flight (Aeroplanes), 200 questions
+   - *Coming soon (`0` Qs):* `021`, `022`, `032`, `033`, `061`, `062`, `070`, `090`
+2. **`cae_oxford` — ATPL CAE Oxford Textbook Bank** (`storagePrefix: "cae_oxford__"` — all 13 ATPL subjects `ready` = `7,075` questions):
+   - **010** Air Law (`757`), **021** AGK Electrics & Powerplant (`1,056`), **022** Instrumentation (`613`), **031** Mass & Balance (`175`), **032** Performance (`578`), **033** Flight Planning (`365`), **040** Human Performance (`831`), **050** Meteorology (`1,078`), **061** General Navigation (`191`), **062** Radio Navigation (`505`), **070** Operational Procedures (`254`), **081** Principles of Flight (`612`), **090** Communications (`60`)
+   - Phase 1 Thai/English Quick Take (`explanation_quick`) + Detailed (`explanation`) coverage: 100% on **050**, **010**, **032**, **062** (`2,918` Qs); remaining 9 subjects ready for Phase C.
 
 ---
 
@@ -57,14 +59,19 @@ pof/
 │   ├── catalog.json                  ← Unified Multi-Section & Multi-Bank manifest (Source of Truth)
 │   ├── subjects.json                 ← Legacy CAAT manifest (kept for backward compatibility)
 │   ├── subjects/                     ← Immutable CAAT question banks (DO NOT ALTER)
-│   └── cae_oxford/                   ← Future ATPL CAE Oxford PDF-extracted banks + assets/
+│   └── cae_oxford/                   ← 13 ATPL CAE Oxford PDF-extracted banks + assets/
+├── docs/
+│   ├── Quick_Start_Guide.html        ← 1-Page Printable Quick Start Infographic
+│   └── Quick_Start_Guide.png         ← 1-Page Visual Quick Start Infographic
 ├── scripts/
 │   ├── validate_banks.js             ← Universal catalog & schema validator (`npm run validate`)
 │   ├── extract_cae_oxford_pdf.py     ← ATPL CAE Oxford PDF -> Schema v2 extractor CLI
+│   ├── import_all_cae_oxford.py      ← Batch PDF importer for all 13 ATPL subjects
+│   ├── merge_explanations.py         ← Split/merge/KaTeX validator for bank explanations
 │   ├── sync_vendor.js                ← Syncs vendor/katex/ from node_modules
 │   ├── parse_pdf_questions.py        ← Legacy CAAT Study Edition PDF parser
 │   └── archive/                      ← Historical one-off generation scripts
-├── build_html.js                     ← Produces 100% offline PoF-QuestionBank-website.html
+├── build_html.js                     ← Produces 100% offline PoF-QuestionBank-website.html (`--section caat|cae_oxford|all`)
 ├── PoF-QuestionBank-website.html     ← Auto-generated offline bundle (do NOT edit directly)
 └── AGENTS.md                         ← AI instructions & architecture reference
 ```
