@@ -23,6 +23,10 @@
     };
 
     const badge = document.getElementById('summaryPassBadge');
+    const failBanner = document.getElementById('summaryFailBanner');
+    if (failBanner) {
+      failBanner.classList.toggle('hidden', isPass);
+    }
     if (badge) {
       badge.className = `inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-wide ${
         isPass ? 'status-ok' : 'status-err'
