@@ -20,7 +20,7 @@ A multi-section, multi-subject CAAT/EASA & ATPL CAE Oxford aviation exam practic
    - *Coming soon (`0` Qs):* `021`, `022`, `032`, `033`, `061`, `062`, `070`, `090`
 2. **`cae_oxford` — ATPL CAE Oxford Textbook Bank** (`storagePrefix: "cae_oxford__"` — all 13 ATPL subjects `ready` = `7,075` questions):
    - **010** Air Law (`757`), **021** AGK Electrics & Powerplant (`1,056`), **022** Instrumentation (`613`), **031** Mass & Balance (`175`), **032** Performance (`578`), **033** Flight Planning (`365`), **040** Human Performance (`831`), **050** Meteorology (`1,078`), **061** General Navigation (`191`), **062** Radio Navigation (`505`), **070** Operational Procedures (`254`), **081** Principles of Flight (`612`), **090** Communications (`60`)
-   - Phase 1 Thai/English Quick Take (`explanation_quick`) + Detailed (`explanation`) coverage: 100% on **050**, **010**, **032**, **062** (`2,918` Qs); remaining 9 subjects ready for Phase C.
+   - Thai/English Quick Take (`explanation_quick`) + Detailed (`explanation`) coverage: **100% across all 13 ATPL subjects (`7,075 / 7,075` Qs; `8,052 / 8,052` total across all 18 ready banks)** — Phase 1 (`050`, `010`, `032`, `062`) & Phase C (`021`, `022`, `031`, `033`, `040`, `061`, `070`, `081`, `090`).
 
 ---
 

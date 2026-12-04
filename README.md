@@ -29,19 +29,19 @@
 ### 2. ATPL CAE Oxford Textbook Bank (`7,075` ข้อ · พร้อมใช้งานครบทั้ง 13 วิชา · รวมทั้งระบบ `8,052` ข้อ / 18 คลัง)
 | รหัส | ชื่อวิชา | ไฟล์ | จำนวนข้อ | สถานะเฉลยสั้น + ละเอียด |
 |------|---------|------|----------|------------------------|
-| **010** | Air Law | `air_law.json` | 757 ข้อ | Phase 1 (100% Quick Take + Detailed) |
-| **021** | AGK (Elec & Power) | `agk.json` | 1,056 ข้อ | เฉลยตัวเลือกจากหนังสือ (Phase C รอเพิ่มคำอธิบายไทย/อังกฤษ) |
-| **022** | Instrumentation | `instrumentation.json` | 613 ข้อ | เฉลยตัวเลือกจากหนังสือ |
-| **031** | Mass & Balance | `mass_and_balance.json` | 175 ข้อ | เฉลยตัวเลือกจากหนังสือ |
-| **032** | Performance | `performance.json` | 578 ข้อ | Phase 1 (100% Quick Take + Detailed) |
-| **033** | Flight Planning | `flight_planning.json` | 365 ข้อ | เฉลยตัวเลือกจากหนังสือ |
-| **040** | Human Performance | `human_factors.json` | 831 ข้อ | เฉลยตัวเลือกจากหนังสือ |
-| **050** | Meteorology | `meteorology.json` | 1,078 ข้อ | Phase 1 (100% Quick Take + Detailed) |
-| **061** | General Navigation | `general_navigation.json` | 191 ข้อ | เฉลยตัวเลือกจากหนังสือ |
-| **062** | Radio Navigation | `radio_navigation.json` | 505 ข้อ | Phase 1 (100% Quick Take + Detailed) |
-| **070** | Operational Procedures | `operational_procedures.json` | 254 ข้อ | เฉลยตัวเลือกจากหนังสือ |
-| **081** | Principles of Flight | `pof.json` | 612 ข้อ | เฉลยตัวเลือกจากหนังสือ |
-| **090** | Communications | `communications.json` | 60 ข้อ | เฉลยตัวเลือกจากหนังสือ |
+| **010** | Air Law | `air_law.json` | 757 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **021** | AGK (Elec & Power) | `agk.json` | 1,056 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **022** | Instrumentation | `instrumentation.json` | 613 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **031** | Mass & Balance | `mass_and_balance.json` | 175 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **032** | Performance | `performance.json` | 578 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **033** | Flight Planning | `flight_planning.json` | 365 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **040** | Human Performance | `human_factors.json` | 831 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **050** | Meteorology | `meteorology.json` | 1,078 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **061** | General Navigation | `general_navigation.json` | 191 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **062** | Radio Navigation | `radio_navigation.json` | 505 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **070** | Operational Procedures | `operational_procedures.json` | 254 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **081** | Principles of Flight | `pof.json` | 612 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **090** | Communications | `communications.json` | 60 ข้อ | 100% Quick Take + Detailed (Phase C) |
 
 - แยกประวัติ คลังข้อผิด บุ๊กมาร์ก และสถิติออกจากคลัง CAAT อัตโนมัติ (`cae_oxford__*` ใน `localStorage`)
 - รองรับ **รูปภาพ/แผนภูมิ (Figures)** พร้อม Lightbox กดขยาย (100% / 150% / 200%) และกรอบพื้นหลังสีขาวเพื่อความคมชัดแม้เปิด Dark Mode
