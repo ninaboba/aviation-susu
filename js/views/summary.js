@@ -30,7 +30,16 @@
         const img1 = document.getElementById('failBannerImg1');
         const img2 = document.getElementById('failBannerImg2');
         if (img1 && img2) {
-          const showSecond = Math.random() < 0.5;
+          let nextIdx = 0;
+          try {
+            const prev = parseInt(localStorage.getItem('fail_banner_idx') || '1', 10);
+            nextIdx = prev === 0 ? 1 : 0;
+            localStorage.setItem('fail_banner_idx', String(nextIdx));
+          } catch (_) {
+            app._failBannerIdx = app._failBannerIdx === 0 ? 1 : 0;
+            nextIdx = app._failBannerIdx;
+          }
+          const showSecond = nextIdx === 1;
           img1.classList.toggle('hidden', showSecond);
           img2.classList.toggle('hidden', !showSecond);
         }
