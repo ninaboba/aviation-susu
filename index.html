@@ -951,6 +951,43 @@
         </div>
       </div>
 
+      <!-- TASTEFUL COMPACT COFFEE / SUPPORT CARD -->
+      <div id="donationCard" class="efb-panel rounded-2xl p-5 sm:p-6 border-amber-500/35">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-5">
+          <div class="flex-1 text-center md:text-left space-y-2.5">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full status-warn font-mono text-[11px] font-bold">
+              <i data-lucide="coffee" class="w-3.5 h-3.5"></i>
+              <span>MAYDAY AIR LAW &amp; COFFEE FUND</span>
+            </div>
+            <h3 class="text-lg font-bold text-ink">กองทุนต่อชีวิต: เลี้ยงกาแฟ &amp; ช่วยค่าสอบแก้ ✈️☕</h3>
+            <p class="text-xs sm:text-sm text-ink-secondary max-w-xl leading-relaxed">
+              หากเว็บฝึกข้อสอบนี้ช่วยให้คุณเตรียมสอบได้มั่นใจขึ้น สามารถร่วมสนับสนุนค่ากาแฟผู้พัฒนาได้ผ่านพร้อมเพย์ (ไม่สะดวกไม่เป็นไรครับ แค่สอบผ่านก็ดีใจแล้ว!)
+            </p>
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5 pt-1">
+              <div class="efb-card px-3 py-1.5 rounded-xl font-mono text-xs flex items-center gap-2">
+                <span class="text-ink-muted">พร้อมเพย์:</span>
+                <span class="font-bold text-ink select-all">082-574-3651</span>
+              </div>
+              <button type="button" id="btnCopyPromptPay" data-action="copy-promptpay"
+                class="btn-accent px-3.5 py-2 rounded-xl text-xs font-mono inline-flex items-center gap-1.5">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>คัดลอกเบอร์พร้อมเพย์</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="shrink-0 flex flex-col items-center">
+            <div class="p-2 bg-white rounded-2xl border border-line shadow-efb-sm">
+              <img src="./donate_qr.jpg" alt="PromptPay QR Code 082-574-3651" class="w-32 h-32 sm:w-36 sm:h-36 object-contain rounded-xl block">
+            </div>
+            <span class="text-[10px] font-mono text-ink-muted mt-1.5 inline-flex items-center gap-1">
+              <i data-lucide="scan-line" class="w-3 h-3"></i>
+              <span>Scan via Mobile Banking</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
       <!-- TOPIC / CHAPTER MASTERY BREAKDOWN (Sorted Weakest-First) -->
       <div class="efb-panel rounded-2xl p-5 sm:p-6 space-y-4">
         <div>
@@ -983,43 +1020,6 @@
         <div id="reviewPaginationTop" class="hidden flex-wrap items-center justify-between gap-2 text-xs font-mono text-ink-muted"></div>
         <div id="reviewQuestionsContainer" class="space-y-4"></div>
         <div id="reviewPaginationBottom" class="hidden pt-3 border-t border-line"></div>
-      </div>
-
-      <!-- TASTEFUL COMPACT COFFEE / SUPPORT CARD -->
-      <div id="donationCard" class="efb-panel rounded-2xl p-5 sm:p-6 border-amber-500/35">
-        <div class="flex flex-col md:flex-row items-center justify-between gap-5">
-          <div class="flex-1 text-center md:text-left space-y-2.5">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full status-warn font-mono text-[11px] font-bold">
-              <i data-lucide="coffee" class="w-3.5 h-3.5"></i>
-              <span>MAYDAY AIR LAW &amp; COFFEE FUND</span>
-            </div>
-            <h3 class="text-lg font-bold text-ink">กองทุนต่อชีวิตกัปตัน: เลี้ยงกาแฟ &amp; ช่วยค่าสอบแก้ ✈️☕</h3>
-            <p class="text-xs sm:text-sm text-ink-secondary max-w-xl leading-relaxed">
-              หากเว็บฝึกข้อสอบนี้ช่วยให้คุณเตรียมสอบได้มั่นใจขึ้น สามารถร่วมสนับสนุนค่ากาแฟผู้พัฒนาได้ผ่านพร้อมเพย์ (ไม่สะดวกไม่เป็นไรครับ แค่สอบผ่านกัปตันก็ดีใจแล้ว!)
-            </p>
-            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5 pt-1">
-              <div class="efb-card px-3 py-1.5 rounded-xl font-mono text-xs flex items-center gap-2">
-                <span class="text-ink-muted">พร้อมเพย์:</span>
-                <span class="font-bold text-ink select-all">082-574-3651</span>
-              </div>
-              <button type="button" id="btnCopyPromptPay" data-action="copy-promptpay"
-                class="btn-accent px-3.5 py-2 rounded-xl text-xs font-mono inline-flex items-center gap-1.5">
-                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                <span>คัดลอกเบอร์พร้อมเพย์</span>
-              </button>
-            </div>
-          </div>
-
-          <div class="shrink-0 flex flex-col items-center">
-            <div class="p-2 bg-white rounded-2xl border border-line shadow-efb-sm">
-              <img src="./donate_qr.jpg" alt="PromptPay QR Code 082-574-3651" class="w-32 h-32 sm:w-36 sm:h-36 object-contain rounded-xl block">
-            </div>
-            <span class="text-[10px] font-mono text-ink-muted mt-1.5 inline-flex items-center gap-1">
-              <i data-lucide="scan-line" class="w-3 h-3"></i>
-              <span>Scan via Mobile Banking</span>
-            </span>
-          </div>
-        </div>
       </div>
 
     </section>
@@ -1323,7 +1323,7 @@
             <i data-lucide="coffee" class="w-4 h-4"></i>
           </div>
           <div>
-            <h3 class="text-sm sm:text-base font-bold text-ink">กองทุนต่อชีวิตกัปตัน: เลี้ยงกาแฟ &amp; ค่าสอบแก้</h3>
+            <h3 class="text-sm sm:text-base font-bold text-ink">กองทุนต่อชีวิต: เลี้ยงกาแฟ &amp; ค่าสอบแก้</h3>
             <span class="font-mono text-[10px] font-bold text-amber-500 uppercase">MAYDAY AIR LAW RETAKE FUND</span>
           </div>
         </div>
@@ -1362,7 +1362,7 @@
       </div>
 
       <div class="pt-2 border-t border-line text-center text-[11px] text-ink-muted italic">
-        *ไม่สะดวกสนับสนุนไม่เป็นไรเลยครับ แค่คุณสอบผ่านกัปตันก็ดีใจแล้ว!*
+        *ไม่สะดวกสนับสนุนไม่เป็นไรเลยครับ แค่คุณสอบผ่านก็ดีใจแล้ว!*
       </div>
     </div>
   </div>
