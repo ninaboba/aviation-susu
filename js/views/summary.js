@@ -26,6 +26,15 @@
     const failBanner = document.getElementById('summaryFailBanner');
     if (failBanner) {
       failBanner.classList.toggle('hidden', isPass);
+      if (!isPass) {
+        const img1 = document.getElementById('failBannerImg1');
+        const img2 = document.getElementById('failBannerImg2');
+        if (img1 && img2) {
+          const showSecond = Math.random() < 0.5;
+          img1.classList.toggle('hidden', showSecond);
+          img2.classList.toggle('hidden', !showSecond);
+        }
+      }
     }
     if (badge) {
       badge.className = `inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full font-mono text-xs font-bold uppercase tracking-wide ${
