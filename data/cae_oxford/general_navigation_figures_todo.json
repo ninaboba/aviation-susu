@@ -1,0 +1,507 @@
+[
+  {
+    "id": "061-CH01-Q02",
+    "chapter": 1,
+    "page": 24,
+    "references": [
+      "chart a",
+      "chart or"
+    ],
+    "questionSnippet": "A Graticule is the name given to:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch01-q02.png"
+  },
+  {
+    "id": "061-CH03-Q09",
+    "chapter": 3,
+    "page": 69,
+    "references": [
+      "chart changes"
+    ],
+    "questionSnippet": "The value of magnetic variation on a chart changes with time. This is due to:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch03-q09.png"
+  },
+  {
+    "id": "061-CH13-Q02",
+    "chapter": 13,
+    "page": 239,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "Please refer to Appendix A (Page 233). What is the symbol for an unlighted obstacle?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch13-q02.png"
+  },
+  {
+    "id": "061-CH13-Q04",
+    "chapter": 13,
+    "page": 239,
+    "references": [
+      "Appendix A.",
+      "chart"
+    ],
+    "questionSnippet": "Using the Jeppesen E(LO)1 chart, what are the symbols at Galway Carnmore (5318.1N 00856.5W)?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch13-q04.png"
+  },
+  {
+    "id": "061-CH13-Q06",
+    "chapter": 13,
+    "page": 239,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "What symbol is used to show a VORTAC on a map/chart?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch13-q06.png"
+  },
+  {
+    "id": "061-CH13-Q10",
+    "chapter": 13,
+    "page": 239,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "Which of the following would be most useful as a visual checkpoint when planning a flight?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch13-q10.png"
+  },
+  {
+    "id": "061-CH16-Q01",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "Give the scale, as a representative fraction, of the following charts:-",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch16-q01.png"
+  },
+  {
+    "id": "061-CH16-Q02",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "Chart",
+      "chart is"
+    ],
+    "questionSnippet": "The representative fraction of a chart is given as 1: 500 000 (Half Mil Chart)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch16-q02.png"
+  },
+  {
+    "id": "061-CH16-Q03",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "chart",
+      "chart is",
+      "chart length"
+    ],
+    "questionSnippet": "The representative fraction of a chart is given as 1: 1 000 000",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch16-q03.png"
+  },
+  {
+    "id": "061-CH16-Q04",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "chart 5",
+      "chart as",
+      "chart which"
+    ],
+    "questionSnippet": "On a chart 5 centimetres represents 7 nautical miles",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch16-q04.png"
+  },
+  {
+    "id": "061-CH16-Q05",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "chart 14.8",
+      "chart scale",
+      "chart which"
+    ],
+    "questionSnippet": "On a chart 14.8 centimetres represents 20 nautical miles on the ground",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch16-q05.png"
+  },
+  {
+    "id": "061-CH16-Q06",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "chart",
+      "chart which"
+    ],
+    "questionSnippet": "On a chart, one centimetre represents 3.5 kilometres",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch16-q06.png"
+  },
+  {
+    "id": "061-CH18-Q01",
+    "chapter": 18,
+    "page": 310,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "A normal Mercator chart is a ________________ projection? (i) Cylindrical (ii) Perspective (iii) Non-perspective (iv) Conformal (v) Conical ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch18-q01.png"
+  },
+  {
+    "id": "061-CH18-Q03",
+    "chapter": 18,
+    "page": 310,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a normal Mercator chart, rhumb lines are represented as:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch18-q03.png"
+  },
+  {
+    "id": "061-CH18-Q06",
+    "chapter": 18,
+    "page": 310,
+    "references": [
+      "Chart convergence",
+      "chart and"
+    ],
+    "questionSnippet": "The angle between a straight line on a Mercator chart and the corresponding great circle is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch18-q06.png"
+  },
+  {
+    "id": "061-CH18-Q09",
+    "chapter": 18,
+    "page": 310,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a Mercator chart, the rhumb line track from Durban (30S 032E) to Perth (30S 116E) is 090°(T). What is the great circle track from Perth t",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch18-q09.png"
+  },
+  {
+    "id": "061-CH18-Q10",
+    "chapter": 18,
+    "page": 310,
+    "references": [
+      "chart",
+      "chart convergence"
+    ],
+    "questionSnippet": "At 60S on a Mercator chart, chart convergence is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch18-q10.png"
+  },
+  {
+    "id": "061-CH19-Q10",
+    "chapter": 19,
+    "page": 321,
+    "references": [
+      "chart is",
+      "chart represent"
+    ],
+    "questionSnippet": "The scale of a Mercator chart is 1:5 107 200 in latitude 47N.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch19-q10.png"
+  },
+  {
+    "id": "061-CH19-Q11",
+    "chapter": 19,
+    "page": 321,
+    "references": [
+      "chart a"
+    ],
+    "questionSnippet": "On a Mercator chart a line drawn along the parallel of 60N, and measuring 4 inches, represents a distance of 200 km.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch19-q11.png"
+  },
+  {
+    "id": "061-CH19-Q12",
+    "chapter": 19,
+    "page": 321,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "The scale of a Mercator chart is 1:2 179 000 at the Equator.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch19-q12.png"
+  },
+  {
+    "id": "061-CH19-Q13",
+    "chapter": 19,
+    "page": 321,
+    "references": [
+      "chart has",
+      "chart where"
+    ],
+    "questionSnippet": "A Mercator chart has a scale of 1:3 000 000 at 60N.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch19-q13.png"
+  },
+  {
+    "id": "061-CH19-Q14",
+    "chapter": 19,
+    "page": 321,
+    "references": [
+      "chart",
+      "chart at"
+    ],
+    "questionSnippet": "On a particular direct Mercator wall chart, the 180°W to 180°E parallel of latitude at 53°N is 133 cm long. What is the scale of the chart a",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch19-q14.png"
+  },
+  {
+    "id": "061-CH20-Q16",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "chart changes"
+    ],
+    "questionSnippet": "The value of magnetic variation on a chart changes with time. This is due to: (1 Mark)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q16.png"
+  },
+  {
+    "id": "061-CH20-Q47",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a chart, 49 nautical miles is represented by 7.0 centimetres. What is the scale? (1 Mark)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q47.png"
+  },
+  {
+    "id": "061-CH20-Q48",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "chart",
+      "chart at"
+    ],
+    "questionSnippet": "On a particular direct Mercator wall chart, the 180W to 180E parallel of latitude at 53N is 133 cm long. What is the scale of the chart at 3",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q48.png"
+  },
+  {
+    "id": "061-CH20-Q50",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "chart",
+      "chart by"
+    ],
+    "questionSnippet": "On a chart, meridians at 43N are shown every 10 degrees apart. This is shown on the chart by a distance of 14 cm. What is the approximate sc",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q50.png"
+  },
+  {
+    "id": "061-CH20-Q51",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "A non-perspective chart: (1 Mark)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q51.png"
+  },
+  {
+    "id": "061-CH20-Q52",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a Mercator chart, a rhumb line appears as a: (1 Mark)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q52.png"
+  },
+  {
+    "id": "061-CH20-Q53",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "Mercator charts use ................... projections. (1 Mark)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q53.png"
+  },
+  {
+    "id": "061-CH20-Q54",
+    "chapter": 20,
+    "page": 326,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "How does scale change on a normal Mercator chart? (1 Mark)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch20-q54.png"
+  },
+  {
+    "id": "061-CH22-Q02",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "chart as",
+      "chart from"
+    ],
+    "questionSnippet": "Using the same chart as Question 1, a straight line track on this chart from A (40°N 12°E) to C which is at 18°W passes through B. The direc",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q02.png"
+  },
+  {
+    "id": "061-CH22-Q03",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "Chart convergency",
+      "chart extends",
+      "chart from"
+    ],
+    "questionSnippet": "A Lambert’s Conformal chart extends from 42°S to 64°S. Chart convergency is ch.Long × 0.8.(Convergency Factor). A straight line track on thi",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q03.png"
+  },
+  {
+    "id": "061-CH22-Q04",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "chart has"
+    ],
+    "questionSnippet": "A Lambert’s conical conformal chart has standard parallels at 63N and 41N. What is the constant of the cone?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q04.png"
+  },
+  {
+    "id": "061-CH22-Q05",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "Scale on a Lambert’s conformal conic chart",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q05.png"
+  },
+  {
+    "id": "061-CH22-Q06",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a conformal chart, the standard parallels are 41°20’N and 11°40’N. What is the constant of the cone?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q06.png"
+  },
+  {
+    "id": "061-CH22-Q07",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "Scale on a Lambert conformal chart is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q07.png"
+  },
+  {
+    "id": "061-CH22-Q08",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a Lambert chart, the constant of the cone is .78585. What is the parallel of tangency?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q08.png"
+  },
+  {
+    "id": "061-CH22-Q09",
+    "chapter": 22,
+    "page": 366,
+    "references": [
+      "chart straight-line",
+      "chart the"
+    ],
+    "questionSnippet": "On a Lambert’s chart the constant of the cone is 0.80. A is at 53N 04W. You plan to fly to B. The initial Lambert’s chart straight-line trac",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch22-q09.png"
+  },
+  {
+    "id": "061-CH26-Q06",
+    "chapter": 26,
+    "page": 436,
+    "references": [
+      "tables"
+    ],
+    "questionSnippet": "Sunrise/sunset twilight tables in the Air Almanac are listed for a sea level situation. An aircraft flying at FL350 would experience sunrise",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch26-q06.png"
+  },
+  {
+    "id": "061-CH27-Q01",
+    "chapter": 27,
+    "page": 478,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "A North Polar Stereographic chart is overprinted with a false grid aligned with the prime meridian. At position 80N 135E the grid track is 2",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch27-q01.png"
+  },
+  {
+    "id": "061-CH27-Q02",
+    "chapter": 27,
+    "page": 478,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "A South Polar Stereographic chart is overprinted with a false grid aligned with the prime meridian. At position 87S 123W the true track of a",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch27-q02.png"
+  },
+  {
+    "id": "061-CH27-Q03",
+    "chapter": 27,
+    "page": 478,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "A South Polar Stereographic chart is overprinted with a false grid aligned with the anti-meridian of the prime meridian. At 78S 101E with a ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch27-q03.png"
+  },
+  {
+    "id": "061-CH27-Q04",
+    "chapter": 27,
+    "page": 478,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "A North Polar Stereographic chart is overprinted with a false grid. At 77N 37W the grid track is 175° and the true track is 093°. At which l",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch27-q04.png"
+  },
+  {
+    "id": "061-CH27-Q05",
+    "chapter": 27,
+    "page": 478,
+    "references": [
+      "diagram"
+    ],
+    "questionSnippet": "Using the data in the diagram, the false grid datum is.......................... and we are in the....................... hemisphere",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch27-q05.png"
+  },
+  {
+    "id": "061-CH27-Q06",
+    "chapter": 27,
+    "page": 478,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "A Southern Lambert’s conformal conic chart is overprinted with a false grid aligned with the 180°W meridian. The constant of the cone is 0.8",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch27-q06.png"
+  },
+  {
+    "id": "061-CH28-Q01",
+    "chapter": 28,
+    "page": 493,
+    "references": [
+      "Annex -",
+      "chart AT",
+      "chart as"
+    ],
+    "questionSnippet": "What is the average magnetic course and distance between 6000N 02000W and Sumburgh VOR? (in the exam they gave an attached chart as an Annex",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch28-q01.png"
+  },
+  {
+    "id": "061-CH28-Q06",
+    "chapter": 28,
+    "page": 493,
+    "references": [
+      "Chart For",
+      "chart E"
+    ],
+    "questionSnippet": "What is the aircraft position in lat and long given the following (use Jeppesen chart E(LO)1): CRN (5318N 00857W) 18 DME, SHA (5243N 00853W)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch28-q06.png"
+  },
+  {
+    "id": "061-CH28-Q10",
+    "chapter": 28,
+    "page": 493,
+    "references": [
+      "chart is",
+      "chart opposite."
+    ],
+    "questionSnippet": "Your radial from the SHA VOR (5243N 00853W) is 120°(M). From the CRK VOR (5151N 00830W), the radial is 033°(M). What is your position? - (us",
+    "suggestedAssetPath": "./data/cae_oxford/assets/061-ch28-q10.png"
+  }
+]

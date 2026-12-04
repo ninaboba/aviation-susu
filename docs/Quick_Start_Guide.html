@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Aviation MCQ Training Platform — 1-Page Quick Start Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 9mm;
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #eef2f6;
+      color: #0f172a;
+      font-family: 'Inter', 'Sarabun', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    .sheet {
+      width: 210mm;
+      min-height: 297mm;
+      max-height: 297mm;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 10mm 11mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 7.5pt;
+      overflow: hidden;
+    }
+    @media print {
+      body { background: #ffffff; }
+      .sheet {
+        width: 100%;
+        min-height: auto;
+        max-height: none;
+        padding: 0;
+        margin: 0;
+      }
+      .no-print { display: none !important; }
+    }
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    /* Header Banner */
+    .hero {
+      background: linear-gradient(135deg, #090d16 0%, #0f172a 58%, #0369a1 100%);
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 12pt 14pt;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10pt;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5pt;
+      background: rgba(34, 211, 238, 0.16);
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      color: #67e8f9;
+      font-size: 7.5pt;
+      font-weight: 700;
+      padding: 2pt 7pt;
+      border-radius: 999px;
+      margin-bottom: 4pt;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 16.5pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .hero p {
+      margin: 3pt 0 0 0;
+      font-size: 8.5pt;
+      color: #cbd5e1;
+      line-height: 1.35;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      gap: 6pt;
+      flex-shrink: 0;
+    }
+    .stat-pill {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 9px;
+      padding: 6pt 9pt;
+      text-align: center;
+      min-width: 58pt;
+    }
+    .stat-val {
+      display: block;
+      font-size: 13pt;
+      font-weight: 800;
+      color: #38bdf8;
+      line-height: 1.1;
+    }
+    .stat-lbl {
+      display: block;
+      font-size: 6.8pt;
+      color: #94a3b8;
+      margin-top: 2pt;
+    }
+
+    /* Section Headings */
+    .sec-title {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 5pt 0;
+      display: flex;
+      align-items: center;
+      gap: 6pt;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .sec-bar {
+      width: 4pt;
+      height: 11pt;
+      border-radius: 2px;
+      background: #0284c7;
+      display: inline-block;
+    }
+
+    /* 4-Step Flow */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6pt;
+    }
+    .step-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-top: 2.5pt solid #0284c7;
+      border-radius: 9px;
+      padding: 7pt 8pt;
+    }
+    .step-num {
+      font-size: 7.5pt;
+      font-weight: 800;
+      color: #0284c7;
+      margin-bottom: 2pt;
+    }
+    .step-card h3 {
+      margin: 0 0 2.5pt 0;
+      font-size: 9pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .step-card p {
+      margin: 0;
+      font-size: 7.6pt;
+      color: #475569;
+      line-height: 1.35;
+    }
+
+    /* 6 Feature Cards */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6pt;
+    }
+    .feat-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 9px;
+      padding: 7pt 8.5pt;
+    }
+    .feat-head {
+      display: flex;
+      align-items: center;
+      gap: 5pt;
+      margin-bottom: 2.5pt;
+    }
+    .feat-dot {
+      width: 16pt;
+      height: 16pt;
+      border-radius: 5px;
+      background: #e0f2fe;
+      color: #0369a1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8.5pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .feat-dot.indigo { background: #eef2ff; color: #4338ca; }
+    .feat-dot.emerald { background: #ecfdf5; color: #047857; }
+    .feat-dot.rose { background: #fff1f2; color: #be123c; }
+    .feat-dot.amber { background: #fffbeb; color: #b45309; }
+    .feat-head h4 {
+      margin: 0;
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .feat-card p {
+      margin: 0;
+      font-size: 7.5pt;
+      color: #475569;
+      line-height: 1.38;
+    }
+
+    /* 13 Subjects & Banks Strip */
+    .banks-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 7pt 9pt;
+    }
+    .banks-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3.5pt;
+      margin-top: 4pt;
+    }
+    .subj-chip {
+      font-size: 7pt;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 2pt 5pt;
+      color: #1e293b;
+    }
+    .subj-chip strong { color: #0369a1; }
+    .subj-chip.priority {
+      background: #eef2ff;
+      border-color: #a5b4fc;
+    }
+    .subj-chip.priority strong { color: #4338ca; }
+
+    /* Bottom Two-Column: Shortcuts + Access/Offline */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 7pt;
+    }
+    .panel-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 7pt 9pt;
+    }
+    .kbd-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3.5pt 8pt;
+      font-size: 7.4pt;
+      color: #334155;
+    }
+    kbd {
+      background: #ffffff;
+      border: 1px solid #94a3b8;
+      border-bottom-width: 2px;
+      border-radius: 4px;
+      padding: 0.5pt 4pt;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 6.8pt;
+      font-weight: 700;
+      color: #0f172a;
+      margin-right: 3pt;
+    }
+    .access-row {
+      font-size: 7.4pt;
+      color: #334155;
+      line-height: 1.45;
+    }
+    .access-url {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #7dd3fc;
+      border-radius: 4px;
+      padding: 1pt 5pt;
+      font-weight: 700;
+      font-size: 7pt;
+    }
+
+    .footer {
+      border-top: 1px solid #e2e8f0;
+      padding-top: 4pt;
+      display: flex;
+      justify-content: space-between;
+      font-size: 6.8pt;
+      color: #64748b;
+    }
+    .print-bar {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      background: #0f172a;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      cursor: pointer;
+      border: 1px solid #38bdf8;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <button type="button" class="print-bar no-print" onclick="window.print()">🖨️ พิมพ์ / Save PDF (1 หน้า A4)</button>
+
+  <main class="sheet">
+    <!-- 1. HERO BANNER -->
+    <header class="hero">
+      <div>
+        <div class="hero-badge mono">✈ MODERN EFB PRECISION COCKPIT · QUICK START GUIDE v3.0</div>
+        <h1>Aviation MCQ Training Platform</h1>
+        <p>คลังข้อสอบเตรียมสอบนักบิน CAAT / EASA และ ATPL CAE Oxford ครบทั้ง 13 วิชา<br>
+        ใช้งานได้ทั้งออนไลน์ผ่านเบราว์เซอร์และออฟไลน์ 100% บน Desktop, iPad และมือถือ</p>
+      </div>
+      <div class="hero-stats mono">
+        <div class="stat-pill">
+          <span class="stat-val">13</span>
+          <span class="stat-lbl">ATPL Subjects</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-val">8,052</span>
+          <span class="stat-lbl">Total Questions</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-val">75%</span>
+          <span class="stat-lbl">Pass Mark</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. 4-STEP QUICK START WORKFLOW -->
+    <section>
+      <h2 class="sec-title"><span class="sec-bar"></span>เริ่มใช้งานใน 4 ขั้นตอน (4-Step Quick Start)</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num mono">STEP 01</div>
+          <h3>เลือกคลังข้อสอบ</h3>
+          <p>สลับแท็บด้านบนระหว่าง <strong>CAAT Bank</strong> (977 ข้อ) และ <strong>CAE Oxford ATPL</strong> (7,075 ข้อ) ประวัติแยกอิสระ</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num mono">STEP 02</div>
+          <h3>เลือกรายวิชา (13 วิชา)</h3>
+          <p>คลิกการ์ดวิชาบน Subject Deck มีแถบ Progress % และตัวนับข้อที่เคยตอบผิดสะสมให้เห็นทันที</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num mono">STEP 03</div>
+          <h3>เลือกโหมด &amp; ตั้งค่า</h3>
+          <p>กด <strong>Quick Launch (1 คลิก)</strong> หรือปรับเอง: เลือก <strong>Study</strong> / <strong>Exam</strong>, บทเรียน, จำนวนข้อ และ Timer</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num mono">STEP 04</div>
+          <h3>วิเคราะห์ &amp; ซ่อมจุดอ่อน</h3>
+          <p>ดู Ring Gauge คะแนน, บทที่คะแนนต่ำสุด และกด <strong>ฝึกซ่อมข้อที่ผิด</strong> เพื่อเก็บตกทันที</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 6 CORE FEATURES -->
+    <section>
+      <h2 class="sec-title"><span class="sec-bar"></span>ฟีเจอร์หลัก (Core EFB Features)</h2>
+      <div class="features-grid">
+        <div class="feat-card">
+          <div class="feat-head">
+            <span class="feat-dot">⚡</span>
+            <h4>Study Mode (Instant Reveal)</h4>
+          </div>
+          <p>คลิกเลือกคำตอบแล้วเฉลยทันที พร้อม <strong>Quick Take</strong> สรุปสั้นจำเร็ว, คำอธิบายละเอียด, สูตรคณิต KaTeX และอ้างอิงบท/หน้าหนังสือ</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-head">
+            <span class="feat-dot indigo">⏱</span>
+            <h4>Exam Mode + Countdown Timer</h4>
+          </div>
+          <p>จำลองสอบจริง ซ่อนเฉลยระหว่างทำ เลือกจับเวลาเดินหน้าหรือ <strong>Countdown</strong> (1 นาที/ข้อ, 1.5 นาที/ข้อ หรือตั้งเอง) พร้อมส่งอัตโนมัติ</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-head">
+            <span class="feat-dot rose">🎯</span>
+            <h4>Mistake Bank &amp; Bookmarks</h4>
+          </div>
+          <p>บันทึกข้อที่ตอบผิดอัตโนมัติ กรองฝึกซ้ำเฉพาะข้อที่ผิดตั้งแต่ <strong>≥1x–5x</strong> หรือเฉพาะข้อที่ Flag/Bookmark ไว้</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-head">
+            <span class="feat-dot">🔍</span>
+            <h4>Spotlight Search &amp; Q-Search</h4>
+          </div>
+          <p>กด <strong>Ctrl+K</strong> ค้นหาโจทย์ คำตอบ เฉลย รหัส LO และดึงผลมาฝึกต่อได้ หรือเปิด <strong>Q-Search</strong> บนมือถือเพื่อดูคำตอบด่วน</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-head">
+            <span class="feat-dot amber">🎨</span>
+            <h4>Dual Theme &amp; EFB Ergonomics</h4>
+          </div>
+          <p>สลับ <strong>Dark (Night Cockpit)</strong> / <strong>Light (Daylight Chart)</strong>, ปรับตัวอักษร 4 ระดับ (90%–130%), เปิด/ปิดเสียง และ Zoom รูป Lightbox</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-head">
+            <span class="feat-dot emerald">💾</span>
+            <h4>Auto-Save &amp; 100% Offline</h4>
+          </div>
+          <p>บันทึกเซสชันค้างไว้อัตโนมัติทุก 10 วิ กลับมาทำต่อได้เสมอ ข้อมูลเก็บในเครื่องปลอดภัย ใช้ได้ทั้งออนไลน์และไฟล์ <strong>Offline HTML</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 13 SUBJECTS COVERAGE -->
+    <section class="banks-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:4pt;">
+        <span style="font-size:8.5pt; font-weight:800; color:#0f172a;">📚 คลังข้อสอบ 13 วิชา ATPL (CAAT Bank 977 ข้อ + CAE Oxford 7,075 ข้อ)</span>
+        <span style="font-size:7pt; color:#4338ca; font-weight:700;">★ มีเฉลยสั้น Quick Take + เฉลยละเอียดครบ 100% ทั้ง 13 วิชา (8,052 ข้อ)</span>
+      </div>
+      <div class="banks-row mono">
+        <span class="subj-chip priority"><strong>010</strong> Air Law (200 / 757) ★</span>
+        <span class="subj-chip priority"><strong>021</strong> AGK Elec+Pwr (- / 1,056) ★</span>
+        <span class="subj-chip priority"><strong>022</strong> Instrumentation (- / 613) ★</span>
+        <span class="subj-chip priority"><strong>031</strong> Mass &amp; Bal (106 / 175) ★</span>
+        <span class="subj-chip priority"><strong>032</strong> Performance (- / 578) ★</span>
+        <span class="subj-chip priority"><strong>033</strong> Flight Plan (- / 365) ★</span>
+        <span class="subj-chip priority"><strong>040</strong> Human Perf (271 / 831) ★</span>
+        <span class="subj-chip priority"><strong>050</strong> Meteorology (200 / 1,078) ★</span>
+        <span class="subj-chip priority"><strong>061</strong> Gen Nav (- / 191) ★</span>
+        <span class="subj-chip priority"><strong>062</strong> Radio Nav (- / 505) ★</span>
+        <span class="subj-chip priority"><strong>070</strong> Ops Proc (- / 254) ★</span>
+        <span class="subj-chip priority"><strong>081</strong> PoF (200 / 612) ★</span>
+        <span class="subj-chip priority"><strong>090</strong> Comms (- / 60) ★</span>
+      </div>
+    </section>
+
+    <!-- 5. SHORTCUTS & ACCESS -->
+    <section class="bottom-grid">
+      <div class="panel-box">
+        <h2 class="sec-title"><span class="sec-bar"></span>คีย์ลัด &amp; ท่าทาง (Shortcuts &amp; Touch)</h2>
+        <div class="kbd-list">
+          <div><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd> หรือ <kbd>A–D</kbd> เลือกคำตอบ</div>
+          <div><kbd>F</kbd> บุ๊กมาร์ก / Flag ข้อปัจจุบัน</div>
+          <div><kbd>←</kbd><kbd>→</kbd> หรือ <kbd>Enter</kbd> ย้อนกลับ / ถัดไป</div>
+          <div><kbd>Ctrl+K</kbd> เปิดหน้าต่างค้นหาข้อสอบ</div>
+          <div><kbd>ESC</kbd> ปิดหน้าต่าง / Modal ที่เปิดอยู่</div>
+          <div><strong>Swipe ซ้าย/ขวา</strong> เปลี่ยนข้อบน iPad/มือถือ</div>
+        </div>
+      </div>
+
+      <div class="panel-box">
+        <h2 class="sec-title"><span class="sec-bar"></span>ช่องทางเข้าใช้งาน (Online &amp; Offline)</h2>
+        <div class="access-row">
+          <div><strong>1. ออนไลน์ (GitHub Pages):</strong></div>
+          <div class="mono access-url" style="margin:2pt 0 4pt 0;">https://ninaboba.github.io/aviation-susu/</div>
+          <div><strong>2. ออฟไลน์ 100% (ไม่ต้องมีเน็ต):</strong> เปิดไฟล์ <code class="mono" style="background:#e2e8f0; padding:0.5pt 3pt; border-radius:3px;">PoF-QuestionBank-website.html</code> ใน Chrome / Safari ได้ทันที</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer mono">
+      <span>Aviation MCQ Examination Training Platform • Modern EFB UI v3.0.0</span>
+      <span>CAAT TCAR PEL Part-FCL Rev. 2025 &amp; ATPL CAE Oxford Series • Offline Ready</span>
+    </footer>
+  </main>
+</body>
+</html>

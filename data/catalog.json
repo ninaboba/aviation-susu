@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "id": "caat",
+      "name": "CAAT / CATC Question Bank",
+      "shortName": "CAAT Bank",
+      "badge": "TCAR PEL Part-FCL Rev. 2025",
+      "description": "คลังข้อสอบแนว CAAT / CATC พร้อมรหัส Learning Objective และคำอธิบายละเอียด",
+      "storagePrefix": "",
+      "accent": "cyan",
+      "passMark": 75,
+      "banks": [
+        {
+          "subjectKey": "air_law",
+          "code": "010",
+          "title": "Subject 010 - Air Law",
+          "shortTitle": "Air Law",
+          "description": "200 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Air Law & Operational Regulations)",
+          "icon": "scale",
+          "file": "./data/subjects/air_law.json",
+          "questionCount": 200,
+          "status": "ready",
+          "suggestedKeywords": [
+            "ICAO",
+            "Annex",
+            "clearance",
+            "IFR",
+            "VFR",
+            "NOTAM",
+            "Chicago",
+            "PCN",
+            "ACN",
+            "RVSM"
+          ]
+        },
+        {
+          "subjectKey": "agk",
+          "code": "021",
+          "title": "Subject 021 - Airframes, Systems & Powerplant",
+          "shortTitle": "AGK (Systems & Powerplant)",
+          "description": "Aircraft General Knowledge: Airframes, Hydraulics, Electrics & Powerplant",
+          "icon": "cpu",
+          "file": "./data/subjects/agk.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "hydraulic",
+            "busbar",
+            "alternator",
+            "turbine",
+            "compressor",
+            "fuel"
+          ]
+        },
+        {
+          "subjectKey": "instrumentation",
+          "code": "022",
+          "title": "Subject 022 - Instrumentation",
+          "shortTitle": "Instrumentation",
+          "description": "Flight Instruments, Pitot-Static, Gyros, FMS & EFIS",
+          "icon": "gauge",
+          "file": "./data/subjects/instrumentation.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "altimeter",
+            "pitot",
+            "Machmeter",
+            "gyro",
+            "FMS",
+            "EFIS"
+          ]
+        },
+        {
+          "subjectKey": "mass_and_balance",
+          "code": "031",
+          "title": "Subject 031 - Mass & Balance",
+          "shortTitle": "Mass & Balance",
+          "description": "106 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Mass & Balance)",
+          "icon": "weight",
+          "file": "./data/subjects/mass_and_balance.json",
+          "questionCount": 106,
+          "status": "ready",
+          "suggestedKeywords": [
+            "fuel",
+            "arm",
+            "moment",
+            "datum",
+            "DOM",
+            "MAC",
+            "MLM",
+            "MZFM",
+            "MTOM",
+            "underload"
+          ]
+        },
+        {
+          "subjectKey": "performance",
+          "code": "032",
+          "title": "Subject 032 - Performance (Aeroplanes)",
+          "shortTitle": "Performance",
+          "description": "Take-off, Climb, En-route & Landing Performance (Class A & B)",
+          "icon": "trending-up",
+          "file": "./data/subjects/performance.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "TODA",
+            "ASDA",
+            "V1",
+            "VR",
+            "climb gradient",
+            "landing distance"
+          ]
+        },
+        {
+          "subjectKey": "flight_planning",
+          "code": "033",
+          "title": "Subject 033 - Flight Planning & Monitoring",
+          "shortTitle": "Flight Planning",
+          "description": "Fuel Planning, ATS Flight Plans, ETOPS & In-Flight Monitoring",
+          "icon": "map",
+          "file": "./data/subjects/flight_planning.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "contingency",
+            "alternate",
+            "PSR",
+            "PET",
+            "ETOPS",
+            "fuel flow"
+          ]
+        },
+        {
+          "subjectKey": "human_factors",
+          "code": "040",
+          "title": "Subject 040 - Human Performance & Limitations",
+          "shortTitle": "Human Performance",
+          "description": "271 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Human Factors, Deduplicated)",
+          "icon": "activity",
+          "file": "./data/subjects/human_factors.json",
+          "questionCount": 271,
+          "status": "ready",
+          "suggestedKeywords": [
+            "hypoxia",
+            "oxygen",
+            "alcohol",
+            "stress",
+            "illusion",
+            "vestibular",
+            "CRM",
+            "cabin",
+            "cornea",
+            "hyperventilation"
+          ]
+        },
+        {
+          "subjectKey": "meteorology",
+          "code": "050",
+          "title": "Subject 050 - Meteorology",
+          "shortTitle": "Meteorology",
+          "description": "200 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank (Aviation Meteorology)",
+          "icon": "cloud-sun",
+          "file": "./data/subjects/meteorology.json",
+          "questionCount": 200,
+          "status": "ready",
+          "suggestedKeywords": [
+            "front",
+            "lapse rate",
+            "fog",
+            "icing",
+            "inversion",
+            "METAR",
+            "TAF",
+            "jet stream",
+            "cumulonimbus",
+            "coriolis"
+          ]
+        },
+        {
+          "subjectKey": "general_navigation",
+          "code": "061",
+          "title": "Subject 061 - General Navigation",
+          "shortTitle": "General Navigation",
+          "description": "Charts, Dead Reckoning, Great Circles, Solar System & Magnetism",
+          "icon": "compass",
+          "file": "./data/subjects/general_navigation.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "Lambert",
+            "Mercator",
+            "convergency",
+            "deviation",
+            "drift",
+            "scale"
+          ]
+        },
+        {
+          "subjectKey": "radio_navigation",
+          "code": "062",
+          "title": "Subject 062 - Radio Navigation",
+          "shortTitle": "Radio Navigation",
+          "description": "VOR, DME, ILS, ADF/NDB, Radar, GNSS & PBN",
+          "icon": "radio",
+          "file": "./data/subjects/radio_navigation.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "VOR",
+            "DME",
+            "ILS",
+            "glide slope",
+            "SSR",
+            "GNSS",
+            "RNAV"
+          ]
+        },
+        {
+          "subjectKey": "operational_procedures",
+          "code": "070",
+          "title": "Subject 070 - Operational Procedures",
+          "shortTitle": "Operational Procedures",
+          "description": "EU-OPS / AOC, Minima, Fuel, Icing, Wake Turbulence & Special Ops",
+          "icon": "clipboard-check",
+          "file": "./data/subjects/operational_procedures.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "minima",
+            "RVR",
+            "MEL",
+            "wake turbulence",
+            "de-icing",
+            "commander"
+          ]
+        },
+        {
+          "subjectKey": "pof",
+          "code": "081",
+          "title": "Subject 081 - Principles of Flight (Aeroplanes)",
+          "shortTitle": "Principles of Flight",
+          "description": "200 CAAT TCAR PEL Part-FCL Revision 2025 MCQ Practice Bank",
+          "icon": "plane",
+          "file": "./data/subjects/pof.json",
+          "questionCount": 200,
+          "status": "ready",
+          "suggestedKeywords": [
+            "stall",
+            "Mach",
+            "propeller",
+            "boundary layer",
+            "induced drag",
+            "aspect ratio",
+            "density",
+            "stability",
+            "adverse yaw",
+            "kg/m³"
+          ]
+        },
+        {
+          "subjectKey": "communications",
+          "code": "090",
+          "title": "Subject 090 - VFR & IFR Communications",
+          "shortTitle": "Communications",
+          "description": "Radiotelephony Phraseology, Distress/Urgency & Propagation",
+          "icon": "headphones",
+          "file": "./data/subjects/communications.json",
+          "questionCount": 0,
+          "status": "coming_soon",
+          "suggestedKeywords": [
+            "MAYDAY",
+            "PAN PAN",
+            "squawk",
+            "readback",
+            "ATIS",
+            "VHF"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cae_oxford",
+      "name": "ATPL CAE Oxford Textbook Bank",
+      "shortName": "CAE Oxford ATPL",
+      "badge": "ATPL Ground Training Series (2014)",
+      "description": "ข้อสอบท้ายบทครบทั้ง 13 วิชาจากหนังสือ ATPL CAE Oxford (แยกประวัติและสถิติจากคลัง CAAT พร้อมอ้างอิงบทและหน้าหนังสือ)",
+      "storagePrefix": "cae_oxford__",
+      "accent": "indigo",
+      "passMark": 75,
+      "banks": [
+        {
+          "subjectKey": "air_law",
+          "code": "010",
+          "title": "Subject 010 - Air Law (CAE Oxford)",
+          "shortTitle": "Air Law",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "scale",
+          "file": "./data/cae_oxford/air_law.json",
+          "assetsDir": "./data/cae_oxford/assets/air_law",
+          "questionCount": 757,
+          "status": "ready",
+          "suggestedKeywords": [
+            "ICAO",
+            "Annex",
+            "VFR",
+            "IFR",
+            "clearance",
+            "aerodrome"
+          ]
+        },
+        {
+          "subjectKey": "agk",
+          "code": "021",
+          "title": "Subject 021 - AGK: Electrics & Powerplant (CAE Oxford)",
+          "shortTitle": "AGK (Elec & Power)",
+          "description": "CAE Oxford ATPL Ground Training Series — Electrics, Electronics & Powerplant",
+          "icon": "cpu",
+          "file": "./data/cae_oxford/agk.json",
+          "assetsDir": "./data/cae_oxford/assets/agk",
+          "questionCount": 1056,
+          "status": "ready",
+          "suggestedKeywords": [
+            "voltage",
+            "alternator",
+            "battery",
+            "turbine",
+            "compressor",
+            "ignition"
+          ]
+        },
+        {
+          "subjectKey": "instrumentation",
+          "code": "022",
+          "title": "Subject 022 - Instrumentation (CAE Oxford)",
+          "shortTitle": "Instrumentation",
+          "description": "CAE Oxford ATPL Ground Training Series — Flight Instruments & Avionics",
+          "icon": "gauge",
+          "file": "./data/cae_oxford/instrumentation.json",
+          "assetsDir": "./data/cae_oxford/assets/instrumentation",
+          "questionCount": 613,
+          "status": "ready",
+          "suggestedKeywords": [
+            "altimeter",
+            "pitot",
+            "static",
+            "gyro",
+            "Machmeter",
+            "EFIS"
+          ]
+        },
+        {
+          "subjectKey": "mass_and_balance",
+          "code": "031",
+          "title": "Subject 031 - Mass & Balance (CAE Oxford)",
+          "shortTitle": "Mass & Balance",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "weight",
+          "file": "./data/cae_oxford/mass_and_balance.json",
+          "assetsDir": "./data/cae_oxford/assets/mass_and_balance",
+          "questionCount": 175,
+          "status": "ready",
+          "suggestedKeywords": [
+            "datum",
+            "moment",
+            "MAC",
+            "DOM",
+            "MTOM",
+            "CG"
+          ]
+        },
+        {
+          "subjectKey": "performance",
+          "code": "032",
+          "title": "Subject 032 - Performance (CAE Oxford)",
+          "shortTitle": "Performance",
+          "description": "CAE Oxford ATPL Ground Training Series — Take-off, Climb, Cruise & Landing",
+          "icon": "trending-up",
+          "file": "./data/cae_oxford/performance.json",
+          "assetsDir": "./data/cae_oxford/assets/performance",
+          "questionCount": 578,
+          "status": "ready",
+          "suggestedKeywords": [
+            "TODA",
+            "ASDA",
+            "V1",
+            "climb",
+            "gradient",
+            "landing"
+          ]
+        },
+        {
+          "subjectKey": "flight_planning",
+          "code": "033",
+          "title": "Subject 033 - Flight Planning & Monitoring (CAE Oxford)",
+          "shortTitle": "Flight Planning",
+          "description": "CAE Oxford ATPL Ground Training Series — Fuel, ATS Plan & En-route",
+          "icon": "map",
+          "file": "./data/cae_oxford/flight_planning.json",
+          "assetsDir": "./data/cae_oxford/assets/flight_planning",
+          "questionCount": 365,
+          "status": "ready",
+          "suggestedKeywords": [
+            "fuel",
+            "reserve",
+            "PET",
+            "PSR",
+            "ETOPS",
+            "altitude"
+          ]
+        },
+        {
+          "subjectKey": "human_factors",
+          "code": "040",
+          "title": "Subject 040 - Human Performance (CAE Oxford)",
+          "shortTitle": "Human Performance",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "activity",
+          "file": "./data/cae_oxford/human_factors.json",
+          "assetsDir": "./data/cae_oxford/assets/human_factors",
+          "questionCount": 831,
+          "status": "ready",
+          "suggestedKeywords": [
+            "hypoxia",
+            "vision",
+            "vestibular",
+            "fatigue",
+            "stress",
+            "CRM"
+          ]
+        },
+        {
+          "subjectKey": "meteorology",
+          "code": "050",
+          "title": "Subject 050 - Meteorology (CAE Oxford)",
+          "shortTitle": "Meteorology",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "cloud-sun",
+          "file": "./data/cae_oxford/meteorology.json",
+          "assetsDir": "./data/cae_oxford/assets/meteorology",
+          "questionCount": 1078,
+          "status": "ready",
+          "suggestedKeywords": [
+            "ISA",
+            "lapse rate",
+            "front",
+            "jet stream",
+            "icing",
+            "METAR"
+          ]
+        },
+        {
+          "subjectKey": "general_navigation",
+          "code": "061",
+          "title": "Subject 061 - General Navigation (CAE Oxford)",
+          "shortTitle": "General Navigation",
+          "description": "CAE Oxford ATPL Ground Training Series — Charts, Magnetism & DR",
+          "icon": "compass",
+          "file": "./data/cae_oxford/general_navigation.json",
+          "assetsDir": "./data/cae_oxford/assets/general_navigation",
+          "questionCount": 191,
+          "status": "ready",
+          "suggestedKeywords": [
+            "Mercator",
+            "Lambert",
+            "convergency",
+            "variation",
+            "drift",
+            "track"
+          ]
+        },
+        {
+          "subjectKey": "radio_navigation",
+          "code": "062",
+          "title": "Subject 062 - Radio Navigation (CAE Oxford)",
+          "shortTitle": "Radio Navigation",
+          "description": "CAE Oxford ATPL Ground Training Series — VOR, DME, ILS, Radar & GNSS",
+          "icon": "radio",
+          "file": "./data/cae_oxford/radio_navigation.json",
+          "assetsDir": "./data/cae_oxford/assets/radio_navigation",
+          "questionCount": 505,
+          "status": "ready",
+          "suggestedKeywords": [
+            "VOR",
+            "DME",
+            "ILS",
+            "ADF",
+            "radar",
+            "GNSS"
+          ]
+        },
+        {
+          "subjectKey": "operational_procedures",
+          "code": "070",
+          "title": "Subject 070 - Operational Procedures (CAE Oxford)",
+          "shortTitle": "Operational Procedures",
+          "description": "CAE Oxford ATPL Ground Training Series — EU-OPS, Minima & Special Ops",
+          "icon": "clipboard-check",
+          "file": "./data/cae_oxford/operational_procedures.json",
+          "assetsDir": "./data/cae_oxford/assets/operational_procedures",
+          "questionCount": 254,
+          "status": "ready",
+          "suggestedKeywords": [
+            "EU-OPS",
+            "RVR",
+            "fuel",
+            "icing",
+            "wake",
+            "commander"
+          ]
+        },
+        {
+          "subjectKey": "pof",
+          "code": "081",
+          "title": "Subject 081 - Principles of Flight (CAE Oxford)",
+          "shortTitle": "Principles of Flight",
+          "description": "CAE Oxford ATPL Ground Training Series — End-of-Chapter Revision MCQs",
+          "icon": "plane",
+          "file": "./data/cae_oxford/pof.json",
+          "assetsDir": "./data/cae_oxford/assets/pof",
+          "questionCount": 612,
+          "status": "ready",
+          "suggestedKeywords": [
+            "lift",
+            "drag",
+            "stall",
+            "Mach",
+            "stability",
+            "propeller"
+          ]
+        },
+        {
+          "subjectKey": "communications",
+          "code": "090",
+          "title": "Subject 090 - Communications (CAE Oxford)",
+          "shortTitle": "Communications",
+          "description": "CAE Oxford ATPL Ground Training Series — VFR & IFR Communications",
+          "icon": "headphones",
+          "file": "./data/cae_oxford/communications.json",
+          "assetsDir": "./data/cae_oxford/assets/communications",
+          "questionCount": 60,
+          "status": "ready",
+          "suggestedKeywords": [
+            "MAYDAY",
+            "PAN",
+            "VHF",
+            "squawk",
+            "frequency",
+            "clearance"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "022-CH05-Q01",
+    "chapter": 5,
+    "page": 73,
+    "references": [
+      "Figure 1",
+      "diagram below"
+    ],
+    "questionSnippet": "The diagram below shows a simple altimeter. The parts labelled A, B, C and D are: D BA C Figure 1",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch05-q01.png"
+  },
+  {
+    "id": "022-CH06-Q08",
+    "chapter": 6,
+    "page": 53,
+    "references": [
+      "tables"
+    ],
+    "questionSnippet": "Change of temperature as an aircraft climbs or descends:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch06-q08.png"
+  },
+  {
+    "id": "022-CH15-Q02",
+    "chapter": 15,
+    "page": 202,
+    "references": [
+      "Figure 1"
+    ],
+    "questionSnippet": "If an aircraft turns as indicated in Figure 1, below:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch15-q02.png"
+  },
+  {
+    "id": "022-CH15-Q03",
+    "chapter": 15,
+    "page": 202,
+    "references": [
+      "Figure 1"
+    ],
+    "questionSnippet": "A turn co-ordinator has (i) ..... pivoted (ii) ........ in the case (i) (ii)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch15-q03.png"
+  },
+  {
+    "id": "022-CH16-Q07",
+    "chapter": 16,
+    "page": 212,
+    "references": [
+      "diagram below"
+    ],
+    "questionSnippet": "In the diagram below, the compass heading of the aircraft is ......., the magnetic heading ....... and the true heading .......",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch16-q07.png"
+  },
+  {
+    "id": "022-CH22-Q16",
+    "chapter": 22,
+    "page": 306,
+    "references": [
+      "Annex A"
+    ],
+    "questionSnippet": "An EFIS as well as having a control panel, symbol generators and a remote light sensor also has:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch22-q16.png"
+  },
+  {
+    "id": "022-CH39-Q08",
+    "chapter": 39,
+    "page": 558,
+    "references": [
+      "diagram or"
+    ],
+    "questionSnippet": "The Electronic Centralized Aircraft Monitor (ECAM) type of system shows a:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch39-q08.png"
+  },
+  {
+    "id": "022-CH40-Q36",
+    "chapter": 40,
+    "page": 563,
+    "references": [
+      "diagrammatic"
+    ],
+    "questionSnippet": "In an ECAM system if a caution message appears the system will:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch40-q36.png"
+  },
+  {
+    "id": "022-CH40-Q41",
+    "chapter": 40,
+    "page": 563,
+    "references": [
+      "graphical"
+    ],
+    "questionSnippet": "How will a system failure warning be shown to the pilot in the ECAM system?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/022-ch40-q41.png"
+  }
+]

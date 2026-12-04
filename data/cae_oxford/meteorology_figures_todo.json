@@ -1,0 +1,759 @@
+[
+  {
+    "id": "050-CH01-Q06",
+    "chapter": 1,
+    "page": 16,
+    "references": [
+      "chart is",
+      "chart the"
+    ],
+    "questionSnippet": "At a certain position the temperature on the 300 hPa chart is -54°C, and according to the significant weather chart the tropopause is at FL3",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch01-q06.png"
+  },
+  {
+    "id": "050-CH01-Q08",
+    "chapter": 1,
+    "page": 16,
+    "references": [
+      "chart is"
+    ],
+    "questionSnippet": "Which constant pressure altitude chart is standard for 4781 ft pressure level (FL50)?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch01-q08.png"
+  },
+  {
+    "id": "050-CH02-Q12",
+    "chapter": 2,
+    "page": 30,
+    "references": [
+      "chart joining"
+    ],
+    "questionSnippet": "A line drawn on a chart joining places having the same barometric pressure at the same level and at the same time is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch02-q12.png"
+  },
+  {
+    "id": "050-CH02-Q13",
+    "chapter": 2,
+    "page": 30,
+    "references": [
+      "chart joins"
+    ],
+    "questionSnippet": "An isobar on a meteorological chart joins all places having the same:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch02-q13.png"
+  },
+  {
+    "id": "050-CH04-Q16",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a surface weather chart, isobars are lines of:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q16.png"
+  },
+  {
+    "id": "050-CH04-Q17",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "chart would"
+    ],
+    "questionSnippet": "At FL60 what pressure chart would you use?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q17.png"
+  },
+  {
+    "id": "050-CH04-Q18",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex B"
+    ],
+    "questionSnippet": "(For this question use Annex B) A ridge is indicated by letter:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q18.png"
+  },
+  {
+    "id": "050-CH04-Q19",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex A"
+    ],
+    "questionSnippet": "(For this question use Annex A) Which of the following best describes Zone D?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q19.png"
+  },
+  {
+    "id": "050-CH04-Q20",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex A"
+    ],
+    "questionSnippet": "(For this question use Annex A) Which of the following best describes Zone C?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q20.png"
+  },
+  {
+    "id": "050-CH04-Q21",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex B"
+    ],
+    "questionSnippet": "(For this question use Annex B) Which of the following best describes Zone A?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q21.png"
+  },
+  {
+    "id": "050-CH04-Q22",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex B"
+    ],
+    "questionSnippet": "(For this question use Annex B) Which of the following best describes Zone B?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q22.png"
+  },
+  {
+    "id": "050-CH04-Q23",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex C"
+    ],
+    "questionSnippet": "(For this question Annex C) The pressure system at position A is a:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q23.png"
+  },
+  {
+    "id": "050-CH04-Q24",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex C"
+    ],
+    "questionSnippet": "(For this question use Annex C) The pressure system located in area “B” is a",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q24.png"
+  },
+  {
+    "id": "050-CH04-Q26",
+    "chapter": 4,
+    "page": 55,
+    "references": [
+      "Annex A",
+      "Annex B",
+      "Annex C"
+    ],
+    "questionSnippet": "The average pressure found at a height of 1620 m in mid latitudes would be:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch04-q26.png"
+  },
+  {
+    "id": "050-CH08-Q04",
+    "chapter": 8,
+    "page": 125,
+    "references": [
+      "Appendix A",
+      "diagram"
+    ],
+    "questionSnippet": "Which of the following statements referring to jet streams is correct?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch08-q04.png"
+  },
+  {
+    "id": "050-CH08-Q10",
+    "chapter": 8,
+    "page": 125,
+    "references": [
+      "table below"
+    ],
+    "questionSnippet": "A mountain range is aligned in an east/west direction. Select the conditions from the table below that will give rise to mountain waves: 200",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch08-q10.png"
+  },
+  {
+    "id": "050-CH09-Q13",
+    "chapter": 9,
+    "page": 144,
+    "references": [
+      "diagram below"
+    ],
+    "questionSnippet": "Using the diagram below you are on a flight from A to B at 1500 ft. Which statement is true?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch09-q13.png"
+  },
+  {
+    "id": "050-CH11-Q08",
+    "chapter": 11,
+    "page": 192,
+    "references": [
+      "chart indicate"
+    ],
+    "questionSnippet": "Contours on a weather chart indicate:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch11-q08.png"
+  },
+  {
+    "id": "050-CH11-Q09",
+    "chapter": 11,
+    "page": 192,
+    "references": [
+      "chart of",
+      "figure of"
+    ],
+    "questionSnippet": "If an isohypse on a surface pressure chart of 500 hPa shows a figure of 522, this indicates:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch11-q09.png"
+  },
+  {
+    "id": "050-CH14-Q04",
+    "chapter": 14,
+    "page": 252,
+    "references": [
+      "chart the"
+    ],
+    "questionSnippet": "On a significant weather chart the thunderstorm symbol signifies:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch14-q04.png"
+  },
+  {
+    "id": "050-CH18-Q05",
+    "chapter": 18,
+    "page": 340,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "Refer to Appendix ‘B’. In a warm occlusion flying at 20 000’ where will the most turbulence be found?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch18-q05.png"
+  },
+  {
+    "id": "050-CH18-Q06",
+    "chapter": 18,
+    "page": 340,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "Refer to Appendix ‘C’. Which area will get the most rain at the surface?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch18-q06.png"
+  },
+  {
+    "id": "050-CH18-Q07",
+    "chapter": 18,
+    "page": 340,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "Refer to Appendix ‘D’. What type of cloud will be found at X?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch18-q07.png"
+  },
+  {
+    "id": "050-CH18-Q08",
+    "chapter": 18,
+    "page": 340,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "Refer to Appendix ‘D’. What type of cloud is most likely at Z?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch18-q08.png"
+  },
+  {
+    "id": "050-CH18-Q10",
+    "chapter": 18,
+    "page": 340,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "With a cold occlusion:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch18-q10.png"
+  },
+  {
+    "id": "050-CH18-Q11",
+    "chapter": 18,
+    "page": 340,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "The front at P14 is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch18-q11.png"
+  },
+  {
+    "id": "050-CH18-Q16",
+    "chapter": 18,
+    "page": 340,
+    "references": [
+      "Appendix A",
+      "Appendix B"
+    ],
+    "questionSnippet": "A warm occlusion occurs when:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch18-q16.png"
+  },
+  {
+    "id": "050-CH20-Q10",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "The average surface level winds at A3, B3 and C3 in Appendix ‘A’ are respectively:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q10.png"
+  },
+  {
+    "id": "050-CH20-Q11",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix"
+    ],
+    "questionSnippet": "The average upper winds at A1, B1 and C1 in Appendix ‘A’ are respectively:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q11.png"
+  },
+  {
+    "id": "050-CH20-Q15",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "APPENDIX A",
+      "APPENDIX B",
+      "Appendix A",
+      "Appendix B",
+      "diagrams"
+    ],
+    "questionSnippet": "Refer to Appendix B The air masses indicated in the diagrams by the hand are respectively:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q15.png"
+  },
+  {
+    "id": "050-CH20-Q26",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "The cloud to be expected along the front at A3 in Appendix A is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q26.png"
+  },
+  {
+    "id": "050-CH20-Q27",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "The cloud to be expected at B2 between the fronts in Appendix A is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q27.png"
+  },
+  {
+    "id": "050-CH20-Q28",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "The cloud to be expected at C2 along the front in Appendix A is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q28.png"
+  },
+  {
+    "id": "050-CH20-Q29",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "The cloud to be expected along the front at A2 in Appendix A is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q29.png"
+  },
+  {
+    "id": "050-CH20-Q30",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "The average surface level winds at A3, B3 and C3 in Appendix A are respectively:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q30.png"
+  },
+  {
+    "id": "050-CH20-Q31",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix A"
+    ],
+    "questionSnippet": "The average upper winds at A1, B1 and C1 in Appendix A are respectively:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q31.png"
+  },
+  {
+    "id": "050-CH20-Q32",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix B"
+    ],
+    "questionSnippet": "The names of the air masses indicated A, B, C and D at Appendix B are respectively:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q32.png"
+  },
+  {
+    "id": "050-CH20-Q33",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "Appendix B",
+      "DIAGRAM FOR"
+    ],
+    "questionSnippet": "The names of the air masses indicated E, F, G and H at Appendix B are respectively:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q33.png"
+  },
+  {
+    "id": "050-CH20-Q39",
+    "chapter": 20,
+    "page": 324,
+    "references": [
+      "APPENDIX A",
+      "APPENDIX B",
+      "Appendix A",
+      "Appendix B"
+    ],
+    "questionSnippet": "In area Q the climate will include:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch20-q39.png"
+  },
+  {
+    "id": "050-CH27-Q03",
+    "chapter": 27,
+    "page": 513,
+    "references": [
+      "Appendix B",
+      "chart"
+    ],
+    "questionSnippet": "If this route was flown at FL290 moderate to severe turbulence and icing could be expected at:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch27-q03.png"
+  },
+  {
+    "id": "050-CH27-Q12",
+    "chapter": 27,
+    "page": 513,
+    "references": [
+      "appendix C"
+    ],
+    "questionSnippet": "Refer to appendix C to answer this question. What is the average temperature between 5730N 0500W and 5730N 0230W at FL075?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch27-q12.png"
+  },
+  {
+    "id": "050-CH27-Q13",
+    "chapter": 27,
+    "page": 513,
+    "references": [
+      "appendix C"
+    ],
+    "questionSnippet": "Refer to appendix C to answer this question. What is the average wind velocity between 60N 0730W and 60N 0230E at FL140?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch27-q13.png"
+  },
+  {
+    "id": "050-CH27-Q14",
+    "chapter": 27,
+    "page": 513,
+    "references": [
+      "appendix C"
+    ],
+    "questionSnippet": "Refer to appendix C to answer this question. What is the stability between FL050 and FL100 at 5230N 05W?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch27-q14.png"
+  },
+  {
+    "id": "050-CH27-Q15",
+    "chapter": 27,
+    "page": 513,
+    "references": [
+      "appendix D"
+    ],
+    "questionSnippet": "Refer to appendix D to answer this question. What is the worst visibility likely to be experienced in SW England?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch27-q15.png"
+  },
+  {
+    "id": "050-CH27-Q16",
+    "chapter": 27,
+    "page": 513,
+    "references": [
+      "appendix D"
+    ],
+    "questionSnippet": "Refer to appendix D to answer this question. What is the altitude of the lowest cloud likely to be experienced over Scotland?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch27-q16.png"
+  },
+  {
+    "id": "050-CH27-Q17",
+    "chapter": 27,
+    "page": 513,
+    "references": [
+      "Appendix A",
+      "Appendix B",
+      "Appendix C",
+      "Appendix D",
+      "appendix D"
+    ],
+    "questionSnippet": "Refer to appendix D to answer this question. In which area is the most severe weather likely to be experienced?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch27-q17.png"
+  },
+  {
+    "id": "050-CH29-Q09",
+    "chapter": 29,
+    "page": 551,
+    "references": [
+      "chart of"
+    ],
+    "questionSnippet": "What is the ATIS?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch29-q09.png"
+  },
+  {
+    "id": "050-CH30-Q40",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "diagram contain"
+    ],
+    "questionSnippet": "Assuming a generalized zonal distribution of winds, which zones on the diagram contain the temperate lows?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q40.png"
+  },
+  {
+    "id": "050-CH30-Q51",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "diagrams"
+    ],
+    "questionSnippet": "Using the radiosonde diagrams, which would most likely show ground fog?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q51.png"
+  },
+  {
+    "id": "050-CH30-Q87",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart is",
+      "chart the"
+    ],
+    "questionSnippet": "At a certain position the temperature on the 300 hPa chart is -48°C. According to the chart the tropopause is at FL330. The most likely temp",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q87.png"
+  },
+  {
+    "id": "050-CH30-Q93",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "diagram below"
+    ],
+    "questionSnippet": "Referring to the diagram below the TAF applies best to which aerodrome 19010KT 8000 RA BKN014 TEMPO 1518 4000 RADZ BKN010",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q93.png"
+  },
+  {
+    "id": "050-CH30-Q123",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "diagram below"
+    ],
+    "questionSnippet": "What best describes the diagram below?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q123.png"
+  },
+  {
+    "id": "050-CH30-Q137",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart indicate"
+    ],
+    "questionSnippet": "Contours on a weather chart indicate:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q137.png"
+  },
+  {
+    "id": "050-CH30-Q176",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "Where are icing conditions en route specified?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q176.png"
+  },
+  {
+    "id": "050-CH30-Q184",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart of",
+      "figure of"
+    ],
+    "questionSnippet": "If an isohypse on a surface pressure chart of 500 hPa shows a figure of 522, this indicates:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q184.png"
+  },
+  {
+    "id": "050-CH30-Q208",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "diagrams"
+    ],
+    "questionSnippet": "Which of the radiosonde diagrams below will show low stratus?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q208.png"
+  },
+  {
+    "id": "050-CH30-Q230",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "diagram below"
+    ],
+    "questionSnippet": "Using the diagram below you are on a flight from A to B at 1500 ft. Which statement is true?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q230.png"
+  },
+  {
+    "id": "050-CH30-Q257",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart would",
+      "charts"
+    ],
+    "questionSnippet": "When you have icing conditions forecast en route, on what chart would you find this information?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q257.png"
+  },
+  {
+    "id": "050-CH30-Q265",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a surface weather chart, isobars are lines of:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q265.png"
+  },
+  {
+    "id": "050-CH30-Q271",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "Upper level winds are forecast in significant weather charts as:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q271.png"
+  },
+  {
+    "id": "050-CH30-Q316",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart would"
+    ],
+    "questionSnippet": "At FL60 what pressure chart would you use?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q316.png"
+  },
+  {
+    "id": "050-CH30-Q361",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart you"
+    ],
+    "questionSnippet": "On a significant weather chart you notice a surface weather front with an arrow labelled with the no. 5 pointing outward perpendicular from ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q361.png"
+  },
+  {
+    "id": "050-CH30-Q376",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "What is a cold pool?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q376.png"
+  },
+  {
+    "id": "050-CH30-Q377",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart",
+      "chart 700",
+      "chart Analysis",
+      "chart Sig."
+    ],
+    "questionSnippet": "Where do you find information on ICING and CAT?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q377.png"
+  },
+  {
+    "id": "050-CH30-Q388",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart",
+      "chart On"
+    ],
+    "questionSnippet": "Where would a pilot find information about the presence of a jet stream?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q388.png"
+  },
+  {
+    "id": "050-CH30-Q404",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart Tropopause",
+      "chart you"
+    ],
+    "questionSnippet": "On a significant weather chart you notice a symbol with the letter “H” and the number “400” inside. What does this imply?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q404.png"
+  },
+  {
+    "id": "050-CH30-Q409",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "diagram shown"
+    ],
+    "questionSnippet": "Using the diagram shown, what cross-section is through an occluded front?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q409.png"
+  },
+  {
+    "id": "050-CH30-Q431",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "Figure opposite."
+    ],
+    "questionSnippet": "See Figure opposite. What is the temperature deviation, in degrees Celsius, from the International Standard Atmosphere overhead Frankfurt (5",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q431.png"
+  },
+  {
+    "id": "050-CH30-Q466",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "What is the validity of a significant weather chart?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q466.png"
+  },
+  {
+    "id": "050-CH30-Q469",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart below"
+    ],
+    "questionSnippet": "On the chart below, where is rain least likely?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q469.png"
+  },
+  {
+    "id": "050-CH30-Q477",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart below"
+    ],
+    "questionSnippet": "On the chart below, for the route Edinburgh to Zurich, state the optimum flight level.",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q477.png"
+  },
+  {
+    "id": "050-CH30-Q51",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "On a surface weather chart, isobars are lines of:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q51.png"
+  },
+  {
+    "id": "050-CH30-Q78",
+    "chapter": 30,
+    "page": 555,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "What is the validity of a significant weather chart:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/050-ch30-q78.png"
+  }
+]

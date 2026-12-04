@@ -1,0 +1,394 @@
+[
+  {
+    "id": "010-010 GEN-Q04",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "annexes"
+    ],
+    "questionSnippet": "Which of the following is an obligation of being an ICAO contracting state?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q04.png"
+  },
+  {
+    "id": "010-010 GEN-Q05",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 10",
+      "Annex 11",
+      "Annex 14",
+      "Annex 6",
+      "annexes"
+    ],
+    "questionSnippet": "Which of the following annexes to the Chicago Convention contains the minimum specifications for the construction of aerodromes?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q05.png"
+  },
+  {
+    "id": "010-010 GEN-Q06",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 1",
+      "Annex 11",
+      "Annex 12",
+      "Annex 2",
+      "annex containing"
+    ],
+    "questionSnippet": "The ICAO annex containing the standards and recommended practices for Personnel Licensing is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q06.png"
+  },
+  {
+    "id": "010-010 GEN-Q12",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 15",
+      "Annex 16",
+      "Annex 8",
+      "Annex 9",
+      "annex to"
+    ],
+    "questionSnippet": "The annex to the Chicago convention which deals with the entry and departure of cargo and other articles on international flights is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q12.png"
+  },
+  {
+    "id": "010-010 GEN-Q14",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "annexes"
+    ],
+    "questionSnippet": "ICAO establishes:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q14.png"
+  },
+  {
+    "id": "010-010 GEN-Q19",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "annexes"
+    ],
+    "questionSnippet": "The standards contained in the annexes to the Chicago convention are to be considered:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q19.png"
+  },
+  {
+    "id": "010-010 GEN-Q22",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 10",
+      "Annex 11",
+      "Annex 14",
+      "Annex 15",
+      "annex contains"
+    ],
+    "questionSnippet": "Which annex contains information concerning Air Traffic Services?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q22.png"
+  },
+  {
+    "id": "010-010 GEN-Q09",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 7"
+    ],
+    "questionSnippet": "According to Annex 7, the registration mark shall be letters, numbers or a combination of letters and numbers and shall be that assigned by:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q09.png"
+  },
+  {
+    "id": "010-010 GEN-Q34",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 1.",
+      "Annex 2.",
+      "Annex 3.",
+      "Annex 4.",
+      "annexes"
+    ],
+    "questionSnippet": "Which of the following annexes of the Chicago Convention contains the minimum specification for a crew member’s licence to be recognized by ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q34.png"
+  },
+  {
+    "id": "010-010 GEN-Q49",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 1.",
+      "Annex 2.",
+      "Annex 3.",
+      "Annex 4.",
+      "annex to"
+    ],
+    "questionSnippet": "Which annex to the Chicago Convention contains minimum specifications for a crew licence to have international validity?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q49.png"
+  },
+  {
+    "id": "010-010 GEN-Q13",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "Annex 11"
+    ],
+    "questionSnippet": "According to ICAO Annex 11, what does the following statement define: “Information concerning the occurrence or expected occurrence of speci",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q13.png"
+  },
+  {
+    "id": "010-010 GEN-Q39",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "fight"
+    ],
+    "questionSnippet": "When an aircraft’s SSR transponder appears to be unserviceable prior to departure and repair is not possible:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q39.png"
+  },
+  {
+    "id": "010-010 GEN-Q07",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "charts"
+    ],
+    "questionSnippet": "AIP approach charts do not give information for Instrument Approach Procedures for:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q07.png"
+  },
+  {
+    "id": "010-010 GEN-Q08",
+    "chapter": 0,
+    "page": 56,
+    "references": [
+      "graphics"
+    ],
+    "questionSnippet": "AIP supplements with extensive text and graphics cover a short period. What is a long period in this respect?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-010 gen-q08.png"
+  },
+  {
+    "id": "010-CH19-Q10",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "fighting"
+    ],
+    "questionSnippet": "The level of rescue and fire fighting (RFF) facilities is dependent upon the category of the aerodrome. What factors determine this category",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q10.png"
+  },
+  {
+    "id": "010-CH19-Q05",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 15.",
+      "Annex 6.",
+      "Annex 8.",
+      "Annex 9.",
+      "annex which"
+    ],
+    "questionSnippet": "The ICAO annex which deals with the entry and departure of persons and their baggage for international flights is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q05.png"
+  },
+  {
+    "id": "010-CH19-Q02",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 17"
+    ],
+    "questionSnippet": "In ICAO Annex 17 (Security), what does Security mean?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q02.png"
+  },
+  {
+    "id": "010-CH19-Q03",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 17"
+    ],
+    "questionSnippet": "ICAO Annex 17 states that each State is responsible for establishing security at:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q03.png"
+  },
+  {
+    "id": "010-CH19-Q06",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 17"
+    ],
+    "questionSnippet": "According to Annex 17, security is defined as “a combination of measures and human resources intended to safeguard:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q06.png"
+  },
+  {
+    "id": "010-CH19-Q01",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 17"
+    ],
+    "questionSnippet": "ICAO Annex 17 lays down the rules to establish security measures for passengers with regard to:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q01.png"
+  },
+  {
+    "id": "010-CH19-Q21",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "graphical"
+    ],
+    "questionSnippet": "Temporary changes of long duration in specifications for AIP supplements and information of short duration, which contains extensive text an",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q21.png"
+  },
+  {
+    "id": "010-CH19-Q24",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "annex of"
+    ],
+    "questionSnippet": "It says in the annex of the ICAO convention that the sizes of airfields are specified by codes for different runways. What is the minimum wi",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q24.png"
+  },
+  {
+    "id": "010-CH19-Q35",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "chart for"
+    ],
+    "questionSnippet": "Transition Level:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q35.png"
+  },
+  {
+    "id": "010-CH19-Q55",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "fighting"
+    ],
+    "questionSnippet": "The minimum response time for the aerodrome rescue and fire fighting services to the end of each runway as well as to any other part of the ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q55.png"
+  },
+  {
+    "id": "010-CH19-Q56",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "fighting"
+    ],
+    "questionSnippet": "The minimum number of rescue and fire fighting vehicles required for a Cat 8 Aerodrome is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q56.png"
+  },
+  {
+    "id": "010-CH19-Q64",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "graphics"
+    ],
+    "questionSnippet": "Temporary changes of long duration (3 months or more) and information of short duration which contains extensive graphics and/or text are pu",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q64.png"
+  },
+  {
+    "id": "010-CH19-Q93",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Fight"
+    ],
+    "questionSnippet": "According to JAR-FCL1, recognized instructor categories are:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q93.png"
+  },
+  {
+    "id": "010-CH19-Q97",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "annexes."
+    ],
+    "questionSnippet": "The International Civil Aviation Organization (ICAO) establishes:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q97.png"
+  },
+  {
+    "id": "010-CH19-Q98",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 7"
+    ],
+    "questionSnippet": "According to Annex 7, the registration mark shall be letters, numbers or a combination of letters and numbers and shall be that assigned by:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q98.png"
+  },
+  {
+    "id": "010-CH19-Q118",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "fight"
+    ],
+    "questionSnippet": "When the transponder appears to be unserviceable prior to departure and restore is impossible, then:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q118.png"
+  },
+  {
+    "id": "010-CH19-Q133",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 13"
+    ],
+    "questionSnippet": "Which EU directive is the equivalent of ICAO Annex 13 ?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q133.png"
+  },
+  {
+    "id": "010-CH19-Q01",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "annexes"
+    ],
+    "questionSnippet": "The ‘standards’ contained in the annexes to the Chicago Convention are to be considered:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q01.png"
+  },
+  {
+    "id": "010-CH19-Q02",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 16",
+      "Annex 18",
+      "Annex 6",
+      "Annex 9",
+      "annexes"
+    ],
+    "questionSnippet": "Which of the annexes deals with the transportation of cargo?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q02.png"
+  },
+  {
+    "id": "010-CH19-Q71",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "graphics"
+    ],
+    "questionSnippet": "AIP supplements with extensive text and graphics cover a short period; what is a long period in this respect?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q71.png"
+  },
+  {
+    "id": "010-CH19-Q80",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "fighting"
+    ],
+    "questionSnippet": "The level of rescue and fire fighting facilities is dependent upon the category of the aerodrome. What factors determine this category?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q80.png"
+  },
+  {
+    "id": "010-CH19-Q84",
+    "chapter": 19,
+    "page": 420,
+    "references": [
+      "Annex 17"
+    ],
+    "questionSnippet": "According to Annex 17, security is defined as “a combination of measures and human resources intended to safeguard:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/010-ch19-q84.png"
+  }
+]

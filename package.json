@@ -1,0 +1,18 @@
+{
+  "name": "aviation-mcq-platform",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Multi-section CAAT/EASA & ATPL CAE Oxford Aviation MCQ Examination Training Platform (Offline-Ready Static App)",
+  "scripts": {
+    "validate": "node scripts/validate_banks.js",
+    "sync:vendor": "node scripts/sync_vendor.js",
+    "build:css": "tailwindcss -i ./css/input.css -o ./css/app.css --minify",
+    "watch:css": "tailwindcss -i ./css/input.css -o ./css/app.css --watch",
+    "build:offline": "node build_html.js",
+    "build": "npm run validate && npm run sync:vendor && npm run build:css && npm run build:offline"
+  },
+  "devDependencies": {
+    "katex": "^0.16.11",
+    "tailwindcss": "^3.4.17"
+  }
+}

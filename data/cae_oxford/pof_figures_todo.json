@@ -1,0 +1,95 @@
+[
+  {
+    "id": "081-CH06-Q06",
+    "chapter": 6,
+    "page": 140,
+    "references": [
+      "annex"
+    ],
+    "questionSnippet": "(Refer to annex ‘A’) At the airspeed represented by point B, in steady flight, the aeroplane will:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch06-q06.png"
+  },
+  {
+    "id": "081-CH06-Q26",
+    "chapter": 6,
+    "page": 140,
+    "references": [
+      "annex"
+    ],
+    "questionSnippet": "(Refer to annex ‘B’) Which aircraft has the highest aspect ratio?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch06-q26.png"
+  },
+  {
+    "id": "081-CH06-Q27",
+    "chapter": 6,
+    "page": 140,
+    "references": [
+      "annex"
+    ],
+    "questionSnippet": "(Refer to annex ‘B’) Which aircraft has the lowest aspect ratio?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch06-q27.png"
+  },
+  {
+    "id": "081-CH06-Q28",
+    "chapter": 6,
+    "page": 140,
+    "references": [
+      "annex"
+    ],
+    "questionSnippet": "(Refer to annex ‘B’) Consider only aspect ratio (other factors remain constant). Which aircraft will generate greatest lift?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch06-q28.png"
+  },
+  {
+    "id": "081-CH06-Q29",
+    "chapter": 6,
+    "page": 140,
+    "references": [
+      "annex"
+    ],
+    "questionSnippet": "(Refer to annex ‘B’) Consider only aspect ratio (other factors remain constant). Which aircraft will generate greatest drag?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch06-q29.png"
+  },
+  {
+    "id": "081-CH06-Q32",
+    "chapter": 6,
+    "page": 140,
+    "references": [
+      "Annex A",
+      "Annex B",
+      "Annex C"
+    ],
+    "questionSnippet": "If the Indicated Airspeed of an aircraft in level flight is increased from 100 kt to 200 kt, by what factor will (i) TAS (ii) CDi (iii) Di c",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch06-q32.png"
+  },
+  {
+    "id": "081-CH08-Q13",
+    "chapter": 8,
+    "page": 233,
+    "references": [
+      "Annex A"
+    ],
+    "questionSnippet": "With reference to Annex A , the type of flap illustrated is a:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch08-q13.png"
+  },
+  {
+    "id": "081-CH08-Q14",
+    "chapter": 8,
+    "page": 233,
+    "references": [
+      "Annex B",
+      "Annexes"
+    ],
+    "questionSnippet": "With reference to Annex B , the type of flap illustrated is a:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch08-q14.png"
+  },
+  {
+    "id": "081-CH17-Q50",
+    "chapter": 17,
+    "page": 529,
+    "references": [
+      "graph for"
+    ],
+    "questionSnippet": "When considering an angle of attack versus coefficient of lift graph for a cambered aerofoil, where does the lift curve intersect the vertic",
+    "suggestedAssetPath": "./data/cae_oxford/assets/081-ch17-q50.png"
+  }
+]

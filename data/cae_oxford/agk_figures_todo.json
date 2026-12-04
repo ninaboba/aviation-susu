@@ -1,0 +1,92 @@
+[
+  {
+    "id": "021-EL-CH01-Q12",
+    "chapter": 1,
+    "page": 20,
+    "references": [
+      "ANNEX A"
+    ],
+    "questionSnippet": "What is the total resistance in this circuit:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-el-ch01-q12.png"
+  },
+  {
+    "id": "021-EL-CH01-Q26",
+    "chapter": 1,
+    "page": 20,
+    "references": [
+      "Annex A"
+    ],
+    "questionSnippet": "The power consumed by R1 alone is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-el-ch01-q26.png"
+  },
+  {
+    "id": "021-EL-CH17-Q06",
+    "chapter": 17,
+    "page": 276,
+    "references": [
+      "diagram represents"
+    ],
+    "questionSnippet": "This diagram represents:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-el-ch17-q06.png"
+  },
+  {
+    "id": "021-EL-CH17-Q12",
+    "chapter": 17,
+    "page": 276,
+    "references": [
+      "tables"
+    ],
+    "questionSnippet": "Truth tables illustrate the relationship between:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-el-ch17-q12.png"
+  },
+  {
+    "id": "021-EL-CH17-Q15",
+    "chapter": 17,
+    "page": 276,
+    "references": [
+      "diagram is"
+    ],
+    "questionSnippet": "The type of logic gate represented by this diagram is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-el-ch17-q15.png"
+  },
+  {
+    "id": "021-PP-CH14-Q07",
+    "chapter": 14,
+    "page": 228,
+    "references": [
+      "figure."
+    ],
+    "questionSnippet": "In a pitot intake the term ‘Ram Pressure Recovery’ refers to the time when:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-pp-ch14-q07.png"
+  },
+  {
+    "id": "021-PP-CH28-Q89",
+    "chapter": 28,
+    "page": 407,
+    "references": [
+      "diagram"
+    ],
+    "questionSnippet": "Refering to the following diagram: To get logic 1 output at A there must be a logic 1 input at:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-pp-ch28-q89.png"
+  },
+  {
+    "id": "021-PP-CH28-Q144",
+    "chapter": 28,
+    "page": 407,
+    "references": [
+      "fighting"
+    ],
+    "questionSnippet": "Aircraft above a certain capacity must carry a crash axe, it is provided to:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-pp-ch28-q144.png"
+  },
+  {
+    "id": "021-PP-CH28-Q189",
+    "chapter": 28,
+    "page": 407,
+    "references": [
+      "Illustration for"
+    ],
+    "questionSnippet": "What is the frequency band for ADF?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/021-pp-ch28-q189.png"
+  }
+]

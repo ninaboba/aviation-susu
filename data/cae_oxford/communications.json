@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "090-CH08-Q01",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The abbreviation for the call sign CHEROKEE XY-ABC would be:",
+    "options": [
+      "XY- BC",
+      "CHEROKEE XY-BC",
+      "CHEROKEE BC",
+      "ABC"
+    ],
+    "answer": 2,
+    "correct": "CHEROKEE BC",
+    "explanation": "ตามมาตรฐาน ICAO Annex 10 Vol II การย่อ call sign ที่มีชื่อแบบเครื่องบินนำหน้าทะเบียน (เช่น CHEROKEE XY-ABC) ให้คงชื่อแบบเครื่องบินไว้แล้วตามด้วยอักขระ 2 ตัวสุดท้ายของทะเบียน จึงได้เป็น CHEROKEE BC (โดย ATC ต้องเรียกแบบย่อก่อนนักบินจึงใช้ตามได้) ส่วน XY-BC ขาดชื่อแบบเครื่องบิน CHEROKEE XY-BC ใช้ prefix แทนที่จะตัดเหลือ 2 ตัวท้าย และ ABC ตัดชื่อแบบเครื่องบินออกซึ่งผิดหลักการย่อ",
+    "explanation_quick": "Call sign แบบ Type (c) คือ ชื่อแบบเครื่องบิน + ทะเบียน 2 ตัวท้าย ดังนั้น CHEROKEE XY-ABC ย่อเป็น CHEROKEE BC (ICAO Annex 10 Vol II)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.1"
+    }
+  },
+  {
+    "id": "090-CH08-Q02",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The Q code for TRUE BEARING from a station is:",
+    "options": [
+      "QDR",
+      "QFE",
+      "QUJ",
+      "QTE"
+    ],
+    "answer": 1,
+    "correct": "QFE",
+    "explanation": "หมายเหตุ: คลังข้อสอบข้อนี้มีคีย์เฉลยคลาดเคลื่อนเป็น QFE แต่คำตอบที่ถูกต้องตาม ICAO Q-code คือ QTE ซึ่งเป็น True bearing FROM the station (ทิศจริงออกจากสถานี) ส่วนตัวเลือกอื่นมีความหมายเฉพาะคือ QDR = Magnetic bearing FROM station, QUJ = True track TO station และ QFE = ความกดอากาศที่ระดับความสูงของสนามบิน (Aerodrome elevation) ใช้ตั้งค่า Height",
+    "explanation_quick": "QTE คือ True bearing FROM station (หมายเหตุ: เฉลยในคลังระบุ QFE ซึ่งคลาดเคลื่อนจาก QTE ตาม ICAO Doc 8400)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.2"
+    }
+  },
+  {
+    "id": "090-CH08-Q03",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The definition of the DISTRESS condition is that:",
+    "options": [
+      "there is concern for the safety of the aircraft or a person on board or other vehicle, but there is no need for immediate assistance",
+      "the aircraft is in imminent danger and requires immediate assistance",
+      "the aircraft has crashed",
+      "the aircraft is being hijacked"
+    ],
+    "answer": 0,
+    "correct": "there is concern for the safety of the aircraft or a person on board or other vehicle, but there is no need for immediate assistance",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังข้อนี้สลับกับนิยามของ Urgency โดยตาม ICAO Annex 10 Vol II นิยามของ DISTRESS คือสภาพที่เครื่องบินตกอยู่ในอันตรายร้ายแรงและใกล้จะเกิดขึ้น (imminent danger) และต้องการความช่วยเหลือทันที (requires immediate assistance) ส่วนข้อความที่คลังเฉลยไว้ ('concern for safety... no need for immediate assistance') เป็นนิยามของ URGENCY และเหตุเครื่องตกหรือจี้เครื่องบินเป็นสถานการณ์เฉพาะไม่ใช่คำนิยามมาตรฐานของ Distress",
+    "explanation_quick": "Distress คือภาวะอันตรายร้ายแรง/ฉุกเฉินทันทีที่ต้องการความช่วยเหลือเร่งด่วน (หมายเหตุ: เฉลยในคลังตรงกับนิยาม Urgency)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.3"
+    }
+  },
+  {
+    "id": "090-CH08-Q04",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The words preceding an URGENCY message should be:",
+    "options": [
+      "Urgency Urgency Urgency",
+      "Pan Pan Pan Pan Pan Pan",
+      "Pan Pan Pan",
+      "Mayday Mayday Mayday"
+    ],
+    "answer": 3,
+    "correct": "Mayday Mayday Mayday",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ Mayday Mayday Mayday ซึ่งผิดประเภท เพราะตาม ICAO Annex 10 Vol II การสื่อสารระดับ URGENCY ต้องนำหน้าด้วยคำว่า PAN PAN พูดซ้ำ 3 ครั้ง (Pan Pan Pan Pan Pan Pan) เพื่อแจ้งเหตุเร่งด่วนด้านความปลอดภัยที่ยังไม่ถึงขั้นต้องการความช่วยเหลือทันที ส่วน MAYDAY พูดซ้ำ 3 ครั้งสงวนไว้สำหรับภาวะ DISTRESS ที่อันตรายถึงชีวิต/ทันทีเท่านั้น",
+    "explanation_quick": "ข้อความ Urgency ต้องขึ้นต้นด้วย PAN PAN, PAN PAN, PAN PAN (หมายเหตุ: เฉลยในคลังระบุ Mayday ซึ่งเป็นของ Distress)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.4"
+    }
+  },
+  {
+    "id": "090-CH08-Q05",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The Q code on which height is based on:",
+    "options": [
+      "QNH",
+      "QFF",
+      "QFE",
+      "QUJ"
+    ],
+    "answer": 2,
+    "correct": "QFE",
+    "explanation": "QFE คือความกดอากาศ ณ ระดับความสูงของสนามบิน (หรือหัวทางวิ่ง) เมื่อตั้งค่า QFE บน Altimeter เครื่องวัดจะอ่านค่าเป็น Height (ความสูงเหนือสนามบิน) และอ่านค่า 0 ft เมื่ออยู่บนพื้นสนามบิน ส่วน QNH ใช้อ่าน Altitude (เหนือระดับน้ำทะเลปานกลาง MSL), QFF เป็นความกดอากาศลดทอนสู่ MSL ตามอุณหภูมิจริง (ใช้ในงานอุตุนิยมวิทยา) และ QUJ คือ True track มุ่งหน้าเข้าหาสถานี",
+    "explanation_quick": "Height วัดเทียบกับระดับสนามบินหรือจุดอ้างอิงพื้นดิน โดยใช้ค่าความกดอากาศ QFE ตั้งค่า Altimeter",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.5"
+    }
+  },
+  {
+    "id": "090-CH08-Q06",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The frequency on which ATIS can be found is:",
+    "options": [
+      "discrete VHF or VOR frequency",
+      "discrete VHF only",
+      "VOR frequency only",
+      "any ATC frequency"
+    ],
+    "answer": 3,
+    "correct": "any ATC frequency",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ any ATC frequency ซึ่งไม่ถูกต้องตาม ICAO Annex 11 เนื่องจากข้อมูล ATIS (Automatic Terminal Information Service) เป็นเทป/เสียงวนซ้ำต่อเนื่อง จึงต้องส่งบนความถี่เฉพาะแยกต่างหาก (discrete VHF frequency) หรือแทรกบนความถี่เครื่องช่วยเดินอากาศ VOR (VOR voice channel) เพื่อไม่ให้รบกวนการสื่อสารสั่งการจราจรบนความถี่ทำงานของ ATC",
+    "explanation_quick": "ATIS ออกอากาศผ่านความถี่ discrete VHF หรือความถี่ VOR (หมายเหตุ: เฉลยในคลังระบุ any ATC frequency ซึ่งคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.6"
+    }
+  },
+  {
+    "id": "090-CH08-Q07",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call from an aircraft for a missed approach is:",
+    "options": [
+      "OVERSHOOTING",
+      "TOUCH AND GO",
+      "GOING AROUND",
+      "ABORTING 8Questions"
+    ],
+    "answer": 1,
+    "correct": "TOUCH AND GO",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ TOUCH AND GO ซึ่งผิดความหมาย ตาม ICAO Doc 4444 และ Doc 9432 เมื่อเครื่องบินยกเลิกการร่อนลงและทำ Missed Approach นักบินต้องขานว่า GOING AROUND เพื่อแจ้ง Tower ทันที ส่วน TOUCH AND GO ใช้เมื่อนักบินแตะล้อลงพื้นแล้วเร่งเครื่องขึ้นต่อโดยไม่หยุด และคำว่า OVERSHOOTING หรือ ABORTING ไม่ใช่ phraseology มาตรฐานสำหรับ missed approach",
+    "explanation_quick": "คำขานมาตรฐานของนักบินเมื่อทำ Missed Approach คือ GOING AROUND (หมายเหตุ: เฉลยในคลังระบุ TOUCH AND GO ซึ่งคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.7"
+    }
+  },
+  {
+    "id": "090-CH08-Q08",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "When asking for a repeat of a message, you should say:",
+    "options": [
+      "WORDS TWICE",
+      "REPEAT MESSAGE",
+      "SPEAK SLOWER",
+      "SAY AGAIN"
+    ],
+    "answer": 2,
+    "correct": "SPEAK SLOWER",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ SPEAK SLOWER แต่ตาม ICAO Annex 10 Vol II / Doc 9432 การขอให้ทวนข้อความที่ฟังไม่ชัดต้องใช้คำว่า SAY AGAIN ส่วน SPEAK SLOWER ใช้สั่งให้ลดความเร็วในการพูด, WORDS TWICE ใช้เมื่อสัญญาณแย่มากให้พูดซ้ำคำละสองครั้ง และหลีกเลี่ยงคำว่า REPEAT ในการบินเพื่อไม่ให้สับสนกับคำสั่งทางทหาร",
+    "explanation_quick": "การขอให้สถานีอีกฝ่ายทวนข้อความให้พูดว่า SAY AGAIN (หมายเหตุ: เฉลยในคลังระบุ SPEAK SLOWER ซึ่งคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.8"
+    }
+  },
+  {
+    "id": "090-CH08-Q09",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "When reporting a frequency, the use of the word “DECIMAL” can be omitted:",
+    "options": [
+      "when there is no likelihood of confusion",
+      "after the initial call",
+      "never",
+      "by the ground station only"
+    ],
+    "answer": 1,
+    "correct": "after the initial call",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ after the initial call ซึ่งคลาดเคลื่อนจากมาตรฐาน ICAO Annex 10 Vol II (5.2.1.7.3.4) ที่กำหนดให้ต้องอ่านคำว่า DECIMAL ทุกครั้งเมื่อแจ้งความถี่วิทยุ (never omitted) เพื่อป้องกันความผิดพลาดจากการฟังตัวเลขทศนิยมติดกัน เช่น 118.1 ต้องอ่านว่า one one eight decimal one ทั้งในการติดต่อครั้งแรกและครั้งถัดไป รวมถึงสถานีภาคพื้นก็ต้องอ่านเช่นเดียวกัน",
+    "explanation_quick": "ในการขานความถี่วิทยุ ห้ามละเว้นคำว่า DECIMAL เด็ดขาด (never) ตาม ICAO Annex 10 Vol II (หมายเหตุ: เฉลยในคลังระบุ after the initial call)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.9"
+    }
+  },
+  {
+    "id": "090-CH08-Q10",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The selection of the code 7600 on a transponder indicates:",
+    "options": [
+      "loss of communications",
+      "distress",
+      "urgency",
+      "hijacking"
+    ],
+    "answer": 2,
+    "correct": "urgency",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ urgency ซึ่งไม่ถูกต้อง ตามรหัสมาตรฐาน SSR Mode A/C ของ ICAO รหัส 7600 ใช้สำหรับ Radio / Loss of communications (\"76 - radio fix\"), รหัส 7700 ใช้สำหรับ Distress / Emergency (\"77 - going to heaven\") และรหัส 7500 ใช้สำหรับ Unlawful interference / Hijacking (\"75 - man with knife\") ส่วนภาวะ Urgency ไม่มีรหัสเฉพาะแยกจาก 7700 เมื่อต้องการความช่วยเหลือ",
+    "explanation_quick": "Transponder code 7600 หมายถึงการสูญเสียการติดต่อสื่อสาร (Loss of communications) (หมายเหตุ: เฉลยในคลังระบุ urgency ซึ่งคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.10"
+    }
+  },
+  {
+    "id": "090-CH08-Q11",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Your action in response to the instruction from ATC to “RESET SQUAWK” is to:",
+    "options": [
+      "set the numbers to 7000",
+      "reselect the numbers on the control unit",
+      "switch to STANDBY and back to ON",
+      "press the IDENT button"
+    ],
+    "answer": 0,
+    "correct": "set the numbers to 7000",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ set the numbers to 7000 ซึ่งคลาดเคลื่อน เพราะตาม ICAO Doc 4444 / Doc 9432 คำสั่ง RESET SQUAWK (ตามด้วยรหัสที่ใช้อยู่) หมายถึงให้ reselect the numbers on the control unit เพื่อให้เครื่องส่งรหัสเดิมกลับมาแสดงบนจอเรดาร์ให้ถูกต้อง ส่วน 7000 เป็นรหัส VFR มาตรฐาน, STANDBY ใช้เมื่อถูกสั่งให้ SQUAWK STANDBY และ IDENT ใช้เมื่อถูกสั่ง SQUAWK IDENT เท่านั้น",
+    "explanation_quick": "คำสั่ง RESET SQUAWK หมายถึงให้กดตั้งรหัสเดิมที่ได้รับมอบหมายใหม่อีกครั้งบนตัวควบคุม (หมายเหตุ: เฉลยในคลังระบุ 7000 ซึ่งคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.11"
+    }
+  },
+  {
+    "id": "090-CH08-Q12",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If you are unable to contact a station on a designated frequency you should:",
+    "options": [
+      "try another appropriate frequency",
+      "start transmitting blind",
+      "land at the nearest suitable aerodrome",
+      "transmit words twice"
+    ],
+    "answer": 0,
+    "correct": "try another appropriate frequency",
+    "explanation": "ตามขั้นตอนมาตรฐานใน ICAO Annex 10 Vol II เมื่อนักบินไม่สามารถติดต่อสถานีภาคพื้นบนความถี่ที่กำหนดได้ ขั้นแรกต้องตรวจสอบอุปกรณ์และทดลองติดต่อบนความถี่สำรองหรือความถี่อื่นที่เหมาะสม (เช่น ความถี่ของภาคใกล้เคียงหรือ 121.5 MHz) หากยังไม่สามารถติดต่อได้เลยและสงสัยว่าเครื่องรับเสียจึงค่อยเริ่มทำ Blind Transmission (transmit twice) ไม่ควรรีบลงจอดฉุกเฉินทันที",
+    "explanation_quick": "หากติดต่อสถานีบนความถี่ที่กำหนดไม่ได้ ให้ลองเปลี่ยนไปติดต่อบนความถี่อื่นที่เหมาะสม (try another appropriate frequency) ก่อน",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.12"
+    }
+  },
+  {
+    "id": "090-CH08-Q13",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The minimum content of a readback of the message from ATC “X-CD CHANGE FREQUENCY TO STEPHENVILLE TOWER 118.7” is:",
+    "options": [
+      "118.7",
+      "CHANGING FREQUENCY X-CD",
+      "TO STEPHENVILLE X-CD",
+      "118.7 X-CD"
+    ],
+    "answer": 2,
+    "correct": "TO STEPHENVILLE X-CD",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ TO STEPHENVILLE X-CD ซึ่งขาดข้อมูลสำคัญที่สุดคือความถี่ ตามข้อกำหนด Mandatory Readback ของ ICAO Doc 4444 คำสั่งเปลี่ยนความถี่ต้องทวนค่าความถี่ (118.7) พร้อม Call sign ของเครื่องบิน (X-CD) เป็นอย่างน้อย ส่วนการพูดแค่ TO STEPHENVILLE โดยไม่ทวนตัวเลขความถี่อาจทำให้ ATC ไม่ทราบว่านักบินตั้งความถี่ถูกต้องหรือไม่",
+    "explanation_quick": "การ Readback คำสั่งเปลี่ยนความถี่ต้องทวนตัวเลขความถี่และ Call sign อย่างน้อยที่สุดคือ 118.7 X-CD (หมายเหตุ: เฉลยในคลังระบุ TO STEPHENVILLE X-CD)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.13"
+    }
+  },
+  {
+    "id": "090-CH08-Q14",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The best signals for VHF communications are obtained when the position of the aircraft is at:",
+    "options": [
+      "high altitude at long range",
+      "high altitude and in the vicinity of the aerodrome",
+      "low altitude and short range",
+      "low level and long range"
+    ],
+    "answer": 1,
+    "correct": "high altitude and in the vicinity of the aerodrome",
+    "explanation": "คลื่นวิทยุย่าน VHF เดินทางเป็นเส้นตรงแบบ Line-of-Sight (LOS) โดยมีระยะรับ-ส่งทางทฤษฎีประมาณ $d \\approx 1.23(\\sqrt{h_1} + \\sqrt{h_2})\\text{ NM}$ เมื่ออยู่ที่ความสูงมาก (high altitude) คลื่นจะพ้นสิ่งกีดขวางและส่วนโค้งของโลก และเมื่ออยู่ใกล้สนามบิน (vicinity of the aerodrome) การสูญเสียพลังงานตามระยะทาง (free-space path loss) จะต่ำที่สุด จึงรับสัญญาณได้แรงและชัดเจนที่สุด",
+    "explanation_quick": "สัญญาณ VHF ดีที่สุดเมื่อเครื่องบินอยู่ที่ระยะสูงและอยู่ใกล้สนามบิน (high altitude and in the vicinity of the aerodrome) ตามหลัก Line-of-Sight",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.14"
+    }
+  },
+  {
+    "id": "090-CH08-Q15",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The Q code for the magnetic bearing from a station is:",
+    "options": [
+      "QDM",
+      "QDR",
+      "QTE",
+      "QNH Questions 8"
+    ],
+    "answer": 1,
+    "correct": "QDR",
+    "explanation": "QDR หมายถึงทิศแม่เหล็กออกจากสถานี (Magnetic bearing FROM a station) ซึ่งเป็นเส้น radial ของสถานีนั้น ส่วน QDM คือทิศแม่เหล็กมุ่งเข้าหาสถานีโดยไม่มีลม (Magnetic heading TO station), QTE คือทิศจริงออกจากสถานี (True bearing FROM station) และ QNH คือค่าความกดอากาศที่ปรับแก้สู่ระดับน้ำทะเลปานกลางเพื่อให้ Altimeter อ่านความสูงเหนือระดับน้ำทะเล (Altitude)",
+    "explanation_quick": "QDR คือ Magnetic bearing FROM a station (ทิศแม่เหล็กออกจากสถานี) ตามรหัส ICAO Q-code",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.15"
+    }
+  },
+  {
+    "id": "090-CH08-Q16",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The abbreviation for a control zone is:",
+    "options": [
+      "CTR",
+      "CTZ",
+      "ATZ",
+      "CTA"
+    ],
+    "answer": 2,
+    "correct": "ATZ",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ ATZ ซึ่งคลาดเคลื่อน ตามตัวย่อมาตรฐาน ICAO Doc 8400 คำว่า Control Zone ใช้ตัวย่อว่า CTR ส่วน ATZ คือ Aerodrome Traffic Zone (เขตจราจรทางอากาศบริเวณสนามบิน), CTA คือ Control Area (เขตควบคุมทางอากาศที่เริ่มต้นเหนือพื้นดินขึ้นไป) และ CTZ ไม่ใช่ตัวย่อมาตรฐานของ ICAO",
+    "explanation_quick": "ตัวย่อของ Control Zone คือ CTR ตาม ICAO Doc 8400 (หมายเหตุ: เฉลยในคลังระบุ ATZ ซึ่งหมายถึง Aerodrome Traffic Zone)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.16"
+    }
+  },
+  {
+    "id": "090-CH08-Q17",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The condition that defines the state of an aircraft in imminent danger is:",
+    "options": [
+      "Mayday",
+      "Distress",
+      "Pan Pan",
+      "Urgency"
+    ],
+    "answer": 1,
+    "correct": "Distress",
+    "explanation": "ตามนิยามของ ICAO Annex 10 Vol II สภาวะ (condition) ที่เครื่องบินหรือผู้โดยสารอยู่ในอันตรายร้ายแรงและฉับพลัน (imminent danger) โดยต้องการความช่วยเหลือเร่งด่วนเรียกว่า Distress ส่วน Mayday เป็นสัญญาณคำพูด (radiotelephony signal) ที่ใช้ส่งข้อความ Distress และ Urgency (สัญญาณ Pan Pan) ใช้สำหรับเหตุเร่งด่วนด้านความปลอดภัยที่ยังไม่ต้องการความช่วยเหลือทันที",
+    "explanation_quick": "สภาพการณ์ที่เครื่องบินตกอยู่ในอันตรายใกล้ตัวและต้องการความช่วยเหลือทันทีเรียกว่าสภาวะ Distress (ส่วนคำขานคือ Mayday)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.17"
+    }
+  },
+  {
+    "id": "090-CH08-Q18",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call sign of a station controlling surface vehicles in the manoeuvring area would be:",
+    "options": [
+      "TOWER",
+      "CLEARANCE",
+      "GROUND",
+      "APRON"
+    ],
+    "answer": 0,
+    "correct": "TOWER",
+    "explanation": "ตาม ICAO Annex 10 Vol II Table 5-1 หน่วยควบคุมการเคลื่อนที่ภาคพื้น (Surface movement control) ใช้ suffix ว่า GROUND เพื่อควบคุมอากาศยานบนทางขับและยานพาหนะในพื้นที่ Manoeuvring area (หมายเหตุ: คลังข้อสอบเฉลย TOWER ซึ่งเป็น Aerodrome control tower ที่รับผิดชอบทางวิ่งและวงจรบิน รวมทั้งควบคุมภาคพื้นแทนได้ในสนามบินขนาดเล็กที่ไม่มีหน่วย GROUND แยก) ส่วน APRON ควบคุมลานจอด และ DELIVERY ให้ ATC clearance",
+    "explanation_quick": "สถานีที่ควบคุมยานพาหนะภาคพื้นในพื้นที่ Manoeuvring area ใช้ Call sign suffix ว่า GROUND (หรือ TOWER หากไม่มี Ground แยก)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.18"
+    }
+  },
+  {
+    "id": "090-CH08-Q19",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The instruction “ORBIT” from ATC means that the aircraft should:",
+    "options": [
+      "carry out a go-around",
+      "continue with 360 degree turns",
+      "carry out one 360 degree turn only",
+      "reverse the direction of the turn"
+    ],
+    "answer": 0,
+    "correct": "carry out a go-around",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ carry out a go-around ซึ่งไม่ถูกต้อง ตาม ICAO Doc 4444 คำสั่ง ORBIT (left/right) หมายถึงให้บินเลี้ยววน 360 องศาต่อเนื่องเพื่อถ่วงเวลาหรือรักษาระยะห่างจนกว่า ATC จะสั่งเป็นอย่างอื่น ส่วนการวนเพียงรอบเดียวจะใช้คำว่า MAKE A THREE SIXTY (turn) และคำสั่งยกเลิกการร่อนลงคือ GO AROUND",
+    "explanation_quick": "คำสั่ง ORBIT จาก ATC หมายถึงให้บินวนวงกลม 360 องศาต่อเนื่อง (continue with 360 degree turns) (หมายเหตุ: เฉลยในคลังระบุ go-around)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.19"
+    }
+  },
+  {
+    "id": "090-CH08-Q20",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The time given in aeronautical communications is:",
+    "options": [
+      "local mean time",
+      "in minutes only",
+      "UTC",
+      "daylight saving time"
+    ],
+    "answer": 0,
+    "correct": "local mean time",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ local mean time ซึ่งไม่ถูกต้อง ตาม ICAO Annex 10 Vol II การแจ้งเวลาในการสื่อสารการบินทั่วโลกต้องใช้เวลาสากล UTC (Coordinated Universal Time) เสมอเพื่อป้องกันความสับสนข้ามเขตเวลา โดยอาจแจ้งเฉพาะตัวเลขนาที (in minutes only) ได้เฉพาะกรณีที่ไม่เกิดความสับสนเรื่องชั่วโมงเท่านั้น และห้ามใช้เวลาท้องถิ่นหรือ Daylight saving time",
+    "explanation_quick": "เวลาที่ใช้ในการสื่อสารการบินทั้งหมดคือ UTC (Coordinated Universal Time) (หมายเหตุ: เฉลยในคลังระบุ local mean time ซึ่งคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.20"
+    }
+  },
+  {
+    "id": "090-CH08-Q21",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "In order to make a message effective you should:",
+    "options": [
+      "use words twice",
+      "speak slower",
+      "repeat the message",
+      "speak at a constant volume"
+    ],
+    "answer": 3,
+    "correct": "speak at a constant volume",
+    "explanation": "ตามเทคนิคการพูดทางวิทยุใน ICAO Annex 10 Vol II (5.2.1.3) และ Doc 9432 ผู้พูดต้องรักษาระดับความดังให้คงที่ (speak at a constant volume) พูดชัดเจนด้วยอัตราความเร็วสม่ำเสมอไม่เกิน $100\\text{ words/min}$ และเว้นวรรคตอนเล็กน้อยก่อน-หลังตัวเลข ส่วนการใช้ words twice, speak slower หรือ repeat ใช้เฉพาะเมื่อฝ่ายรับร้องขอหรือสัญญาณขัดข้องเท่านั้น",
+    "explanation_quick": "การส่งข้อความให้มีประสิทธิภาพตาม ICAO Annex 10 ต้องพูดด้วยระดับความดังคงที่ (speak at a constant volume) และความเร็วสม่ำเสมอ",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.21"
+    }
+  },
+  {
+    "id": "090-CH08-Q22",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "When making a blind transmission you should:",
+    "options": [
+      "transmit the message twice",
+      "transmit each word twice",
+      "repeat the message on 121.5 MHz",
+      "wait for visual signals"
+    ],
+    "answer": 2,
+    "correct": "repeat the message on 121.5 MHz",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ repeat the message on 121.5 MHz ซึ่งคลาดเคลื่อน ตาม ICAO Annex 10 Vol II (5.2.1.7.3.6) เมื่อเครื่องรับวิทยุขัดข้องและต้องทำ Blind transmission นักบินต้องนำหน้าด้วยคำว่า TRANSMITTING BLIND แล้วส่งข้อความทั้งหมด 2 ครั้ง (transmit the message twice) บนความถี่ที่ใช้งานอยู่ (หรือความถี่สำรอง) พร้อมแจ้งเวลาที่จะส่งข้อความครั้งถัดไป ไม่ใช่ส่งเฉพาะบน 121.5 MHz",
+    "explanation_quick": "เมื่อส่งข้อความแบบ Blind transmission ให้ส่งข้อความซ้ำ 2 ครั้ง (transmit the message twice) บนความถี่ที่กำหนด (หมายเหตุ: เฉลยในคลังระบุ 121.5 MHz)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.22"
+    }
+  },
+  {
+    "id": "090-CH08-Q23",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The abbreviation AFIS stands for:",
+    "options": [
+      "aerodrome flight information service",
+      "automatic flight information service",
+      "aircraft fire indication system",
+      "automatic flight instrument system 8Questions"
+    ],
+    "answer": 2,
+    "correct": "aircraft fire indication system",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ aircraft fire indication system ซึ่งเป็นความผิดพลาดของคีย์เฉลย ในวิชาการสื่อสารการบิน (090 Communications) และ ICAO Doc 8400 ตัวย่อ AFIS ย่อมาจาก Aerodrome Flight Information Service ซึ่งเป็นบริการข่าวสารการบินสำหรับสนามบินที่ไม่มีหอบังคับการบิน (non-controlled aerodrome) โดยใช้ call sign suffix ว่า INFORMATION",
+    "explanation_quick": "AFIS ย่อมาจาก Aerodrome Flight Information Service (หมายเหตุ: เฉลยในคลังระบุ aircraft fire indication system ซึ่งคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.23"
+    }
+  },
+  {
+    "id": "090-CH08-Q24",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The full range of VHF frequencies used for communications is:",
+    "options": [
+      "3 to 30 MHz",
+      "88 to 108 MHz",
+      "108.0 to 139.95 MHz",
+      "118.0 to 136.975 MHz"
+    ],
+    "answer": 3,
+    "correct": "118.0 to 136.975 MHz",
+    "explanation": "ย่านความถี่วิทยุสื่อสารการบินพลเรือนในแถบ VHF (VHF COM) ตามข้อกำหนดของ ICAO Annex 10 อยู่ระหว่าง $118.000\\text{–}136.975\\text{ MHz}$ (โดยมี $121.500\\text{ MHz}$ เป็นความถี่ฉุกเฉิน) ส่วนช่วง $3\\text{–}30\\text{ MHz}$ เป็นย่าน HF (High Frequency), $88\\text{–}108\\text{ MHz}$ เป็นวิทยุกระจายเสียง FM และ $108.0\\text{–}117.975\\text{ MHz}$ เป็นย่านวิทยุช่วยเดินอากาศ (VHF NAV เช่น VOR/ILS)",
+    "explanation_quick": "ย่านความถี่ VHF สำหรับการสื่อสารการบินพลเรือน (VHF COM) ครอบคลุมช่วง 118.0 ถึง 136.975 MHz",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.24"
+    }
+  },
+  {
+    "id": "090-CH08-Q25",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The message “READABILITY 3” means:",
+    "options": [
+      "readable now and then",
+      "unreadable",
+      "readable",
+      "readable but with difficulty"
+    ],
+    "answer": 0,
+    "correct": "readable now and then",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ readable now and then ซึ่งตรงกับ Readability 2 ตามมาตรวัดความชัดเจนของ ICAO (Readability Scale 1–5): 1 = Unreadable, 2 = Readable now and then, 3 = Readable but with difficulty, 4 = Readable และ 5 = Perfectly readable ดังนั้น Readability 3 จึงต้องตอบว่า readable but with difficulty",
+    "explanation_quick": "Readability 3 หมายถึงฟังรู้เรื่องแต่มีอุปสรรค (Readable but with difficulty) (หมายเหตุ: เฉลยในคลังระบุ readable now and then ซึ่งเป็นระดับ 2)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.25"
+    }
+  },
+  {
+    "id": "090-CH08-Q26",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The phrase to use when you want to say “yes” is:",
+    "options": [
+      "AFFIRMATIVE",
+      "ROGER",
+      "WILCO",
+      "AFFIRM"
+    ],
+    "answer": 2,
+    "correct": "WILCO",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ WILCO ซึ่งผิดความหมาย ตาม ICAO Annex 10 Vol II คำว่า AFFIRM ใช้แทนคำว่า 'Yes' ส่วน WILCO ย่อมาจาก 'I understand your message and will comply with it', ROGER หมายถึง 'I have received all of your last transmission' (ห้ามใช้แทนคำว่า Yes) และ AFFIRMATIVE เป็นคำที่ใช้ในมาตรฐาน US FAA ไม่ใช่ phraseology มาตรฐานของ ICAO",
+    "explanation_quick": "คำมาตรฐาน ICAO สำหรับตอบรับว่า 'ใช่' (Yes) คือ AFFIRM (หมายเหตุ: เฉลยในคลังระบุ WILCO ซึ่งหมายถึงจะปฏิบัติตาม)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.26"
+    }
+  },
+  {
+    "id": "090-CH08-Q27",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The definition of the phrase “STANDBY” is:",
+    "options": [
+      "consider the transmission as not sent",
+      "proceed with your message",
+      "wait and I will call you",
+      "hold your present position"
+    ],
+    "answer": 2,
+    "correct": "wait and I will call you",
+    "explanation": "ตามนิยามใน ICAO Annex 10 Vol II / Doc 9432 คำว่า STANDBY หมายถึง \"wait and I will call you\" ใช้เมื่อสถานีอีกฝ่ายยังไม่ว่างรับข้อความทันทีโดยผู้รอไม่ควรส่งข้อความแทรกจนกว่าจะถูกเรียก ส่วนความหมาย \"consider the transmission as not sent\" คือคำว่า DISREGARD และ \"proceed with your message\" คือ GO AHEAD หรือ PASS YOUR MESSAGE",
+    "explanation_quick": "คำว่า STANDBY หมายความว่าให้รอแล้วผู้พูดจะเรียกกลับไปเอง (wait and I will call you) โดยไม่ต้องตอบรับซ้ำ",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.27"
+    }
+  },
+  {
+    "id": "090-CH08-Q28",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The correct readback of the frequency 123.725 on 25 kHz spacing is:",
+    "options": [
+      "123.725",
+      "123.7",
+      "12372",
+      "123.72"
+    ],
+    "answer": 2,
+    "correct": "12372",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุ 12372 ซึ่งขาดคำว่า DECIMAL โดยตามหลัก 25 kHz spacing ดั้งเดิมของ ICAO (ก่อนใช้ 8.33 kHz เต็มรูปแบบ) ความถี่ที่ลงท้ายด้วย $.x25$ หรือ $.x75$ จะตัดเลข 5 ตัวสุดท้ายออกเหลือ 5 หลักเป็น 123.72 (one two three decimal seven two) แต่จะต้องอ่านคำว่า DECIMAL เสมอเพื่อไม่ให้ตัวเลขสับสน ส่วนในระบบ 8.33 kHz spacing ต้องอ่านครบทั้ง 6 หลักคือ 123.725",
+    "explanation_quick": "ความถี่ 123.725 บนช่องห่าง 25 kHz spacing อ่านทวนเป็น 123.72 (5 หลักพร้อมจุดทศนิยม) (หมายเหตุ: เฉลยในคลังระบุ 12372 ซึ่งขาดจุดทศนิยม)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.28"
+    }
+  },
+  {
+    "id": "090-CH08-Q29",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The correct reply to the instruction “HOLD SHORT AT RUNWAY” is:",
+    "options": [
+      "WILCO",
+      "ROGER",
+      "HOLDING SHORT",
+      "UNDERSTOOD"
+    ],
+    "answer": 2,
+    "correct": "HOLDING SHORT",
+    "explanation": "ตามข้อกำหนดของ ICAO Doc 4444 คำสั่งเกี่ยวกับทางวิ่งทั้งหมด เช่น การเข้าทางวิ่ง การรอหน้าทางวิ่ง (HOLD SHORT) การขึ้นบิน หรือการลงจอด ต้องมีการ Readback กลับมาให้ครบถ้วนชัดเจน นักบินจึงต้องตอบรับว่า HOLDING SHORT [runway designator] ห้ามตอบเพียง ROGER, WILCO หรือ UNDERSTOOD เพื่อป้องกันเหตุ Runway Incursion",
+    "explanation_quick": "คำสั่ง HOLD SHORT AT RUNWAY เป็นคำสั่งบังคับ Readback ที่ต้องทวนข้อความจริงว่า HOLDING SHORT (ห้ามตอบแค่ ROGER หรือ WILCO)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.29"
+    }
+  },
+  {
+    "id": "090-CH08-Q30",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The priority of the message “LINE UP” is:",
+    "options": [
+      "greater than “REQUEST QDM”",
+      "less than “CLEAR TO LAND”",
+      "same as “TAXI TO HOLDING POINT RUNWAY 20”",
+      "same as “WORK IN PROGRESS ON TAXIWAY” Questions 8"
+    ],
+    "answer": 3,
+    "correct": "same as “WORK IN PROGRESS ON TAXIWAY” Questions 8",
+    "explanation": "หมายเหตุ: คีย์เฉลยในคลังระบุเท่ากับ WORK IN PROGRESS ON TAXIWAY ซึ่งไม่ถูกต้อง ตามลำดับความสำคัญของข้อความใน ICAO Annex 10 Vol II (5.1.8) จากสูงไปต่ำคือ 1. Distress, 2. Urgency, 3. Direction Finding (เช่น REQUEST QDM), 4. Flight Safety Messages (คำสั่ง ATC อย่าง LINE UP, CLEAR TO LAND, TAXI TO HOLDING POINT RUNWAY 20), 5. Meteorological, 6. Flight Regularity ดังนั้น LINE UP จึงมีลำดับความสำคัญเท่ากับ TAXI TO HOLDING POINT RUNWAY 20 และน้อยกว่า REQUEST QDM",
+    "explanation_quick": "ข้อความ LINE UP เป็น Flight Safety message จึงมีลำดับความสำคัญเท่ากับ TAXI TO HOLDING POINT RUNWAY 20 (หมายเหตุ: เฉลยในคลังคลาดเคลื่อน)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.30"
+    }
+  },
+  {
+    "id": "090-CH08-Q01-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Clearance limit is defined as:",
+    "options": [
+      "the flight level to which an aircraft is granted ATC clearance",
+      "the time at which the ATC clearance expires",
+      "the point to which aircraft is granted ATC clearance",
+      "the height below which you will hit the first obstacle"
+    ],
+    "answer": 2,
+    "correct": "the point to which aircraft is granted ATC clearance",
+    "explanation": "ตามนิยามของ ICAO Doc 4444 (PANS-ATM) คำว่า Clearance limit หมายถึงจุด (เช่น สนามบิน Navaid หรือ Waypoint) ที่เครื่องบินได้รับอนุญาตให้ทำการบินไปถึงตาม ATC clearance ปัจจุบัน โดยไม่ใช่ระดับความสูง (cleared level), เวลาหมดอายุของ clearance (clearance expiry time), หรือความสูงปลอดภัยขั้นต่ำ (minimum obstacle clearance altitude)",
+    "explanation_quick": "Clearance limit คือจุดหมายปลายทางสูงสุดที่เครื่องบินได้รับอนุญาตตาม ATC clearance (the point to which aircraft is granted ATC clearance)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.1"
+    }
+  },
+  {
+    "id": "090-CH08-Q02-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The instruction from ATC to an aircraft to abandon its take-off includes the phrase:",
+    "options": [
+      "CANCEL TAKE-OFF",
+      "STOP IMMEDIATELY",
+      "ABORT ABORT",
+      "YOU WON’T LIKE THIS"
+    ],
+    "answer": 1,
+    "correct": "STOP IMMEDIATELY",
+    "explanation": "ตาม ICAO Doc 4444 / Doc 9432 เมื่อเครื่องบินเริ่มวิ่งขึ้น (commenced take-off roll) แล้วเกิดเหตุฉุกเฉิน เช่น มีสิ่งกีดขวางบนทางวิ่ง ATC จะสั่งให้หยุดทันทีด้วยวลี \"[Call sign] STOP IMMEDIATELY, [Call sign] STOP IMMEDIATELY\" ส่วนวลี CANCEL TAKE-OFF CLEARANCE ใช้เฉพาะตอนที่เครื่องบินยังไม่ได้เริ่มเคลื่อนที่วิ่งขึ้น และคำว่า ABORT ABORT ไม่ใช่ phraseology มาตรฐานของ ICAO",
+    "explanation_quick": "คำสั่งจาก ATC ให้เครื่องบินยกเลิกการวิ่งขึ้นเมื่อเริ่ม Take-off roll แล้วใช้คำว่า STOP IMMEDIATELY (ตามด้วย Call sign และย้ำอีก 2 ครั้ง)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.2"
+    }
+  },
+  {
+    "id": "090-CH08-Q03-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The term “DISREGARD” means:",
+    "options": [
+      "ignore",
+      "cancel the last clearance",
+      "you have not been cleared",
+      "pay no attention to what I say"
+    ],
+    "answer": 0,
+    "correct": "ignore",
+    "explanation": "ตามมาตรฐาน ICAO Annex 10 Vol II / Doc 9432 คำว่า DISREGARD แปลว่าให้เพิกเฉยหรือไม่นำข้อความที่เพิ่งส่งไปมาพิจารณา (ignore / consider that transmission as not sent) ตัวเลือกที่ว่า 'cancel the last clearance' จะใช้คำว่า CANCEL [clearance] แทน ไม่ใช้ DISREGARD และไม่ได้แปลว่าไม่ได้รับอนุญาต",
+    "explanation_quick": "คำว่า DISREGARD ในการสื่อสารวิทยุการบินหมายถึงให้เพิกเฉยหรือไม่ต้องสนใจข้อความนั้น (ignore / consider as not sent)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.3"
+    }
+  },
+  {
+    "id": "090-CH08-Q04-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The message “CHECK” to an aircraft means that you should:",
+    "options": [
+      "confirm that you received and understood the last message",
+      "pass the required information to ATC",
+      "stay where you are",
+      "examine a system or procedure"
+    ],
+    "answer": 3,
+    "correct": "examine a system or procedure",
+    "explanation": "ตาม ICAO Annex 10 Vol II / Doc 9432 คำว่า CHECK หมายถึง \"Examine a system or procedure\" โดยปกติไม่จำเป็นต้องตอบกลับเว้นแต่ ATC จะร้องขอผลของการตรวจสอบ (เช่น Check altimeter setting หรือ Check gear down) ส่วนการยืนยันว่ารับทราบข้อความใช้ ROGER/READ BACK และการให้อยู่กับที่คือ HOLD POSITION",
+    "explanation_quick": "คำว่า CHECK เมื่อส่งถึงอากาศยานหมายถึงให้ตรวจสอบระบบหรือขั้นตอนการปฏิบัติ (examine a system or procedure)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.4"
+    }
+  },
+  {
+    "id": "090-CH08-Q05-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call sign suffix of a station providing clearance delivery would be:",
+    "options": [
+      "CLEARANCE",
+      "GROUND",
+      "DELIVERY",
+      "PRESTO"
+    ],
+    "answer": 2,
+    "correct": "DELIVERY",
+    "explanation": "ตามตาราง Call sign ของสถานีภาคพื้นใน ICAO Annex 10 Vol II (Table 5-1) หน่วยที่ทำหน้าที่ออกใบอนุญาตการบินก่อนสตาร์ตเครื่องหรือก่อนขับเคลื่อน (Clearance Delivery) จะใช้คำต่อท้ายชื่อสนามบินว่า DELIVERY (เช่น Bangkok Delivery) ส่วน GROUND ใช้สำหรับ Surface movement control และ CLEARANCE หรือ PRESTO ไม่ใช่ suffix มาตรฐาน",
+    "explanation_quick": "สถานีที่ให้บริการออกใบอนุญาตการบิน (ATC Clearance delivery) ใช้ Call sign suffix มาตรฐานว่า DELIVERY",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.5"
+    }
+  },
+  {
+    "id": "090-CH08-Q06-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The term “CORRECTION” is used when:",
+    "options": [
+      "the readback of a message is incorrect",
+      "the readback of a message is correct",
+      "the message has to be deleted",
+      "an error has been made in the transmission and the correct version is ..."
+    ],
+    "answer": 3,
+    "correct": "an error has been made in the transmission and the correct version is ...",
+    "explanation": "ตาม ICAO Annex 10 Vol II / Doc 9432 เมื่อผู้ส่งข้อความรู้ตัวว่าอ่านผิดขณะส่งข้อความ ให้พูดคำว่า CORRECTION แล้วตามด้วยคำหรือวลีสุดท้ายที่ถูกต้องก่อนส่วนที่ผิด พร้อมข้อความที่แก้ไขให้ถูกต้อง (\"an error has been made in the transmission and the correct version is ...\") ส่วนกรณีที่อีกฝ่าย Readback ผิด ATC จะใช้คำว่า NEGATIVE, I SAY AGAIN ไม่ใช่ CORRECTION",
+    "explanation_quick": "คำว่า CORRECTION ใช้เมื่อผู้พูดพบว่าตนเองพูดผิดในข้อความที่กำลังส่ง จึงแก้ไขเป็นข้อความที่ถูกต้องทันที (an error has been made...)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.6"
+    }
+  },
+  {
+    "id": "090-CH08-Q07-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The state of urgency is defined as a condition:",
+    "options": [
+      "of being threatened by serious and/or imminent danger and of requiring immediate assistance",
+      "concerning the safety of an aircraft or other vehicle or of some person on board, but does not require immediate assistance",
+      "where an aircraft requires an immediate take-off",
+      "where the aircraft needs to land immediately because the crew are running out of duty time 8Questions"
+    ],
+    "answer": 1,
+    "correct": "concerning the safety of an aircraft or other vehicle or of some person on board, but does not require immediate assistance",
+    "explanation": "ตามนิยามของ ICAO Annex 10 Vol II สภาวะ Urgency เป็นสถานการณ์ระดับรองจาก Distress กล่าวคือมีความกังวลต่อความปลอดภัยของอากาศยาน ยานพาหนะ หรือบุคคลบนเครื่อง แต่ยังไม่ถึงขั้นอันตรายใกล้ตัวและยังไม่ต้องการความช่วยเหลือโดยทันที (does not require immediate assistance) ส่วนตัวเลือกแรกที่ระบุว่าอันตรายใกล้ตัวและต้องการความช่วยเหลือทันทีเป็นนิยามของ Distress",
+    "explanation_quick": "ภาวะ Urgency (PAN PAN) คือสภาพที่เกี่ยวข้องกับความปลอดภัยของอากาศยาน ยานพาหนะ หรือบุคคลบนเครื่อง แต่ยังไม่ต้องการความช่วยเหลือทันที",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.7"
+    }
+  },
+  {
+    "id": "090-CH08-Q08-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The response to a general call from ATC is for the aircraft to:",
+    "options": [
+      "respond in alphabetical order",
+      "respond in numerical order",
+      "give no response",
+      "request a repeat of the message"
+    ],
+    "answer": 2,
+    "correct": "give no response",
+    "explanation": "การส่ง General call ของ ATC (ขึ้นต้นด้วย ALL STATIONS) เป็นการประกาศข้อมูลทั่วไปให้เครื่องบินทุกลำบนความถี่รับทราบพร้อมกัน ตามหลัก ICAO Annex 10 Vol II เครื่องบินจะต้องไม่ตอบรับ (give no response) เพื่อไม่ให้เกิดการกดคีย์พูดซ้อนกันบนความถี่จนสัญญาณรบกวนกัน เว้นแต่ ATC จะระบุคำสั่งให้ตอบกลับเป็นรายลำ",
+    "explanation_quick": "เมื่อ ATC ส่งข้อความแบบ General call (ALL STATIONS) อากาศยานทุกเครื่องไม่ต้องตอบรับ (give no response)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.8"
+    }
+  },
+  {
+    "id": "090-CH08-Q09-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If a transponder is unserviceable before an IFR departure, then the pilot:",
+    "options": [
+      "has to cancel the flight",
+      "may proceed with the flight with ATC permission",
+      "has to fly low level only",
+      "should fly for another company"
+    ],
+    "answer": 1,
+    "correct": "may proceed with the flight with ATC permission",
+    "explanation": "ตามกฎระเบียบการเดินอากาศ (ICAO Doc 4444 / Doc 8168) ในน่านฟ้าที่บังคับใช้ SSR Transponder หากอุปกรณ์ขัดข้องก่อนออกเดินทางแบบ IFR นักบินไม่สามารถตัดสินใจบินออกไปเองได้โดยพลการ แต่สามารถขออนุญาตจาก ATC เพื่อออกบินต่อไปยังสนามบินปลายทางหรือฐานซ่อมบำรุงที่เหมาะสมได้ (may proceed with the flight with ATC permission) หาก ATC อนุญาต",
+    "explanation_quick": "หาก Transponder ขัดข้องก่อนออกบินแบบ IFR นักบินสามารถออกบินได้เฉพาะเมื่อได้รับอนุญาตจาก ATC เท่านั้น (may proceed with ATC permission)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.9"
+    }
+  },
+  {
+    "id": "090-CH08-Q10-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Following a communications failure, the time at which the aircraft should aim to leave the hold is:",
+    "options": [
+      "within 10 minutes of the EAT or ETA",
+      "within 30 minutes of the EAT or ETA",
+      "EAT or ETA",
+      "before it runs out of fuel"
+    ],
+    "answer": 2,
+    "correct": "EAT or ETA",
+    "explanation": "ตามขั้นตอน IFR Communication Failure ของ ICAO Annex 2 นักบินต้องรักษาความเร็วและระดับบินที่ได้รับอนุญาตล่าสุดไปยังจุด Holding fix จากนั้นเริ่มลดระดับและออกจาก Holding เพื่อทำการร่อนลงตามเวลา EAT (Expected Approach Time) ล่าสุดที่ได้รับและตอบรับไว้ หรือหากไม่ได้รับ EAT ให้ใช้เวลา ETA ตามแผนการบิน (current flight plan) แทน ไม่ใช่บวกเพิ่ม 10 หรือ 30 นาที",
+    "explanation_quick": "เมื่อเกิดเหตุสื่อสารขัดข้อง (Comms failure) เครื่องบินต้องออกจาก Holding fix ตามเวลา EAT หรือ ETA (Expected Approach Time / Estimated Time of Arrival)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.10"
+    }
+  },
+  {
+    "id": "090-CH08-Q11-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call “PAN PAN MEDICAL” indicates that:",
+    "options": [
+      "the flight is concerning a protected medical transport pursuant to the 1949 Geneva Convention",
+      "there is concern about the safety of the aircraft or other vehicle or a person on board, but does not require immediate assistance",
+      "one of the flight crew has been taken ill",
+      "the crew require medical aid on the pan"
+    ],
+    "answer": 0,
+    "correct": "the flight is concerning a protected medical transport pursuant to the 1949 Geneva Convention",
+    "explanation": "ตาม ICAO Annex 10 Vol II คำว่า PAN PAN MEDICAL (พูดซ้ำ 3 ครั้ง) เป็นสัญญาณ Urgency เฉพาะทางที่สงวนไว้สำหรับอากาศยานขนส่งทางการแพทย์ (Medical transport) ในเขตขัดแย้งหรือปฏิบัติการที่ได้รับความคุ้มครองตามอนุสัญญาเจนีวาปี 1949 เท่านั้น ส่วนกรณีผู้โดยสารหรือลูกเรือเจ็บป่วยทั่วไปบนเที่ยวบินพาณิชย์จะใช้ PAN PAN ธรรมดา ไม่ใช้ PAN PAN MEDICAL",
+    "explanation_quick": "คำขาน PAN PAN MEDICAL ใช้สำหรับเที่ยวบินขนส่งทางการแพทย์ที่ได้รับความคุ้มครองตามอนุสัญญาเจนีวา ค.ศ. 1949 (1949 Geneva Convention)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.11"
+    }
+  },
+  {
+    "id": "090-CH08-Q12-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An urgency message should include the following information:",
+    "options": [
+      "name of station addressed, aircraft call sign, nature of urgency condition, intention of commander, position, level, heading",
+      "call sign, position, route, destination, endurance",
+      "name of station addressed, call sign, present position, level, ETA destination",
+      "captain’s number, rank and name"
+    ],
+    "answer": 0,
+    "correct": "name of station addressed, aircraft call sign, nature of urgency condition, intention of commander, position, level, heading",
+    "explanation": "ตามรูปแบบมาตรฐานของข้อความ Distress และ Urgency ใน ICAO Annex 10 Vol II / Doc 9432 หลังจากขาน PAN PAN 3 ครั้ง ต้องตามด้วยองค์ประกอบสำคัญ ได้แก่ ชื่อสถานีที่ติดต่อ, Call sign ของเครื่องบิน, ลักษณะของเหตุเร่งด่วน (nature of urgency), ความตั้งใจของกัปตัน (intention of commander), ตำแหน่งปัจจุบัน, ระดับบิน (level) และทิศทาง (heading) รวมทั้งข้อมูลเพิ่มเติมที่จำเป็นเพื่อให้ ATC ช่วยเหลือได้ทันท่วงที",
+    "explanation_quick": "ข้อความ Urgency ต้องระบุ ชื่อสถานีที่เรียก, Call sign, สาเหตุความเร่งด่วน, เจตนาของกัปตัน, ตำแหน่ง, ระดับบิน และทิศทาง (heading)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.12"
+    }
+  },
+  {
+    "id": "090-CH08-Q13-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Readability 2 means that your transmission is:",
+    "options": [
+      "readable but with difficulty",
+      "readable",
+      "readable now and then",
+      "established with two way communication"
+    ],
+    "answer": 2,
+    "correct": "readable now and then",
+    "explanation": "ตามมาตรวัดคุณภาพการรับฟังของ ICAO (Readability Scale 1 ถึง 5): 1 = Unreadable, 2 = Readable now and then (พอฟังออกเป็นพักๆ), 3 = Readable but with difficulty (ฟังได้แต่ลำบาก), 4 = Readable (ฟังชัดเจน) และ 5 = Perfectly readable (ฟังชัดเจนสมบูรณ์) ส่วนการยืนยันว่าติดต่อสื่อสารสองทางได้แล้วจะใช้คำว่า 'Two-way communication established'",
+    "explanation_quick": "Readability 2 หมายถึงข้อความที่ส่งมาพอฟังเข้าใจได้เป็นช่วงๆ (readable now and then) ตาม ICAO Readability Scale",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.13"
+    }
+  },
+  {
+    "id": "090-CH08-Q14-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "How does ATC report RVR?",
+    "options": [
+      "In kilometres along the final approach",
+      "In metres at touchdown, midpoint and stop end of runway",
+      "In nautical miles along the runway",
+      "In feet and inches Questions 8"
+    ],
+    "answer": 1,
+    "correct": "In metres at touchdown, midpoint and stop end of runway",
+    "explanation": "ตามมาตรฐาน ICAO Annex 3 และ Doc 4444 ค่า Runway Visual Range (RVR) จะถูกรายงานเป็นหน่วยเมตร (metres) โดยระบุตามลำดับตำแหน่งบนทางวิ่งได้แก่ Touchdown zone (TDZ), Midpoint (MID) และ Stop end (END) หากมีการติดตั้งเครื่องวัดครบทั้ง 3 จุด ตัวเลือกที่เป็นกิโลเมตร ไมล์ทะเล หรือฟุต จึงไม่ถูกต้องตามมาตรฐานสากล (หมายเหตุ: สหรัฐฯ ใช้หน่วยฟุตในระบบ FAA แต่ข้อสอบ EASA/ICAO ใช้หน่วยเมตร)",
+    "explanation_quick": "ATC รายงานค่า RVR เป็นหน่วยเมตร (metres) ที่จุด Touchdown, Midpoint และ Stop end ของทางวิ่ง",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.14"
+    }
+  },
+  {
+    "id": "090-CH08-Q15-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An aircraft departing on an IFR flight under radar vectors has a communication failure. What action should be taken in addition to squawking 7600?",
+    "options": [
+      "Maintain the heading last assigned by ATC for 3 minutes, then return to the flight path according to the flight plan",
+      "Return to the current flight plan route in the most direct manner",
+      "Maintain present heading for 1 minute then return to the flight plan route",
+      "Return by the shortest way to the flight plan route, regardless of any limitation issued by ATC"
+    ],
+    "answer": 1,
+    "correct": "Return to the current flight plan route in the most direct manner",
+    "explanation": "ตามขั้นตอน Communication Failure ใน ICAO Doc 4444 (15.3) และ Annex 2 เมื่ออากาศยาน IFR กำลังถูกควบคุมด้วย Radar vectors แล้ววิทยุขัดข้อง นอกเหนือจากตั้งรหัส 7600 นักบินต้องบินกลับเข้าสู่เส้นทางตามแผนการบินปัจจุบัน (current flight plan route) ด้วยวิธีที่ตรงและสั้นที่สุด (most direct manner) ไม่ช้ากว่า significant point ถัดไป โดยต้องคำนึงถึงความสูงปลอดภัยขั้นต่ำ (minimum flight altitude) ด้วย จึงไม่เสียเวลาบินค้าง heading ต่ออีก 1 หรือ 3 นาที และห้ามละเมิดข้อจำกัดระดับความสูงของ ATC",
+    "explanation_quick": "หากสื่อสารขัดข้องขณะบิน IFR ภายใต้ Radar vectors นอกจากตั้ง Squawk 7600 แล้ว ต้องบินกลับเข้าเส้นทางใน Flight plan ด้วยวิธีที่ตรงที่สุด",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.15"
+    }
+  },
+  {
+    "id": "090-CH08-Q16-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An altitude of 13 500 ft would be spoken as:",
+    "options": [
+      "THIRTEEN THOUSAND FIVE HUNDRED FEET",
+      "ONE THREE THOUSAND FIVE ZERO ZERO FEET",
+      "ONE THREE THOUSAND FIVE HUNDRED FEET",
+      "ANGELS THIRTEEN POINT FIVE"
+    ],
+    "answer": 2,
+    "correct": "ONE THREE THOUSAND FIVE HUNDRED FEET",
+    "explanation": "ตามมาตรฐาน ICAO Annex 10 Vol II และ Doc 9432 ตัวเลขแสดง altitude, height หรือ cloud height ที่มีหลักพันและหลักร้อยเต็ม ให้ขานตัวเลขหลักพันทีละหลักตามด้วย THOUSAND แล้วตามด้วยตัวเลขหลักร้อยและคำว่า HUNDRED จึงต้องอ่านว่า ONE THREE THOUSAND FIVE HUNDRED FEET ตัวเลือก THIRTEEN ผิดเพราะ ICAO ไม่อ่านรวมหลักสิบ, FIVE ZERO ZERO ผิดเพราะไม่ใช้คำว่า HUNDRED และ ANGELS เป็นศัพท์ทหารที่ไม่ใช้ใน RTF พลเรือน",
+    "explanation_quick": "การขานระดับความสูงที่มีหลักร้อยและหลักพันเต็มตามมาตรฐาน ICAO จะอ่านเลขทีละหลักคู่กับคำว่า THOUSAND และ HUNDRED เช่น 13 500 ft อ่านว่า ONE THREE THOUSAND FIVE HUNDRED FEET",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.16"
+    }
+  },
+  {
+    "id": "090-CH08-Q17-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "What cannot be left out from a position report?",
+    "options": [
+      "Call sign, Flight level and Time",
+      "Call sign, Position and Time",
+      "Position, Time, Flight level, Next position and ETA",
+      "Your signature"
+    ],
+    "answer": 1,
+    "correct": "Call sign, Position and Time",
+    "explanation": "รายงานตำแหน่ง (Position Report) มาตรฐานตาม ICAO Doc 4444 มีองค์ประกอบหลักได้ถึง 6 ส่วน แต่ Call sign (Aircraft identification), Position และ Time เป็นข้อมูลพื้นฐานที่สำคัญที่สุดซึ่งไม่สามารถตัดออกได้ ส่วน Flight level, Next position และ ETA อาจละเว้นได้เมื่ออยู่ภายใต้การควบคุมด้วยเรดาร์หรือได้รับอนุญาตจาก ATC และคำว่า Your signature ไม่เกี่ยวข้องกับการสื่อสารทางวิทยุ (RTF)",
+    "explanation_quick": "ข้อมูลบังคับ 3 รายการแรกของ Position Report ที่ห้ามละเว้นเด็ดขาดคือ Call sign, Position และ Time ตามลำดับมาตรฐานของ ICAO",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.17"
+    }
+  },
+  {
+    "id": "090-CH08-Q18-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The call sign suffix for an airfield without radar would be:",
+    "options": [
+      "APPROACH",
+      "CENTRE",
+      "INFORMATION",
+      "RADIO"
+    ],
+    "answer": 0,
+    "correct": "APPROACH",
+    "explanation": "ตาม ICAO Annex 10 Vol II และ Doc 9432 หน่วยควบคุมจราจรทางอากาศเขตประชิด (Approach Control) ที่ให้บริการแบบไม่มีเรดาร์จะใช้ call sign suffix ว่า APPROACH ส่วนหน่วยที่ใช้เรดาร์จะใช้ RADAR, APPROACH RADAR หรือ DIRECTOR สำหรับตัวเลือกอื่น CENTRE ใช้กับ Area Control Centre (ACC), INFORMATION ใช้กับ Flight Information Service (FIS/AFIS) และ RADIO ใช้กับสถานี Air-Ground (A/G)",
+    "explanation_quick": "สนามบินที่มีหน่วยควบคุมการบินเขตประชิดแบบไม่มีเรดาร์ (Procedural Approach Control) จะใช้คำลงท้าย Call sign ของสถานีว่า APPROACH",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.18"
+    }
+  },
+  {
+    "id": "090-CH08-Q19-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The definition of the instruction “MONITOR …” is:",
+    "options": [
+      "listen out on frequency",
+      "establish communications on frequency",
+      "watch out for visual signals on frequency",
+      "you are being watched"
+    ],
+    "answer": 0,
+    "correct": "listen out on frequency",
+    "explanation": "ตามมาตรฐาน ICAO Doc 9432 คำว่า MONITOR (frequency) มีความหมายเฉพาะว่า 'listen out on (frequency)' คือให้นักบินเปิดรับฟังความถี่ดังกล่าวไว้ก่อน หาก ATC ต้องการให้นักบินติดต่อสื่อสารสองทางทันทีจะใช้คำว่า CONTACT แทน ส่วนตัวเลือก watch out for visual signals และ you are being watched เป็นตัวลวงที่ไม่ใช่ความหมายทาง RTF",
+    "explanation_quick": "คำสั่ง ATC ที่ใช้คำว่า MONITOR ตามด้วยความถี่ หมายถึงให้เฝ้าฟัง (listen out on frequency) บนความถี่นั้นโดยยังไม่ต้องเรียกขานทันที",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.19"
+    }
+  },
+  {
+    "id": "090-CH08-Q20-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The phrase “BRAKING COEFFICIENT 20” from ATC means that the braking action is:",
+    "options": [
+      "poor",
+      "medium to poor",
+      "medium",
+      "slippery"
+    ],
+    "answer": 0,
+    "correct": "poor",
+    "explanation": "ตามเกณฑ์ ICAO Annex 14 และ Doc 4444 ค่าสัมประสิทธิ์แรงเสียดทานของทางวิ่ง (Braking Coefficient) $20$ (เทียบเท่า $\\mu = 0.20$) อยู่ในเกณฑ์ Poor ($\\le 0.25$) ส่วนค่า $0.26$–$0.29$ คือ Medium to poor, $0.30$–$0.35$ คือ Medium และ $\\ge 0.40$ คือ Good สำหรับคำว่า slippery ไม่ใช่คำศัพท์มาตรฐานที่ใช้ระบุระดับ Braking Action ใน RTF",
+    "explanation_quick": "ค่า Braking Coefficient 20 หรือ $\\mu = 0.20$ จากรายงานของ ATC จัดอยู่ในระดับประสิทธิภาพการเบรกไม่ดี (Poor) ตามเกณฑ์ $\\mu \\le 0.25$",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.20"
+    }
+  },
+  {
+    "id": "090-CH08-Q21-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "Your reply to the message “REPORT FLIGHT CONDITIONS” should be:",
+    "options": [
+      "VFR / IFR",
+      "SMOOTH / TURBULENT",
+      "NOT BAD / SO SO",
+      "VMC / IMC 8Questions"
+    ],
+    "answer": 3,
+    "correct": "VMC / IMC 8Questions",
+    "explanation": "คำถาม 'REPORT FLIGHT CONDITIONS' ตาม ICAO Doc 9432 ต้องการทราบสภาพอากาศที่เครื่องบินกำลังเผชิญอยู่จริง ซึ่งคำตอบมาตรฐานคือ VMC (Visual Meteorological Conditions) หรือ IMC (Instrument Meteorological Conditions) ตัวเลือก VFR/IFR ผิดเพราะเป็นกฎการบิน (Flight Rules) ไม่ใช่สภาพอากาศ ส่วน SMOOTH/TURBULENT เป็นการรายงานความปั่นป่วนของอากาศ ไม่ใช่ Flight Conditions",
+    "explanation_quick": "เมื่อ ATC สั่ง REPORT FLIGHT CONDITIONS นักบินต้องตอบด้วยสภาพอากาศขณะบินจริงคือ VMC หรือ IMC ไม่ใช่กฎการบิน VFR/IFR",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.21"
+    }
+  },
+  {
+    "id": "090-CH08-Q22-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "A waypoint is:",
+    "options": [
+      "a designated reporting point",
+      "a geographical point at which a change of level takes place",
+      "a geographical location relating to area navigation (RNAV)",
+      "a visual sign pointing the way"
+    ],
+    "answer": 2,
+    "correct": "a geographical location relating to area navigation (RNAV)",
+    "explanation": "ตามนิยามของ ICAO Annex 11 และ Doc 4444 คำว่า Waypoint คือตำแหน่งทางภูมิศาสตร์ที่กำหนดขึ้นเพื่อใช้อ้างอิงเส้นทางบินแบบ Area Navigation (RNAV) หรือแนวทางบินของอากาศยานที่ใช้ระบบ RNAV สำหรับ designated reporting point ทั่วไปเรียกว่า Reporting Point (ไม่เจาะจงว่าเป็น Waypoint) และจุดเปลี่ยนระดับความสูงก็ไม่ใช่ความหมายของ Waypoint",
+    "explanation_quick": "Waypoint คือตำแหน่งพิกัดทางภูมิศาสตร์ที่กำหนดขึ้นเพื่อใช้ในการเดินอากาศเชิงพื้นที่แบบ RNAV (Area Navigation) โดยเฉพาะ",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.22"
+    }
+  },
+  {
+    "id": "090-CH08-Q23-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If you are repeating a word or a message for clarity then you should use the phrase:",
+    "options": [
+      "WORDS TWICE",
+      "I REPEAT",
+      "I SAY AGAIN",
+      "DITTO"
+    ],
+    "answer": 2,
+    "correct": "I SAY AGAIN",
+    "explanation": "ตาม ICAO Annex 10 Vol II และ Doc 9432 วลี I SAY AGAIN ใช้เมื่อผู้พูดต้องการทวนคำหรือข้อความซ้ำเพื่อเน้นย้ำหรือเพิ่มความชัดเจน ส่วน WORDS TWICE ใช้สั่งหรือขอให้อีกฝ่ายส่งข้อความซ้ำคำละสองครั้งเมื่อสัญญาณรบกวนหนัก ขณะที่ I REPEAT (สงวนไว้ใช้กับคำสั่งยิงปืนใหญ่ทางทหาร) และ DITTO ห้ามใช้ใน RTF การบิน",
+    "explanation_quick": "เมื่อผู้ส่งต้องการพูดซ้ำคำหรือข้อความเพื่อให้เกิดความชัดเจนในการสื่อสารทางวิทยุ (RTF) ให้ใช้วลีมาตรฐานว่า I SAY AGAIN",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.23"
+    }
+  },
+  {
+    "id": "090-CH08-Q24-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The condition that describes the state of an aircraft in serious and/or imminent danger and requiring immediate assistance is:",
+    "options": [
+      "urgency",
+      "flight safety",
+      "hopeless",
+      "distress"
+    ],
+    "answer": 3,
+    "correct": "distress",
+    "explanation": "ICAO Annex 10 Vol II แบ่งภาวะฉุกเฉินหลักเป็น 2 ระดับ ได้แก่ Distress (MAYDAY) คือภาวะอันตรายร้ายแรงและ/หรือจวนตัวที่ต้องการความช่วยเหลือทันที และ Urgency (PAN-PAN) คือภาวะที่เกี่ยวข้องกับความปลอดภัยของอากาศยานหรือบุคคลแต่ยังไม่ถึงขั้นต้องช่วยทันที ส่วน flight safety และ hopeless ไม่ใช่คำนิยามระดับภาวะฉุกเฉินมาตรฐานของ ICAO",
+    "explanation_quick": "สถานการณ์ที่อากาศยานตกอยู่ในอันตรายร้ายแรงหรือจวนตัวและต้องการความช่วยเหลือโดยทันทีจัดเป็นภาวะ Distress (สัญญาณเรียกขาน MAYDAY)",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.24"
+    }
+  },
+  {
+    "id": "090-CH08-Q25-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "If you make a mistake in transmission you should use the phrase:",
+    "options": [
+      "CORRECTION",
+      "CORRECT",
+      "I SAY AGAIN",
+      "SORRY"
+    ],
+    "answer": 0,
+    "correct": "CORRECTION",
+    "explanation": "ตามระเบียบปฏิบัติ ICAO Annex 10 Vol II และ Doc 9432 เมื่อนักบินหรือ ATC ส่งข้อความผิดพลาดในระหว่างการออกอากาศ ต้องพูดว่า CORRECTION ตามด้วยวลีหรือกลุ่มคำที่ถูกต้องก่อนหน้า แล้วจึงพูดข้อความที่ถูกต้องต่อทันที ตัวเลือก CORRECT ใช้ยืนยันความถูกต้อง (เช่น THAT IS CORRECT), I SAY AGAIN ใช้เพื่อทวนซ้ำความชัดเจน และ SORRY ไม่ใช่วลีมาตรฐาน RTF",
+    "explanation_quick": "หากพูดผิดระหว่างการส่งข้อความทางวิทยุ ให้ใช้วลี CORRECTION แล้วทวนกลุ่มคำที่ถูกต้องล่าสุดตามด้วยข้อความที่แก้ไขให้ถูกต้อง",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.25"
+    }
+  },
+  {
+    "id": "090-CH08-Q26-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "An example of a general call is:",
+    "options": [
+      "STOP IMMEDIATELY I SAY AGAIN STOP IMMEDIATELY",
+      "BRAKING ACTION UNRELIABLE",
+      "ALL STATIONS",
+      "GOOD DAY"
+    ],
+    "answer": 2,
+    "correct": "ALL STATIONS",
+    "explanation": "ตาม ICAO Annex 10 Vol II การส่งข้อความแบบ General Call ซึ่งมุ่งสื่อสารไปยังทุกสถานีที่เปิดรับฟังอยู่บนความถี่โดยไม่เจาะจงเรียกสถานีใดสถานีหนึ่งจะใช้คำเรียกขานว่า ALL STATIONS ตัวเลือก STOP IMMEDIATELY... เป็นคำสั่งฉุกเฉินต่ออากาศยานเฉพาะลำ ส่วน BRAKING ACTION UNRELIABLE เป็นข้อความแจ้งเตือน และ GOOD DAY เป็นคำกล่าวลา",
+    "explanation_quick": "คำขึ้นต้น ALL STATIONS เป็นตัวอย่างของการเรียกแบบทั่วไป (General Call) เพื่อแจ้งข่าวสารถึงทุกสถานีบนความถี่เดียวกันพร้อมกัน",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.26"
+    }
+  },
+  {
+    "id": "090-CH08-Q27-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The frequency 121.5 MHz is the:",
+    "options": [
+      "international flight safety frequency",
+      "one way air to ground emergency frequency",
+      "international emergency frequency",
+      "air to air chat frequency"
+    ],
+    "answer": 2,
+    "correct": "international emergency frequency",
+    "explanation": "ตาม ICAO Annex 10 Vol II คลื่นความถี่ $121.5\\text{ MHz}$ เป็นความถี่ฉุกเฉินการบินระหว่างประเทศ (International Emergency Frequency) ใช้สำหรับการสื่อสารสองทางในเหตุฉุกเฉิน (MAYDAY/PAN-PAN), การติดตามสัญญาณ ELT และการสกัดกั้นอากาศยาน (Interception) จึงไม่ใช่การสื่อสารทางเดียว ไม่ใช่ความถี่แจ้งความปลอดภัยทั่วไป และไม่ใช่ความถี่พูดคุยระหว่างเครื่องบิน (Air-to-Air chat ใช้ $123.45\\text{ MHz}$)",
+    "explanation_quick": "ความถี่ VHF $121.5\\text{ MHz}$ คือความถี่ฉุกเฉินการบินสากล (International Aeronautical Emergency Frequency) สำหรับการสื่อสารภาวะ Distress และ Urgency",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.27"
+    }
+  },
+  {
+    "id": "090-CH08-Q28-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The ATC message “DISTRESS TRAFFIC ENDED” signifies that:",
+    "options": [
+      "all aircraft are to end their transmissions",
+      "all aircraft on the frequency are to change to another frequency",
+      "normal ATC is resumed after an emergency",
+      "ATC is shutting shop"
+    ],
+    "answer": 2,
+    "correct": "normal ATC is resumed after an emergency",
+    "explanation": "ตาม ICAO Annex 10 Vol II เมื่อสถานีที่เคยสั่งระงับการส่งสัญญาณ (Radio Silence) ประเมินว่าสถานการณ์ฉุกเฉินคลี่คลายแล้ว จะประกาศว่า DISTRESS TRAFFIC ENDED (มักนำหน้าด้วย ALL STATIONS) เพื่อแจ้งว่าความถี่กลับสู่ภาวะปกติและสามารถสื่อสารกับ ATC ตามปกติได้อีกครั้ง ไม่ได้หมายถึงให้ทุกเครื่องหยุดสื่อสาร เปลี่ยนความถี่ หรือ ATC ปิดให้บริการ",
+    "explanation_quick": "ข้อความ ATC ที่ประกาศว่า DISTRESS TRAFFIC ENDED หมายความว่าเหตุฉุกเฉินจบสิ้นแล้วและสามารถกลับมาปฏิบัติการ ATC ตามปกติบนความถี่ได้",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.28"
+    }
+  },
+  {
+    "id": "090-CH08-Q29-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The phrase used to separate portions of a message is:",
+    "options": [
+      "BREAK BREAK",
+      "I SAY AGAIN",
+      "BREAK",
+      "UMM Questions 8"
+    ],
+    "answer": 2,
+    "correct": "BREAK",
+    "explanation": "ตาม ICAO Annex 10 Vol II และ Doc 9432 คำว่า BREAK ทำหน้าที่แยกส่วนต่าง ๆ ของข้อความเดียวกัน (Separate portions of a message) ให้ชัดเจน ในทางกลับกัน BREAK BREAK ใช้คั่นระหว่างข้อความที่ส่งไปยังอากาศยานคนละลำในช่วงเวลาที่การจราจรคับคั่ง ส่วน I SAY AGAIN ใช้สำหรับทวนข้อความ และ UMM ไม่ใช่วลีมาตรฐาน",
+    "explanation_quick": "วลี BREAK ใช้สำหรับคั่นแบ่งส่วนต่าง ๆ ภายในข้อความเดียวกัน ส่วน BREAK BREAK ใช้คั่นข้อความที่ส่งถึงอากาศยานคนละลำ",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.29"
+    }
+  },
+  {
+    "id": "090-CH08-Q30-2",
+    "topic": "CH08",
+    "topicName": "VHF Propagation",
+    "question": "The term “RECLEARED” means that:",
+    "options": [
+      "your last clearance is confirmed",
+      "your last clearance has been cancelled",
+      "you may proceed as you please",
+      "a change has been made to your last clearance and this new clearance supersedes your previous clearance"
+    ],
+    "answer": 3,
+    "correct": "a change has been made to your last clearance and this new clearance supersedes your previous clearance",
+    "explanation": "ตาม ICAO Doc 9432 และ Doc 4444 คำว่า RECLEARED แจ้งให้นักบินทราบว่าคำอนุญาตเดิม (Last clearance) ได้รับการแก้ไขเปลี่ยนแปลง โดยคำอนุญาตใหม่ที่ตามมาจะใช้บังคับแทนที่ (Supersedes) คำอนุญาตเดิม การยืนยันคำอนุญาตเดิมจะใช้ AFFIRM/CONFIRMED การยกเลิกโดยไม่ให้ใหม่ใช้ CANCEL และไม่มีวลีอนุญาตให้บินตามใจชอบในมาตรฐาน ATC",
+    "explanation_quick": "คำว่า RECLEARED หมายถึงมีการเปลี่ยนแปลง Clearance เดิม และ Clearance ใหม่นี้จะมีผลยกเลิกและใช้แทนที่ Clearance ก่อนหน้า",
+    "source": {
+      "book": "CAE Oxford ATPL - Communications (2014)",
+      "edition": "CAE Oxford ATPL Series (2014)",
+      "chapter": 8,
+      "chapterTitle": "VHF Propagation",
+      "page": 147,
+      "questionNumber": "8.30"
+    }
+  }
+]

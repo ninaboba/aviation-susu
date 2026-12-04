@@ -1,0 +1,513 @@
+[
+  {
+    "id": "032-CH05-Q07",
+    "chapter": 5,
+    "page": 269,
+    "references": [
+      "graphic"
+    ],
+    "questionSnippet": "Consider the graphic representation of the power required for a jet aeroplane versus true airspeed (TAS). When drawing the tangent out of th",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch05-q07.png"
+  },
+  {
+    "id": "032-CH07-Q02",
+    "chapter": 7,
+    "page": 306,
+    "references": [
+      "Figure 2.1.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.1. With regard to the take-off performance chart for the single-engine aeropl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch07-q02.png"
+  },
+  {
+    "id": "032-CH07-Q03",
+    "chapter": 7,
+    "page": 306,
+    "references": [
+      "Figure 2.2.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.2. With regard to the take-off performance chart for the single-engine aeropl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch07-q03.png"
+  },
+  {
+    "id": "032-CH07-Q04",
+    "chapter": 7,
+    "page": 306,
+    "references": [
+      "Figure 2.1.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.1. With regard to the take-off performance chart for the single-engine aeropl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch07-q04.png"
+  },
+  {
+    "id": "032-CH07-Q05",
+    "chapter": 7,
+    "page": 306,
+    "references": [
+      "Figure 2.1.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.1. With regard to the take-off performance chart for the single-engine aeropl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch07-q05.png"
+  },
+  {
+    "id": "032-CH07-Q06",
+    "chapter": 7,
+    "page": 306,
+    "references": [
+      "Figure 2.2.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.2. With regard to the take-off performance chart for the single-engine aeropl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch07-q06.png"
+  },
+  {
+    "id": "032-CH07-Q07",
+    "chapter": 7,
+    "page": 306,
+    "references": [
+      "Figure 2.1.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.1. With regard to the take-off performance chart for the single engine aeropl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch07-q07.png"
+  },
+  {
+    "id": "032-CH07-Q08",
+    "chapter": 7,
+    "page": 306,
+    "references": [
+      "Figure 2.2.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.2. With regard to the take-off performance chart for the single-engine aeropl",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch07-q08.png"
+  },
+  {
+    "id": "032-CH08-Q01",
+    "chapter": 8,
+    "page": 315,
+    "references": [
+      "Figure 2.3.",
+      "chart"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.3. Using the climb performance chart, for the single-engine aeroplane, determ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch08-q01.png"
+  },
+  {
+    "id": "032-CH08-Q02",
+    "chapter": 8,
+    "page": 315,
+    "references": [
+      "Figure 2.3.",
+      "chart"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.3. Using the climb performance chart, for the single-engine aeroplane, determ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch08-q02.png"
+  },
+  {
+    "id": "032-CH08-Q03",
+    "chapter": 8,
+    "page": 315,
+    "references": [
+      "Figure 2.3.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.3. With regard to the climb performance chart for the single-engine aeroplane",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch08-q03.png"
+  },
+  {
+    "id": "032-CH08-Q04",
+    "chapter": 8,
+    "page": 315,
+    "references": [
+      "Figure 2.3.",
+      "chart"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.3. Using the climb performance chart, for the single-engine aeroplane, determ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch08-q04.png"
+  },
+  {
+    "id": "032-CH10-Q01",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "Figure 2.4.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.4. With regard to the landing chart for the single-engine aeroplane determine",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q01.png"
+  },
+  {
+    "id": "032-CH10-Q02",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "Figure 2.4.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.4. With regard to the landing chart for the single-engine aeroplane determine",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q02.png"
+  },
+  {
+    "id": "032-CH10-Q03",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "Figure 2.4.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.4. With regard to the landing chart for the single-engine aeroplane determine",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q03.png"
+  },
+  {
+    "id": "032-CH10-Q04",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "Figure 2.4.",
+      "graph for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.4. With regard to the graph for landing performance, what is the minimum head",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q04.png"
+  },
+  {
+    "id": "032-CH10-Q05",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "Figure 2.4.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.4. With regard to the landing chart for the single-engine aeroplane determine",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q05.png"
+  },
+  {
+    "id": "032-CH10-Q06",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "Diagram",
+      "Figure 2.4."
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.4. Using the Landing Diagram, for single-engine aeroplane, determine the land",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q06.png"
+  },
+  {
+    "id": "032-CH10-Q07",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "Figure 2.4.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 SEP1 Figure 2.4. With regard to the landing chart for the single-engine aeroplane determine",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q07.png"
+  },
+  {
+    "id": "032-CH10-Q08",
+    "chapter": 10,
+    "page": 338,
+    "references": [
+      "graph to"
+    ],
+    "questionSnippet": "The landing distance available at an aerodrome is 2000 ft. For a Class B aircraft, what distance should be used in the landing distance grap",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch10-q08.png"
+  },
+  {
+    "id": "032-CH11-Q04",
+    "chapter": 11,
+    "page": 352,
+    "references": [
+      "Figure 3.4."
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 MEP1 Figure 3.4. Determine the accelerate-stop distance from brake release to a full stop g",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch11-q04.png"
+  },
+  {
+    "id": "032-CH11-Q05",
+    "chapter": 11,
+    "page": 352,
+    "references": [
+      "Figure 3.2."
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 MEP1 Figure 3.2. Determine the maximum permissible mass that will allow the aeroplane to co",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch11-q05.png"
+  },
+  {
+    "id": "032-CH11-Q06",
+    "chapter": 11,
+    "page": 352,
+    "references": [
+      "Figure 3.2",
+      "chart Performance",
+      "chart Yes",
+      "chart has",
+      "graph for"
+    ],
+    "questionSnippet": "For this question use Figure 3.2 in CAP 698. With regard to the graph for the light twin aeroplane, will the accelerate-stop distance be ach",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch11-q06.png"
+  },
+  {
+    "id": "032-CH13-Q01",
+    "chapter": 13,
+    "page": 371,
+    "references": [
+      "graph to"
+    ],
+    "questionSnippet": "The landing distance available at an aerodrome is 2500 ft. For a Class B aircraft, what distance should be used in the landing distance grap",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch13-q01.png"
+  },
+  {
+    "id": "032-CH13-Q03",
+    "chapter": 13,
+    "page": 371,
+    "references": [
+      "Figure 3.9.",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 MEP1 Figure 3.9. With regard to the normal landing chart for the multi-engine aeroplane det",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch13-q03.png"
+  },
+  {
+    "id": "032-CH13-Q04",
+    "chapter": 13,
+    "page": 371,
+    "references": [
+      "Figure 3.9.",
+      "graph for"
+    ],
+    "questionSnippet": "For this question use Performance Manual CAP 698 MEP1 Figure 3.9. With regard to the graph for normal landing performance, what is the maxim",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch13-q04.png"
+  },
+  {
+    "id": "032-CH14-Q37",
+    "chapter": 14,
+    "page": 409,
+    "references": [
+      "Figure 4.4"
+    ],
+    "questionSnippet": "For this question use Figure 4.4 in CAP 698 Section 4. For an example twin engine turbojet aeroplane two take-off flap settings (5° and 15°)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch14-q37.png"
+  },
+  {
+    "id": "032-CH16-Q13",
+    "chapter": 16,
+    "page": 439,
+    "references": [
+      "Figure 4.5",
+      "graph show"
+    ],
+    "questionSnippet": "For this question use Figure 4.5 in CAP 698 Section 4. With regard to the take-off performance of a twin jet aeroplane, why does the take-of",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch16-q13.png"
+  },
+  {
+    "id": "032-CH16-Q15",
+    "chapter": 16,
+    "page": 439,
+    "references": [
+      "Figure 4.5",
+      "chart",
+      "chart There",
+      "chart."
+    ],
+    "questionSnippet": "For this question use Figure 4.5 in CAP 698 Section 4. Consider the take-off performance for the twin jet aeroplane climb limit chart. Why h",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch16-q15.png"
+  },
+  {
+    "id": "032-CH17-Q11",
+    "chapter": 17,
+    "page": 466,
+    "references": [
+      "chart"
+    ],
+    "questionSnippet": "Which data can be extracted from the buffet onset boundary chart?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch17-q11.png"
+  },
+  {
+    "id": "032-CH17-Q12",
+    "chapter": 17,
+    "page": 466,
+    "references": [
+      "graph"
+    ],
+    "questionSnippet": "Which of the following factors determines the maximum flight altitude in the “buffet onset boundary” graph?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch17-q12.png"
+  },
+  {
+    "id": "032-CH17-Q30",
+    "chapter": 17,
+    "page": 466,
+    "references": [
+      "Figure 4.24",
+      "chart Because",
+      "chart for"
+    ],
+    "questionSnippet": "For this question use Figure 4.24 in CAP 698 Section 4. With regard to the drift down performance of the twin jet aeroplane, why does the cu",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch17-q30.png"
+  },
+  {
+    "id": "032-CH17-Q35",
+    "chapter": 17,
+    "page": 466,
+    "references": [
+      "Figure 4.24"
+    ],
+    "questionSnippet": "For this question use Figure 4.24 of CAP 698 Section 4. With regard to the drift down performance of the twin jet aeroplane, what is meant b",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch17-q35.png"
+  },
+  {
+    "id": "032-CH18-Q13",
+    "chapter": 18,
+    "page": 481,
+    "references": [
+      "Figure 4.28"
+    ],
+    "questionSnippet": "For this question use Figure 4.28 in CAP 698 Section 4. What is the minimum field length required for the worst wind situation, landing a tw",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch18-q13.png"
+  },
+  {
+    "id": "032-CH19-Q05",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "Fig. 4.24"
+    ],
+    "questionSnippet": "Referring to Fig. 4.24 in CAP 698. Why does the curve for an equivalent weight of 35 000 kg only start 4 mins after engine failure?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q05.png"
+  },
+  {
+    "id": "032-CH19-Q33",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "chart tells"
+    ],
+    "questionSnippet": "The buffet onset boundary chart tells the pilot the:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q33.png"
+  },
+  {
+    "id": "032-CH19-Q39",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "fig 4.4"
+    ],
+    "questionSnippet": "For a twin-engine aircraft, which can use either 5 or 15 degrees flap setting, using MRJT fig 4.4 what is the maximum field limited take-off",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q39.png"
+  },
+  {
+    "id": "032-CH19-Q58",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "graph"
+    ],
+    "questionSnippet": "With respect to en route diversions (using drift down graph), if you believe that you will not clear an obstacle do you:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q58.png"
+  },
+  {
+    "id": "032-CH19-Q60",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "graph move"
+    ],
+    "questionSnippet": "How does the power required graph move with an increase in altitude?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q60.png"
+  },
+  {
+    "id": "032-CH19-Q68",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "fig 2.4"
+    ],
+    "questionSnippet": "Taking into account the following, what would be the minimum required headwind component for landing? (Using fig 2.4 in CAP 698. ) Factored ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q68.png"
+  },
+  {
+    "id": "032-CH19-Q99",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "Fig 4.28."
+    ],
+    "questionSnippet": "Referring to CAP 698 Fig 4.28. What would the landing distance required be for an MRJT aircraft with anti-skid inoperative if: Pressure alti",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q99.png"
+  },
+  {
+    "id": "032-CH19-Q116",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "graph"
+    ],
+    "questionSnippet": "What is meant by ‘equivalent weight’ on the drift down profile graph?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q116.png"
+  },
+  {
+    "id": "032-CH19-Q146",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "chart will"
+    ],
+    "questionSnippet": "For a given flight level, the speed range determined by the buffet onset boundary chart will decrease with:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q146.png"
+  },
+  {
+    "id": "032-CH19-Q175",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "graphs"
+    ],
+    "questionSnippet": "Which of these graphs shows the relationship that thrust required has with decreased weight? 2 1 1 1 2 1 2 2 (1) (2) (3) (4) (1) (2) (3) (4)",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q175.png"
+  },
+  {
+    "id": "032-CH19-Q188",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "Fig 2.1."
+    ],
+    "questionSnippet": "Refer to CAP 698 Fig 2.1. What is the Gross TODR for an aircraft in the following conditions: A/C TOM 1591 kg Field elevation 1500 ft (QNH 1",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q188.png"
+  },
+  {
+    "id": "032-CH19-Q33",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "figure 2.1."
+    ],
+    "questionSnippet": "To answer this question use CAP 698 SEP1 figure 2.1. Conditions: aerodrome pressure altitude 1000 ft, temperature +30°C, level, dry, concret",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q33.png"
+  },
+  {
+    "id": "032-CH19-Q34",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "figure 4.4."
+    ],
+    "questionSnippet": "To answer this question use CAP 698 MRJT figure 4.4. Conditions: Pressure altitude 5000 ft, temperature –5°C, balanced field length 2500 m, ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q34.png"
+  },
+  {
+    "id": "032-CH19-Q36",
+    "chapter": 19,
+    "page": 485,
+    "references": [
+      "chart At",
+      "figure 4.24."
+    ],
+    "questionSnippet": "Refer to CAP 698 MRJT figure 4.24. At a mass of 35 000 kg, why does the drift down curve start at approximately 3 minutes at an altitude of ",
+    "suggestedAssetPath": "./data/cae_oxford/assets/032-ch19-q36.png"
+  }
+]

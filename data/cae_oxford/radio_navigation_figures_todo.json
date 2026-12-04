@@ -1,0 +1,258 @@
+[
+  {
+    "id": "062-CH07-Q13",
+    "chapter": 7,
+    "page": 109,
+    "references": [
+      "diagram is"
+    ],
+    "questionSnippet": "In order to resolve the 180° directional ambiguity of a directional LOOP aerial its polar diagram is combined with that of a SENSE aerial ..",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch07-q13.png"
+  },
+  {
+    "id": "062-CH07-Q17",
+    "chapter": 7,
+    "page": 109,
+    "references": [
+      "diagram is",
+      "figure of"
+    ],
+    "questionSnippet": "When the induced signals from the loop and the sense antenna are combined in an ADF receiver, the resultant polar diagram is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch07-q17.png"
+  },
+  {
+    "id": "062-CH16-Q06",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "Appendix A."
+    ],
+    "questionSnippet": "Refer to Appendix A. What are the correct selections to insert the most accurate position into the IRS?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch16-q06.png"
+  },
+  {
+    "id": "062-CH16-Q15",
+    "chapter": 16,
+    "page": 285,
+    "references": [
+      "APPENDIX A",
+      "Appendix A"
+    ],
+    "questionSnippet": "The period of validity of the navigational database is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch16-q15.png"
+  },
+  {
+    "id": "062-CH17-Q01",
+    "chapter": 17,
+    "page": 305,
+    "references": [
+      "appendix A."
+    ],
+    "questionSnippet": "Refer to appendix A. Which display shows the expanded ILS mode?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch17-q01.png"
+  },
+  {
+    "id": "062-CH17-Q02",
+    "chapter": 17,
+    "page": 305,
+    "references": [
+      "appendix A."
+    ],
+    "questionSnippet": "Refer to appendix A. Which mode is display C?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch17-q02.png"
+  },
+  {
+    "id": "062-CH17-Q03",
+    "chapter": 17,
+    "page": 305,
+    "references": [
+      "appendix A."
+    ],
+    "questionSnippet": "Refer to appendix A. Which mode is display F?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch17-q03.png"
+  },
+  {
+    "id": "062-CH17-Q09",
+    "chapter": 17,
+    "page": 305,
+    "references": [
+      "Appendix A",
+      "Appendix A."
+    ],
+    "questionSnippet": "Refer to Appendix A. The track direction from BANTU to ZAPPO on display F is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch17-q09.png"
+  },
+  {
+    "id": "062-CH19-Q07",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "diagram omni-directional"
+    ],
+    "questionSnippet": "An NDB transmits a signal pattern which is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q07.png"
+  },
+  {
+    "id": "062-CH19-Q193",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A",
+      "diagram C."
+    ],
+    "questionSnippet": "Refer to Appendix A diagram C. What is the current drift?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q193.png"
+  },
+  {
+    "id": "062-CH19-Q195",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A.",
+      "diagram is"
+    ],
+    "questionSnippet": "When is the IRS position updated?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q195.png"
+  },
+  {
+    "id": "062-CH19-Q197",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A.",
+      "diagram E"
+    ],
+    "questionSnippet": "Refer to diagram E of Appendix A. The track from ZAPPO to BURDY is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q197.png"
+  },
+  {
+    "id": "062-CH19-Q198",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A.",
+      "diagram B"
+    ],
+    "questionSnippet": "Refer to diagram B of Appendix A. The aircraft is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q198.png"
+  },
+  {
+    "id": "062-CH19-Q199",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A.",
+      "Diagram F"
+    ],
+    "questionSnippet": "Refer to Appendix A. Diagram F represents:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q199.png"
+  },
+  {
+    "id": "062-CH19-Q203",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Annex 11"
+    ],
+    "questionSnippet": "According to ICAO (Annex 11), the definition of an RNAV system is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q203.png"
+  },
+  {
+    "id": "062-CH19-Q211",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A.",
+      "diagram D"
+    ],
+    "questionSnippet": "Refer to diagram D of Appendix A. The current aircraft track is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q211.png"
+  },
+  {
+    "id": "062-CH19-Q212",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "appendix A",
+      "diagram C."
+    ],
+    "questionSnippet": "Refer to appendix A diagram C. The wind velocity is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q212.png"
+  },
+  {
+    "id": "062-CH19-Q215",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "appendix A",
+      "diagram C."
+    ],
+    "questionSnippet": "Refer to appendix A, diagram C. The symbol annotated KXYZ is:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q215.png"
+  },
+  {
+    "id": "062-CH19-Q216",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix B."
+    ],
+    "questionSnippet": "Refer to Appendix B. The distance displayed on the EHSI will be:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q216.png"
+  },
+  {
+    "id": "062-CH19-Q61",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A.",
+      "diagram shows"
+    ],
+    "questionSnippet": "Refer to Appendix A. Which diagram shows the MAP display?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q61.png"
+  },
+  {
+    "id": "062-CH19-Q62",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A",
+      "diagram E."
+    ],
+    "questionSnippet": "Refer to Appendix A, diagram E. What is the track from BANTU to ZAPPO?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q62.png"
+  },
+  {
+    "id": "062-CH19-Q63",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A",
+      "diagram A."
+    ],
+    "questionSnippet": "Refer to Appendix A, diagram A. What is the deviation from the required track?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q63.png"
+  },
+  {
+    "id": "062-CH19-Q64",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "appendix A",
+      "diagram F."
+    ],
+    "questionSnippet": "Refer to appendix A, diagram F. What is the required track?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q64.png"
+  },
+  {
+    "id": "062-CH19-Q65",
+    "chapter": 19,
+    "page": 335,
+    "references": [
+      "Appendix A",
+      "diagram C."
+    ],
+    "questionSnippet": "Refer to Appendix A, diagram C. What is the symbol designated DFC which is coloured cyan?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/062-ch19-q65.png"
+  }
+]

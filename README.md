@@ -1,246 +1,119 @@
 # ✈️ Aviation MCQ Examination Training Platform
 
-> ชุดข้อสอบฝึกหัดสำหรับการสอบใบอนุญาตนักบิน CAAT TCAR PEL Part-FCL (Revision 2025)
-> รองรับหลายวิชา · ออฟไลน์ได้ · ไม่ต้องติดตั้ง · เปิดในเบราว์เซอร์เลย
+> แพลตฟอร์มฝึกทำข้อสอบนักบินสไตล์ **Modern Electronic Flight Bag (EFB)** รองรับหลายคลังข้อสอบ (**CAAT / CATC Bank** และ **ATPL CAE Oxford**)
+> ใช้งานได้ทั้งออนไลน์บน GitHub Pages และ **100% ออฟไลน์** ผ่านไฟล์เดี่ยว `PoF-QuestionBank-website.html`
 
 ---
 
-## 🌐 เข้าใช้งานออนไลน์
+## 🌐 เข้าใช้งาน
 
-| ช่องทาง | URL |
-|---------|-----|
+| ช่องทาง | รายละเอียด |
+|---------|------------|
 | **GitHub Pages (หลัก)** | **https://ninaboba.github.io/aviation-susu/** |
-| **Offline Bundle** | ดาวน์โหลดไฟล์ `PoF-QuestionBank-website.html` แล้วเปิดในเบราว์เซอร์ |
+| **100% Offline Bundle** | ดาวน์โหลด `PoF-QuestionBank-website.html` แล้วเปิดในเบราว์เซอร์ได้ทันทีแม้ไม่มีอินเทอร์เน็ต |
 
 ---
 
-## 📚 วิชาที่รองรับ
+## 📚 คลังข้อสอบและรายวิชาที่รองรับ (`data/catalog.json`)
 
-| รหัส | ชื่อวิชา | จำนวนข้อ |
-|------|---------|---------|
-| **081** | Principles of Flight (Aeroplanes) | 200 ข้อ |
-| **040** | Human Performance & Limitations | 271 ข้อ |
-| **010** | Air Law | 200 ข้อ |
-| **050** | Meteorology | 200 ข้อ |
-| **031** | Mass & Balance | 106 ข้อ |
+### 1. CAAT / CATC Question Bank (`977` ข้อ · 5 วิชาพร้อมใช้งาน + 8 วิชารอเพิ่มเติมใน `catalog.json`)
+| รหัส | ชื่อวิชา | สถานะ | จำนวนข้อ |
+|------|---------|-------|----------|
+| **010** | Air Law | ready | 200 ข้อ |
+| **031** | Mass & Balance | ready | 106 ข้อ |
+| **040** | Human Performance & Limitations | ready | 271 ข้อ |
+| **050** | Meteorology | ready | 200 ข้อ |
+| **081** | Principles of Flight (Aeroplanes) | ready | 200 ข้อ |
+| *021, 022, 032, 033, 061, 062, 070, 090* | อีก 8 วิชา EASA/ATPL มาตรฐาน | `coming_soon` | 0 ข้อ |
 
----
+### 2. ATPL CAE Oxford Textbook Bank (`7,075` ข้อ · พร้อมใช้งานครบทั้ง 13 วิชา · รวมทั้งระบบ `8,052` ข้อ / 18 คลัง)
+| รหัส | ชื่อวิชา | ไฟล์ | จำนวนข้อ | สถานะเฉลยสั้น + ละเอียด |
+|------|---------|------|----------|------------------------|
+| **010** | Air Law | `air_law.json` | 757 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **021** | AGK (Elec & Power) | `agk.json` | 1,056 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **022** | Instrumentation | `instrumentation.json` | 613 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **031** | Mass & Balance | `mass_and_balance.json` | 175 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **032** | Performance | `performance.json` | 578 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **033** | Flight Planning | `flight_planning.json` | 365 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **040** | Human Performance | `human_factors.json` | 831 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **050** | Meteorology | `meteorology.json` | 1,078 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **061** | General Navigation | `general_navigation.json` | 191 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **062** | Radio Navigation | `radio_navigation.json` | 505 ข้อ | 100% Quick Take + Detailed (Phase 1) |
+| **070** | Operational Procedures | `operational_procedures.json` | 254 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **081** | Principles of Flight | `pof.json` | 612 ข้อ | 100% Quick Take + Detailed (Phase C) |
+| **090** | Communications | `communications.json` | 60 ข้อ | 100% Quick Take + Detailed (Phase C) |
 
-## ✨ Features สำหรับผู้ใช้
-
-### 🎯 โหมดการสอบ
-- **Study Mode** — ทำข้อสอบแบบเรียนรู้ กดดูเฉลยทีละข้อได้ทันที พร้อม explanation ละเอียด
-- **Exam Mode** — จำลองสอบจริง ไม่เห็นเฉลยระหว่างทำ มีจับเวลา สรุปผลหลังจบ
-
-### ⚙️ ตั้งค่าชุดข้อสอบ
-- **เลือกจำนวนข้อ** — กำหนดเองได้ว่าจะทำกี่ข้อต่อรอบ
-- **เลือก Topic** — เลือกเฉพาะหัวข้อย่อยที่ต้องการฝึก
-- **Unattempted Only** — กรองเฉพาะข้อที่ยังไม่เคยทำ
-- **Mistake Bank** — ทำเฉพาะข้อที่เคยตอบผิด เพื่อทบทวนจุดอ่อน
-- **Bookmarks Only** — ทำเฉพาะข้อที่บุ๊กมาร์กไว้
-
-### 📊 Analytics & History
-- **สรุปผลหลังสอบ** — แสดง score, เวลาที่ใช้, ข้อถูก/ผิด
-- **ประวัติการสอบ** (Exam History) — บันทึกผลการสอบทุกรอบ
-- **Review ข้อผิด** — กลับไปดูข้อที่ตอบผิดทั้งหมดพร้อมเฉลยในหน้า Summary
-- **Topic breakdown** — เห็นว่า topic ไหนยังอ่อนอยู่
-
-### 🔍 ระบบค้นหา (Search · Ctrl+K)
-- ค้นหาจากคำถาม, เฉลย, explanation ได้ทั้งหมด
-- กรองตาม Topic และ Difficulty ได้
-- กด `Ctrl+K` เพื่อเปิด Search ได้ทันที
-
-### 🔖 Mistake Bank & Bookmarks
-- **Mistake Bank** — บันทึกข้อที่ตอบผิดอัตโนมัติ พร้อม badge แจ้งจำนวน
-- **Bookmarks** — กดบุ๊กมาร์กข้อไหนก็ได้ระหว่างทำ เพื่อกลับมาทบทวนทีหลัง
-- ข้อมูลเก็บในเครื่อง (localStorage) ไม่หายแม้ปิดเบราว์เซอร์
-
-### 💾 Auto-Save & Resume
-- **บันทึก session อัตโนมัติ** ระหว่างทำ ถ้าปิดหน้าต่างหรือพลาด ข้อมูลไม่หาย
-- **Resume Session** — ครั้งต่อไปที่เปิดเว็บ มี banner ให้กดทำต่อจากที่ค้างไว้
-
-### 🎨 UI / UX
-- **Dark / Light Mode** — สลับธีมได้ บันทึกค่าไว้ในเครื่อง
-- **ปรับขนาดตัวอักษร** — 4 ระดับ (90% / 100% / 115% / 130%)
-- **เสียง Sound Effects** — เสียงตอบถูก/ผิด เปิด-ปิดได้
-- **Touch Swipe** — บน iPad/มือถือ ปัดซ้าย-ขวาเพื่อเปลี่ยนข้อได้
-- **Responsive** — ใช้งานได้ทั้งมือถือ, iPad (landscape 2-column), และ Desktop
-- **Explanation** — ทุกข้อมีเฉลยละเอียด + Quick Tip สั้นๆ
-
----
----
-
-# 🛠️ Developer & AI Reference
-
-> ส่วนนี้สำหรับ Developer และ AI Agent ที่ต้องการเข้าใจโปรเจกต์ก่อนแก้ไข
-> **อ่านส่วนนี้ก่อนทำการเปลี่ยนแปลงใดๆ**
+- แยกประวัติ คลังข้อผิด บุ๊กมาร์ก และสถิติออกจากคลัง CAAT อัตโนมัติ (`cae_oxford__*` ใน `localStorage`)
+- รองรับ **รูปภาพ/แผนภูมิ (Figures)** พร้อม Lightbox กดขยาย (100% / 150% / 200%) และกรอบพื้นหลังสีขาวเพื่อความคมชัดแม้เปิด Dark Mode
+- รองรับอ้างอิง **Chapter / หน้าหนังสือ / หมายเลขข้อ** และสามารถกรองเฉพาะวิชาที่พร้อมใช้งาน (`Ready Only` vs `All Subjects`) บน Subject Deck ได้
+- ดูคู่มือสรุปการใช้งาน 1 หน้ากระดาษได้ที่ [`docs/Quick_Start_Guide.html`](./docs/Quick_Start_Guide.html) และ [`docs/Quick_Start_Guide.png`](./docs/Quick_Start_Guide.png)
 
 ---
 
-## Architecture
+## ✨ ฟีเจอร์หลัก
 
-Static web app ที่ host บน GitHub Pages — ไม่มี backend, ไม่มี build step ปกติ
-ข้อมูลทั้งหมดโหลดผ่าน `fetch()` จาก JSON files หรือจาก embedded data ใน offline bundle
+- **Section & Subject Deck:** สลับระหว่าง `CAAT Bank` กับ `ATPL CAE Oxford` ได้ในคลิกเดียว พร้อมแถบความคืบหน้า (`Attempted %`) รายวิชา
+- **Study Mode (Instant Reveal):** คลิกเลือกแล้วเฉลยทันทีพร้อม Quick Take, คำอธิบายละเอียด + สูตรคณิตศาสตร์ **KaTeX แบบ Offline**
+- **Exam Mode (Stopwatch & Countdown):** จำลองสนามสอบจริง เลือกจับเวลาเดินหน้าหรือ **Countdown Timer** (`1 นาที/ข้อ`, `1.5 นาที/ข้อ`, หรือกำหนดเอง) พร้อมเตือนก่อนหมดเวลาและส่งอัตโนมัติ
+- **Flight Navigator & Mobile Dock:** แผนผังเลขข้อครบทุกสถานะ (ถูก, ผิด, ตอบแล้ว-Exam, Flagged, ยังไม่ตอบ) พร้อมแถบควบคุมมือถือชุดเดียวไม่ซ้ำซ้อน
+- **Performance Summary & History:** กราฟวงแหวน SVG แสดงคะแนน, แยกความแม่นยำรายบทเรียงจากบทที่อ่อนที่สุดก่อน, ประวัติ 20 ครั้งล่าสุด + กราฟแนวโน้ม + ฝึกซ่อมเฉพาะข้อที่ผิดในรอบนั้นได้ทันที
+- **Spotlight Search (`Ctrl+K`) & Q-Search:** ค้นหาแบบ Debounce พร้อมคำค้นหาแนะนำแยกตามรายวิชา และ Q-Search Bottom Sheet สำหรับมือถือ
+- **Dual Theme (Night Cockpit / Daylight Chart):** Dark Mode และ Light Mode ที่ออกแบบด้วย Semantic CSS Tokens ปรับขนาดตัวอักษรได้ 4 ระดับ (90%–130%) และเปิด-ปิดเสียงได้
 
+---
+
+## 🛠️ Developer Guide & Build Workflow
+
+### โครงสร้างโปรเจกต์
 ```
 pof/
-├── index.html                    ← Primary entrypoint (GitHub Pages & dev server)
+├── index.html                        ← Primary HTML entrypoint (Modern EFB UI)
+├── package.json                      ← Tailwind CLI + KaTeX vendor + build scripts
+├── tailwind.config.js                ← Semantic theme tokens & xs breakpoint
+├── css/
+│   ├── input.css                     ← Source CSS (แก้ไขไฟล์นี้)
+│   └── app.css                       ← Auto-compiled static CSS
+├── vendor/katex/                     ← Local KaTeX CSS/JS/WOFF2 fonts
 ├── js/
-│   ├── app.js                    ← Core logic: quiz engine, UI, state, search, analytics
-│   └── storage.js                ← localStorage layer (session, mistakes, bookmarks, history)
+│   ├── config.js, icons.js, utils.js, sound.js, storage.js, catalog.js
+│   ├── components/                   ← toast.js, modals.js, pagination.js, question-card.js
+│   ├── views/                        ← dashboard.js, exam.js, summary.js, history.js, search.js
+│   └── app.js                        ← Slim orchestrator & event delegation
 ├── data/
-│   ├── subjects.json             ← Subject manifest (id, code, title, questionCount, file)
-│   └── subjects/
-│       ├── pof.json              ← Subject 081 — Principles of Flight (200 ข้อ)
-│       ├── human_factors.json    ← Subject 040 — Human Performance (271 ข้อ)
-│       ├── air_law.json          ← Subject 010 — Air Law (200 ข้อ)
-│       └── meteorology.json      ← Subject 050 — Meteorology (200 ข้อ)
-├── build_html.js                 ← Bundles index.html + data + JS → offline single-file HTML
-├── PoF-QuestionBank-website.html ← AUTO-GENERATED offline bundle (do NOT edit directly)
-├── AGENTS.md                     ← AI agent instructions (architecture + workflow rules)
-└── README.md                     ← This file
+│   ├── catalog.json                  ← Multi-section manifest (CAAT + CAE Oxford)
+│   ├── subjects/*.json               ← CAAT question banks (Immutable)
+│   └── cae_oxford/                   ← CAE Oxford banks & figure assets/
+├── scripts/
+│   ├── validate_banks.js             ← Universal catalog & schema validator
+│   ├── extract_cae_oxford_pdf.py     ← ATPL CAE Oxford PDF -> Schema v2 CLI
+│   ├── import_all_cae_oxford.py      ← Batch PDF importer for all 13 CAE Oxford books
+│   ├── merge_explanations.py         ← Split/merge/KaTeX validator for explanations
+│   └── sync_vendor.js                ← Syncs KaTeX from node_modules
+├── docs/
+│   ├── Quick_Start_Guide.html        ← 1-Page Printable Quick Start Infographic
+│   └── Quick_Start_Guide.png         ← 1-Page Visual Quick Start Infographic
+├── build_html.js                     ← Builds offline bundle (--section caat|cae_oxford|all)
+└── PoF-QuestionBank-website.html     ← Auto-generated offline bundle
 ```
 
----
-
-## Source of Truth — What to Edit
-
-| Task | File |
-|------|------|
-| HTML layout / CSS / UI structure | `index.html` |
-| Quiz logic / features / interactions | `js/app.js` |
-| localStorage / persistence | `js/storage.js` |
-| Subject list (add/remove subject) | `data/subjects.json` |
-| Question data | `data/subjects/<subject>.json` |
-| Offline bundle | Run `node build_html.js` (never edit directly) |
-
-### ⚠️ Critical Rules
-
-1. **`index.html` = source of truth** for HTML/CSS — always edit this, not the bundle.
-2. **`PoF-QuestionBank-website.html` is AUTO-GENERATED** — ห้ามแก้ตรงๆ จะถูก overwrite ทุกครั้งที่ build.
-3. **หลังแก้ `index.html`, `js/`, หรือ `data/` ทุกครั้ง** — ต้อง run `node build_html.js` เพื่อ sync offline bundle.
-
----
-
-## Subject Manifest Schema (`data/subjects.json`)
-
-```jsonc
-[
-  {
-    "id": "meteorology",       // unique ID (used as localStorage key prefix)
-    "code": "050",             // EASA/ICAO subject code
-    "title": "Subject 050 - Meteorology",
-    "description": "...",      // shown on dashboard hero card
-    "file": "./data/subjects/meteorology.json",
-    "questionCount": 200
-  }
-]
+### คำสั่ง Build มาตรฐาน
+```powershell
+npm install         # ติดตั้ง devDependencies (ครั้งแรกเท่านั้น)
+npm run validate    # ตรวจสอบความถูกต้องของทุกคลังข้อสอบและรูปภาพ
+npm run build       # validate + sync KaTeX + compile CSS + build offline HTML
+node build_html.js --section caat   # ตัวอย่าง: build เฉพาะคลัง CAAT (caat | cae_oxford | all)
 ```
 
----
-
-## Question Data Schema (`data/subjects/*.json`)
-
-```jsonc
-{
-  "id": 1,
-  "question": "Which SI unit...",
-  "options": ["kg/m³", "N", "Pa", "W/m²"],
-  "answer": 0,                     // 0-indexed correct answer
-  "correct": "kg/m³",              // correct option text (can be derived from options[answer])
-  "topic": "081 01",               // LO chapter code
-  "topicName": "Subsonic Aerodynamics",
-  "LO": "081 01 01 01",
-  "difficulty": "Easy",            // Easy | Medium | Hard
-  "cognitive": "KNOW",             // KNOW | RECALL | UNDERSTAND | APPLY | ANALYSE
-  "verb": "Identify",
-  "explanation": "...",            // detailed explanation (Thai or English)
-  "explanation_quick": "..."       // short one-liner (Quick Tip)
-}
-```
-
-**Note:** ถ้า `correct` ไม่มี app จะ derive จาก `options[answer]` อัตโนมัติ
-
----
-
-## How to Add a New Subject
-
-1. วาง question JSON ไว้ที่ `data/subjects/<id>.json`
-2. เพิ่ม entry ใน `data/subjects.json`
-3. Run `node build_html.js`
-4. Commit + push → GitHub Pages update อัตโนมัติ
-
-```bash
-node build_html.js
-git add -A
-git commit -m "feat: add Subject <code> <name>"
-git push
-```
-
----
-
-## Key App State (app.js)
-
-| Variable | Type | Description |
-|----------|------|-------------|
-| `app.subjects` | Array | Loaded from subjects.json |
-| `app.currentSubject` | Object | Active subject metadata |
-| `app.questions` | Array | All questions for active subject |
-| `app.mode` | `'study'` or `'exam'` | Current quiz mode |
-| `app.sessionQuestions` | Array | Questions in current session (shuffled) |
-| `app.userAnswers` | Object | `{ questionId: selectedOptionIndex }` |
-| `app.mistakes` | Set | Question IDs answered incorrectly |
-| `app.bookmarks` | Set | Question IDs bookmarked by user |
-| `app.examHistory` | Array | Past exam results for current subject |
-
----
-
-## Key Element IDs (index.html)
-
-| ID | Purpose |
-|----|---------|
-| `viewSetup` | Dashboard / setup view |
-| `viewExam` | Active quiz view |
-| `viewSummary` | Results & analytics view |
-| `headerSubjectSelect` | Subject selector dropdown (header) |
-| `dashboardSubjectSelect` | Subject selector dropdown (dashboard) |
-| `explanationBox` | Explanation panel (shown after answering) |
-| `btnNextQ` / `btnNextQBottom` | Next question buttons |
-| `headerOverflowBtn` | `⋯` menu button |
-| `headerMenuDot` | Red notification dot on `⋯` |
-| `soundToggleBtn` | Audio on/off toggle |
-
----
-
-## localStorage Key Prefixes (storage.js)
-
-| Key | Content |
-|-----|---------|
-| `quiz_session_<subjectId>` | Active session state (auto-save/resume) |
-| `quiz_mistakes_<subjectId>` | Set of question IDs answered wrong |
-| `quiz_bookmarks_<subjectId>` | Set of bookmarked question IDs |
-| `quiz_attempted_<subjectId>` | Set of attempted question IDs |
-| `quiz_history_<subjectId>` | Array of past exam results |
-| `quiz_theme` | `'dark'` or `'light'` |
-| `quiz_font_size` | `'sm'` / `'normal'` / `'lg'` / `'xl'` |
-| `quiz_sound_enabled` | `'true'` or `'false'` |
-
----
-
-## Git Workflow
-
-```bash
-# แก้ไขใน index.html, js/app.js, js/storage.js หรือ data/
-node build_html.js          # sync offline bundle
-git add -A
-git commit -m "feat/fix: <description>"
-git push
-```
-
-GitHub Pages จะ deploy อัตโนมัติหลัง push ภายใน ~1 นาที
+### การเพิ่มข้อสอบ ATPL CAE Oxford จากไฟล์ PDF ในอนาคต
+1. วางไฟล์ PDF ใน `./pdf/` (ถูก ignore จาก Git)
+2. รันสคริปต์ Extract:
+   ```powershell
+   python scripts/extract_cae_oxford_pdf.py --pdf ./pdf/CAE_Oxford_081_PoF.pdf --subject pof --code 081 --book "CAE Oxford ATPL - Principles of Flight" --update-catalog
+   ```
+3. ตรวจสอบไฟล์ `data/cae_oxford/<subject>_figures_todo.json` แล้วนำรูป Figure (ถ้ามี) วางใน `data/cae_oxford/assets/<subject>/`
+4. รัน `npm run build` แล้ว commit + push ขึ้น GitHub Pages ได้เลย
 
 ---
 
 ## App Version
-
-Current: **v2.4.0** — ดูได้ที่ `app.version` และ `app.releaseDate` ใน `js/app.js`
+Current: **v3.0.0** — ดูรายละเอียดค่าคอนฟิกที่ `js/config.js`

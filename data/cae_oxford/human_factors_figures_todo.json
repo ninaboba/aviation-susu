@@ -1,0 +1,95 @@
+[
+  {
+    "id": "040-CH07-Q03",
+    "chapter": 7,
+    "page": 146,
+    "references": [
+      "fight"
+    ],
+    "questionSnippet": "What is the purpose of the “sympathetic” nervous system?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch07-q03.png"
+  },
+  {
+    "id": "040-CH07-Q04",
+    "chapter": 7,
+    "page": 146,
+    "references": [
+      "fight"
+    ],
+    "questionSnippet": "What is the purpose of the “parasympathetic” nervous system?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch07-q04.png"
+  },
+  {
+    "id": "040-CH07-Q06",
+    "chapter": 7,
+    "page": 146,
+    "references": [
+      "graph",
+      "graph A",
+      "graph An",
+      "graph shows"
+    ],
+    "questionSnippet": "Which graph shows the relationship between arousal and performance?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch07-q06.png"
+  },
+  {
+    "id": "040-CH14-Q02",
+    "chapter": 14,
+    "page": 296,
+    "references": [
+      "table measurements"
+    ],
+    "questionSnippet": "What percentage of the appropriate population are anthropometric data table measurements taken from?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch14-q02.png"
+  },
+  {
+    "id": "040-CH18-Q17",
+    "chapter": 18,
+    "page": 345,
+    "references": [
+      "fight"
+    ],
+    "questionSnippet": "The ‘fight or flight’ response occurs when:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch18-q17.png"
+  },
+  {
+    "id": "040-CH18-Q05",
+    "chapter": 18,
+    "page": 345,
+    "references": [
+      "tablets"
+    ],
+    "questionSnippet": "The effect of an increasing altitude on the gastrointestinal tract may cause stretching of the small bowel if gas is present. This possibili",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch18-q05.png"
+  },
+  {
+    "id": "040-CH18-Q04",
+    "chapter": 18,
+    "page": 345,
+    "references": [
+      "graphs"
+    ],
+    "questionSnippet": "Which of the following graphs represents the relationship between arousal and performance?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch18-q04.png"
+  },
+  {
+    "id": "040-CH18-Q22",
+    "chapter": 18,
+    "page": 345,
+    "references": [
+      "table measurements"
+    ],
+    "questionSnippet": "Anthropomorphic data table measurements should be taken from:",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch18-q22.png"
+  },
+  {
+    "id": "040-CH18-Q194",
+    "chapter": 18,
+    "page": 345,
+    "references": [
+      "graph"
+    ],
+    "questionSnippet": "What is the relationship between stress and performance when plotted on a graph?",
+    "suggestedAssetPath": "./data/cae_oxford/assets/040-ch18-q194.png"
+  }
+]
