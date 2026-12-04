@@ -129,6 +129,11 @@ if (fs.existsSync(failBannerPath)) {
   const failBannerDataUri = `data:image/jpeg;base64,${fs.readFileSync(failBannerPath).toString('base64')}`;
   html = html.replace(/src=["'](?:\.\/)?fail_banner\.jpg["']/g, () => `src="${failBannerDataUri}"`);
 }
+const failBanner2Path = path.join(ROOT, 'fail_banner_2.jpg');
+if (fs.existsSync(failBanner2Path)) {
+  const failBanner2DataUri = `data:image/jpeg;base64,${fs.readFileSync(failBanner2Path).toString('base64')}`;
+  html = html.replace(/src=["'](?:\.\/)?fail_banner_2\.jpg["']/g, () => `src="${failBanner2DataUri}"`);
+}
 
 // 5. Load Multi-Section Catalog, Ready Question Banks & Referenced Figure Assets
 const catalogPath = path.join(ROOT, 'data', 'catalog.json');
