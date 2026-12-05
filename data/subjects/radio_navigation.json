@@ -1,0 +1,809 @@
+[
+  {
+    "id": 1,
+    "question": "Multipath errors occur when the signal is:",
+    "options": [
+      "diffracted by nearby terrain causing a bending to the propagation path of the signal and splitting it into multiple paths.",
+      "refracted by the ionosphere causing fading when the reflected signal mixes with the main signal.",
+      "refracted by the ionosphere causing the signal to return on multiple paths to the ground from space.",
+      "reflected by structures in the vicinity of the transmitter causing multiple signal paths."
+    ],
+    "answer": 3,
+    "correct": "reflected by structures in the vicinity of the transmitter causing multiple signal paths.",
+    "topic": "062 01",
+    "topicName": "Basic Radio Propagation Theory",
+    "LO": "062 01 03 01",
+    "difficulty": "Easy",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "Multipath error เกิดจากสัญญาณวิทยุสะท้อน (reflected) กับสิ่งก่อสร้างหรือพื้นผิวใกล้เคียง ทำให้คลื่นเดินทางถึงเครื่องรับหลายเส้นทางและรบกวนกัน",
+    "explanation": "Multipath Error (ความคลาดเคลื่อนจากหลายเส้นทาง): เกิดขึ้นเมื่อคลื่นวิทยุสะท้อน (Reflected) จากอาคาร โครงสร้าง หรือภูมิประเทศบริเวณใกล้เคียงเครื่องส่งหรือเครื่องรับ ทำให้คลื่นสะท้อนเดินทางมาถึงเครื่องรับช้ากว่าคลื่นตรง (Direct wave) และเกิดการแทรกสอดกัน ส่งผลให้ค่าแบริ่งหรือระยะทางคลาดเคลื่อน ส่วนตัวเลือก a กล่าวถึงการเลี้ยวเบน (Diffraction) และตัวเลือก b, c เป็นปรากฏการณ์คลื่นฟ้าสะท้อนชั้นไอโอโนสเฟียร์ (Sky wave / Night effect) ซึ่งไม่ใช่ Multipath error จากสิ่งก่อสร้าง"
+  },
+  {
+    "id": 2,
+    "question": "In accordance with the ITU (International Telecommunication Union) a radio signal may be classified by three symbols. First symbol indicates (e.g. A1A):",
+    "options": [
+      "Type of modulation of the main carrier.",
+      "Type of modulation of the secondary carrier.",
+      "Nature of signal(s) modulating the main carrier.",
+      "Nature of the information to be transmitted."
+    ],
+    "answer": 0,
+    "correct": "Type of modulation of the main carrier.",
+    "topic": "062 01",
+    "topicName": "Basic Radio Propagation Theory",
+    "LO": "062 01 01 04",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "สัญลักษณ์ตัวแรกของรหัส ITU (เช่น A ใน A1A) ระบุชนิดของการมอดูเลตคลื่นพาหะหลัก (Type of modulation of the main carrier)",
+    "explanation": "ระบบจำแนกการแพร่คลื่นของ ITU ใช้สัญลักษณ์ 3 ตัว ได้แก่: (1) ตัวแรก = ชนิดการมอดูเลตคลื่นพาหะหลัก (Type of modulation of the main carrier) เช่น A = Amplitude Modulation (DSB), F = Frequency Modulation, N = Unmodulated carrier; (2) ตัวที่สอง = ลักษณะของสัญญาณที่นำมามอดูเลต (Nature of signal(s) modulating the main carrier) เช่น 0, 1, 2, 3; (3) ตัวที่สาม = ชนิดของข้อมูลที่ส่ง (Type of information to be transmitted) เช่น A = Morse telegraphy, E = Telephony (เสียงพูด)"
+  },
+  {
+    "id": 3,
+    "question": "VHF radio signals used for communication and navigation have a limited range because ...",
+    "options": [
+      "Of the curvature of the Earth.",
+      "Ground waves are absorbed by the Earth's surface.",
+      "Direct waves interfere with ionosphere waves.",
+      "Sky waves are refracted from the D-layer."
+    ],
+    "answer": 0,
+    "correct": "Of the curvature of the Earth.",
+    "topic": "062 01",
+    "topicName": "Basic Radio Propagation Theory",
+    "LO": "062 01 03 03",
+    "difficulty": "Easy",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "คลื่น VHF เดินทางเป็นเส้นตรง (Line-of-sight / Space wave) ระยะทำการจึงถูกจำกัดด้วยความโค้งของผิวโลก (Curvature of the Earth)",
+    "explanation": "การแพร่กระจายคลื่น VHF ($30\\text{–}300\\text{ MHz}$): คลื่น VHF ไม่สะท้อนกลับจากชั้นไอโอโนสเฟียร์ (ทะลุออกไปในอวกาศ) และไม่เลี้ยวตามผิวโลกเหมือนคลื่นพื้นดิน (Surface wave) แต่เดินทางเป็นเส้นตรงแบบ Space wave (Line-of-Sight) ดังนั้นระยะรับ-ส่งสูงสุดจึงขึ้นอยู่กับความสูงของเสาอากาศและถูกจำกัดโดยความโค้งของโลก (Radio Horizon)"
+  },
+  {
+    "id": 4,
+    "question": "A half wave dipole aerial suitable for transmitting an RF signal at 18 MHz should have an effective length of:",
+    "options": [
+      "16.67 meters",
+      "166.67 meters",
+      "8.33 meters",
+      "83.33 meters"
+    ],
+    "answer": 2,
+    "correct": "8.33 meters",
+    "topic": "062 01",
+    "topicName": "Basic Radio Propagation Theory",
+    "LO": "062 01 02 01",
+    "difficulty": "Medium",
+    "cognitive": "APPLY",
+    "verb": "Calculate",
+    "explanation_quick": "ความยาวคลื่น $\\lambda = \\frac{300}{18} = 16.67\\text{ m}$ ดังนั้นสายอากาศ Half-wave dipole ($\\frac{\\lambda}{2}$) ยาว $8.33\\text{ m}$",
+    "explanation": "การคำนวณความยาวสายอากาศ Half-wave dipole: หาความยาวคลื่นจากสูตร $\\lambda = \\frac{c}{f} = \\frac{3 \\times 10^8\\text{ m/s}}{18 \\times 10^6\\text{ Hz}} = \\frac{300}{18} \\approx 16.67\\text{ m}$ จากนั้นหารด้วย 2 เพื่อหาความยาวครึ่งคลื่น (Half-wave dipole): $L = \\frac{\\lambda}{2} = \\frac{16.67}{2} \\approx 8.33\\text{ meters}$ (ระวังตัวลวง 16.67 m ซึ่งเป็นความยาวเต็มคลื่น $1\\lambda$)"
+  },
+  {
+    "id": 5,
+    "question": "Radio waves in MF propagate:",
+    "options": [
+      "at daytime as ground wave and sky wave, during night only as ground wave.",
+      "at daytime as ground wave, during night as ground wave and sky wave.",
+      "at daytime and during night only as ground wave.",
+      "at daytime as ground wave, during night only as sky wave."
+    ],
+    "answer": 1,
+    "correct": "at daytime as ground wave, during night as ground wave and sky wave.",
+    "topic": "062 01",
+    "topicName": "Basic Radio Propagation Theory",
+    "LO": "062 01 03 03",
+    "difficulty": "Medium",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "คลื่น MF กลางวันเดินทางเป็น Ground wave (เพราะชั้น D ดูดกลืน Sky wave) ส่วนกลางคืนเดินทางได้ทั้ง Ground wave และ Sky wave",
+    "explanation": "การแพร่กระจายคลื่นย่าน MF ($300\\text{–}3,000\\text{ kHz}$ เช่น NDB): ในเวลากลางวัน ชั้นไอโอโนสเฟียร์ชั้น D (D-layer) จะดูดกลืนคลื่นฟ้า (Sky wave) ในย่าน MF ทำให้เหลือเฉพาะคลื่นพื้นดิน (Ground/Surface wave) แต่ในเวลากลางคืนเมื่อไม่มีแสงอาทิตย์ ชั้น D จะสลายไป ทำให้คลื่น MF สามารถหักเหสะท้อนกลับจากชั้น E/F เป็น Sky wave ได้ควบคู่ไปกับ Ground wave (ซึ่งเป็นสาเหตุให้เกิด Night effect ใน ADF)"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is most likely affected by fading during the twilight period?",
+    "options": [
+      "UHF",
+      "HF",
+      "VHF",
+      "MF"
+    ],
+    "answer": 3,
+    "correct": "MF",
+    "topic": "062 01",
+    "topicName": "Basic Radio Propagation Theory",
+    "LO": "062 01 03 03",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "Identify",
+    "explanation_quick": "ย่านความถี่ MF ได้รับผลกระทบจาก Fading ช่วงพลบค่ำและรุ่งสาง (Twilight / Night effect) มากที่สุด",
+    "explanation": "Twilight Fading (Night Effect): ในช่วงรุ่งสางและพลบค่ำ (Dawn & Dusk) ความสูงและความหนาแน่นของชั้นไอโอโนสเฟียร์เปลี่ยนแปลงอย่างรวดเร็ว คลื่นย่าน MF ($300\\text{–}3,000\\text{ kHz}$) จะเกิดการแทรกสอดระหว่างคลื่นพื้นดิน (Surface wave) กับคลื่นฟ้า (Sky wave) ที่เริ่มสะท้อนกลับลงมา ทำให้สัญญาณเกิด Fading และเข็ม ADF แกว่ง (Hunting) ส่วน VHF และ UHF เป็นคลื่นเส้นตรงไม่สะท้อนชั้นไอโอโนสเฟียร์"
+  },
+  {
+    "id": 7,
+    "question": "A Class A magnetic bearing from a VDF station will be a ... with an accuracy of ...",
+    "options": [
+      "QDM; ± 5° .",
+      "QDR; ± 2° .",
+      "QDR; ± 5° .",
+      "QDM; ± 2° ."
+    ],
+    "answer": 1,
+    "correct": "QDR; ± 2° .",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 01 02",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "Magnetic bearing FROM station คือ QDR และ VDF Class A มีความแม่นยำ $\\pm 2^\\circ$",
+    "explanation": "Q-Codes และระดับความแม่นยำของ VDF: แบริ่งแม่เหล็กออกจากสถานี (Magnetic bearing FROM the station) คือ QDR (ส่วน QDM คือมุ่งเข้าหาสถานี — Magnetic bearing TO the station) สำหรับระดับความแม่นยำของ VDF แบ่งเป็น Class A = $\\pm 2^\\circ$, Class B = $\\pm 5^\\circ$, Class C = $\\pm 10^\\circ$ และ Class D = มากกว่า $\\pm 10^\\circ$ ดังนั้นคำตอบจึงเป็น QDR; $\\pm 2^\\circ$"
+  },
+  {
+    "id": 8,
+    "question": "A VDF bearing category B should be accurate to within:",
+    "options": [
+      "± 2°",
+      "± 5°",
+      "± 10°",
+      "± 20°"
+    ],
+    "answer": 1,
+    "correct": "± 5°",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 01 02",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "VDF Class B มีความคลาดเคลื่อนไม่เกิน $\\pm 5^\\circ$",
+    "explanation": "เกณฑ์ความแม่นยำของ VDF (VHF Direction Finder) ตามมาตรฐาน ICAO: Class A = $\\pm 2^\\circ$, Class B = $\\pm 5^\\circ$, Class C = $\\pm 10^\\circ$, และ Class D = แม่นยำน้อยกว่า Class C (มากกว่า $\\pm 10^\\circ$)"
+  },
+  {
+    "id": 9,
+    "question": "A VDF bearing can be obtain:",
+    "options": [
+      "only on a frequency of 121,5 Mhz.",
+      "on the frequency notified for VDF services.",
+      "on the frequency agreed between the pilot and ATC but chosen from one of the available ATC frequencies.",
+      "on the Approach frequency."
+    ],
+    "answer": 1,
+    "correct": "on the frequency notified for VDF services.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 01 01",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "Identify",
+    "explanation_quick": "สามารถขอรับค่าแบริ่ง VDF ได้บนความถี่ที่ประกาศกำหนดไว้สำหรับบริการ VDF (Notified for VDF services)",
+    "explanation": "การใช้งาน VDF: เครื่องบินไม่จำเป็นต้องมีอุปกรณ์พิเศษเพิ่มเติม ใช้เพียงวิทยุสื่อสาร VHF ปกติติดต่อกับสถานีภาคพื้นที่มีอุปกรณ์ VDF บนความถี่ที่ประกาศไว้ในเอกสารการบิน (AIP / Charts) สำหรับบริการ VDF โดยเฉพาะ (ไม่จำกัดเฉพาะ 121.5 MHz หรือความถี่ Approach เท่านั้น)"
+  },
+  {
+    "id": 10,
+    "question": "What is the approximate maximum theoretical range at which an aircraft at FL130 could receive information from a VDF facility which is sited 1024 FT above MSL?",
+    "options": [
+      "220 NM",
+      "150 NM",
+      "120 NM",
+      "180 NM"
+    ],
+    "answer": 3,
+    "correct": "180 NM",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 01 03",
+    "difficulty": "Medium",
+    "cognitive": "APPLY",
+    "verb": "Calculate",
+    "explanation_quick": "$R = 1.23(\\sqrt{13000} + \\sqrt{1024}) = 1.23(114 + 32) \\approx 180\\text{ NM}$",
+    "explanation": "การคำนวณระยะรับสัญญาณสูงสุดตามทฤษฎีของคลื่น VHF (Line-of-Sight Range): ใช้สูตร $R\\text{ (NM)} = 1.23 \\times (\\sqrt{H_{tx}} + \\sqrt{H_{rx}})$ เมื่อ $H_{tx} = 1,024\\text{ ft}$ และ $H_{rx} = 13,000\\text{ ft}$ (FL130) จะได้ $\\sqrt{1024} = 32$ และ $\\sqrt{13000} \\approx 114.02$ รวมกันได้ $146.02$ คูณด้วย $1.23$ ได้ $179.6\\text{ NM} \\approx 180\\text{ NM}$ (หากใช้ค่าคงที่ $1.25$ จะได้ $182.5\\text{ NM}$ ซึ่งใกล้เคียง $180\\text{ NM}$ ที่สุดเช่นกัน)"
+  },
+  {
+    "id": 11,
+    "question": "When using a N0N A2A NDB the BFO should be:",
+    "options": [
+      "on for tuning and on for identification.",
+      "off for tuning and off for identification.",
+      "off for tuning and on for identification.",
+      "on for tuning and off for identification."
+    ],
+    "answer": 3,
+    "correct": "on for tuning and off for identification.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 02 01",
+    "difficulty": "Hard",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "สำหรับ NDB แบบ N0N A2A ให้เปิด BFO (ON) ตอนจูนคลื่นเพื่อฟังเสียงคลื่นพาหะ N0N และปิด BFO (OFF) ตอนฟังรหัสสถานีเพราะ A2A มีโทนเสียงอยู่แล้ว",
+    "explanation": "การใช้งาน BFO (Beat Frequency Oscillator) กับ NDB แบบ N0N A2A: รหัส N0N หมายถึงคลื่นพาหะหลักไม่ได้มอดูเลตเสียง (Unmodulated carrier) จึงเงียบในขณะจูนหาคลื่น ดังนั้นควรเปิด BFO (ON) ขณะ Tuning เพื่อให้เกิดเสียง Beat tone ช่วยจูนให้ตรงความถี่แม่นยำ แต่เมื่อฟังรหัสสถานี (Identification) เนื่องจากเป็นแบบ A2A ซึ่งมอดูเลตด้วยโทนเสียง (เช่น 400 Hz หรือ 1020 Hz) มาแล้ว จึงต้องปิด BFO (OFF) เพื่อฟังรหัสมอร์สได้ชัดเจนโดยไม่ถูกเสียง BFO รบกวน (ต่างจาก N0N A1A ที่ต้องเปิด BFO ทั้งตอน Tuning และ Identification)"
+  },
+  {
+    "id": 12,
+    "question": "The phase difference between the reference and variable signals on QDM 050° (VAR 10° W) for a conventional VOR is:",
+    "options": [
+      "050°",
+      "220°",
+      "040°",
+      "230°"
+    ],
+    "answer": 3,
+    "correct": "230°",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 03 01",
+    "difficulty": "Medium",
+    "cognitive": "APPLY",
+    "verb": "Calculate",
+    "explanation_quick": "ความต่างเฟสของ Conventional VOR เท่ากับ Radial (QDR) = $\\text{QDM} + 180^\\circ = 050^\\circ + 180^\\circ = 230^\\circ$ (ไม่ต้องนำ VAR มาคิด)",
+    "explanation": "หลักการทำงานของ Conventional VOR: สถานี VOR วัดความต่างเฟส (Phase difference) ระหว่างสัญญาณ Reference และ Variable ซึ่งค่ามุมที่ได้คือ Radial หรือ QDR (Magnetic bearing FROM station) จากโจทย์กำหนด $\\text{QDM} = 050^\\circ$ (มุ่งเข้าหาสถานี) ดังนั้น $\\text{QDR (Radial)} = 050^\\circ + 180^\\circ = 230^\\circ$ หมายเหตุ: ค่า Variation $10^\\circ\\text{ W}$ เป็นตัวลวง เพราะทั้ง QDM และสถานี VOR อ้างอิงทิศเหนือแม่เหล็ก (Magnetic North) อยู่แล้ว"
+  },
+  {
+    "id": 13,
+    "question": "From the figure, given the left instrument is the HDG indicator and the right instrument is ADF. Which of the following is correct?",
+    "options": [
+      "Relative bearing is 300°",
+      "QDM is 360°",
+      "QDR is 120°",
+      "True bearing to the station is 300°"
+    ],
+    "answer": 2,
+    "correct": "QDR is 120°",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 02 02",
+    "difficulty": "Medium",
+    "cognitive": "APPLY",
+    "verb": "Determine",
+    "explanation_quick": "จากรูป $\\text{HDG(M)} = 300^\\circ$, $\\text{RB} = 000^\\circ \\Rightarrow \\text{QDM} = 300^\\circ$ และ $\\text{QDR} = 300^\\circ - 180^\\circ = 120^\\circ$",
+    "explanation": "การอ่านหน้าปัด HDG และ Fixed-card ADF: (1) หน้าปัดซ้าย (HDG Indicator) ชี้หัวเครื่องที่ $300^\\circ\\text{ (M)}$; (2) หน้าปัดขวา (Fixed-card ADF) เข็มชี้ที่ $000^\\circ$ หมายถึง Relative Bearing (RB) $= 000^\\circ$ (สถานีอยู่ตรงหน้าหัวเครื่องพอดี); (3) คำนวณ $\\text{QDM} = \\text{HDG(M)} + \\text{RB} = 300^\\circ + 000^\\circ = 300^\\circ$; (4) คำนวณ $\\text{QDR} = \\text{QDM} \\pm 180^\\circ = 300^\\circ - 180^\\circ = 120^\\circ$ ส่วนตัวเลือก d ผิดเพราะไม่ทราบค่า Variation จึงสรุป True bearing ไม่ได้",
+    "images": [
+      {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAaQAAADFAgMAAABm/W7tAAAADFBMVEX////+/v7w8PBubm6w5e4GAAAcUklEQVR42pVcTWwb151/j3pDtSJQDoczcioDUYHNwbVlztXF6mNI0fXCA2TGEhkDEWD1kAVSp7WuKiDblEP1Y31RAiWHzWFlrAvEMlBtgHhBpzLHbqkWSC9WYO9lLxxHKpx4UYupVIxoeWbfmy/ODIdDhgfL5Mx7v/f/eP+v9wFA2Icr4n+oogC+3YcqyrE6LBZ6b4BfHVpbEwAsfisgPLL47eZNPNAeh0jJYM0gn+Yq+BZQsACGFLPdLdJFLy3kOG6gr9/Gbb4CvXOiCEiLZ03cuFnqiapCzDDWAEiWwMC6oUG5V5YL60ZzGfTtAnjb0Ets9xZsTNFLwEQC4ITxFAo9AvHGU/wXIwEwYOgC270FBuIAtba+9lv85YRR53pCkk8Yq3hQF283sSYVYkqz6wgLPKH8tilZHbc9YZR64R8VM55Sgq0Ra6AQN7bZri2WUUwxmmuz/44V8CkF5g6oXrRI0aDwjqGvffRyDctLkBPGYuQIoaA8JYJaxXIqA0zaNswp9e7SZRM6BDxWb8Bn8FxUdEDzWuQIKdwC81iAM8XZD97EE8R4ihJ6V6JgVlmV38HjKxYvScWiEFtvZrNKPYooGbdYb4IjK2I+uZRJXRQGDPxDvZuk0LBGDWCpFgEcm6UBJ8N1DY8QRZFEXsgW0+VEmSCdpN4iRHYlKmssxpQ6mXpwLEkTseGvdBRRsrKYU1YH76drFtJo9kfy+lOW70IUHiA9h1WP8JHQRFR4QM8mXnYkCooayz+lpupMLW4h5eeLMYwexQf8oZXFuC6Yo4GZJG0pI/8U/9xpTiG+lNPBb6HKPDR1D1XylfxqAsNvReoDfmN92ZrgcLZq0U8BZRGT2qFJTseMKuyiRkyFGAlhpAZqYJaKHZuYKj6x2K85VCc0D0uV0x3YPVzP6RSqgFWoWjR9KqwyalQT8zP1kp0rOXyC77WEvpSoh7OPVSi+Pp89hZ/aSJ8AwGwNPsRN1M5WDCbrOWPHlQBqzeZ67mU4Lya1czo1Ckdwp8uWjfgJAOlaejOxN3XYmX2sgvjmfssutWjVEb8Yyjx+MVHPZuiM1WnS8oFiWSzTVcQvdUTKaeeaqw33a4v4QUMVd8N4wVbZ6gCQaKKmMqDOcuQP/i6BswlV7Mg+yD9IaLGDsEcZjdbDeDG5l9NmhbP0WeshLZh9D9BnU7M5je7IPlRFij5jOI8Z1X3y/Qy/xJfDxrY0vCjWnK8nljJOY5hh+dNhTWzm5YzZo9fLbUhw7qVYD2Mfwsxj0zsUMI0cnKgbZWsGUtQGFDH7Omneg+HfJEF/2XI6JpKtFEe36XthvGC0yXqJcSV77JsvHzpj0ITXNlJauKDQFVQFisoLbTTFcioVxj4obvHXVNTq7+9fOG2YBqrw5fFwQTHa1G6++g9L8rGSibRqPknjDiZDeEFNsFVu9/SG4Ejtyz8470zvsPuiKm2GIolqYgms3t3GTcjkQ4yKyITHwIzxCLAbTBsv0OHUrnA566gB5Fs0ibX0Fq1NN4RQHS9fwc5fgxaBNUITskWglPDjfDXIi+lDcRGeTM3KTtDw+z9ZSPDcrNxfRpn0SzlUx8mgT6gFog6IeXycUY/TKgKsSSMAZ9ThgKCgpI8fw4MWN6H9y2dP6jZfiYSY6382QsW0K27hkZewwvaVQUzNMGqGxmRVBICIH8G8CAgKTujaJZrFr1v8Q9VvXlhzK66epKEgvv/CqIWJ6ZDHw3+FtElvDaXUVxkCdhztOeIfTwQEhQxspDCdKGZpEbpaV/Lmkx+TN/HkVYwQQUFe2SDvZzNkJkl043VGHZnawmAAXjI7EtcDgmIMo5zGdKLZ50EJjmbxzxtZ3jhsR6KqPDGIFORpSKkSayJNb44yKg2taTGlBwQlPjdWuD3caMCKA3CyZadOryy8BUCqAeeMasiM0sQd2+QD9F9i2ZxJzNLCZE1A1oQZ1M6ofi5AYxOMCVCsz/r7g3MaRjjyGE7sJdtN33mVt/pJPx5gKwQOygjrg7hyjDowkZi/MfteXqCN6b82YIaGEweSjTRg/z1anynjIaPmxnS76ZPKG44dEcujgmXxsPUTC5Up++1EecOLlDoQcRsKoPlR0c4Ck9bEil973FfDTyZVnjsICgpmGFtNkDa9eSxL/vcW0e0BtDtjq+qUynu5lFYzXIbGv/zrqGjzyObV5LMnz/H/BHFJ9A/OZoXdH7Vh04ADHsvQSnY/aE8s+7hQwT4QBxvoru2ioG2EGeOXOpnvZ2nGPzhT3I1ZG/zcOH2DtQ0/AWbUOTvVhWNermMu1GmzG3aPKdtT+b717PgPRs0mglARgyoxrVrznMWKY4+Cc+YCVnLL082yHq6jjfOf583wKfWNbYOQYps9oTJmjhIOjbepBGGF+RK4IZYts8hYMx/mN6ZK9gRa8nAdHUgzqs0sOzRxkAB31TIn6IrE7QcthO33jgn7b9j9pnXbEN+arr1piyxDexXC9iMp3TVPjvtN2GPQ2lQCXj5fs5hfdJ+IbuwiLklWT3elFbfJTK2SH7f+u2o3oZRtJ5OwolLxAaMG/C6rSRYBs8VMyunKsIWZynDjFmtHZ1pOVGJVKK7YOYJj3Gut4g75folFd2b9FReXL2dqA25XDhI4lrfYBC944qXx6fuCPR8cdwevPvILpSLTo6LfcZzftBQCQ7oRG284gQ50AMSyq3xoQ/w3gAL2biLgjs6Bs5m0X/mklYY1MJxmuc0M5x0klgXbJrpSZPcvJEsQRCMhyCeKjYDqPbVkmBpxuqKuukhAsmVHtZSPUUff2AdCNBJNHUzXKt6XsKgNki3J8XLeHY9iuFMB5StZwTRQUsHD74rQhSYA61j5vFEL7uEZETqarnt9d8ubx/bNEVBjrnwxv2Gb325DwknY/hzts3p8CfsudMMTjzIv9JZrxhODKKLwvbSTyM0xqiB3R5LZec8cxJLe+ec/JHEMVDl3qkXGu/qxFpJAiIEJ48OGo+Qzv6Z7oAnkTs54fxRr/61hLwl51sP5I7rgtdykX8Wo3XV8i8QvCoDuhsTysz41lz6sKySbSTzwNJ305ma0ZprSxM6o4y8z/B7mdzekrCF+0PBGGIzOEyvnC737vEj9ZGAzz/63kZFtyY7mdApk89FIVEJL1+62OsVMN65ViINY6IRkuhLx2uZdOwxKb1fyfD3vr26E0KQsMqrHmlMb4h9Ny5/6Tiek75C5K/5q0wkZxFoD5nTW+E0UEgXFQxY1PBMKafy7xgoQmJL3PR8SQKtAPmIsXbI1CUtWZpXyVd87QST6tTk8Fe56QolU4+T1d2uIZba9Eu7zFjtQTKUArALJ1qTh9OeIGjg9ossRSGf0IQrGR6W8x2dUBqZr0iLOPj2ffl9ZZbhM3xOAMPPhvqX0ieuYSHBBKUcg8c9LMriU8QQtfbV94lf35ON0JySYgbmXqdP41YZlKMU3NYH6fvKbCCRU7dsETHP4yP2Wo15SceAf0ymhM02gwBObyGxXLFP7Kv22gJTr2xEagTMynIgti1OtqStN7eBQBfH1QmckyipCsqo5dZE2gtMK6sWXS0IE0kOSkVHikjt14ewR8gbs00EETcQkYIg7plniGmMCC5j67moUTV+TNFdI11pFr0yiTOwK6xMvOONLh5FiFsPgvKmzWIcKhJX/8Oc5E74OkEL4Dafqrh+DYwkrhkz4kfz53DxnqYJEmJh+dIesdvz272pUrfU4CZpYtL3QCj4uyK3QqRMSLFj0mzrbX3tCTC76fTmqrCsQAmLaJ2Oy63FP2l4/ComzlmxePUpkIV57YiwT/kQun5l2YE676wYfqGHqE8yAKCTAmw3FNInNJOZhAisMzPgd1FB7Vtuvg1E3OWX2580+eTUKibE0U7xG3pKObAo/pEEgNnKqo95PfJkbkdyil6UcQuxGoEDhR1o1+xV/qVraarKaDhaEQkq1sGWO0o8aLZF3RLIVJk3MERxPFEMW9dxMzbc6xV046kyz/hphSOwmJ0chwWL8hskA7JfhaBKEFBooJUzphWTaQbJYHzNK0TSBdfJairAaLVw4HlJPa+VPPjW5Pv3QRTL/d+IgGulo0+ytvkDCtQwfMnzGCCmHYjN8zXlXsqgTqtFIvLmgiT4ZlTHSSGy1HSkdViZCt9LXnCBx1iryclQ0EmuaI/QJnkP2DGwrpxmhlcN0reExsARJjkayNwlUMFKqcSorhCKF6AnLPLSrQBgpdKFNPAwtop7Cxhyb8g40hRWTGceYWwuCGFDogjQnWMacJm05uVekYtZFGn3dRApqUxCJMeN0SGxLervxLWh6pW7HlmjhdatEfqML0qrFa6mMZfyNsdor0rrm6A+qXDKJZLvJieIEW3/6ak9uh6zdhCKJxsdkYlhIlrsoBjg/06Z7loPCSP2bdXCxR6SBZXBnjPY6wltttcU23Rsis4FYMWy/ij3LiSpUbDeG9gkbkdIMdMwH+fOOWQqR/slEAmyPSNhVu0iWwI77IyNS+Qg0U9Ysp0uQHhd6pgkW5x3X3LCSWxgsLgSR7OXG6fsY6T7oXcvBqItkOneurbgQRLI2EonvPgTS5Ocf94wUX3MCCbhrpYdcNyTO9WZS31/CTNWMcRhiOc7oI3aVO7ZbCbN7ITR5kGqvYBIDe8CgaOghehIXXKR6lTJTwC5IkDcXU84QpOmlEJLYCcPY8v9u9sCNzDqmVqnjUC4WUGp41ZADSNvERkwTJOLRoGH4LWXOMAwtQBSN+4Ankw5SVRd65R6F+gnSlyvWopDvEU/2DflXwE1c+DPFQdqY09p3wyHFCERvZhjG/CdBIo/syn1r+OYWJf+eg/nCTYHMTCfLvRcLWyYy3JqlVx8SxhcEieQrv/BpBExYe6i8STm6+4uKWQSyC6L1e4WQPSeDRmsDgycenlNMmvBHFXzDY6+aSD6dQJXRikmpjWQcUgJmekAjpozA0htmgqEmR5OGg3ScuRHQB/Lxll3glarmQ2q+dywfRCLM8M94E0n6nYV0nwjyTx6NQLyN5NUJyL8gr7hyqivaz9rkZMp3se3no/hHjPTig2LxXPMbNagP5LPrdU7vl4vF4iUHaadaHRHwDz4Czpic8M0oDhsFqLz4H4z07gpJzT9TvTbPML40DskeSO94SZ0b/ox3tTw5IgD/lkWLGf7dSeQNBPrMmbtUAHDHE+MQ1jb7jMM4buWZHFSWTJ+TkoN0b+b/hNaagWWiLE74ZgdrupYjBGmSxNd3JNU7z43SNLawGLGt9DYy69o9Bs+ntFcj7Mnh0xJs9wjupGlhiddAzLIX6SmH4/LTOSWIFF9rWdjP8m/jP2t+A6HP6XM+ToDjN10LO0m8hoC8tkuHMskA2EQQyec1su2ZkFHn9VgIJ0yvIU5+vuz30nBilTVzDSivB9tcdD0h9rkF4Ld7yDig5vTCUR+SFSCL1+rEuwetyjHKtAECoGLlzt7djCM4P02lc7yekhXf+MwAgHh3HLG0VeVlJ1Nrc6ttEctxb/Z5kwPDOs35xnfR4l6aRCxqMP/mTFNJFo2ogCcuBKOwd3zSx0OcxYrnG59iujEShSWuqWEBAROY6k5MdddewUN3Rk1t+8q3HgGgRIoo3vENWZElRurbrMfX2hcbQuOIgVvgE3+0fDOofhNGPhh7EP4mj5gZgNGeARC7shgSmmmfuLlGxgo15QArAmGC/QLJAHBW0yyFMM8IS96Paw277IY2LtBthRkAEn5XY2I5WTFT/xRwIaM3QijFCuLkhJSVE4IBNeiN/CELYwoSnpQIUqV9vz9u0TSM9soRdy46+4QTz5sG8jPHzj7JHoqQjBobpNKJsM04rYx63CyOwmOB0mZSG/IbggE3o0aNU8UQpFVOWG9HoqYeNtwqQSGsFjZ7EFYLA/MdKx/HKIGLlb595YOTNC4k1TAnPJ4YA/V2omQQctgAfXbeqRtByarmsAOB7FMLJPuUVc0ZI0iXJtorVGx7EmaahL8EK1SxwN6gABI0VxsA2sWMoxZe/yHo9RP3Vt1MzLmDaJqGzOMLiJQx4FgShFm40J3ecrCSyATTAGkv0OSE6qgsFm0xFCoMiLrgVvzt6ugyF43EAbM6SgpbRInYlpL450FQT7Leiu+npgRoOgoJQqqlslJ6U8BihYEy9nC7heivc6PtVWw1ConZNvllVrGBNPWQP6ABG1CiEKS4UZp3K/Mpy+kGi2FBJMt4WutWiV8+IQXinLEShWRGA7x2p7XasD9i2U4YKafvme7KUqT+2jd1FsATf6xF0kSbe48anhUUG7QgRCDZ4UEmQTpP1z/F35Hy7oMIJOo4Mlde6u7SsVPg47JRNNGmnsGfm4rEqPN4nLEXzzYjkJDlSv0rXdb6k39bXwDpnpUdn5JYO8oRAGMuDXVEYv5KPDA9XWutExKFP0024a90RoLW8QbK4jRmeBHhVPgrKgIpfR8rEaTED1tZLDF8LFn3j+Jewiw1oH0zzqE2JLoioKulK3RnpMHmcwFH/aJng4T0vgqwjJQHhQiaaKWEdYlTzegDjokfaQIbLJcE5KT8ZUkY1F/1rBwnNne553S/TmU7I9EsTmooZ+UYZo5cLwGB5esR3IMZqUSDzM89q+HpR3dzekqqC77FOB8SzIDcS3pVPlO2xCsxj1gq8WM9Sk5A4IdPw6ylQzZD1R8d1YSzVNznz6VdX0Vtm/1hvooStnixURJo5dquHGkjfjpXF9i7nvGzjRFlrABopo46IcFYAwJq7ov/SG/Z9v8O1iDqXhcLG9MptmUiiM7O6evYVMfynWnK/wCwdH/zb/bWJmZnXr66JfjjqTYkhK7Wp3a8u0sWcPhJNheljgkdkM6m8BNRVg7tfUqDjZNkx4wQjURmTn953yvu8+WLGZlsqeyERHbMwNnNxIG9VQRpl8hZKrYLErYG1z/0LulJzA4Yxl1MNdhwJMio2NOOq7Kz/QUuiOvtUUM7EpX4Xdp7EEr8YLdKdjYly51oym8QcaoxZwMfzEzfl3tAAvLIjPfH87XPjBePAKzSr4QjfTfFLwOqsX277ARQs8yOIHRHornWRjyrmDjxhbJFduLPC6FIYhnrHKw3FHejpVhuILY7UpZt+MwBtc+XcQSL3mMOCmFI1FE1VSJqUE0/duzK4/adgiHzqc7sjHnfQhVxRybLKJMPO8hJI669oBy6NmywkZnZ6ablNFWdKfvSRDg+rRGXKsdPvx2GNIDeJgE35A9mHY4hTUqWunOPTw761635QTtz51rpSrKFJDkjau3YhQszv6bpG9FIPxFymenH/hS1bCVTELm7VMGwOxhKrFkA6U13asMMnmKTaqsqHoa0QbPBbd/px3Z63dp560Fyjw2JhdZJAKncyNo9ZzsgQT6PGnN+DR10dFEsv+5y1EU6WbC3hHs37J7frDgnbdppsscjqszOuH+CI5tIOJfKQGdADhKNfzS7pDY8m5DJEZU9awBuwu4gQdv7pDSxHJgKWPmsPkbzzpMWEibU3vXd8GysRpr4kRVXpp851XiXJrsTNJ5hAlsm4Bxn/fIaaNh2qoV0d7o2aDslz2ZxeGX6T9Y+n74/1AM0MZbzhnBg4fzjYH3E3V68LAWQ0Eax5NDmYQXkuV1z6xKO65yM3UE6X7JGJND7UnCKpd29z3COlr1IMOsQAv2sEGsb1imKwQNnc62DJK6XnFMUbUfVMNftt4rj51S6hYQ906xTudnwscI6GWL+7mwYdmkyI/LwkyHUPee4A3JOhgxZMTenOmPgGj5W4MGVzLMhGxVnE7SDlN7FhiCOI6AMs99eXmLt8I7bO7/pCSfOsp+et8fQ99jHCniFeaaSEzxzjbGA7jG7nwrkBE+1cqb95LG4edmZJ+LKqZwAKIrUw98Sy/NTtnSSvjADD+6sUSOHy/of2YrCzdpcRM0GOa8FJ5ohp5LSatIa+sxm3J7HZBmjcmblNXsrOKMH5gYOqFYGd4lvCB7UhBM7hLvZuZB6H+G6atszgHbF/I3vAvAKszRKVjCs+JHRxM1gjbI8+YisOtj9Xbzl+JyzpMY8muLDaphw3Fq2gDxJKOxzatMPRsk5NUs8kzovB9cs1dkyArHcmv390Nl9SB/DSj5XUIyQ/U9Qql42E+AhwuFXaRUjnWS2MimVFMqJG0yu3wus+PJ6hRyW63OM4cWKg0SRvEp8/5kRtmfxjOZKL705xNin/L7vnvJDV4Kn/ID4kn8F/Avmt2MNtQXXaNIUHbv+q9DjwynzZCJTwp4w5j25eJMcu8AdMHttR0yZQ/EBHEm5RwrEurt3U1rpK6PxdOixWeoKq8lgpmY6G4p5jMkagqppQiniocUHbfsA0T1GEypZxwNBHl12ep6pMSqjnQ/dWgqTSxkWSEtZsxyYdk+Y4m7oWANQGbbtbCA5lMo1kHtqdkxeaE0a9kDcGg7fWjqtilvQ8W5M2Tk1S7jy8ECmtam9NlaIqnhtGzn5HRxFV5xwKd44PR8yNjtfO2S0c2NFa28d9Jxuhry6kRXV5IP2+rQ2pQF3PsPxytWy68SFGH4ohCJRfP4KqpweVgNhCgCXucwxPj/RvjqCrqIr7Mxjyl1IvGwTQVGXYUKVHnSoLopq4skufVu1FxYIktWwkpXuakzIig9MbolbxMBbWLGlnwh2kRRb7CvoaqdrRRiNeaEnjPZT6AuZmRfhR8qnMIeGsccTzSGx9qGxAfosLeXwo04FVMwLXp/42JGitePMWkZIG2giTI9Y8/YBiX6Vtm4LYE3RirIkcPxi58sWMGfF+gZof5x4jgcYevQfJlVxL5UBzg0IrB1vzJRlnVU6378xpdHVSut+CcEDtdjhAgnSJLuQHRVkUg8mSDeAnK6lHyXqOa1z9RlNLA3rLs8KbgmTmsMDzIdPDXKJxU/hL3AWrJpIZAoOqvHl6mm+I/PIQt9u66YKBD3d4QHSHTi+m63ivAHdiNlIlfwqp1KJPTry8pJzOnLvUYlVBpzYN6dTHQd4TqdO1KkGuVHEQWqgfVBdSmhCBBLiH+Z0exFE1J3SvczXhY4DxEObUko3sT19BIUky6L5fOX06glysUrk0kDuJeK37YOr6/b9Dlxcx8zoJF1MMDrapKYemnfMcJnU6OlTRXJZjBZ9GxCtvJerlgrWqtR1+36H9bocMUAWU6zUmZKLBE8BcgHOlhCJRCUO8AjJehWclcwAiRJOHFBRA4T9OhwwlqnpsmginSyCd5oo4v4bl6hVef0pWRnBclohZfwBYzEbyXN5vc6e0JfjH4j5ZDHD/RS8o5cEpeutQ1RCp+IKhhJEXSzhPwPKNstH8pyKGYsCj+fhm0WJe1MGt40S2+XyJbt4tU3Hja8ANZtM3CqCAeUpjHW5wKrAH2Bhkmuehksgvm6ssvEuF0pZI4zjISWMZim5/pGGx3cAgdJFjWCO3HJ12zC+Vr5WDH2VinVr4cweHchDZLvMixeG8RXE32G0GoFCwlilwBC5xktfEyiwrvd0Cxoe0QGU42tkT9TXN6F8FHOjSxMo8NY2ZvPIDlg3erk3jYxwwNCs6pJpxnu5O43cz/YxAG8YBzKIYUH1dgUa5t9Ro4mzmjd2CmQnyEF3ILL0s27ot8geKszCm5TQIxK5mc1YW8Y0XVSMZk933MGCfdmaed1a77ficWDI2bj2FeiNE7j3gXXrfrZvAUQsAzRvCPx6ufcLAp1l+295USJV8P/1f/4fDEe+J5TUUkEAAAAASUVORK5CYII=",
+        "caption": "Figure Q13: HDG Indicator (Left) & Fixed-Card ADF (Right)",
+        "alt": "Left instrument is a heading indicator showing 300 degrees magnetic; right instrument is a fixed-card ADF with the needle pointing straight up to 0 degrees relative bearing"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "The BFO:",
+    "options": [
+      "is used to make the ident from an A2A NDB audible.",
+      "creates the audio ident for an NDB.",
+      "is used to make the ident from an A1A NDB audible.",
+      "is used to determine the signal strength of an NDB."
+    ],
+    "answer": 2,
+    "correct": "is used to make the ident from an A1A NDB audible.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 02 01",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "BFO (Beat Frequency Oscillator) ใช้ผสมความถี่เพื่อให้ได้ยินเสียงรหัสมอร์สจากสถานี NDB ชนิด A1A",
+    "explanation": "หน้าที่ของ BFO (Beat Frequency Oscillator): สถานี NDB ชนิด A1A ส่งรหัสมอร์สโดยการเปิด-ปิดคลื่นพาหะที่ไม่มีการมอดูเลตเสียง (Keyed unmodulated carrier) หูมนุษย์จึงไม่ได้ยินเสียง เครื่องรับ ADF จึงใช้ BFO สร้างความถี่ภายในมาผสมกับคลื่นรับเพื่อให้เกิดความถี่ผลต่าง (Beat frequency) ในย่านเสียงที่ได้ยิน ส่วนสถานี A2A มีโทนเสียงมอดูเลตมาอยู่แล้วจึงไม่จำเป็นต้องใช้ BFO เพื่อฟังรหัส"
+  },
+  {
+    "id": 15,
+    "question": "The indication of a \"FROM / TO\" indicator of a CDI will shift from \"TO / FROM\" (and vice versa) when the value difference between the selected course and the measured radial passes ___ in either direction.",
+    "options": [
+      "090 degrees",
+      "135 degrees",
+      "045 degrees",
+      "180 degrees"
+    ],
+    "answer": 0,
+    "correct": "090 degrees",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 03 02",
+    "difficulty": "Easy",
+    "cognitive": "UNDERSTAND",
+    "verb": "State",
+    "explanation_quick": "ธง TO/FROM บนหน้าปัด CDI จะเปลี่ยนสถานะเมื่อมุมระหว่าง Selected Course (OBS) กับ Radial ที่เครื่องบินอยู่ผ่าน $90^\\circ$ (ตั้งฉากกัน)",
+    "explanation": "หลักการทำงานของ TO/FROM Flag บน CDI: เส้นแบ่งเขต TO/FROM (Line of Ambiguity) จะตั้งฉาก ($\\pm 90^\\circ$) กับคอร์สที่ตั้งบน OBS เสมอ หากเครื่องบินอยู่บน Radial ที่ต่างจาก OBS น้อยกว่า $90^\\circ$ จะแสดง FROM หากต่างมากกว่า $90^\\circ$ จะแสดง TO และจะสลับสถานะทันทีเมื่อผลต่างมุมผ่าน $090^\\circ$ (ขณะบินผ่านด้านข้างสถานีหรือ Abeam)"
+  },
+  {
+    "id": 16,
+    "question": "Transmissions from VOR facilities may be adversely affected by:",
+    "options": [
+      "night effect.",
+      "static interference.",
+      "uneven propagation over irregular ground surfaces.",
+      "quadrantal error"
+    ],
+    "answer": 2,
+    "correct": "uneven propagation over irregular ground surfaces.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 03 03",
+    "difficulty": "Medium",
+    "cognitive": "UNDERSTAND",
+    "verb": "Identify",
+    "explanation_quick": "สัญญาณ VOR เป็นคลื่น VHF จึงได้รับผลกระทบจากภูมิประเทศที่ไม่เรียบ (Site/Terrain error) แต่ไม่ได้รับผลกระทบจาก Night effect, Static หรือ Quadrantal error",
+    "explanation": "ความคลาดเคลื่อนของ VOR: เนื่องจาก VOR ใช้ย่านความถี่ VHF ($108.00\\text{–}117.95\\text{ MHz}$) จึงปลอดจาก Night effect, Static interference และ Quadrantal error (ซึ่งเป็นข้อจำกัดของ NDB/ADF) แต่คลื่น VHF สะท้อนกับภูมิประเทศ อาคาร หรือพื้นผิวที่ไม่สม่ำเสมอได้ง่าย ทำให้เกิด Site Error / Terrain Error (เช่น Scalloping หรือ Bends ของสัญญาณ)"
+  },
+  {
+    "id": 17,
+    "question": "The frequency range of a VOR receiver is:",
+    "options": [
+      "108.00-135.95 MHz",
+      "108.00-111.95 MHz",
+      "118.00-135.95 MHz",
+      "108.00-117.95 MHz"
+    ],
+    "answer": 3,
+    "correct": "108.00-117.95 MHz",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 03 01",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "ย่านความถี่ของเครื่องรับ VOR คือ $108.00\\text{–}117.95\\text{ MHz}$",
+    "explanation": "ย่านความถี่ VOR: เครื่องรับ VOR ทำงานในย่าน $108.00\\text{–}117.95\\text{ MHz}$ (ห่างช่องละ $50\\text{ kHz}$) โดยช่วง $108.00\\text{–}111.95\\text{ MHz}$ ใช้ร่วมกับ ILS Localizer (VOR ใช้ทศนิยมตำแหน่งแรกเป็นเลขคู่ เช่น .0, .2, .4 ส่วน ILS ใช้เลขคี่) และช่วง $112.00\\text{–}117.95\\text{ MHz}$ เป็น VOR ทั้งหมด ส่วน $118.00\\text{–}136.975\\text{ MHz}$ เป็นย่าน VHF Communications"
+  },
+  {
+    "id": 18,
+    "question": "Category I ILS is certificated down to:",
+    "options": [
+      "400 ft barometric height.",
+      "100 ft barometric height.",
+      "300 ft barometric height.",
+      "200 ft barometric height."
+    ],
+    "answer": 3,
+    "correct": "200 ft barometric height.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 05 03",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "ILS CAT I รับรองการใช้งานลงมาได้ต่ำสุดถึง Decision Height (DH) $200\\text{ ft}$ (Barometric)",
+    "explanation": "เกณฑ์ ILS Category I: มี Decision Height (DH) ไม่ต่ำกว่า $200\\text{ ft}$ ($60\\text{ m}$) เหนือระดับหัวทางวิ่ง (วัดจาก Barometric altimeter) และ RVR ไม่น้อยกว่า $550\\text{ m}$ (หรือ Visibility $800\\text{ m}$) ส่วน CAT II ลงได้ถึง DH $100\\text{ ft}$ (วัดด้วย Radio Altimeter)"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is an ILS localizer frequency?",
+    "options": [
+      "112.10 MHz.",
+      "109.15 MHz.",
+      "110.20 MHz.",
+      "108.25 MHz."
+    ],
+    "answer": 1,
+    "correct": "109.15 MHz.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 05 01",
+    "difficulty": "Easy",
+    "cognitive": "APPLY",
+    "verb": "Identify",
+    "explanation_quick": "ILS Localizer อยู่ในช่วง $108.10\\text{–}111.95\\text{ MHz}$ และทศนิยมตำแหน่งที่ 1 เป็นเลขคี่ ดังนั้น $109.15\\text{ MHz}$ คือความถี่ ILS",
+    "explanation": "การแยกความถี่ ILS Localizer กับ VOR: ILS Localizer ใช้ย่าน $108.10\\text{–}111.95\\text{ MHz}$ โดยทศนิยมตำแหน่งแรกต้องเป็นเลขคี่ (.1, .15, .3, .35, .5, .55, .7, .75, .9, .95) เมื่อพิจารณาตัวเลือก: $112.10\\text{ MHz}$ เกิน $111.95$ (เป็น VOR), $110.20\\text{ MHz}$ และ $108.25\\text{ MHz}$ มีทศนิยมตำแหน่งแรกเป็นเลขคู่ (.2 เป็น VOR) มีเพียง $109.15\\text{ MHz}$ ที่เป็นความถี่ ILS Localizer"
+  },
+  {
+    "id": 20,
+    "question": "ILS CAT II will permit instrument approaches down to:",
+    "options": [
+      "DH 150 ft RVR 400 m.",
+      "DH 50 ft, RVR 200 m.",
+      "DH 100 ft, RVR 300-350 m.",
+      "DH 100 ft, RVR 200 m."
+    ],
+    "answer": 2,
+    "correct": "DH 100 ft, RVR 300-350 m.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 05 03",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "ILS CAT II อนุญาตให้ลงจอดได้ต่ำสุดที่ DH $100\\text{ ft}$ และ RVR $300\\text{–}350\\text{ m}$",
+    "explanation": "เกณฑ์การบินเข้าลงจอดด้วย ILS แต่ละระดับ: CAT I = DH $\\ge 200\\text{ ft}$, RVR $\\ge 550\\text{ m}$; CAT II = DH ต่ำกว่า $200\\text{ ft}$ แต่ไม่ต่ำกว่า $100\\text{ ft}$ และ RVR ไม่ต่ำกว่า $300\\text{ m}$ (มาตรฐานเดิมระบุ $300\\text{–}350\\text{ m}$); CAT IIIA = DH $< 100\\text{ ft}$ (หรือไม่มี DH), RVR $\\ge 200\\text{ m}$ (หรือ $175\\text{ m}$ ตามข้อกำหนดใหม่)"
+  },
+  {
+    "id": 21,
+    "question": "The ILS glidepath transmitter is located:",
+    "options": [
+      "About 150 meters upwind from the threshold and about 300 meters from the center line of the runway.",
+      "About 300 meters upwind from the threshold and about 150 meters from the center line of the runway.",
+      "As close to the runway threshold as possible without causing an obstruction to aircraft.",
+      "No more than 600 meters from the localizer transmitter."
+    ],
+    "answer": 1,
+    "correct": "About 300 meters upwind from the threshold and about 150 meters from the center line of the runway.",
+    "topic": "062 02",
+    "topicName": "Radio Aids (VDF, NDB/ADF, VOR, ILS)",
+    "LO": "062 02 05 01",
+    "difficulty": "Medium",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "เครื่องส่ง ILS Glidepath ตั้งอยู่ถัดจากหัวทางวิ่งเข้าไปประมาณ $300\\text{ m}$ ($1,000\\text{ ft}$) และห่างจากแนวกึ่งกลางทางวิ่งด้านข้างประมาณ $150\\text{ m}$",
+    "explanation": "ตำแหน่งติดตั้งเสาอากาศ ILS: เครื่องส่ง Glidepath (UHF $329.15\\text{–}335.0\\text{ MHz}$) ติดตั้งอยู่เลยหัวทางวิ่ง (Upwind from threshold) เข้าไปประมาณ $300\\text{ m}$ ($1,000\\text{ ft}$) บริเวณ Touchdown Zone และเยื้องออกด้านข้างจากแนวกึ่งกลางทางวิ่งประมาณ $120\\text{–}150\\text{ m}$ เพื่อให้เครื่องบินข้ามหัวทางวิ่งที่ความสูงประมาณ $50\\text{ ft}$ ส่วนเครื่องส่ง Localizer ตั้งอยู่เลยปลายทางวิ่งฝั่งตรงข้าม (Upwind end of the runway)"
+  },
+  {
+    "id": 22,
+    "question": "Using the airborne weather radar, before take-off:",
+    "options": [
+      "the radar transmitter should not be operated when personnel is observed in the sector ahead of the aircraft.",
+      "the contrast control should be adjusted to maximum contrast.",
+      "the gain control should be adjusted according to the light conditions expected when airborne.",
+      "the antenna tilt control should be set to max negative tilt."
+    ],
+    "answer": 0,
+    "correct": "the radar transmitter should not be operated when personnel is observed in the sector ahead of the aircraft.",
+    "topic": "062 03",
+    "topicName": "Radar (AWR, ASMR, SSR)",
+    "LO": "062 03 03 02",
+    "difficulty": "Easy",
+    "cognitive": "UNDERSTAND",
+    "verb": "State",
+    "explanation_quick": "ห้ามเปิดส่งสัญญาณ Airborne Weather Radar บนพื้นเมื่อมีเจ้าหน้าที่อยู่ด้านหน้าเครื่องบิน เพราะคลื่นไมโครเวฟกำลังสูงเป็นอันตรายต่อร่างกายและดวงตา",
+    "explanation": "ความปลอดภัยในการใช้งาน Airborne Weather Radar (AWR) บนพื้นดิน: เรดาร์อากาศส่งคลื่นไมโครเวฟความถี่สูงย่าน SHF (ประมาณ $9.3\\text{ GHz}$) ที่มีพลังงานสูง ซึ่งสามารถทำอันตรายต่อดวงตา เนื้อเยื่อมนุษย์ และก่อให้เกิดประกายไฟขณะเติมน้ำมันได้ จึงต้องตั้งไว้ที่โหมด OFF หรือ STANDBY และห้ามเปิดส่งสัญญาณ (TX) เมื่อมีเจ้าหน้าที่ อาคาร หรือรถเติมน้ำมันอยู่ในแนวด้านหน้าเครื่องบิน"
+  },
+  {
+    "id": 23,
+    "question": "On which of the following radar displays is it possible to get an indication of the shape and to some extent the type, of the aircraft generating the return?",
+    "options": [
+      "Aerodrome Surface Movement Radar (ASMR)",
+      "Aerodrome Surveillance (approach) Radar",
+      "Airborne Weather Radar (AWR)",
+      "Secondary Surveillance Radar (SSR)"
+    ],
+    "answer": 0,
+    "correct": "Aerodrome Surface Movement Radar (ASMR)",
+    "topic": "062 03",
+    "topicName": "Radar (AWR, ASMR, SSR)",
+    "LO": "062 03 02 01",
+    "difficulty": "Medium",
+    "cognitive": "UNDERSTAND",
+    "verb": "Identify",
+    "explanation_quick": "ASMR (Aerodrome Surface Movement Radar) ใช้ความถี่สูงมาก (ความยาวคลื่นสั้น พัลส์สั้น ลำคลื่นแคบ) จึงมีความละเอียดสูงพอจะเห็นรูปร่างและชนิดเครื่องบินบนพื้นได้",
+    "explanation": "ความละเอียดของเรดาร์ ASMR: Aerodrome Surface Movement Radar (หรือ SMR) ทำงานในย่านความถี่สูงมาก (SHF/EHF เช่น $15\\text{–}35\\text{ GHz}$) มี Pulse length สั้นมาก ลำคลื่น (Beamwidth) แคบมาก และอัตราการหมุนจานสูง (ประมาณ $60\\text{ RPM}$) ทำให้มี Range & Azimuth resolution สูงมากจนเจ้าหน้าที่หอบังคับการบินสามารถมองเห็นรูปร่าง (Shape) และพอแยกชนิดอากาศยานหรือยานพาหนะบนทางขับและทางวิ่งได้"
+  },
+  {
+    "id": 24,
+    "question": "What is one of the functions of the tilt control of an airborne weather radar system?",
+    "options": [
+      "To keep the transmitter level during the aircraft's pitch changes.",
+      "To allow the pilots to prevent ground personnel being exposed to radiation.",
+      "To allow the identification of clear air above a developing thunderstorm.",
+      "To search for areas of intense precipitation at different levels."
+    ],
+    "answer": 3,
+    "correct": "To search for areas of intense precipitation at different levels.",
+    "topic": "062 03",
+    "topicName": "Radar (AWR, ASMR, SSR)",
+    "LO": "062 03 03 02",
+    "difficulty": "Easy",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "ปุ่ม Tilt Control ของ AWR ใช้ปรับมุมก้ม-เงยของจานเรดาร์เพื่อค้นหาหยาดน้ำฟ้าหนาแน่น (Intense precipitation) ในระดับความสูงต่าง ๆ",
+    "explanation": "หน้าที่ของ Tilt Control บนเรดาร์อากาศ (AWR): ใช้ปรับมุมก้ม-เงยของลำคลื่นเรดาร์ในแนวดิ่ง เพื่อตรวจสอบความสูงของยอดเมฆพายุ ค้นหาบริเวณที่มีฝน/ลูกเห็บหนาแน่น (Intense precipitation) ในระดับความสูงต่าง ๆ และช่วยหลีกเลี่ยงสัญญาณรบกวนจากพื้นดิน (Ground clutter) หมายเหตุ: การรักษาจานให้อยู่แนวระดับเมื่อเครื่องบินก้ม-เงยเป็นหน้าที่ของ Pitch Stabilization ไม่ใช่ปุ่ม Manual Tilt และ AWR ไม่สามารถตรวจจับ Clear Air ได้"
+  },
+  {
+    "id": 25,
+    "question": "Secondary radars require:",
+    "options": [
+      "a target which will respond to the interrogation, and this target may be either an aircraft or a ground-based transponder.",
+      "a target which will respond to the interrogation, and this target will always be ground based.",
+      "a quiescent target.",
+      "a target which will respond to the interrogation, and this target will always be an aircraft."
+    ],
+    "answer": 0,
+    "correct": "a target which will respond to the interrogation, and this target may be either an aircraft or a ground-based transponder.",
+    "topic": "062 03",
+    "topicName": "Radar (AWR, ASMR, SSR)",
+    "LO": "062 03 04 01",
+    "difficulty": "Medium",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "Secondary Radar ต้องอาศัย Transponder ตอบกลับคำถาม (Interrogation) ซึ่งอาจติดตั้งอยู่บนเครื่องบิน (เช่น SSR) หรือบนพื้นดิน (เช่น DME)",
+    "explanation": "หลักการของ Secondary Radar: ต่างจาก Primary Radar ที่อาศัยการสะท้อนกลับจากเป้าหมายเฉย ๆ (Passive/Quiescent target) ระบบ Secondary Radar ใช้หลักการถาม-ตอบ (Interrogation & Reply) ผ่าน Transponder โดยเป้าหมายที่ตอบกลับอาจเป็นเครื่องบิน (กรณี SSR ที่สถานีภาคพื้นถามและ Transponder บนเครื่องบินตอบ) หรือเป็นสถานีภาคพื้นดินก็ได้ (กรณี DME ที่เครื่องบินส่งสัญญาณถามและสถานี DME ภาคพื้นตอบกลับ)"
+  },
+  {
+    "id": 26,
+    "question": "Selection of mode C on the SSR provides ATC with information based on:",
+    "options": [
+      "aircraft altitude as indicated on the captain’s altimeter.",
+      "aircraft pressure altitude.",
+      "aircraft height above QFE.",
+      "aircraft height above the surface."
+    ],
+    "answer": 1,
+    "correct": "aircraft pressure altitude.",
+    "topic": "062 03",
+    "topicName": "Radar (AWR, ASMR, SSR)",
+    "LO": "062 03 04 02",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "SSR Mode C ส่งข้อมูลความสูงความดันอากาศ (Pressure Altitude อ้างอิง $1013.25\\text{ hPa}$) ให้แก่ ATC",
+    "explanation": "SSR Mode C (Altitude Reporting): ส่งข้อมูล Pressure Altitude (ความสูงเทียบกับความดันมาตรฐาน $1013.25\\text{ hPa}$ หรือ $29.92\\text{ inHg}$) เป็นช่วงละ $100\\text{ ft}$ โดยตรงจาก Air Data Computer หรือ Encoding Altimeter ค่านี้ไม่ขึ้นกับการปรับตั้ง QNH หรือ QFE ที่หน้าปัดของนักบิน จากนั้นระบบเรดาร์ภาคพื้นของ ATC จะนำไปแปลงเป็นความสูงอ้างอิง QNH ท้องถิ่นเองเมื่อบินต่ำกว่า Transition Level"
+  },
+  {
+    "id": 27,
+    "question": "In which frequency band are the L1 and L2 frequencies used by the GNSS for transmission of the navigation message?",
+    "options": [
+      "UHF",
+      "VHF",
+      "SHF",
+      "EHF"
+    ],
+    "answer": 0,
+    "correct": "UHF",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 01",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "ความถี่ GPS $L1 = 1575.42\\text{ MHz}$ และ $L2 = 1227.60\\text{ MHz}$ อยู่ในย่าน UHF ($300\\text{–}3,000\\text{ MHz}$)",
+    "explanation": "ย่านความถี่ของ GNSS (NAVSTAR GPS): สัญญาณ $L1$ ($1575.42\\text{ MHz}$) และ $L2$ ($1227.60\\text{ MHz}$) อยู่ในช่วง $300\\text{ MHz}$ ถึง $3,000\\text{ MHz}$ ($3\\text{ GHz}$) ซึ่งจัดอยู่ในย่านความถี่ UHF (Ultra High Frequency) ส่วน SHF เริ่มตั้งแต่ $3\\text{ GHz}$ ขึ้นไป"
+  },
+  {
+    "id": 28,
+    "question": "The influence of the ionosphere on the accuracy of the satellite navigation system NAVSTAR GPS is:",
+    "options": [
+      "negligible",
+      "only significant if the satellites are located at a small elevation angle above the horizone.",
+      "minimised by the receiver using a model of the atmosphere and comparing signals transmitted by the satellites.",
+      "minimized by computing the average of all signals"
+    ],
+    "answer": 2,
+    "correct": "minimised by the receiver using a model of the atmosphere and comparing signals transmitted by the satellites.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 03",
+    "difficulty": "Medium",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "ความคลาดเคลื่อนจากชั้นไอโอโนสเฟียร์ใน GPS ลดลงได้โดยใช้แบบจำลองบรรยากาศ (Ionospheric model) และ/หรือเปรียบเทียบความต่างของสัญญาณสองความถี่ (L1/L2)",
+    "explanation": "ผลกระทบของชั้นไอโอโนสเฟียร์ต่อ GPS: ความล่าช้าของสัญญาณในชั้นไอโอโนสเฟียร์ (Ionospheric propagation delay) เป็นแหล่งความคลาดเคลื่อนที่ใหญ่ที่สุดของ GPS เครื่องรับความถี่เดียวลดความคลาดเคลื่อนนี้โดยใช้แบบจำลองชั้นบรรยากาศ (Klobuchar model) ที่ส่งมาใน Navigation message ส่วนเครื่องรับสองความถี่ (Dual-frequency) จะเปรียบเทียบความล่าช้าระหว่างคลื่น $L1$ และ $L2$ เพื่อคำนวณชดเชยได้อย่างแม่นยำ"
+  },
+  {
+    "id": 29,
+    "question": "In respect of the use of GNSS, Dilution of Precision (DOP) is a loss of accuracy due to:",
+    "options": [
+      "use of satellites at low altitudes.",
+      "ionospheric effects.",
+      "multi-path signals from some satellites.",
+      "relative position of the visible satellites."
+    ],
+    "answer": 3,
+    "correct": "relative position of the visible satellites.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 03",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "DOP (Dilution of Precision) คือความแม่นยำที่ลดลงเนื่องจากตำแหน่งสัมพัทธ์หรือรูปทรงเรขาคณิตของดาวเทียมที่รับสัญญาณได้ (Relative position of visible satellites)",
+    "explanation": "Dilution of Precision (DOP): เป็นค่าตัวคูณความคลาดเคลื่อนที่เกิดจากรูปทรงเรขาคณิต (Satellite Geometry) หรือตำแหน่งสัมพัทธ์ของดาวเทียมบนท้องฟ้า หากดาวเทียมกระจายตัวห่างกันดีในมุมต่าง ๆ ค่า DOP จะต่ำ (แม่นยำสูง) แต่หากดาวเทียมกระจุกตัวอยู่ใกล้กัน ค่า DOP จะสูงทำให้ความแม่นยำลดลง"
+  },
+  {
+    "id": 30,
+    "question": "Assume that one of the GPS/NAVSTAR satellites used by the receiver is faulty and that the PDOP has relatively low value. When signals of six GPS satellites are received, including the faulty one, the RAIM software in the receiver:",
+    "options": [
+      "is not active, software needs 8 satellites to function correctly.",
+      "is unable to identify the faulty satellite.",
+      "is able to detect that one satellite is faulty and identify which one.",
+      "is able to detect that one satellite is faulty but is unable to identify it."
+    ],
+    "answer": 2,
+    "correct": "is able to detect that one satellite is faulty and identify which one.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 04",
+    "difficulty": "Medium",
+    "cognitive": "APPLY",
+    "verb": "Determine",
+    "explanation_quick": "เมื่อรับสัญญาณได้ $6$ ดวง (และ PDOP ต่ำ) ระบบ RAIM สามารถทำ Fault Detection & Exclusion (FDE) คือตรวจจับและระบุได้ว่าดาวเทียมดวงใดเสีย",
+    "explanation": "จำนวนดาวเทียมที่ระบบ RAIM (Receiver Autonomous Integrity Monitoring) ต้องการ (กรณีไม่ใช้ Baro-aiding): $4$ ดวง = หาพิกัด 3 มิติได้แต่ยังไม่มี RAIM; $5$ ดวง = ตรวจจับความผิดปกติได้ (Fault Detection - FD) แต่ยังไม่รู้ว่าดวงไหนเสีย; $6$ ดวงขึ้นไป = ตรวจจับและระบุ/ตัดดาวเทียมที่เสียออกได้ (Fault Detection and Exclusion - FDE) ดังนั้นเมื่อมี $6$ ดวง RAIM จึงสามารถตรวจจับและระบุตัวดาวเทียมที่เสียได้"
+  },
+  {
+    "id": 31,
+    "question": "For a satellite to be visible to a GPS receiver:",
+    "options": [
+      "It needs a higher elevation than 65° above the horizon.",
+      "It needs a higher elevation than 55° above the horizon.",
+      "It needs a higher elevation than 5° below the horizon.",
+      "It needs a higher elevation than 5° above the horizon."
+    ],
+    "answer": 3,
+    "correct": "It needs a higher elevation than 5° above the horizon.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 01",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "ดาวเทียม GPS ต้องอยู่สูงกว่ามุมเงย (Mask angle) $5^\\circ$ เหนือขอบฟ้าจึงจะถูกนำมาใช้คำนวณตำแหน่ง",
+    "explanation": "Mask Angle ของเครื่องรับ GPS: ดาวเทียมที่อยู่ใกล้ขอบฟ้ามากเกินไป สัญญาณจะเดินทางผ่านชั้นบรรยากาศระยะทางยาวและเกิด Multipath สูง เครื่องรับ GPS จึงตั้งมุมตัด (Mask angle) ไว้ที่ประมาณ $5^\\circ$ (ถึง $7.5^\\circ$) เหนือขอบฟ้า ดาวเทียมจึงต้องมีมุมเงยสูงกว่า $5^\\circ$ เหนือขอบฟ้าจึงจะถือว่ามองเห็นและใช้งานได้"
+  },
+  {
+    "id": 32,
+    "question": "What is true about the \"visibility\" of NAVSTAR GPS satellites?",
+    "options": [
+      "Visibility is greatest at the poles.",
+      "Visibility is greatest at the equator.",
+      "Visibility is the same across the entire globe.",
+      "Visibility varies depending on time and aircraft's position."
+    ],
+    "answer": 3,
+    "correct": "Visibility varies depending on time and aircraft's position.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 01",
+    "difficulty": "Easy",
+    "cognitive": "UNDERSTAND",
+    "verb": "Identify",
+    "explanation_quick": "ดาวเทียม GPS โคจรเคลื่อนที่ตลอดเวลา ไม่ใช่ดาวเทียมค้างฟ้า จำนวนและตำแหน่งดาวเทียมที่มองเห็นจึงเปลี่ยนแปลงตามเวลาและตำแหน่งของเครื่องบิน",
+    "explanation": "การมองเห็นดาวเทียม NAVSTAR GPS: ดาวเทียม GPS โคจรในระดับ Medium Earth Orbit (MEO) ความสูงประมาณ $20,200\\text{ km}$ เอียงทำมุม $55^\\circ$ กับเส้นศูนย์สูตร ใช้เวลาโคจรรอบโลกประมาณ $11\\text{ ชั่วโมง } 58\\text{ นาที}$ เนื่องจากไม่ได้อยู่นิ่งกับที่ (Non-geostationary) จำนวนดาวเทียมและรูปทรงเรขาคณิตที่เครื่องบินมองเห็นจึงแปรผันตามเวลาและตำแหน่งบนโลกตลอดเวลา"
+  },
+  {
+    "id": 33,
+    "question": "The accuracy of the GNSS signal-in-space can be reduced by errors. One of the more significant ones is:",
+    "options": [
+      "dilution of precision caused by the relative positions of the navigation satellites.",
+      "tropospheric propagation delay caused by pollution in lower atmospheric layers.",
+      "receiver clock error caused by variations in the satellites' orbits.",
+      "interference from other space vehicles operating in the same frequency band."
+    ],
+    "answer": 0,
+    "correct": "dilution of precision caused by the relative positions of the navigation satellites.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 03",
+    "difficulty": "Medium",
+    "cognitive": "UNDERSTAND",
+    "verb": "Identify",
+    "explanation_quick": "ความคลาดเคลื่อนสำคัญประการหนึ่งของ GNSS คือ Dilution of Precision (DOP) ซึ่งเกิดจากตำแหน่งสัมพัทธ์ของดาวเทียม",
+    "explanation": "แหล่งความคลาดเคลื่อนสำคัญของ GNSS: Dilution of Precision (DOP) ที่เกิดจากตำแหน่งสัมพัทธ์ของดาวเทียมส่งผลขยายความคลาดเคลื่อนของพิกัดโดยตรง ส่วนตัวเลือกอื่นไม่ถูกต้องเพราะ: (b) Tropospheric delay เกิดจากความกดอากาศ อุณหภูมิ และไอน้ำ ไม่ใช่มลพิษ; (c) Receiver clock error ไม่ได้เกิดจากการเปลี่ยนแปลงวงโคจรดาวเทียม (วงโคจรคือ Ephemeris error); (d) การรบกวนจากยานอวกาศอื่นไม่ใช่ความคลาดเคลื่อนหลัก"
+  },
+  {
+    "id": 34,
+    "question": "Which of the following statements about RAIM is true?",
+    "options": [
+      "At least six satellites are required to detect a faulty satellite.",
+      "At least four satellites are required to detect a faulty satellite.",
+      "At least five satellites are required to detect and identify a faulty satellite.",
+      "At least six satellites are required to detect and identify a faulty satellite."
+    ],
+    "answer": 3,
+    "correct": "At least six satellites are required to detect and identify a faulty satellite.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 04",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "RAIM ต้องใช้ดาวเทียมอย่างน้อย $5$ ดวงเพื่อตรวจจับ (Detect) และอย่างน้อย $6$ ดวงเพื่อตรวจจับและระบุ/ตัดดวงที่เสียออก (Detect and Identify/Exclude)",
+    "explanation": "เงื่อนไขจำนวนดาวเทียมของ RAIM: $4$ ดวง = หาพิกัด 3 มิติ (ไม่มี RAIM); $5$ ดวง = ตรวจจับได้ว่ามีดาวเทียมเสีย 1 ดวง (Fault Detection); $6$ ดวง = ตรวจจับและระบุได้ว่าดวงไหนเสียพร้อมตัดออกจากระบบคำนวณ (Fault Detection and Exclusion - FDE) ดังนั้นคำกล่าวที่ถูกต้องคือต้องใช้ดาวเทียมอย่างน้อย $6$ ดวงในการตรวจจับและระบุตัวดาวเทียมที่เสีย"
+  },
+  {
+    "id": 35,
+    "question": "The position accuracy of a Global Navigation Satellite System (GNSS) can be derived from several factors, including:",
+    "options": [
+      "User Equivalent Range Error (UERE) and Geometric Dilution Of Precision (GDOP).",
+      "The correction for the receiver clock error which is transmitted by a differential station.",
+      "Inaccuracies from the geometry of the satellites above the horizon.",
+      "User Equivalent Range Error (UERE) alone."
+    ],
+    "answer": 0,
+    "correct": "User Equivalent Range Error (UERE) and Geometric Dilution Of Precision (GDOP).",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 03",
+    "difficulty": "Medium",
+    "cognitive": "RECALL",
+    "verb": "Identify",
+    "explanation_quick": "ความแม่นยำพิกัด GNSS คำนวณจากผลคูณของ User Equivalent Range Error (UERE) และ Geometric Dilution of Precision (GDOP)",
+    "explanation": "การคำนวณความแม่นยำตำแหน่งของ GNSS: ความคลาดเคลื่อนของตำแหน่งโดยรวมได้จากความสัมพันธ์ $\\text{Position Error} = \\text{UERE} \\times \\text{GDOP}$ โดย UERE รวมความคลาดเคลื่อนด้านระยะทางทั้งหมด (นาฬิกา วงโคจร ชั้นบรรยากาศ Multipath) ส่วน GDOP เป็นตัวคูณจากรูปทรงเรขาคณิตของดาวเทียม จึงต้องพิจารณาทั้ง UERE และ GDOP ร่วมกัน"
+  },
+  {
+    "id": 36,
+    "question": "The term User Equivalent Range Error (UERE), or User Range Error (URE), refers to several different errors that are connected to GNSS. One of these errors that falls into the UERE is the ephemeris error, which is related to the position of satellites and their orbits. What causes this error?",
+    "options": [
+      "Jet streams and areas of significant weather along the orbit.",
+      "Solar winds and gravitational forces of the Sun and the Moon.",
+      "High solar activity causing variations to the depth of the ionosphere.",
+      "Stronger than forecast ionospheric winds and electromagnetic forces."
+    ],
+    "answer": 1,
+    "correct": "Solar winds and gravitational forces of the Sun and the Moon.",
+    "topic": "062 06",
+    "topicName": "Global Navigation Satellite Systems (GNSS)",
+    "LO": "062 06 01 03",
+    "difficulty": "Medium",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "Ephemeris error (ความคลาดเคลื่อนวงโคจรดาวเทียม) เกิดจากลมสุริยะ (Solar winds) และแรงโน้มถ่วงของดวงอาทิตย์และดวงจันทร์",
+    "explanation": "สาเหตุของ Ephemeris Error: ดาวเทียม GNSS โคจรอยู่ในอวกาศนอกชั้นบรรยากาศ (สูงประมาณ $20,200\\text{ km}$) จึงไม่ได้รับผลกระทบจากลมกรด (Jet stream) หรือสภาพอากาศ แต่ตำแหน่งวงโคจรจริงจะเบี่ยงเบนจากที่คาดการณ์ไว้เล็กน้อยจากแรงดันรังสี/ลมสุริยะ (Solar winds) และแรงดึงดูดโน้มถ่วงของดวงอาทิตย์ ดวงจันทร์ รวมถึงความไม่สม่ำเสมอของสนามโน้มถ่วงโลก"
+  },
+  {
+    "id": 37,
+    "question": "The databases on an FMC:",
+    "options": [
+      "are updated once every 28 weeks.",
+      "can be modified by the pilot.",
+      "can be read or written on to at any time.",
+      "are read only."
+    ],
+    "answer": 3,
+    "correct": "are read only.",
+    "topic": "062 07",
+    "topicName": "PBN, RNAV & Flight Management Systems",
+    "LO": "062 07 01 02",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "ฐานข้อมูลการเดินอากาศ (Navigation Database) ใน FMC เป็นแบบ Read-only นักบินไม่สามารถแก้ไขข้อมูลถาวรได้ และอัปเดตทุก 28 วัน (AIRAC)",
+    "explanation": "ฐานข้อมูลของ FMC (Flight Management Computer): ฐานข้อมูลการเดินอากาศ (Navigation Database) และฐานข้อมูลสมรรถนะเป็นแบบ Read-only เพื่อป้องกันความผิดพลาด นักบินไม่สามารถแก้ไขหรือเขียนทับฐานข้อมูลหลักได้ (สร้างได้เพียง Temporary pilot-defined waypoints ในหน่วยความจำชั่วคราว) และต้องอัปเดตตามรอบ AIRAC ทุก $28\\text{ วัน}$ (ไม่ใช่ 28 สัปดาห์ตามตัวลวง a)"
+  },
+  {
+    "id": 38,
+    "question": "Why is an IRS known as a self-contained system?",
+    "options": [
+      "Because it only depends on input for VOR/DME facilities.",
+      "Because it is contained in one area in the aircraft.",
+      "Because it derives navigational data from relative movement via in-built sensors.",
+      "Because it only depends on input from global navigation satellite systems."
+    ],
+    "answer": 2,
+    "correct": "Because it derives navigational data from relative movement via in-built sensors.",
+    "topic": "062 07",
+    "topicName": "PBN, RNAV & Flight Management Systems",
+    "LO": "062 07 01 01",
+    "difficulty": "Easy",
+    "cognitive": "UNDERSTAND",
+    "verb": "Explain",
+    "explanation_quick": "IRS เป็นระบบ Self-contained เพราะคำนวณข้อมูลการเดินอากาศจากการเคลื่อนที่ของเครื่องบินด้วยเซนเซอร์ภายใน (Accelerometers & Ring Laser Gyros) โดยไม่ต้องพึ่งสัญญาณภายนอก",
+    "explanation": "ระบบ IRS (Inertial Reference System): เรียกว่าเป็นระบบนำทางแบบพึ่งพาตนเอง (Self-contained navigation system) เนื่องจากใช้เซนเซอร์ภายในตัวเครื่อง ได้แก่ Accelerometers และ Ring Laser Gyros (RLG) วัดความเร่งและอัตราการหมุนเพื่อคำนวณตำแหน่ง ความเร็ว และท่าทางของเครื่องบินได้เองโดยไม่ต้องอาศัยคลื่นวิทยุจากสถานีภาคพื้น (VOR/DME) หรือดาวเทียม (GNSS)"
+  },
+  {
+    "id": 39,
+    "question": "The required accuracy for a basic system is:",
+    "options": [
+      "+/-5° .",
+      "+/-5 nm.",
+      "+/-1 nm.",
+      "+/-1° ."
+    ],
+    "answer": 1,
+    "correct": "+/-5 nm.",
+    "topic": "062 07",
+    "topicName": "PBN, RNAV & Flight Management Systems",
+    "LO": "062 07 02 01",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "Basic RNAV (B-RNAV / RNAV 5) กำหนดความแม่นยำการรักษาเส้นทางบินไว้ที่ $\\pm 5\\text{ NM}$",
+    "explanation": "ความแม่นยำของระบบ Basic RNAV (B-RNAV หรือ RNAV 5): กำหนดความคลาดเคลื่อนในการรักษาเส้นทางบิน (Track-keeping accuracy) ไม่เกิน $\\pm 5\\text{ NM}$ (95% ของเวลาบิน) สำหรับการบินเดินทาง (En-route) ส่วน Precision RNAV (P-RNAV หรือ RNAV 1) ต้องการความแม่นยำ $\\pm 1\\text{ NM}$"
+  },
+  {
+    "id": 40,
+    "question": "Basic RNAV requires a track-keeping accuracy of:",
+    "options": [
+      "+/- 5NM or better for 95% of the flight time.",
+      "+/- 3NM or better for 90% of the flight time.",
+      "+/- 2NM or better for 75% of the flight time.",
+      "+/- 5NM or better throughout the flight."
+    ],
+    "answer": 0,
+    "correct": "+/- 5NM or better for 95% of the flight time.",
+    "topic": "062 07",
+    "topicName": "PBN, RNAV & Flight Management Systems",
+    "LO": "062 07 02 01",
+    "difficulty": "Easy",
+    "cognitive": "RECALL",
+    "verb": "State",
+    "explanation_quick": "Basic RNAV (RNAV 5) ต้องรักษาความแม่นยำเส้นทางบินให้อยู่ภายใน $\\pm 5\\text{ NM}$ อย่างน้อย $95\\%$ ของเวลาทำการบิน",
+    "explanation": "ข้อกำหนดความแม่นยำของ Basic RNAV (B-RNAV / RNAV 5): ตามมาตรฐาน PBN (Performance-Based Navigation) เครื่องบินที่ปฏิบัติการในห้วงอากาศ Basic RNAV ต้องมี Total System Error (TSE) หรือความแม่นยำการรักษาเส้นทางไม่เกิน $\\pm 5\\text{ NM}$ อย่างน้อย $95\\%$ ของเวลาการบินทั้งหมด (ไม่ใช่ 100% ตลอดเที่ยวบินตามตัวลวง d)"
+  }
+]
