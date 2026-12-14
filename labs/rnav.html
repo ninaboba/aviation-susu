@@ -2142,14 +2142,14 @@
       drawM2();
     }
 
-    function drawDial(ctx, cx, cy, r, cardAngleDeg, needleAngleDeg, title, subLabel, p) {
+    function drawDial(ctx, cx, cy, r, cardAngleDeg, needleAngleDeg, title, subLabel, p, isRmi = false) {
       ctx.save();
       ctx.fillStyle = p.panelAlt || p.grid;
       ctx.strokeStyle = p.ink;
       ctx.lineWidth = 2;
       ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
 
-      // Rotating compass card (cardAngleDeg = 0 for RBI, -hdg for RMI)
+      // Rotating compass card (cardAngleDeg = 0 for RBI, hdg for RMI)
       ctx.save();
       ctx.translate(cx, cy);
       ctx.rotate((-cardAngleDeg * Math.PI) / 180);
@@ -2163,7 +2163,7 @@
         ctx.fillStyle = p.ink;
         ctx.font = 'bold 9.5px "Inter", sans-serif';
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        const lbl = d === 0 ? (cardAngleDeg === 0 ? '0' : 'N') : (cardAngleDeg !== 0 && d === 90 ? 'E' : (cardAngleDeg !== 0 && d === 180 ? 'S' : (cardAngleDeg !== 0 && d === 270 ? 'W' : String(d / 10))));
+        const lbl = d === 0 ? (isRmi ? 'N' : '0') : (isRmi && d === 90 ? 'E' : (isRmi && d === 180 ? 'S' : (isRmi && d === 270 ? 'W' : String(d / 10))));
         ctx.fillText(lbl, lx, ly);
       }
       ctx.restore();
@@ -2243,8 +2243,8 @@
 
         // Right: RBI & RMI dials
         const dialR = Math.min(w * 0.115, h * 0.27);
-        drawDial(ctx, w * 0.63, h * 0.43, dialR, 0, rb, 'RBI (Fixed 000°)', `RB = ${fmt3(rb)}`, p);
-        drawDial(ctx, w * 0.86, h * 0.43, dialR, m2.hdg, m2.qdm, 'RMI (Compass Card)', `Head QDM ${fmt3(m2.qdm)}`, p);
+        drawDial(ctx, w * 0.63, h * 0.43, dialR, 0, rb, 'RBI (Fixed 000°)', `RB = ${fmt3(rb)}`, p, false);
+        drawDial(ctx, w * 0.86, h * 0.43, dialR, m2.hdg, m2.qdm, 'RMI (Compass Card)', `Head QDM ${fmt3(m2.qdm)}`, p, true);
       } else {
         // Tab B: ADF Errors visualization
         if (m2.errType === 'coastal') {
@@ -2259,23 +2259,27 @@
           ctx.fillText('LAND (Slower Wave)', 18, 26);
           ctx.fillText('SEA WATER (Faster Wave)', coastX + 18, 26);
 
-          const ndbX = w * 0.16, ndbY = h * 0.62;
+          const obliq = (90 - m2.coastAng) / 80;
+          const errDeg = Math.round(obliq * 14);
           const crossY = h * 0.50;
-          const errDeg = Math.round(((90 - m2.coastAng) / 80) * 14);
-          const bendSlope = ((90 - m2.coastAng) / 90) * 0.85;
-          const acX = w * 0.84, acY = crossY - (acX - coastX) * bendSlope * 0.4;
+          const ndbX = w * 0.16, acX = w * 0.84;
+          const landSlope = obliq * 0.24;
+          const seaSlope = landSlope + obliq * 0.26;
+          const ndbY = crossY + (coastX - ndbX) * landSlope;
+          const acY = crossY - (acX - coastX) * seaSlope;
+          const appNdbY = crossY + (coastX - ndbX) * seaSlope;
 
           ctx.strokeStyle = p.accent; ctx.lineWidth = 2.6;
           ctx.beginPath(); ctx.moveTo(ndbX, ndbY); ctx.lineTo(coastX, crossY); ctx.lineTo(acX, acY); ctx.stroke();
 
           ctx.strokeStyle = p.bad; ctx.setLineDash([5, 5]); ctx.lineWidth = 1.8;
-          ctx.beginPath(); ctx.moveTo(acX, acY); ctx.lineTo(ndbX - 10, ndbY + errDeg * 4); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(acX, acY); ctx.lineTo(ndbX, appNdbY); ctx.stroke();
           ctx.setLineDash([]);
 
           ctx.fillStyle = p.ok; ctx.beginPath(); ctx.arc(ndbX, ndbY, 7, 0, Math.PI * 2); ctx.fill();
           ctx.fillStyle = p.ink; ctx.fillText('NDB', ndbX - 12, ndbY + 22);
           ctx.fillStyle = p.bad; ctx.font = 'bold 12px "Inter", sans-serif';
-          ctx.fillText(`Crossing ${m2.coastAng}° → Error ≈ ${errDeg}° (Apparent bearing bends toward sea/normal)`, w * 0.20, h - 22);
+          ctx.fillText(`Crossing ${m2.coastAng}° → Error ≈ ${errDeg}° (Wave refracts toward coastline / away from normal)`, w * 0.16, h - 22);
         } else {
           ctx.fillStyle = p.ink;
           ctx.font = 'bold 14px "Inter", sans-serif';
@@ -2362,13 +2366,13 @@
         needleDeg = 0;
       } else if (Math.abs(diffTo) < 88) {
         flag = 'TO';
-        needleDeg = -diffTo; // Positive = course is to right (fly right -> needle right)
+        needleDeg = diffTo; // Positive = course is to right (fly right -> needle right)
       } else if (Math.abs(diffFrom) < 88) {
         flag = 'FROM';
-        needleDeg = diffFrom;
+        needleDeg = -diffFrom;
       } else {
         flag = 'OFF';
-        needleDeg = diffFrom > 0 ? 10 : -10;
+        needleDeg = diffFrom > 0 ? -10 : 10;
       }
 
       const clampedDeg = Math.max(-10, Math.min(10, needleDeg));
@@ -2536,8 +2540,11 @@
     function updateM4() {
       const trueAlt = Math.round(m4.dist * 318);
       const angle = Math.atan2(m4.alt, m4.dist * 6076) * (180 / Math.PI);
-      const gsDiff = angle - 3.0; // + above -> fly down (90 Hz)
-      const gsDots = Math.max(-5, Math.min(5, (gsDiff / 0.7) * 5));
+      const gsDiff = angle - 3.0;
+      const isFalse6 = angle >= 5.3 && angle <= 6.7;
+      const isFalse9 = angle >= 8.2 && angle <= 9.8;
+      const lobeErr = isFalse6 ? -(angle - 6.0) : (isFalse9 ? (angle - 9.0) : gsDiff);
+      const gsDots = Math.max(-5, Math.min(5, (lobeErr / 0.7) * 5));
       const locDots = Math.max(-5, Math.min(5, (m4.loc / 2.5) * 5));
 
       let status = 'ON 3° GS', cls = 'ok', msg = 'อยู่บนแนวร่อนจริง 3.0°: สัญญาณ 90 Hz และ 150 Hz สมดุลเท่ากัน!';
@@ -2563,7 +2570,9 @@
       document.getElementById('g4AngleSub').textContent = `Angle ${angle.toFixed(1)}°`;
       document.getElementById('g4TrueAlt').textContent = `${trueAlt.toLocaleString()} ft`;
       document.getElementById('g4GsDot').textContent = `${Math.abs(gsDots / 2.5).toFixed(1)} dots`;
-      document.getElementById('g4GsTone').textContent = Math.abs(gsDiff) < 0.1 ? '90 = 150 Hz' : (gsDiff > 0 ? '90 Hz (Fly Down)' : '150 Hz (Fly Up)');
+      document.getElementById('g4GsTone').textContent = Math.abs(lobeErr) < 0.1
+        ? (isFalse6 ? 'False 6° Null (Inv!)' : (isFalse9 ? 'False 9° Null!' : '90 = 150 Hz'))
+        : (isFalse6 ? `${lobeErr > 0 ? 'Fly Down' : 'Fly Up'} (6° Inv!)` : (lobeErr > 0 ? '90 Hz (Fly Down)' : '150 Hz (Fly Up)'));
       document.getElementById('g4LocDot').textContent = `${Math.abs(locDots / 2.5).toFixed(1)} dots`;
       document.getElementById('g4LocTone').textContent = Math.abs(m4.loc) < 0.2 ? 'On Centerline' : (m4.loc > 0 ? '150 Hz (Fly Left)' : '90 Hz (Fly Right)');
 
@@ -2629,13 +2638,19 @@
         ctx.fillStyle = p.panelAlt || p.grid;
         ctx.strokeStyle = p.ink; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.arc(gx, gy, gr, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        // 2-dot reference ticks on horizontal and vertical axes
+        for (const d of [-2, -1, 1, 2]) {
+          const off = (d / 2) * gr * 0.55;
+          ctx.fillStyle = p.muted;
+          ctx.beginPath(); ctx.arc(gx + off, gy, 2, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(gx, gy + off, 2, 0, Math.PI * 2); ctx.fill();
+        }
         // LOC vertical bar (moves opposite to position error: right offset -> needle left = Fly Left)
         const locOff = (-locDots / 5) * gr * 0.65;
         ctx.strokeStyle = p.ok; ctx.lineWidth = 3.5;
         ctx.beginPath(); ctx.moveTo(gx + locOff, gy - gr * 0.65); ctx.lineTo(gx + locOff, gy + gr * 0.65); ctx.stroke();
-        // GS horizontal bar (above 3° -> fly down -> bar shifts down; inverted at 6° false)
-        const invFactor = (angle >= 5.3 && angle <= 6.7) ? -1 : 1;
-        const gsOff = invFactor * (Math.max(-5, Math.min(5, ((angle - 3) / 0.7) * 5)) / 5) * gr * 0.65;
+        // GS horizontal bar (positive gsDots = Fly Down -> needle down; already inverted on 6° false lobe)
+        const gsOff = (gsDots / 5) * gr * 0.65;
         ctx.strokeStyle = p.warn;
         ctx.beginPath(); ctx.moveTo(gx - gr * 0.65, gy + gsOff); ctx.lineTo(gx + gr * 0.65, gy + gsOff); ctx.stroke();
         ctx.fillStyle = p.ink; ctx.font = 'bold 11px "Inter", sans-serif'; ctx.textAlign = 'center';
@@ -2673,10 +2688,11 @@
         ctx.fillStyle = p.warn; ctx.beginPath(); ctx.arc(rwyX + 0.8 * scaleNm, rwyY, 4.5, 0, Math.PI * 2); ctx.fill();
 
         // Test AC
+        const inLoc = (m4.covRange <= 17 && Math.abs(m4.covAz) <= 35) || (m4.covRange <= 25 && Math.abs(m4.covAz) <= 10);
         const azRad = (m4.covAz * Math.PI) / 180;
         const acX = rwyX + Math.cos(azRad) * m4.covRange * scaleNm;
         const acY = rwyY + Math.sin(azRad) * m4.covRange * scaleNm;
-        ctx.fillStyle = p.bad; ctx.beginPath(); ctx.arc(acX, acY, 6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = inLoc ? p.ok : p.bad; ctx.beginPath(); ctx.arc(acX, acY, 6, 0, Math.PI * 2); ctx.fill();
 
         ctx.fillStyle = p.ink; ctx.font = 'bold 11px "Inter", sans-serif';
         ctx.fillText('LOC ±35° @ 17 NM', rwyX + 12.5 * scaleNm, rwyY - 9 * scaleNm);
@@ -2732,7 +2748,8 @@
       const botAlt = beamCenterAlt - halfSpan;
       const hitCore = (beamCenterAlt >= 14000 && beamCenterAlt <= 28000) || (topAlt >= 20000 && botAlt <= 22000);
       const overshoot = botAlt > 28000;
-      const groundClutter = m5.tilt < 0 ? (m5.alt / (Math.abs(m5.tilt - (m5.beam === 'pencil' ? 1.75 : 5)) * 100)) : 999;
+      const botSlopeDeg = m5.tilt - (m5.beam === 'pencil' ? 1.75 : 5);
+      const groundClutter = botSlopeDeg < 0 ? (m5.alt / (Math.abs(botSlopeDeg) * 100)) : 999;
 
       document.getElementById('m5PrfVal').textContent = `${m5.prf} Hz`;
       document.getElementById('m5TauVal').textContent = `${m5.tau.toFixed(1)} µs`;
@@ -2843,12 +2860,14 @@
         ctx.fillStyle = p.muted; ctx.font = '10px "Inter", sans-serif';
         ctx.fillText('Shadow', sx + 24, toY(21000));
 
-        // Beam cone
+        // Beam cone (clipped above ground line)
         const acY = toY(m5.alt);
         const halfDeg = m5.beam === 'pencil' ? 1.75 : 5.0;
         const endNm = 150;
         const endTop = m5.alt + (m5.tilt + halfDeg) * 100 * endNm;
         const endBot = m5.alt + (m5.tilt - halfDeg) * 100 * endNm;
+        ctx.save();
+        ctx.beginPath(); ctx.rect(0, 0, w, gndY); ctx.clip();
         ctx.fillStyle = 'rgba(56,189,248,0.22)';
         ctx.beginPath();
         ctx.moveTo(acX, acY);
@@ -2858,6 +2877,7 @@
         ctx.fill();
         ctx.strokeStyle = p.accent; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.moveTo(acX, acY); ctx.lineTo(toX(endNm), toY(m5.alt + m5.tilt * 100 * endNm)); ctx.stroke();
+        ctx.restore();
 
         ctx.fillStyle = p.ink; ctx.beginPath(); ctx.arc(acX, acY, 5, 0, Math.PI * 2); ctx.fill();
       }

@@ -2126,9 +2126,10 @@
       ctx.beginPath(); ctx.moveTo(20, gndY); ctx.lineTo(w * 0.68, gndY); ctx.stroke();
 
       // Gross Path (4 segments sketch)
+      const seg2X = Math.min(w * 0.56, x0 + 230);
       const pScr = { x: x0 + 50, y: toY(35) };
-      const pSeg2 = { x: x0 + 230, y: toY(netEndFt + 120) };
-      const pNet2 = { x: x0 + 230, y: toY(netEndFt) };
+      const pSeg2 = { x: seg2X, y: toY(netEndFt + 120) };
+      const pNet2 = { x: seg2X, y: toY(netEndFt) };
 
       ctx.strokeStyle = p.accent; ctx.lineWidth = 2.6;
       ctx.beginPath(); ctx.moveTo(x0, gndY); ctx.lineTo(pScr.x, pScr.y); ctx.lineTo(pSeg2.x, pSeg2.y); ctx.stroke();
@@ -2143,7 +2144,7 @@
       ctx.fillText(`Net Path (−${r.ded.toFixed(1)}% = ${r.net.toFixed(1)}%)`, pNet2.x - 95, pNet2.y + 16);
 
       // Obstacle
-      const obsX = x0 + 225, obsY = toY(m3.obs);
+      const obsX = seg2X - 5, obsY = toY(m3.obs);
       ctx.fillStyle = okClear ? p.muted : p.bad;
       ctx.fillRect(obsX - 8, obsY, 16, gndY - obsY);
       ctx.fillText(`Obs ${m3.obs} ft`, obsX - 24, gndY + 14);
@@ -2339,7 +2340,7 @@
       setBanner(document.getElementById('m5Banner'), maxRoc <= svcFpm ? 'warn' : 'info',
         m5.wind >= 20
           ? `Headwind +${m5.wind} kt: ทำให้ Ground Climb Gradient เพิ่มเป็น <strong>${gndGrad.toFixed(1)}%</strong> เทียบกับ Air Gradient ${airGrad.toFixed(1)}% โดย ROC ยังเท่าเดิม (${maxRoc.toLocaleString()} fpm)!`
-          : `V_X = ${vx} kt, V_Y = ${vy} kt (ห่างกัน ${Math.abs(vy - vx)} kt) • Max ROC = ${maxRoc.toLocaleString()} fpm`);
+          : `${im('V<sub>X</sub>')} = ${vx} kt, ${im('V<sub>Y</sub>')} = ${vy} kt (ห่างกัน ${Math.abs(vy - vx)} kt) • Max ROC = ${maxRoc.toLocaleString()} fpm`);
 
       if (m5.alt >= 36000) lab.completeMission(5, 'm5_vx_vy_ceiling');
       if (m5.wind >= 25) lab.completeMission(5, 'm5_wind_climb');
@@ -2377,14 +2378,22 @@
       ctx.strokeStyle = p.ok;
       ctx.beginPath(); ctx.moveTo(xS(vy0), yA(0)); ctx.lineTo(xS(vc), yA(absCeil)); ctx.stroke();
 
+      // Absolute ceiling reference line
+      ctx.strokeStyle = p.muted; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.moveTo(gx0, yA(absCeil)); ctx.lineTo(gx0 + gw, yA(absCeil)); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = p.muted; ctx.font = 'bold 10px "Inter", sans-serif';
+      ctx.fillText(`Abs Ceil ${(absCeil / 1000).toFixed(0)}k`, gx0 + 6, yA(absCeil) - 5);
+
+      const plotAlt = Math.min(m5.alt, absCeil);
       ctx.fillStyle = p.warn;
-      ctx.beginPath(); ctx.arc(xS(vx), yA(m5.alt), 5.5, 0, Math.PI * 2); ctx.fill();
-      ctx.beginPath(); ctx.arc(xS(vy), yA(m5.alt), 5.5, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(xS(vx), yA(plotAlt), 5.5, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(xS(vy), yA(plotAlt), 5.5, 0, Math.PI * 2); ctx.fill();
 
       ctx.fillStyle = p.accent; ctx.font = 'bold 11px "Inter", sans-serif';
-      drawSubLabel(ctx, [{ b: 'V', s: 'X' }, ` (${vx})`], xS(vx) - 46, yA(m5.alt) - 8, p.accent, 'bold 11px "Inter", sans-serif');
+      drawSubLabel(ctx, [{ b: 'V', s: 'X' }, ` (${vx})`], xS(vx) - 46, yA(plotAlt) - 8, p.accent, 'bold 11px "Inter", sans-serif');
       ctx.fillStyle = p.ok;
-      drawSubLabel(ctx, [{ b: 'V', s: 'Y' }, ` (${vy})`], xS(vy) + 8, yA(m5.alt) - 8, p.ok, 'bold 11px "Inter", sans-serif');
+      drawSubLabel(ctx, [{ b: 'V', s: 'Y' }, ` (${vy})`], xS(vy) + 8, yA(plotAlt) - 8, p.ok, 'bold 11px "Inter", sans-serif');
 
       // Right: Ground vs Air Climb Angle
       const ox = w * 0.64, oy = h * 0.78;
@@ -2428,8 +2437,10 @@
       const altFactor = 1 - Math.abs(m6.fl - optFl) * 0.0022;
       const cgBonus = m6.cg === 'aft' ? 1.035 : 1.0;
       const windFactor = (450 - m6.wind) / 450;
-      const sr = 0.145 * altFactor * cgBonus * windFactor;
-      const targetMach = 0.74 + (m6.ci / 100) * 0.08;
+      const mrcMach = 0.76 + (m6.wind / 100) * 0.025;
+      const targetMach = mrcMach + (m6.ci / 100) * 0.06;
+      const srPeak = 0.145 * altFactor * cgBonus * windFactor;
+      const sr = srPeak * (1 - Math.pow((targetMach - mrcMach) / 0.14, 2) * 0.45);
 
       const ceil13 = Math.round(455 - m6.mass * 1.05); // e.g. 68t -> 384 (FL385), 76t -> 375
       const stepClear = m6.stepFl <= ceil13;
@@ -2474,13 +2485,13 @@
       if (m6.tab === 'step' && m6.mass >= 74 && m6.stepFl >= 390 && !stepClear) lab.completeMission(6, 'm6_step_13g');
 
       syncAllRangeTracks();
-      lastArgs.m6 = [sr, targetMach, ceil13, stepClear];
+      lastArgs.m6 = [srPeak, sr, mrcMach, targetMach, ceil13, stepClear];
       drawM6(...lastArgs.m6);
     }
 
-    function drawM6(sr, targetMach, ceil13, stepClear) {
-      if (sr === undefined && lastArgs.m6) [sr, targetMach, ceil13, stepClear] = lastArgs.m6;
-      if (sr === undefined) return;
+    function drawM6(srPeak, sr, mrcMach, targetMach, ceil13, stepClear) {
+      if (srPeak === undefined && lastArgs.m6) [srPeak, sr, mrcMach, targetMach, ceil13, stepClear] = lastArgs.m6;
+      if (srPeak === undefined) return;
       const c = document.getElementById('c6Cruise');
       const res = prepCanvas(c);
       if (!res) return;
@@ -2495,21 +2506,20 @@
         const yS = (s) => padT + gh - (s / 0.18) * gh;
 
         ctx.strokeStyle = p.grid; ctx.strokeRect(padL, padT, gw, gh);
-        // Specific range bell curve
+        // Specific range bell curve centered at mrcMach (shifts right in headwind, left in tailwind)
         ctx.strokeStyle = p.accent; ctx.lineWidth = 3;
         ctx.beginPath();
         for (let m = 0.69; m <= 0.85; m += 0.005) {
-          const val = sr * (1 - Math.pow((m - 0.76) / 0.14, 2) * 0.45);
+          const val = srPeak * (1 - Math.pow((m - mrcMach) / 0.14, 2) * 0.45);
           if (m === 0.69) ctx.moveTo(xM(m), yS(val)); else ctx.lineTo(xM(m), yS(val));
         }
         ctx.stroke();
 
-        const curVal = sr * (1 - Math.pow((targetMach - 0.76) / 0.14, 2) * 0.45);
-        ctx.fillStyle = p.ok; ctx.beginPath(); ctx.arc(xM(targetMach), yS(curVal), 6.5, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = p.ok; ctx.beginPath(); ctx.arc(xM(targetMach), yS(sr), 6.5, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = p.ink; ctx.font = 'bold 11.5px "Inter", sans-serif';
-        ctx.fillText(`MRC Peak (M 0.76)`, xM(0.76) - 44, yS(sr) - 10);
+        ctx.fillText(`MRC Peak (M ${mrcMach.toFixed(2)})`, xM(mrcMach) - 52, yS(srPeak) - 10);
         ctx.fillStyle = p.ok;
-        ctx.fillText(`Active M ${targetMach.toFixed(2)}`, xM(targetMach) + 8, yS(curVal));
+        ctx.fillText(`Active M ${targetMach.toFixed(2)}`, Math.min(w - 110, xM(targetMach) + 8), yS(sr) + 14);
       } else {
         // Tab B: Coffin Corner & 1.3g Ceiling
         const padL = 54, padR = 24, padT = 28, padB = 34;
@@ -2594,7 +2604,7 @@
       document.getElementById('m7EngVal').textContent = `${m7.eng}-Engine (−${ded.toFixed(1)}%)`;
       document.getElementById('m7MassVal').textContent = `${m7.mass} tonnes`;
       document.getElementById('m7TerrVal').textContent = `${m7.terr.toLocaleString()} ft`;
-      document.getElementById('m7GlideVal').textContent = m7.glide === 'mach' ? 'Constant Mach 0.78' : 'Constant IAS (V_MD)';
+      document.getElementById('m7GlideVal').textContent = m7.glide === 'mach' ? 'Constant Mach 0.78' : 'Constant IAS (Min Drag)';
       document.getElementById('m7DescFlVal').textContent = `FL${m7.descFl}`;
 
       document.getElementById('live7Clear').innerHTML = `Terrain Clearance: <strong>${clrFt >= 0 ? '+' : ''}${clrFt.toLocaleString()} ft</strong>`;
@@ -2622,18 +2632,18 @@
       setBanner(document.getElementById('m7GlideBanner'), 'info',
         m7.glide === 'mach'
           ? `Constant Mach 0.78 ลงมาที่ FL${m7.descFl}: ความดันอากาศเพิ่ม → <strong>IAS เพิ่มเป็น ${iasKt} kt → ค่า ${im('C<sub>L</sub>')} ลดเหลือ ${cl.toFixed(2)}</strong>!`
-          : `Constant IAS 260 kt: ค่าความดันไดนามิกคงที่ → C_L และมุมปะทะ AoA มีค่าคงที่ตลอดการร่อน!`);
+          : `Constant IAS 260 kt: ค่าความดันไดนามิกคงที่ → ${im('C<sub>L</sub>')} และมุมปะทะ AoA มีค่าคงที่ตลอดการร่อน!`);
 
       if (m7.tab === 'drift' && m7.terr >= 19000) lab.completeMission(7, 'm7_drift_terrain');
       if (m7.tab === 'glide' && m7.glide === 'mach' && m7.descFl <= 180) lab.completeMission(7, 'm7_mach_glide');
 
       syncAllRangeTracks();
-      lastArgs.m7 = [lvlOff, netAboveRidge, okClr, iasKt, cl];
+      lastArgs.m7 = [lvlOff, netAboveRidge, okClr, iasKt, cl, ded];
       drawM7(...lastArgs.m7);
     }
 
-    function drawM7(lvlOff, netAboveRidge, okClr, iasKt, cl) {
-      if (lvlOff === undefined && lastArgs.m7) [lvlOff, netAboveRidge, okClr, iasKt, cl] = lastArgs.m7;
+    function drawM7(lvlOff, netAboveRidge, okClr, iasKt, cl, ded) {
+      if (lvlOff === undefined && lastArgs.m7) [lvlOff, netAboveRidge, okClr, iasKt, cl, ded] = lastArgs.m7;
       if (lvlOff === undefined) return;
       const c = document.getElementById('c7Drift');
       const res = prepCanvas(c);
@@ -2653,18 +2663,32 @@
         ctx.fillStyle = p.ink; ctx.font = 'bold 11px "Inter", sans-serif';
         ctx.fillText(`Ridge ${m7.terr.toLocaleString()} ft`, px - 36, py + 18);
 
+        // Exact Bezier control points so Gross & Net curves pass precisely through ridge x = px
+        const x0 = 28, xEnd = w - 30;
+        const tP = (px - x0) / (xEnd - x0);
+        const y0 = toY(35000);
+        const yMidNet = toY(netAboveRidge);
+        const yEndNet = toY(Math.max(4000, netAboveRidge - 1200));
+        const ctrlYNet = (yMidNet - (1 - tP) * (1 - tP) * y0 - tP * tP * yEndNet) / (2 * (1 - tP) * tP);
+
+        const grossAboveRidge = netAboveRidge + ded * 1000;
+        const yMidGross = toY(grossAboveRidge);
+        const yEndGross = toY(Math.max(5000, grossAboveRidge - 800));
+        const ctrlYGross = (yMidGross - (1 - tP) * (1 - tP) * y0 - tP * tP * yEndGross) / (2 * (1 - tP) * tP);
+        const ctrlX = x0 + 0.5 * (xEnd - x0);
+
         // Gross Drift-down
         ctx.strokeStyle = p.accent; ctx.lineWidth = 2.6;
-        ctx.beginPath(); ctx.moveTo(28, toY(35000)); ctx.quadraticCurveTo(px * 0.65, toY(lvlOff + 3800), w - 30, toY(lvlOff + 1800)); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(ctrlX, ctrlYGross, xEnd, yEndGross); ctx.stroke();
 
         // Net Drift-down
         ctx.strokeStyle = okClr ? p.ok : p.bad; ctx.setLineDash([5, 4]); ctx.lineWidth = 2.6;
-        ctx.beginPath(); ctx.moveTo(28, toY(35000)); ctx.quadraticCurveTo(px * 0.65, toY(netAboveRidge + 1800), w - 30, toY(netAboveRidge - 600)); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(ctrlX, ctrlYNet, xEnd, yEndNet); ctx.stroke();
         ctx.setLineDash([]);
 
         ctx.fillStyle = p.accent; ctx.fillText('Gross OEI Path', 44, toY(33500));
         ctx.fillStyle = okClr ? p.ok : p.bad;
-        ctx.fillText('Net Path (Req ≥ 2,000 ft Clear)', px - 20, toY(netAboveRidge) - 10);
+        ctx.fillText('Net Path (Req ≥ 2,000 ft Clear)', px - 20, yMidNet - 10);
       } else {
         // Tab B: Glide IAS & CL bars
         const bx1 = w * 0.28, bx2 = w * 0.64;

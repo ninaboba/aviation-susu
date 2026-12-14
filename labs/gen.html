@@ -2549,8 +2549,19 @@
           ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(rad) * R, cy + Math.sin(rad) * R); ctx.stroke();
         }
 
+        // Rim longitude labels aligned with Grid North (000°/180° vertical axis)
+        ctx.fillStyle = '#94a3b8'; ctx.font = 'bold 10px monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(m5.pole === 'N' ? '180°' : '000°', cx, cy - R - 6);
+        ctx.fillText(m5.pole === 'N' ? '000°' : '180°', cx, cy + R + 12);
+        ctx.textAlign = 'left';
+        ctx.fillText('090°E', cx + R + 6, cy + 3);
+        ctx.textAlign = 'right';
+        ctx.fillText('090°W', cx - R - 6, cy + 3);
+        ctx.textAlign = 'left';
+
         // Observer point & track arrow
-        const lonAng = m5.pole === 'N' ? (90 + m5.lon) : (90 - m5.lon);
+        const lonAng = m5.pole === 'N' ? (90 - m5.lon) : (-90 + m5.lon);
         const radLon = lonAng * Math.PI / 180;
         const px = cx + Math.cos(radLon) * R * 0.55, py = cy + Math.sin(radLon) * R * 0.55;
         ctx.fillStyle = '#fbbf24'; ctx.beginPath(); ctx.arc(px, py, 6, 0, Math.PI * 2); ctx.fill();
@@ -2563,7 +2574,7 @@
         ctx.fillStyle = '#6ee7b7'; ctx.font = 'bold 10px monospace';
         ctx.fillText('Green Vertical Lines = Grid North (000°/180°)', 14, 24);
         ctx.fillStyle = '#38bdf8';
-        ctx.fillText(`${m5.pole} Pole Center (000° Top / 180° Bottom)`, 14, h - 12);
+        ctx.fillText(m5.pole === 'N' ? 'N Pole Center (180° Top / 000° Bottom)' : 'S Pole Center (000° Top / 180° Bottom)', 14, h - 12);
       }
     }
 
@@ -2811,7 +2822,11 @@
         const { ctx, w, h } = p;
         ctx.clearRect(0, 0, w, h);
 
-        const gndY = h - 38, rwyX = w - 48, acX = 56;
+        const gndY = h - 38, rwyX = w - 48;
+        const ftPerNm = 6076 * Math.tan(m7.angle * Math.PI / 180);
+        const todNm = m7.alt / ftPerNm;
+        const maxDistNm = 30;
+        const acX = Math.max(44, rwyX - Math.min(1, todNm / maxDistNm) * (rwyX - 44));
         const acY = gndY - Math.min(h - 90, (m7.alt / 10000) * (h - 90));
         ctx.fillStyle = 'rgba(16,185,129,0.14)'; ctx.fillRect(0, gndY, w, h - gndY);
         ctx.strokeStyle = '#64748b'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(0, gndY); ctx.lineTo(w, gndY); ctx.stroke();
@@ -2820,8 +2835,8 @@
         ctx.beginPath(); ctx.moveTo(acX, acY); ctx.lineTo(rwyX, gndY); ctx.stroke();
         ctx.fillStyle = '#fbbf24'; ctx.beginPath(); ctx.arc(acX, acY, 6, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = '#e2e8f0'; ctx.font = 'bold 11px monospace';
-        ctx.fillText(`Alt: ${m7.alt.toLocaleString()} ft`, acX + 10, acY - 8);
-        ctx.fillText(`Angle: ${m7.angle.toFixed(1)}°`, w * 0.45, gndY - 14);
+        ctx.fillText(`Alt: ${m7.alt.toLocaleString()} ft`, Math.min(w - 130, acX + 10), acY - 8);
+        ctx.fillText(`Angle: ${m7.angle.toFixed(1)}° • TOD: ${todNm.toFixed(1)} NM`, w * 0.36, gndY - 14);
       }
     }
 
