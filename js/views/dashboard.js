@@ -479,7 +479,16 @@
     }
 
     const esc = global.QuizUtils.escapeHtml;
-    const prog = labsApi.getProgress(lab);
+    const isMindmap = lab.tier === 'tier3' || lab.format === 'mindmap';
+    const prog = isMindmap ? null : labsApi.getProgress(lab);
+    const badgeLabel = isMindmap ? 'Mindmap &amp; Quick Ref' : 'Interactive Lab Ready';
+    const titleLine = isMindmap
+      ? `แผนผัง Mindmap + ตารางสรุป 1 หน้า ประจำวิชา ${esc(lab.code)} · ${esc(lab.shortTitle)}`
+      : `บทเรียนจำลองภาพประจำวิชา ${esc(lab.code)} · ${esc(lab.shortTitle)} (${lab.moduleCount} บท)`;
+    const subLine = isMindmap
+      ? esc(lab.subtitle)
+      : `${esc(lab.subtitle)} • <span class="font-mono font-semibold text-accent-ink">Mastery ${prog.doneAll}/${prog.totalAll} (${prog.pct}%)</span>`;
+    const ctaLabel = isMindmap ? 'เปิด Mindmap &amp; สรุป' : 'เปิด Interactive Lab';
 
     box.classList.remove('hidden');
     box.innerHTML = `
@@ -490,12 +499,10 @@
           </div>
           <div class="min-w-0">
             <div class="flex flex-wrap items-center gap-2">
-              <span class="font-mono text-[10px] font-bold uppercase px-1.5 py-0.5 rounded status-accent">Interactive Lab Ready</span>
-              <h2 class="text-xs sm:text-sm font-bold text-ink truncate">บทเรียนจำลองภาพประจำวิชา ${esc(lab.code)} · ${esc(lab.shortTitle)} (${lab.moduleCount} บท)</h2>
+              <span class="font-mono text-[10px] font-bold uppercase px-1.5 py-0.5 rounded status-accent">${badgeLabel}</span>
+              <h2 class="text-xs sm:text-sm font-bold text-ink truncate">${titleLine}</h2>
             </div>
-            <p class="text-[11px] text-ink-secondary mt-0.5 truncate">
-              ${esc(lab.subtitle)} • <span class="font-mono font-semibold text-accent-ink">Mastery ${prog.doneAll}/${prog.totalAll} (${prog.pct}%)</span>
-            </p>
+            <p class="text-[11px] text-ink-secondary mt-0.5 truncate">${subLine}</p>
           </div>
         </div>
         <div class="flex items-center gap-2 shrink-0">
@@ -504,7 +511,7 @@
           </a>
           <a href="${esc(lab.file)}" class="btn-accent px-3.5 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
             <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
-            <span>เปิด Interactive Lab</span>
+            <span>${ctaLabel}</span>
             <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
           </a>
         </div>

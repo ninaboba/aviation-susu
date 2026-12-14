@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>070 • Operational Procedures — Mindmap &amp; Decision Lab</title>
+  <title>070 • Operational Procedures — Visual Mindmap &amp; Quick Reference</title>
   <script>
     (function () {
       try {
@@ -19,1285 +19,306 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="./lab-shell.css">
+  <link rel="stylesheet" href="./mindmap-shell.css">
 </head>
 <body>
-  <a href="#mainContent" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+  <div id="mindmapApp"></div>
 
-  <!-- Inline SVG Symbol Sprite (Zero CDN) -->
-  <svg class="svg-sprite" aria-hidden="true">
-    <symbol id="i-sigma" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7V5H6l6 7-6 7h12v-2"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
-    <symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
-    <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-1.04"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-1.04"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
-    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
-    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
-  </svg>
-
-  <!-- Sticky EFB Header -->
-  <header class="efb-header">
-    <div class="efb-header-inner">
-      <div class="brand">
-        <div class="brand-badge" aria-hidden="true">
-          <svg viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="4" y="2" width="16" height="10" rx="2"/>
-            <path d="M8 7l2.5 2.5L16 4"/>
-          </svg>
-          <span>070</span>
-        </div>
-        <div>
-          <div class="brand-title">070 • OPS Mindmap &amp; Decision Lab</div>
-          <div class="brand-sub">Operational Procedures — Rules, Numbers &amp; Minima</div>
-        </div>
-        <nav class="workspace-switcher" aria-label="สลับโหมดใช้งาน">
-          <a href="../index.html?section=cae_oxford&subject=operational_procedures" class="workspace-tab" data-active="false" title="ไปหน้ากดข้อสอบ 070">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>
-            <span>กดข้อสอบ</span>
-          </a>
-          <a href="../labs.html" class="workspace-tab" data-active="true" title="กลับหน้ารวมเนื้อหา &amp; Labs">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
-            <span>เนื้อหา &amp; Lab</span>
-          </a>
-        </nav>
-      </div>
-
-      <div class="header-actions">
-        <div class="progress-pill" id="globalProgressPill" aria-live="polite">
-          <span class="pill-metric">
-            <span>Missions</span>
-            <strong id="missionCountBadge">0/12</strong>
-            <span class="mini-track" aria-hidden="true"><span class="mini-fill ok" id="missionBarFill"></span></span>
-          </span>
-          <span aria-hidden="true">•</span>
-          <span class="pill-metric">
-            <span>Quiz</span>
-            <strong id="quizCountBadge">0/18</strong>
-            <span class="mini-track" aria-hidden="true"><span class="mini-fill" id="quizBarFill"></span></span>
-          </span>
-        </div>
-        <button class="btn" id="btnOpenFormula" type="button" title="Quick Numbers &amp; Rules Drawer (F)">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>
-          <span>สรุปกฎ &amp; ตัวเลข</span>
-          <span class="kbd-hint">F</span>
-        </button>
-        <button class="btn" id="btnThemeToggle" type="button" title="Toggle Night Deck / Daylight Chart">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sun"/></svg>
-          <span>Daylight</span>
-        </button>
-        <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=operational_procedures" title="ฝึกทำข้อสอบ 070 OPS">
-          <span>ฝึกข้อสอบ 070</span>
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <div class="app-shell">
-    <aside class="sidebar" aria-label="Module Navigation">
-      <div class="mastery-card">
-        <div class="ring-wrap" aria-hidden="true">
-          <svg viewBox="0 0 46 46">
-            <circle class="ring-bg" cx="23" cy="23" r="18"></circle>
-            <circle class="ring-fill" id="masteryRingFill" cx="23" cy="23" r="18" stroke-dasharray="113.1" stroke-dashoffset="113.1"></circle>
-          </svg>
-          <span class="ring-pct" id="masteryPct">0%</span>
-        </div>
-        <div>
-          <div class="mastery-meta-title">070 OPS Mastery</div>
-          <div class="mastery-meta-sub" id="masterySummary">0 / 30 items completed</div>
-        </div>
-      </div>
-
-      <nav class="nav-list" id="sidebarNav" aria-label="Modules"></nav>
-
-      <div class="sidebar-footer">
-        <a class="btn btn-sm" href="../labs.html">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
-          <span>← รวมวิชา &amp; Labs</span>
-        </a>
-        <button class="btn btn-sm" id="btnResetProgress" type="button">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg>
-          <span>รีเซ็ตความคืบหน้า</span>
-        </button>
-      </div>
-    </aside>
-
-    <main id="mainContent" tabindex="-1">
-      <div class="mobile-nav" id="mobileNav" aria-label="Mobile Module Navigation"></div>
-
-      <!-- ==================== MODULE 1 ==================== -->
-      <section class="module-view active" id="mod-1" data-module="1">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 1 • Tier 3 Mindmap</span>
-            <span class="tag tag-neutral" id="m1StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">AOC, Operations Manual (Part A–D), MEL/MMEL &amp; Documents</h1>
-          <p class="mod-lead">ข้อสอบ 070 ออกตรงตัวเรื่อง <strong>Operations Manual ทั้ง 4 ส่วน (A–D)</strong>, ผู้รับรอง <strong>AOC</strong>, ข้อแตกต่างระหว่าง <strong>MMEL</strong> (ผู้ผลิตสร้าง) กับ <strong>MEL</strong> (Operator สร้าง — <em>ห้ามผ่อนปรนกว่า MMEL</em>) และรายชื่อเอกสารบังคับพกบนเครื่องบิน!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><span>Interactive Mindmap: Commercial Air Transport Documentation &amp; MEL</span></div>
-              <div class="card-subtitle">คลิกแต่ละกิ่งบน Mindmap เพื่อเจาะรายละเอียดตัวเลข กฎ และจุดหลอกในข้อสอบ</div>
-            </div>
-            <button class="btn btn-sm" id="m1Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset</span></button>
-          </div>
-
-          <div class="mm-root"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-shield"/></svg><span>CAT Operator Control (ICAO Annex 6 Part I / EU-OPS)</span></div>
-          <div class="tier3-grid">
-            <div class="mm-branches" id="m1Mindmap">
-              <button type="button" class="mm-node active" data-m1-node="om_a">
-                <span class="mm-node-code">OM Part A</span>
-                <span class="mm-node-title">General / Basic</span>
-                <span class="mm-node-sub">นโยบาย FTL, Minima, Search Proc., Crew Duties</span>
-              </button>
-              <button type="button" class="mm-node" data-m1-node="om_b">
-                <span class="mm-node-code">OM Part B</span>
-                <span class="mm-node-title">Aeroplane Operating Matters</span>
-                <span class="mm-node-sub">Type-Specific: Checklists, MEL, Evacuation Drills</span>
-              </button>
-              <button type="button" class="mm-node" data-m1-node="om_c">
-                <span class="mm-node-code">OM Part C</span>
-                <span class="mm-node-title">Route &amp; Aerodrome</span>
-                <span class="mm-node-sub">ข้อมูลเส้นทาง สนามบิน Minima, En-route Comm/Nav</span>
-              </button>
-              <button type="button" class="mm-node" data-m1-node="om_d">
-                <span class="mm-node-code">OM Part D</span>
-                <span class="mm-node-title">Training Syllabus</span>
-                <span class="mm-node-sub">หลักสูตรฝึกอบรมและ Check ของนักบินและลูกเรือ</span>
-              </button>
-              <button type="button" class="mm-node" data-m1-node="aoc">
-                <span class="mm-node-code">AOC Rules</span>
-                <span class="mm-node-title">Air Operator Certificate</span>
-                <span class="mm-node-sub">State of the Operator ออกให้ • เครื่องบินจดทะเบียนรัฐนั้น</span>
-              </button>
-              <button type="button" class="mm-node" data-m1-node="mel">
-                <span class="mm-node-code">MEL vs MMEL</span>
-                <span class="mm-node-title">Minimum Equipment List</span>
-                <span class="mm-node-sub">MMEL (State of Design) vs MEL (Operator)</span>
-              </button>
-            </div>
-
-            <div class="mm-detail-panel" id="m1Detail" aria-live="polite">
-              <div class="mm-detail-head">
-                <span class="mm-detail-title" id="m1DetTitle">Operations Manual — Part A (General / Basic)</span>
-                <span class="dt-badge accent" id="m1DetBadge">OM-A</span>
-              </div>
-              <ul class="mm-detail-list" id="m1DetList"></ul>
-            </div>
-          </div>
-
-          <div class="alert-banner info mt-12" id="m1Banner">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
-            <div class="alert-text">คลิกดูทั้ง OM Part A–D และ MEL/MMEL เพื่อเก็บ Checklist จุดออกสอบครบทุกส่วน!</div>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-1">0/2</span></div>
-            <div class="mission-list" id="missions-1"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-1">0/3</span></div>
-            <div id="quiz-1"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" disabled type="button">← Previous</button>
-          <button class="btn btn-primary" data-goto-mod="2" type="button">Next: M2 Aircraft Approach Categories →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 2 ==================== -->
-      <section class="module-view" id="mod-2" data-module="2">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 2 • Decision Table</span>
-            <span class="tag tag-neutral" id="m2StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">Approach Categories (A–E), Circling Minima &amp; <span class="im">MDH</span> Reference Rule</h1>
-          <p class="mod-lead">กลุ่มเครื่องบินกำหนดจากความเร็ว <strong><span class="im">V<sub>AT</sub> = 1.3 × V<sub>S0</sub></span></strong> (ที่ Maximum Certificated Landing Mass): เลือกกลุ่ม Cat A–E เพื่อดูตารางความเร็วร่อน ความเร็ว Visual/Circling, Min Visibility, Obstacle Clearance และกฎอ้างอิง <strong>MDH vs Threshold (&gt; 2 m below ARP)</strong>!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Interactive Decision Table: Approach &amp; Circling Categories (PANS-OPS / EU-OPS)</span></div>
-              <div class="card-subtitle">เลือก Approach Category และทดสอบระดับ Threshold เทียบกับ ARP</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs" type="button" data-m2-cat="A">Cat A (&lt; 91 kt)</button>
-            <button class="btn btn-xs" type="button" data-m2-cat="B">Cat B (91–120 kt)</button>
-            <button class="btn btn-xs active" type="button" data-m2-cat="C">Cat C (121–140 kt)</button>
-            <button class="btn btn-xs" type="button" data-m2-cat="D">Cat D (141–165 kt)</button>
-            <button class="btn btn-xs" type="button" data-m2-cat="E">Cat E (166–210 kt)</button>
-          </div>
-
-          <div class="dt-wrap mb-12">
-            <table class="dt-table">
-              <thead>
-                <tr>
-                  <th>Cat</th>
-                  <th><span class="im">V<sub>AT</sub></span> Range (kt)</th>
-                  <th>Final App Speed</th>
-                  <th>Circling Max Spd</th>
-                  <th>Circling Min Vis</th>
-                  <th>Circling Min MDH / MOC</th>
-                </tr>
-              </thead>
-              <tbody id="m2TableBody"></tbody>
-            </table>
-          </div>
-
-          <div class="ctrl-row">
-            <div class="ctrl-head"><span>Non-Precision Approach: Threshold Elevation vs Aerodrome Reference Point (ARP)</span><span class="ctrl-val" id="m2MdhVal">Within ±2 m of ARP</span></div>
-            <div class="btn-group">
-              <button class="btn btn-xs active" type="button" data-m2-thr="normal">Within 2 m of ARP → Ref to Aerodrome Elev</button>
-              <button class="btn btn-xs" type="button" data-m2-thr="low">Threshold &gt; 2 m (7 ft) BELOW ARP → Ref to Threshold</button>
-            </div>
-          </div>
-
-          <div class="alert-banner info mt-12" id="m2Banner">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
-            <div class="alert-text">Cat C (Jet ทั่วไป เช่น A320/B737): <span class="im">V<sub>AT</sub></span> 121–140 kt • Circling Max 180 kt • Min Visibility 2,400 m!</div>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-2">0/2</span></div>
-            <div class="mission-list" id="missions-2"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-2">0/3</span></div>
-            <div id="quiz-2"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="1" type="button">← M1 AOC, OM &amp; MEL</button>
-          <button class="btn btn-primary" data-goto-mod="3" type="button">Next: M3 AWO, App Ban &amp; NADP →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 3 ==================== -->
-      <section class="module-view" id="mod-3" data-module="3">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 3 • Decision Flow</span>
-            <span class="tag tag-neutral" id="m3StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">All-Weather Ops (Cat I–III), Approach Ban &amp; Noise Abatement (NADP)</h1>
-          <p class="mod-lead">จำตัวเลขหลักของ <strong>Cat I / II / III</strong> (Decision Height &amp; Min RVR), เงื่อนไข <strong>Approach Ban at 1,000 ft AAL</strong> (ถ้า RVR ต่ำกว่าเกณฑ์หลังผ่าน Outer Marker / 1,000 ft แล้วบินลงต่อได้ถึง DA/MDA!) และข้อแตกต่าง <strong>NADP 1 (Close-in)</strong> vs <strong>NADP 2 (Distant)</strong>!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>Interactive Decision Gate: Approach Ban &amp; Noise Abatement Procedures</span></div>
-              <div class="card-subtitle">ทดลองจำลองกรณี RVR ตกต่ำกว่า Minima ก่อน vs หลัง 1,000 ft AAL และเทียบ NADP 1 กับ NADP 2</div>
-            </div>
-          </div>
-
-          <div class="dt-wrap mb-12">
-            <table class="dt-table">
-              <thead>
-                <tr>
-                  <th>Operation Category</th>
-                  <th>Decision Height (DH)</th>
-                  <th>Minimum RVR</th>
-                  <th>Key Operational Rule</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><span class="dt-badge accent">CAT I</span></td>
-                  <td>Not lower than <strong>200 ft</strong></td>
-                  <td><strong>550 m</strong> (800 m Met Vis)</td>
-                  <td>Visual reference required by DH</td>
-                </tr>
-                <tr>
-                  <td><span class="dt-badge warn">CAT II</span></td>
-                  <td>Lower than 200 ft, ≥ <strong>100 ft</strong></td>
-                  <td><strong>300 m</strong></td>
-                  <td>Requires 3 lights/elements; TDZ + Mid RVR</td>
-                </tr>
-                <tr>
-                  <td><span class="dt-badge ok">CAT III A</span></td>
-                  <td>&lt; <strong>100 ft</strong> (or no DH)</td>
-                  <td>Not less than <strong>200 m</strong> (175 m)</td>
-                  <td>Autoland; Fail-passive min</td>
-                </tr>
-                <tr>
-                  <td><span class="dt-badge ok">CAT III B</span></td>
-                  <td>&lt; <strong>50 ft</strong> (or no DH)</td>
-                  <td>&lt; 200 m, ≥ <strong>75 m</strong> (50 m Rollout)</td>
-                  <td>Fail-operational rollout guidance required</td>
-                </tr>
-                <tr>
-                  <td><span class="dt-badge bad">CAT III C</span></td>
-                  <td>No DH limitation</td>
-                  <td>No RVR limitation (0 m)</td>
-                  <td>Zero visibility taxi guidance (No EU ops)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div class="ph-compare-grid mb-12">
-            <div class="ph-card">
-              <div class="ph-card-title">Approach Ban Gate (EU-OPS)</div>
-              <div class="btn-group mt-6">
-                <button class="btn btn-xs active" type="button" data-m3-ban="above">Above 1,000 ft AAL (RVR &lt; Min)</button>
-                <button class="btn btn-xs" type="button" data-m3-ban="below">Below 1,000 ft AAL / Passed OM</button>
-              </div>
-              <div class="ph-card-desc mt-6" id="m3BanDesc">หาก RVR ต่ำกว่า Minima ขณะ <strong>ยังไม่ผ่าน 1,000 ft AAL (หรือ Outer Marker)</strong>: ห้ามเริ่ม Final Approach (ต้อง Hold หรือ Divert)!</div>
-            </div>
-
-            <div class="ph-card">
-              <div class="ph-card-title">Noise Abatement Departure (NADP)</div>
-              <div class="btn-group mt-6">
-                <button class="btn btn-xs active" type="button" data-m3-nadp="1">NADP 1 (Close-In Noise)</button>
-                <button class="btn btn-xs" type="button" data-m3-nadp="2">NADP 2 (Distant Community)</button>
-              </div>
-              <div class="ph-card-desc mt-6" id="m3NadpDesc"><strong>NADP 1:</strong> ลดกำลังที่ ≥ 800 ft และคง <span class="im">V<sub>2</sub> + 10–20 kt</span> จนถึง <strong>3,000 ft</strong> ค่อยเร่งความเร็วและเก็บ Flap!</div>
-            </div>
-          </div>
-
-          <div class="alert-banner info" id="m3Banner">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
-            <div class="alert-text">Min height สำหรับลดกำลัง Noise Abatement Departure = 500–800 ft (ICAO 800 ft; ในข้อสอบ CAE มักถาม 500 ft สำหรับบาง Procedure หรือ 800 ft ICAO PANS-OPS)</div>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-3">0/2</span></div>
-            <div class="mission-list" id="missions-3"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-3">0/3</span></div>
-            <div id="quiz-3"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="2" type="button">← M2 Approach Categories</button>
-          <button class="btn btn-primary" data-goto-mod="4" type="button">Next: M4 Oxygen Rules &amp; FTL →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 4 ==================== -->
-      <section class="module-view" id="mod-4" data-module="4">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 4 • Decision Table</span>
-            <span class="tag tag-neutral" id="m4StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">Supplemental Oxygen Requirements (Cabin Altitude Matrix)</h1>
-          <p class="mod-lead">ตัวเลขออกซิเจนเป็นจุดที่จำสลับกันบ่อยที่สุดใน 070! เลือกระดับ Cabin Pressure Altitude เพื่อดูตารางข้อกำหนดของ <strong>Flight Crew</strong> (100% ตลอดเวลาเหนือ <strong>13,000 ft</strong> / >30 นาทีที่ 10,000–13,000 ft), <strong>Cabin Crew</strong> และ <strong>Passengers</strong> รวมถึงกฎ Quick-Donning Mask ที่ FL250+!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>Interactive Matrix: Pressurized vs Unpressurized Oxygen Thresholds</span></div>
-              <div class="card-subtitle">คลิกเลือก Cabin Altitude เพื่อไฮไลต์แถวที่ต้องใช้ออกซิเจนและกฎ Emergency Descent</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs" type="button" data-m4-alt="10k">10,000–13,000 ft (&gt;30 min)</button>
-            <button class="btn btn-xs active" type="button" data-m4-alt="13k">Above 13,000 ft</button>
-            <button class="btn btn-xs" type="button" data-m4-alt="14k">14,000–15,000 ft</button>
-            <button class="btn btn-xs" type="button" data-m4-alt="25k">Above FL250 (25,000 ft)</button>
-          </div>
-
-          <div class="dt-wrap mb-12">
-            <table class="dt-table">
-              <thead>
-                <tr>
-                  <th>Cabin Pressure Altitude</th>
-                  <th>Flight Deck Crew</th>
-                  <th>Cabin Crew</th>
-                  <th>Passengers (Supply)</th>
-                </tr>
-              </thead>
-              <tbody id="m4OxyBody"></tbody>
-            </table>
-          </div>
-
-          <div class="alert-banner warn" id="m4Banner">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg>
-            <div class="alert-text">เหนือ Cabin Altitude <strong>13,000 ft</strong>: Flight Crew ทุกคนในห้องนักบินต้องใส่ออกซิเจน <strong>100% ของเวลาที่บิน</strong> และผู้โดยสารต้องมีออกซิเจน <strong>100%</strong>!</div>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-4">0/2</span></div>
-            <div class="mission-list" id="missions-4"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-4">0/3</span></div>
-            <div id="quiz-4"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="3" type="button">← M3 AWO, App Ban &amp; NADP</button>
-          <button class="btn btn-primary" data-goto-mod="5" type="button">Next: M5 Wake Turbulence &amp; De-Icing →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 5 ==================== -->
-      <section class="module-view" id="mod-5" data-module="5">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 5 • Decision Matrix</span>
-            <span class="tag tag-neutral" id="m5StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">Wake Turbulence Separation, Holdover Time (HOT) &amp; Wind Shear</h1>
-          <p class="mod-lead">เลือกลำหน้า (Leader) × ลำหลัง (Follower) เพื่อดูระยะแยกมาตรฐาน ICAO ทั้งแบบ <strong>Radar Distance (4 / 5 / 6 NM)</strong> และ <strong>Time Separation (2 / 3 นาที)</strong> รวมถึงกฎ Anti-Icing Type I–IV และจุดเริ่มนับ <strong>Holdover Time (เริ่มนับเมื่อเริ่มฉีด Final Anti-Icing!)</strong></p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Interactive Matrix: Wake Turbulence &amp; De-Icing Fluids (Type I–IV)</span></div>
-              <div class="card-subtitle">เลือกคู่ Leader/Follower และทดสอบคุณสมบัติของ De-icing / Anti-icing Fluids</div>
-            </div>
-          </div>
-
-          <div class="ph-compare-grid mb-12">
-            <div class="ph-card">
-              <div class="ph-card-title">Wake Leader × Follower Separation</div>
-              <div class="btn-group mt-6">
-                <button class="btn btn-xs active" type="button" data-m5-wake="hl">Heavy (≥136t) → Light (≤7t)</button>
-                <button class="btn btn-xs" type="button" data-m5-wake="hm">Heavy → Medium (7–136t)</button>
-                <button class="btn btn-xs" type="button" data-m5-wake="hh">Heavy → Heavy</button>
-                <button class="btn btn-xs" type="button" data-m5-wake="ml">Medium → Light</button>
-              </div>
-              <div class="ph-card-desc mt-6" id="m5WakeDesc">Radar Separation: <strong>6 NM</strong> • Departure Time (Same/Parallel RWY): <strong>2 min (3 min if intersection/mid-RWY)</strong>!</div>
-            </div>
-
-            <div class="ph-card">
-              <div class="ph-card-title">De-Icing &amp; Anti-Icing Fluid Types</div>
-              <div class="btn-group mt-6">
-                <button class="btn btn-xs active" type="button" data-m5-fluid="t1">Type I (De-Ice Orange)</button>
-                <button class="btn btn-xs" type="button" data-m5-fluid="t2">Type II / IV (Anti-Ice Thick)</button>
-              </div>
-              <div class="ph-card-desc mt-6" id="m5FluidDesc"><strong>Type I (Glycol 80%+):</strong> ใช้ละลายน้ำแข็งอย่างเดียว (De-icing) ความหนืดต่ำ Holdover Time สั้นมาก ต้องฉีดร้อน!</div>
-            </div>
-          </div>
-
-          <div class="dt-wrap">
-            <table class="dt-table">
-              <thead>
-                <tr><th>Category / Rule</th><th>Exact Threshold / Value</th><th>Exam Key Point</th></tr>
-              </thead>
-              <tbody>
-                <tr><td><strong>Heavy (H) / Medium (M) / Light (L)</strong></td><td>H ≥ 136,000 kg • L ≤ 7,000 kg</td><td>Medium อยู่ระหว่าง &gt;7,000 ถึง &lt;136,000 kg</td></tr>
-                <tr><td><strong>Radar Wake Sep (H→H / H→M / H→L / M→L)</strong></td><td><strong>4 NM / 5 NM / 6 NM / 5 NM</strong></td><td>A380 (Super) ตามด้วย L = 8 NM</td></tr>
-                <tr><td><strong>Holdover Time (HOT) Clock Start</strong></td><td><strong>Beginning of FINAL Anti-Icing Step</strong></td><td>เริ่มนับตั้งแต่เริ่มฉีดขั้นสุดท้าย (ไม่ใช่ฉีดเสร็จ!)</td></tr>
-                <tr><td><strong>Microburst / Headwind → Tailwind Shear</strong></td><td>Airspeed drops + Nose drops</td><td>Apply Max TOGA, Pitch up (~15° / Stick Shaker edge), do NOT retract gear/flaps</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-5">0/2</span></div>
-            <div class="mission-list" id="missions-5"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-5">0/3</span></div>
-            <div id="quiz-5"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="4" type="button">← M4 Oxygen Rules</button>
-          <button class="btn btn-primary" data-goto-mod="6" type="button">Next: M6 Fire, Evacuation &amp; DG →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 6 ==================== -->
-      <section class="module-view" id="mod-6" data-module="6">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 6 • Emergency Mindmap</span>
-            <span class="tag tag-neutral" id="m6StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">Fire Extinguishers, Fuel Jettison, 90s Evacuation &amp; Dangerous Goods</h1>
-          <p class="mod-lead">หมวดฉุกเฉินยอดฮิตใน 070: เลือกใช้ถังดับเพลิงให้ถูก <strong>Class A/B/C/D (Water vs Halon vs CO₂)</strong>, กฎการทิ้งเชื้อเพลิง <strong>Fuel Jettison</strong> (อนุญาตให้ใช้ Flap/Gear ปกติ), การอพยพ <strong>90 วินาที (ปิดประตู 50%)</strong> และการส่งข้อมูล <strong>Dangerous Goods (NOTOC)</strong> ให้ผู้บัญชาการ!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Interactive Mindmap: Fire Classes &amp; Emergency SOP Checklist</span></div>
-              <div class="card-subtitle">คลิกเลือกประเภทไฟและหัวข้อฉุกเฉินเพื่อดูข้อห้ามและตัวเลขสำคัญ</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs active" type="button" data-m6-fire="A">Class A (Paper/Wood/Fabric)</button>
-            <button class="btn btn-xs" type="button" data-m6-fire="B">Class B (Flammable Liquids)</button>
-            <button class="btn btn-xs" type="button" data-m6-fire="C">Class C (Electrical / Cockpit)</button>
-            <button class="btn btn-xs" type="button" data-m6-fire="D">Class D (Combustible Metal)</button>
-          </div>
-
-          <div class="dt-wrap mb-12">
-            <table class="dt-table">
-              <thead>
-                <tr><th>Topic / Fire Class</th><th>Correct Agent / Rule</th><th>Prohibition / Exam Trap</th></tr>
-              </thead>
-              <tbody id="m6TableBody"></tbody>
-            </table>
-          </div>
-
-          <div class="mm-branches" id="m6SopCards">
-            <button type="button" class="mm-node active" data-m6-sop="evac">
-              <span class="mm-node-code">90-Second Rule</span>
-              <span class="mm-node-title">Emergency Evacuation Demo</span>
-              <span class="mm-node-sub">ต้องอพยพทั้งหมดภายใน ≤ 90 วินาที โดยปิดทางออก 50% (ที่ด้านเดียวหรือสลับฝั่ง)</span>
-            </button>
-            <button type="button" class="mm-node" data-m6-sop="notoc">
-              <span class="mm-node-code">ICAO Annex 18</span>
-              <span class="mm-node-title">Dangerous Goods (NOTOC)</span>
-              <span class="mm-node-sub">Operator ต้องมอบข้อมูลเขียน (NOTOC) ให้ Commander ล่วงหน้าก่อนออกบิน</span>
-            </button>
-          </div>
-
-          <div class="alert-banner info mt-12" id="m6Banner">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
-            <div class="alert-text">ห้ามใช้น้ำ (Water) ดับไฟ Class B (เชื้อเพลิง) หรือ Class C (ไฟฟ้า) — ในห้องนักบินใช้ Halon (BCF) เพื่อไม่ให้ทำลายอุปกรณ์และไม่เป็นพิษรุนแรงเท่า CO₂!</div>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-6">0/2</span></div>
-            <div class="mission-list" id="missions-6"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-6">0/3</span></div>
-            <div id="quiz-6"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="5" type="button">← M5 Wake Turbulence &amp; De-Icing</button>
-          <div class="btn-group">
-            <a class="btn" href="../labs.html">← รวมวิชา &amp; Labs</a>
-            <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=operational_procedures">
-              <span>ไปฝึกข้อสอบ 070 OPS (254 ข้อ)</span>
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-  </div>
-
-  <!-- Quick-Reference Rules & Numbers Drawer -->
-  <div class="drawer-backdrop" id="formulaDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
-    <div class="drawer-panel">
-      <div class="drawer-head">
-        <div class="card-title-row" id="drawerTitle">
-          <svg class="icon" aria-hidden="true"><use href="#i-sigma"/></svg>
-          <span>070 OPS Key Numbers &amp; Rules</span>
-        </div>
-        <button class="btn btn-sm" id="btnCloseFormula" type="button" aria-label="ปิดหน้าต่างสรุปกฎ">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-x"/></svg>
-          <span>ปิด</span>
-        </button>
-      </div>
-
-      <div class="drawer-filters" role="group" aria-label="Filter rules by topic">
-        <button class="btn btn-sm active" type="button" data-drawer-cat="all">All</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="reg">OM &amp; MEL</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="minima">Cats &amp; AWO</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="hazards">Oxygen &amp; Wake</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="emerg">Fire &amp; Evac</button>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="reg">
-        <h4>1. AOC, Operations Manual (A–D) &amp; MEL</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>OM-A:</strong> General/FTL/Minima • <strong>OM-B:</strong> Type Ops/Checklists/Evac • <strong>OM-C:</strong> Routes/Aerodromes • <strong>OM-D:</strong> Training</div>
-        </div>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>MMEL</strong> = Manufacturer/State of Design • <strong>MEL</strong> = Operator (ห้ามผ่อนปรนกว่า MMEL) • <strong>AOC</strong> = State of Operator</div>
-        </div>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="minima">
-        <h4>2. Approach Categories, Cat I–III &amp; NADP</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>Cat A–E (<span class="im">V<sub>AT</sub></span>):</strong> &lt;91 / 91–120 / 121–140 / 141–165 / 166–210 kt • MDH ref Threshold if &gt;2 m below ARP</div>
-        </div>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>Cat I:</strong> 200 ft / 550 m • <strong>Cat II:</strong> 100 ft / 300 m • <strong>Cat III A/B:</strong> &lt;100/50 ft, ≥200/75 m • <strong>NADP:</strong> Min red. 500–800 ft</div>
-        </div>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="hazards">
-        <h4>3. Oxygen, Wake Turbulence &amp; Holdover Time</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>Oxygen Pressurized:</strong> &gt;13,000 ft Flight Crew 100% time &amp; 100% Pax • 10k–13k ft (&gt;30 min) Crew 100%, 10% Pax • &gt;FL250 Quick-donning</div>
-        </div>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>Wake Radar:</strong> H→L 6 NM, H→M 5 NM, H→H 4 NM, M→L 5 NM • <strong>HOT Starts:</strong> Beginning of final anti-icing</div>
-        </div>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="emerg">
-        <h4>4. Fire Classes, Fuel Jettison, Evac &amp; DG</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>Fire:</strong> Class A (Water/Halon), Class B/C (Halon/BCF, NEVER Water) • <strong>Evac:</strong> ≤90s w/ 50% exits • <strong>Jettison:</strong> Normal flaps/gear OK</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="toast-box" id="toastBox" role="status" aria-live="polite">
-    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg>
-    <span id="toastText"></span>
-  </div>
-
-  <script src="./lab-shell.js"></script>
+  <script src="./mindmap-shell.js"></script>
   <script>
-  (() => {
-    'use strict';
+    (function () {
+      'use strict';
 
-    const { im, setBanner } = window.ATPLLabShell;
-
-    const MODULES_META = [
-      { id: 1, part: 1, short: 'AOC, OM & MEL', sub: 'Mindmap • Part A–D, MMEL' },
-      { id: 2, part: 1, short: 'Approach Categories', sub: 'Decision Table • A–E, MDH' },
-      { id: 3, part: 1, short: 'AWO, Ban & NADP', sub: 'Cat I–III • 1,000 ft Gate' },
-      { id: 4, part: 2, short: 'Oxygen Rules', sub: 'Matrix • 10k / 13k / FL250' },
-      { id: 5, part: 2, short: 'Wake, HOT & Shear', sub: '6 NM / Type I–IV' },
-      { id: 6, part: 2, short: 'Fire, Evac & DG', sub: '90s Demo • NOTOC • Halon' }
-    ];
-
-    const MISSIONS = {
-      1: [
-        {
-          id: 'm1_om_parts',
-          title: 'ภารกิจ 1.1: สำรวจโครงสร้าง Operations Manual Part A–D',
-          desc: 'คลิกเปิดดูโหนด OM Part A, OM Part B, OM Part C และ OM Part D บน Mindmap ให้ครบทั้ง 4 ส่วน',
-          aha: 'สำเร็จ! จำง่ายๆ: A = นโยบายทั่วไป (FTL/Minima), B = เฉพาะแบบเครื่องบิน (Checklist/Evac), C = เส้นทาง/สนามบิน, D = การฝึกอบรม!'
+      window.__opsMindmap = window.ATPLMindmap.mount({
+        code: '070',
+        title: 'Operational Procedures',
+        subtitle: 'ICAO Annex 6 & EU-OPS • Visual Mindmap + 1-Page Quick Reference',
+        examHref: '../index.html?section=cae_oxford&subject=operational_procedures',
+        exportName: '070-OPS-Mindmap',
+        defaultExpandDepth: 2,
+        tree: {
+          id: 'root',
+          label: '070 • Operational Procedures',
+          sub: 'ICAO Annex 6 Part I • กฎการปฏิบัติการ & ตัวเลขทองคำ',
+          children: [
+            {
+              id: 'b_docs',
+              color: 'cyan',
+              badge: 'DOCUMENTS & MEL',
+              label: '1. OM Part A–D, AOC & MEL/MMEL',
+              sub: 'คู่มือปฏิบัติการ ใบรับรอง & เอกสารบนเครื่อง',
+              children: [
+                {
+                  label: 'Operations Manual (OM)',
+                  sub: 'แบ่ง 4 ส่วน (A–D) ของ Operator',
+                  children: [
+                    { label: 'OM-A: General / Basic', sub: 'นโยบายทั่วไป (ไม่เจาะจงแบบเครื่องบิน): FTL, Minima, Weather, Oxygen, Search SOP', badge: 'NON-TYPE' },
+                    { label: 'OM-B: Aeroplane Operating', sub: 'เฉพาะแบบเครื่องบิน: Checklists, Performance, MEL, Emergency Evac Drills (Sec 11)', trap: true, badge: 'TYPE-SPECIFIC' },
+                    { label: 'OM-C: Route & Aerodrome', sub: 'เส้นทางบิน ความถี่ Min Altitudes, Runway distances และ Minima สนามบิน' },
+                    { label: 'OM-D: Training', sub: 'หลักสูตรฝึกอบรม Type Rating, OPC/LPC, Cabin Safety & DG (ทบทวนทุก 24 เดือน)' }
+                  ]
+                },
+                {
+                  label: 'AOC & Leasing',
+                  sub: 'State of the Operator เป็นผู้ออก',
+                  children: [
+                    { label: 'Air Operator Certificate (AOC)', sub: 'รับรองสมรรถนะ Operator โดย State of the Operator และต้องดูแลความปลอดภัยการบิน' },
+                    { label: 'Article 83 bis', sub: 'โอนหน้าที่กำกับดูแล (State of Registry ↔ State of Operator) เมื่อทำ Dry/Wet Lease' }
+                  ]
+                },
+                {
+                  label: 'MMEL vs MEL',
+                  sub: 'กติกาอุปกรณ์เสียก่อนบิน',
+                  trap: true,
+                  children: [
+                    { label: 'MMEL', sub: 'ผู้ผลิตจัดทำ + รับรองโดย State of Design (ฐานอ้างอิงสูงสุด)' },
+                    { label: 'MEL', sub: 'Operator จัดทำ + State of Operator อนุมัติ — ห้ามผ่อนปรนกว่า (Less Restrictive) MMEL เด็ดขาด!', trap: true },
+                    { label: 'Rectification Intervals', sub: 'Cat A (ตามระบุ) • Cat B (3 วัน) • Cat C (10 วัน) • Cat D (120 วัน)', badge: 'A / 3 / 10 / 120' }
+                  ]
+                },
+                {
+                  label: 'เอกสารบังคับพกบนเครื่อง',
+                  sub: 'CofR, CofA, Radio License, AOC (copy), Noise Cert, Journey Log, OM-A/B, MEL, pax/cargo manifest'
+                }
+              ]
+            },
+            {
+              id: 'b_cat',
+              color: 'indigo',
+              badge: 'PANS-OPS',
+              label: '2. Approach Categories & MDH',
+              sub: 'VAT = 1.3 × VS0 (MLW) • Circling & Threshold',
+              children: [
+                {
+                  label: 'วิธีคำนวณ VAT',
+                  sub: 'VAT = 1.3 × VS0 หรือ 1.23 × VS1G ที่ Maximum Landing Mass',
+                  trap: true
+                },
+                {
+                  label: 'Cat A / B / C / D / E',
+                  sub: 'ความเร็ว Max Circling & Visibility ขั้นต่ำ',
+                  children: [
+                    { label: 'Cat A (< 91 kt)', sub: 'Circling Max 100 kt • Min Vis 1,500 m • Circling MDH 400 ft (MOC 295 ft)' },
+                    { label: 'Cat B (91–120 kt)', sub: 'Circling Max 135 kt • Min Vis 1,600 m • Circling MDH 500 ft (MOC 295 ft)' },
+                    { label: 'Cat C (121–140 kt)', sub: 'Circling Max 180 kt • Min Vis 2,400 m • Circling MDH 600 ft (MOC 394 ft)' },
+                    { label: 'Cat D (141–165 kt)', sub: 'Circling Max 205 kt • Min Vis 3,600 m • Circling MDH 700 ft (MOC 394 ft)' },
+                    { label: 'Cat E (166–210 kt)', sub: 'Circling Max 240 kt • Vis ตามรัฐ • Circling MDH 800 ft (MOC 492 ft)' }
+                  ]
+                },
+                {
+                  label: 'MDH Reference Datum',
+                  sub: 'Threshold ต่ำกว่า ARP > 2 m (7 ft) → อ้างอิง Threshold (ไม่เช่นนั้นอ้าง ARP)',
+                  trap: true
+                }
+              ]
+            },
+            {
+              id: 'b_awo',
+              color: 'emerald',
+              badge: 'AWO & NADP',
+              label: '3. CAT I–III, Approach Ban & NADP',
+              sub: 'All-Weather Operations • RVR 550/300/200/75 m',
+              children: [
+                {
+                  label: 'CAT I – IIIC Minima',
+                  sub: 'DH และ RVR ตามลำดับ',
+                  children: [
+                    { label: 'CAT I', sub: 'DH ≥ 200 ft • RVR ≥ 550 m (หรือ Vis ≥ 800 m)' },
+                    { label: 'CAT II', sub: 'DH 100–199 ft • RVR ≥ 300 m (Cat D ≥ 350 m หากไม่ใช้ Autoland)' },
+                    { label: 'CAT IIIA', sub: 'DH < 100 ft (หรือ No DH) • RVR ≥ 200 m (175 m ในบางรัฐ)' },
+                    { label: 'CAT IIIB / IIIC', sub: 'IIIB: DH < 50 ft • RVR ≥ 75 m (50 m) | IIIC: No DH / No RVR (0/0)' }
+                  ]
+                },
+                {
+                  label: 'Approach Ban (1,000 ft / OM)',
+                  sub: 'เกณฑ์ห้ามบินต่อเมื่อ RVR ต่ำกว่า Minima',
+                  trap: true,
+                  children: [
+                    { label: 'ยังไม่ผ่าน 1,000 ft AAL หรือ OM', sub: 'ห้ามเริ่ม/บินต่อ Final Approach เด็ดขาด (ต้อง Hold หรือ Divert)' },
+                    { label: 'ผ่าน 1,000 ft AAL / OM แล้ว', sub: 'บินต่อไปจนถึง DA/MDA ได้ หากเห็น Visual Ref ที่ DA/MDA จึงลงจอดได้' }
+                  ]
+                },
+                {
+                  label: 'Noise Abatement (NADP)',
+                  sub: 'ลดกำลังขับขั้นต่ำ 800 ft AAL',
+                  children: [
+                    { label: 'NADP 1 (Close-In)', sub: 'ลดเสียงใกล้สนามบิน: ไต่ V2+10..20 ถึง 3,000 ft ค่อยเร่งและเก็บ Flap' },
+                    { label: 'NADP 2 (Distant)', sub: 'ลดเสียงชุมชนระยะไกล: เร่งเก็บ Flap ที่ ~800 ft ก่อนไต่ยาว' }
+                  ]
+                }
+              ]
+            },
+            {
+              id: 'b_oxy',
+              color: 'amber',
+              badge: 'OXYGEN MATRIX',
+              label: '4. Oxygen Rules (Cabin Altitude)',
+              sub: '10k–13k (30 min) • >13k (100%) • FL250 (5s Mask)',
+              children: [
+                { label: '10,000–13,000 ft (> 30 นาที)', sub: 'Flight/Cabin Crew 100% หลัง 30 นาที • ผู้โดยสาร 10% ช่วงเวลาที่เกิน 30 นาที' },
+                { label: 'Above 13,000 ft', sub: 'Flight Deck & Cabin Crew 100% ตลอดเวลา • Pax 100% (> 13k–15k ตามกฎ EU-OPS/ICAO)', trap: true },
+                { label: 'Above FL250 (25,000 ft)', sub: 'นักบินต้องมี Quick-Donning Mask สวมมือเดียวได้ใน ≤ 5 วินาที + สำรองผู้โดยสาร ≥ 10 นาที', badge: '≤ 5 SEC', trap: true },
+                { label: 'Above FL410', sub: 'นักบินที่ทำหน้าที่ต้องสวม/ใช้ออกซิเจน หรือเมื่อมีนักบินในห้อง 1 คน (> FL250 หากลุกออก 1 คน ต้องสวม)' }
+              ]
+            },
+            {
+              id: 'b_haz',
+              color: 'rose',
+              badge: 'WAKE • ICE • SHEAR',
+              label: '5. Wake, De-Icing & Windshear',
+              sub: '4–8 NM • HOT • Microburst Recovery',
+              children: [
+                {
+                  label: 'Wake Turbulence Separation',
+                  sub: 'Light ≤ 7t • Medium 7–136t • Heavy ≥ 136t',
+                  children: [
+                    { label: 'Radar Minima', sub: 'H→H = 4 NM • H→M = 5 NM • H→L = 6 NM • M→L = 5 NM • Super→L = 8 NM', badge: '4 / 5 / 6 NM' },
+                    { label: 'Non-Radar Departure Time', sub: 'H/M→L (หรือ H/M ที่ตามหลัง H) = 2 นาที (3 นาที ถ้าออกกลางรันเวย์/ทางแยก)', trap: true }
+                  ]
+                },
+                {
+                  label: 'De-Icing & Anti-Icing (HOT)',
+                  sub: 'Type I vs Type II/IV & เวลานับ',
+                  children: [
+                    { label: 'Type I (สีส้ม / บาง)', sub: 'ฉีดร้อนละลายน้ำแข็งเดิม HOT สั้นมาก (1–15 นาที)' },
+                    { label: 'Type II / IV (หนืด)', sub: 'ป้องกันน้ำแข็งเกาะซ้ำ (Anti-Icing) สะบัดหลุดที่ VR ≥ 100 kt' },
+                    { label: 'กฎนับ Holdover Time (HOT)', sub: 'เริ่มนับจาก "จุดเริ่มต้นของการฉีดน้ำยาขั้นสุดท้าย" (Step 2 Start)!', trap: true }
+                  ]
+                },
+                {
+                  label: 'Windshear / Microburst',
+                  sub: 'Headwind หาย / Tailwind เพิ่ม → IAS ตก + ร่วงใต้ GS: TOGA + Pitch Up ทันที ห้ามเก็บ Gear/Flaps!'
+                }
+              ]
+            },
+            {
+              id: 'b_emerg',
+              color: 'violet',
+              badge: 'FIRE • EVAC • DG',
+              label: '6. Fire, 90s Evac, Jettison & DG',
+              sub: 'Halon BCF • Evac 50% Exits • NOTOC',
+              children: [
+                {
+                  label: 'Fire Classes (A/B/C/D)',
+                  sub: 'สารดับเพลิงที่ห้ามใช้และมาตรฐานห้องนักบิน',
+                  children: [
+                    { label: 'Class A (ของแข็ง: กระดาษ/ผ้า)', sub: 'Water, Halon, Dry Chem (น้ำดีสุดใน Cabin เพื่อ Cooling)' },
+                    { label: 'Class B (เชื้อเพลิง/น้ำมัน)', sub: 'Halon, CO2, Foam, Powder — ห้ามใช้น้ำเด็ดขาด!' },
+                    { label: 'Class C (ไฟฟ้า / Avionics)', sub: 'Halon 1211 (BCF) เป็นหลัก (หรือ CO2) — ห้ามใช้น้ำ!', badge: 'FLIGHT DECK' },
+                    { label: 'Class D (โลหะ: ล้อแมกนีเซียม)', sub: 'Special Dry Powder (ห้ามใช้น้ำหรือ CO2 เด็ดขาด!)' }
+                  ]
+                },
+                { label: '90-Second Evac Demo', sub: 'ต้องอพยพหมดลำ ≤ 90 วินาที โดยปิดทางออก 50% ของทั้งหมด', trap: true, badge: '≤ 90 SEC' },
+                { label: 'Fuel Jettison Rules', sub: 'ระหว่างปล่อยน้ำมันทิ้งสามารถใช้ Flaps / Gear / Speedbrake ได้ปกติ!', trap: true },
+                { label: 'Dangerous Goods (Annex 18)', sub: 'Operator ต้องส่งมอบเอกสาร NOTOC ให้ Commander (PIC) ก่อนบินเสมอ + ทบทวนหลักสูตรทุก 24 เดือน' }
+              ]
+            }
+          ]
         },
-        {
-          id: 'm1_mel_mmel',
-          title: 'ภารกิจ 1.2: ตรวจเงื่อนไข AOC และ MEL vs MMEL',
-          desc: 'คลิกเปิดดูทั้งโหนด AOC Rules และ MEL vs MMEL บน Mindmap เพื่อแยกผู้ออกเอกสารให้ชัดเจน',
-          aha: 'สำเร็จ! MMEL สร้างโดยผู้ผลิต/State of Design ส่วน MEL สร้างโดย Operator และต้องเข้มงวดเท่ากับหรือมากกว่า MMEL เสมอ!'
-        }
-      ],
-      2: [
-        {
-          id: 'm2_cat_table',
-          title: 'ภารกิจ 2.1: เทียบความเร็วและ Min Visibility ของ Cat B และ Cat D',
-          desc: 'คลิกดูตาราง Cat B (91–120 kt) และ Cat D (141–165 kt) เพื่อสังเกต Visual/Circling Visibility ที่เพิ่มขึ้น',
-          aha: 'สำเร็จ! Cat A (<91), B (91–120), C (121–140), D (141–165), E (166–210 kt) โดย Circling Vis สูงขึ้นตามขนาดและวงเลี้ยวเครื่องบิน!'
-        },
-        {
-          id: 'm2_mdh_rule',
-          title: 'ภารกิจ 2.2: ทดสอบกฎอ้างอิง MDH กับ Threshold > 2 m below ARP',
-          desc: 'สลับปุ่ม Threshold Elevation เป็น "> 2 m (7 ft) BELOW ARP" เพื่อตรวจการเปลี่ยนจุดอ้างอิงความสูง MDH',
-          aha: 'สำเร็จ! ปกติ Non-Precision MDH อ้างอิง Aerodrome Elevation ยกเว้น Threshold อยู่ต่ำกว่า ARP เกิน 2 เมตร (7 ft) ต้องอ้างอิง Threshold!'
-        }
-      ],
-      3: [
-        {
-          id: 'm3_app_ban',
-          title: 'ภารกิจ 3.1: ทดสอบ Approach Ban ทั้ง Above และ Below 1,000 ft AAL',
-          desc: 'คลิกเปรียบเทียบประตู Approach Ban ทั้ง "Above 1,000 ft AAL" และ "Below 1,000 ft AAL / Passed OM"',
-          aha: 'สำเร็จ! หากผ่าน 1,000 ft AAL (หรือ Outer Marker) ไปแล้วแม้อากาศแย่ลงต่ำกว่า RVR Minima ก็ยังลงต่อถึง DA/MDA ได้!'
-        },
-        {
-          id: 'm3_nadp',
-          title: 'ภารกิจ 3.2: เปรียบเทียบ NADP 1 (Close-In) vs NADP 2 (Distant)',
-          desc: 'คลิกสลับปุ่ม NADP 1 กับ NADP 2 เพื่อดูความแตกต่างของลำดับการเร่งความเร็วและเก็บ Flap ที่ 3,000 ft',
-          aha: 'สำเร็จ! NADP 1 เร่ง/เก็บ Flap หลัง 3,000 ft (ลดเสียงใกล้สนามบิน) ส่วน NADP 2 เก็บ Flap ก่อนแล้วลดเสียงชุมชนที่อยู่ไกลออกไป!'
-        }
-      ],
-      4: [
-        {
-          id: 'm4_oxy_13k',
-          title: 'ภารกิจ 4.1: ตรวจเกณฑ์ 10,000–13,000 ft (>30 min) vs Above 13,000 ft',
-          desc: 'คลิกเปรียบเทียบปุ่ม Cabin Altitude "10,000–13,000 ft (>30 min)" และ "Above 13,000 ft"',
-          aha: 'สำเร็จ! ช่วง 10k–13k เกิน 30 นาทีใช้ผู้โดยสารแค่ 10%, แต่เหนือ 13,000 ft ทั้ง Flight Crew และผู้โดยสารต้องมีออกซิเจน 100% ตลอดเวลา!'
-        },
-        {
-          id: 'm4_oxy_25k',
-          title: 'ภารกิจ 4.2: ตรวจกฎ Quick-Donning Mask ที่ Above FL250',
-          desc: 'คลิกเลือก "Above FL250 (25,000 ft)" เพื่อตรวจเงื่อนไข Emergency Descent และ Quick-Donning Mask',
-          aha: 'สำเร็จ! เหนือ 25,000 ft นักบินต้องมี Quick-Donning Mask ที่สวมด้วยมือเดียวได้ภายใน 5 วินาที และลูกเรือต้องสวม/พกออกซิเจนตามข้อกำหนด!'
-        }
-      ],
-      5: [
-        {
-          id: 'm5_wake_hl',
-          title: 'ภารกิจ 5.1: ตรวจระยะ Wake Turbulence Heavy → Light (6 NM)',
-          desc: 'คลิกทดสอบคู่ "Heavy → Light" และ "Heavy → Medium" เพื่อเปรียบเทียบระยะแยก 6 NM vs 5 NM',
-          aha: 'สำเร็จ! H→L = 6 NM (เวลา 2/3 นาที), H→M = 5 NM, H→H = 4 NM, M→L = 5 NM!'
-        },
-        {
-          id: 'm5_hot_fluid',
-          title: 'ภารกิจ 5.2: เปรียบเทียบ De-icing Type I กับ Anti-icing Type II/IV',
-          desc: 'คลิกสลับระหว่าง Type I และ Type II/IV เพื่อดูหน้าที่ จุดเริ่มนับ Holdover Time และผลต่อการทำความสะอาดปีก',
-          aha: 'สำเร็จ! Type I ใช้ฉีดละลายน้ำแข็ง (HOT สั้น), Type II/IV ใช้ป้องกันน้ำแข็งเกาะซ้ำ (HOT ยาวนาน) และเวลา HOT เริ่มนับตั้งแต่เริ่มฉีดขั้นสุดท้าย!'
-        }
-      ],
-      6: [
-        {
-          id: 'm6_fire_matrix',
-          title: 'ภารกิจ 6.1: เลือกสารดับเพลิงให้ถูก Class B และ Class C',
-          desc: 'คลิกดูตาราง Class B (Flammable Liquids) และ Class C (Electrical) เพื่อยืนยันสารดับเพลิงในห้องนักบิน',
-          aha: 'สำเร็จ! ห้ามใช้น้ำกับไฟ Class B และ Class C; ในห้องนักบินใช้ Halon (BCF) เพราะดับไฟไฟฟ้าได้ดีและไม่กัดกร่อนระบบ Avionics!'
-        },
-        {
-          id: 'm6_evac_notoc',
-          title: 'ภารกิจ 6.2: ทบทวนเกณฑ์ 90-Second Evacuation & NOTOC',
-          desc: 'คลิกเปิดดูทั้งการ์ด 90-Second Rule และ Dangerous Goods (NOTOC)',
-          aha: 'สำเร็จ! เครื่องบินต้องอพยพหมดภายใน 90 วินาทีโดยปิดทางออกครึ่งหนึ่ง (50%), และ Commander ต้องได้รับข้อมูล Dangerous Goods เป็นลายลักษณ์อักษร (NOTOC)!'
-        }
-      ]
-    };
-
-    const QUIZZES = {
-      1: [
-        {
-          id: 'q1_1',
-          prompt: '1. รายละเอียดการฝึกซ้อมและข้อกำหนดการอพยพฉุกเฉิน (Emergency Evacuation Drills) และ MEL ประจำแบบเครื่องบิน บรรจุอยู่ใน Operations Manual ส่วนใด?',
-          options: [
-            'A. OM Part A (General/Basic)',
-            'B. OM Part B (Aeroplane Operating Matters)',
-            'C. OM Part C (Route and Aerodrome Instructions)'
-          ],
-          answer: 1,
-          exp: 'OM Part B เกี่ยวข้องกับเครื่องบินเฉพาะแบบ เช่น Checklists, Limitations, Performance, MEL และ Emergency Evacuation Drills'
-        },
-        {
-          id: 'q1_2',
-          prompt: '2. ข้อใดกล่าวถูกต้องเกี่ยวกับการออกใบรับรองผู้ดำเนินการเดินอากาศ (AOC) และความสัมพันธ์ระหว่าง MEL กับ MMEL?',
-          options: [
-            'A. รัฐเจ้าของสนามบินปลายทางออก AOC และ MEL ผ่อนปรนกว่า MMEL ได้',
-            'B. รัฐของ Operator (State of the Operator) ออก AOC ให้ โดยเครื่องบินมักจดทะเบียนในรัฐนั้น และ MEL ห้ามผ่อนปรนกว่า MMEL',
-            'C. ผู้ผลิตเครื่องบินเป็นผู้ออก MEL ให้สายการบินทั้งหมดโดยตรง'
-          ],
-          answer: 1,
-          exp: 'AOC ออกโดย State of the Operator และ MEL ที่สายการบินจัดทำขึ้นจะต้องไม่ผ่อนปรน (less restrictive) ไปกว่า MMEL ที่ผู้ผลิตกำหนด'
-        },
-        {
-          id: 'q1_3',
-          prompt: '3. เอกสารใดต่อไปนี้ต้องพกติดเครื่องบิน (Documents to be carried) ในทุกเที่ยวบิน Commercial Air Transport?',
-          options: [
-            'A. ส่วนที่เกี่ยวข้องของ Operations Manual (OM), AFM, Certificate of Registration, CoA, AOC, Noise Cert และ Journey Log',
-            'B. เฉพาะ Flight Plan และใบอนุญาตนักบินเท่านั้น',
-            'C. ใบเสร็จน้ำมันเชื้อเพลิงย้อนหลัง 30 วัน'
-          ],
-          answer: 0,
-          exp: 'ทุกเที่ยวบินต้องมี AFM, ส่วนที่เกี่ยวข้องของ Operations Manual, CoR, CoA, AOC, Radio Licence, Noise Cert, Crew Licences, Journey Log และ Loadsheet'
-        }
-      ],
-      2: [
-        {
-          id: 'q2_1',
-          prompt: `1. เครื่องบิน Category B มีช่วงความเร็ว ${im('V<sub>AT</sub>')} อยู่ที่เท่าใด และ Circling Minimum Visibility ของ Category A คือเท่าใด?`,
-          options: [
-            'A. Cat B = 91–120 kt • Cat A Circling Min Vis = 1,500 m',
-            'B. Cat B = 121–140 kt • Cat A Circling Min Vis = 2,400 m',
-            'C. Cat B = 141–165 kt • Cat A Circling Min Vis = 800 m'
-          ],
-          answer: 0,
-          exp: 'Cat A (<91 kt) = 1,500 m, Cat B (91–120 kt) = 1,600 m, Cat C (121–140 kt) = 2,400 m, Cat D (141–165 kt) = 3,600 m'
-        },
-        {
-          id: 'q2_2',
-          prompt: '2. เครื่องบินที่มี Maximum Certificated Take-Off Mass = 138,000 kg จัดอยู่ใน ICAO Wake Turbulence Category ใด และ Approach Cat คิดจากความเร็วใด?',
-          options: [
-            `A. Wake Category Medium • Approach Cat คิดจาก ${im('V<sub>1</sub>')}`,
-            `B. Wake Category Heavy (≥ 136,000 kg) • Approach Cat คิดจาก ${im('V<sub>AT</sub> = 1.3 × V<sub>S0</sub>')} ที่ Max Landing Mass`,
-            'C. Wake Category Light • Approach Cat คิดจาก Cruise Mach'
-          ],
-          answer: 1,
-          exp: `ICAO Wake Category: Heavy ≥ 136,000 kg (ดังนั้น 138,000 kg คือ Heavy); ส่วน Approach Cat (A–E) คิดจาก ${im('V<sub>AT</sub> = 1.3 × V<sub>S0</sub>')} ที่ Max Landing Mass`
-        },
-        {
-          id: 'q2_3',
-          prompt: '3. เมื่อใดจึงจะอ้างอิงค่า Minimum Descent Height (MDH) ของ Non-Precision Approach กับ "Threshold Elevation" แทน Aerodrome Elevation (ARP)?',
-          options: [
-            'A. เมื่อ Threshold อยู่ต่ำกว่า ARP มากกว่า 2 เมตร (7 ft)',
-            'B. เมื่อ Threshold อยู่สูงกว่า ARP เกิน 1 เมตร',
-            'C. อ้างอิง Threshold เฉพาะ Cat III เท่านั้น'
-          ],
-          answer: 0,
-          exp: 'หากหัวทางวิ่ง (Threshold) อยู่ต่ำกว่า Aerodrome Elevation (ARP) เกิน 2 m (7 ft) ต้องอ้างอิง MDH จาก Threshold Elevation!'
-        }
-      ],
-      3: [
-        {
-          id: 'q3_1',
-          prompt: '1. ขณะเครื่องบินกำลังทำ Instrument Approach แล้วหอแจ้ง RVR ตกต่ำกว่า Minima ต้องปฏิบัติอย่างไรตามกฎ Approach Ban (EU-OPS)?',
-          options: [
-            'A. ต้อง Go-Around ทันทีแม้จะเหลือความสูง 150 ft',
-            'B. หากยังไม่ผ่าน 1,000 ft AAL (หรือ Outer Marker) ต้องยกเลิก/ไม่เริ่ม Final Approach; แต่หากผ่าน 1,000 ft AAL ไปแล้ว บินลงต่อได้ถึง DA/MDA',
-            'C. ไม่ต้องสนใจค่า RVR ถ้าเห็นไฟรันเวย์บน PFD'
-          ],
-          answer: 1,
-          exp: 'EU-OPS Approach Ban: ห้ามบินผ่าน 1,000 ft AAL (หรือ Outer Marker) หาก RVR < Minima แต่ถ้าผ่านจุดนี้ไปแล้วก่อนได้รับรายงาน RVR ต่ำ ลงต่อถึง DA/MDA ได้'
-        },
-        {
-          id: 'q3_2',
-          prompt: '2. ค่า Decision Height (DH) และ Minimum RVR ของ CAT I และ CAT II ตามมาตรฐานคือข้อใด?',
-          options: [
-            'A. CAT I: DH ≥ 200 ft, RVR ≥ 550 m • CAT II: DH ≥ 100 ft (< 200 ft), RVR ≥ 300 m',
-            'B. CAT I: DH 100 ft, RVR 300 m • CAT II: DH 50 ft, RVR 75 m',
-            'C. CAT I: DH 500 ft, RVR 1,500 m • CAT II: DH 200 ft, RVR 550 m'
-          ],
-          answer: 0,
-          exp: 'CAT I (≥ 200 ft / ≥ 550 m), CAT II (100–199 ft / ≥ 300 m), CAT IIIA (< 100 ft / ≥ 200 m), CAT IIIB (< 50 ft / ≥ 75 m)'
-        },
-        {
-          id: 'q3_3',
-          prompt: '3. ความสูงขั้นต่ำที่อนุญาตให้ลดกำลังเครื่องยนต์เพื่อลดเสียง (Noise Abatement Departure Procedure) และความต่างระหว่าง NADP 1 กับ NADP 2 คือข้อใด?',
-          options: [
-            'A. ลดกำลังขั้นต่ำที่ 500–800 ft; NADP 1 ลดเสียงใกล้สนามบิน (เร่งเก็บ Flap ที่ 3,000 ft), NADP 2 ลดเสียงชุมชนระยะไกล',
-            'B. ลดกำลังทันทีที่ความสูง 50 ft บนรันเวย์',
-            'C. NADP 1 และ NADP 2 เหมือนกันทุกประการ'
-          ],
-          answer: 0,
-          exp: 'NADP 1 (Close-in): ลดกำลังก่อน (500–800 ft) และไต่ที่ V₂+10..20 จน 3,000 ft ค่อยเก็บ Flap; NADP 2 เก็บ Flap ก่อนเพื่อลดเสียงชุมชนระยะไกล'
-        }
-      ],
-      4: [
-        {
-          id: 'q4_1',
-          prompt: '1. ในเครื่องบิน Pressurized Aircraft ลูกเรือในห้องนักบิน (Flight Deck Operating Crew) ต้องสวมใส่และใช้ออกซิเจนตลอดเวลาที่บินเมื่อใด?',
-          options: [
-            'A. เมื่อ Cabin Pressure Altitude สูงกว่า 10,000 ft เป็นเวลาเกิน 10 นาที',
-            'B. ตลอดเวลาที่ Cabin Pressure Altitude สูงกว่า 13,000 ft (และในช่วงฉุกเฉินหลังลดความดัน)',
-            'C. เฉพาะเมื่อบินเหนือ FL410 เท่านั้น'
-          ],
-          answer: 1,
-          exp: 'Flight deck crew ต้องใช้ออกซิเจนตลอดเวลาเมื่อ Cabin Alt > 13,000 ft (หรือหลังเกิน 30 นาทีในช่วง 10,000–13,000 ft)'
-        },
-        {
-          id: 'q4_2',
-          prompt: '2. สำหรับเครื่องบิน Pressurized ที่ออกแบบให้บินเหนือ 25,000 ft (FL250) ต้องมีอุปกรณ์ออกซิเจนแบบใดสำหรับนักบิน และต้องสำรองออกซิเจนผู้โดยสารอย่างไร?',
-          options: [
-            'A. Quick-Donning Mask ที่สวมได้ด้วยมือเดียวภายใน 5 วินาที และออกซิเจนผู้โดยสาร 100% เมื่อ Cabin Alt > 15,000 ft (หรือ > 13,000/14,000 ft ตามเกณฑ์)',
-            'B. ใช้เฉพาะขวดออกซิเจนพกพาในห้องเก็บสัมภาระ',
-            'C. ไม่ต้องเตรียมออกซิเจนสำรองถ้าบินต่ำกว่า FL350'
-          ],
-          answer: 0,
-          exp: 'เหนือ FL250 นักบินต้องมี Quick-Donning Mask ที่พร้อมใช้ใน ≤ 5 วินาที และต้องมีออกซิเจนสำรองเผื่อเหตุฉุกเฉินตามกฎ Cabin Altitude (100% >13k–15k)'
-        },
-        {
-          id: 'q4_3',
-          prompt: '3. หาก Cabin Pressure Altitude อยู่ระหว่าง 10,001–13,000 ft นานเกิน 30 นาที ข้อกำหนดออกซิเจนสำหรับผู้โดยสาร (EU-OPS Pressurized) คือข้อใด?',
-          options: [
-            'A. ต้องมีออกซิเจนสำหรับผู้โดยสาร 10% ในช่วงเวลาหลัง 30 นาทีแรก',
-            'B. ต้องมีออกซิเจนสำหรับผู้โดยสาร 100% ตั้งแต่นาทีแรก',
-            'C. ไม่ต้องเตรียมออกซิเจนสำหรับผู้โดยสารเลยจนกว่าจะเกิน FL250'
-          ],
-          answer: 0,
-          exp: 'ช่วง 10,000–13,000 ft เกิน 30 นาที: Crew 100%, Cabin Crew 100% และ Pax อย่างน้อย 10% (แต่ถ้า > 14,000/15,000 ft ต้อง 100% ของผู้โดยสาร!)'
-        }
-      ],
-      5: [
-        {
-          id: 'q5_1',
-          prompt: '1. เกณฑ์ Radar Wake Turbulence Separation สำหรับเครื่อง Heavy นำหน้า Light, Heavy นำหน้า Medium และ Heavy นำหน้า Heavy คือข้อใด?',
-          options: [
-            'A. H→L = 6 NM • H→M = 5 NM • H→H = 4 NM',
-            'B. H→L = 4 NM • H→M = 4 NM • H→H = 3 NM',
-            'C. H→L = 10 NM • H→M = 8 NM • H→H = 6 NM'
-          ],
-          answer: 0,
-          exp: 'Radar Separation มาตรฐาน ICAO: H→H = 4 NM, H→M = 5 NM, H→L = 6 NM, M→L = 5 NM (Super A380 → L = 8 NM)'
-        },
-        {
-          id: 'q5_2',
-          prompt: '2. เวลาของ Holdover Time (HOT) หลังการฉีดน้ำยาป้องกันน้ำแข็งเกาะ (Anti-Icing) เริ่มต้นนับตั้งแต่เวลาใด?',
-          options: [
-            'A. ตั้งแต่เริ่มการฉีดน้ำยาขั้นสุดท้าย (Beginning of the final anti-icing application)',
-            'B. เมื่อฉีดเสร็จสมบูรณ์และรถฉีดถอยออกจากปีกแล้ว',
-            'C. เมื่อนักบินปล่อยเบรก Taxi ออกจากหลุมจอด'
-          ],
-          answer: 0,
-          exp: 'กฎสำคัญที่ออกสอบบ่อย: Holdover Time เริ่มนับตั้งแต่ "จุดเริ่มต้นของการฉีดน้ำยาขั้นสุดท้าย" (หากฉีดแบบ 2 ขั้น ให้นับที่จุดเริ่มของขั้นตอนที่ 2)'
-        },
-        {
-          id: 'q5_3',
-          prompt: '3. ขณะกำลังร่อนลงจอดแล้วเจอ Microburst / Abrupt Headwind Decrease หรือเปลี่ยนเป็น Tailwind กะทันหัน เครื่องบินจะมีอาการอย่างไรและต้องแก้ไขอย่างไร?',
-          options: [
-            'A. Indicated Airspeed พุ่งขึ้นและต้องลดคันเร่งลงทันที',
-            'B. Indicated Airspeed ตกฮวบ, Lift ลดลง/หัวทิ่ม และร่วงหลุดแนวร่อน → ต้องเร่ง Max TOGA ทันทีและดึงหัวขึ้นคุมความเร็ว (ห้ามเก็บ Gear/Flaps)',
-            'C. เก็บ Flap และกาง Speedbrake เพื่อลดอัตราการร่วง'
-          ],
-          answer: 1,
-          exp: 'Headwind หาย/เปลี่ยนเป็น Tailwind = Airspeed ตก + Lift ตก + ไหลลงใต้แนวร่อน ต้องใช้ Max Thrust (TOGA) และ Pitch Up หลบหลีกทันที!'
-        }
-      ],
-      6: [
-        {
-          id: 'q6_1',
-          prompt: '1. เกี่ยวกับการปล่อยเชื้อเพลิงทิ้งฉุกเฉิน (Fuel Jettison) และการสาธิตการอพยพ (Emergency Evacuation Demo) ข้อใดกล่าวถูกต้อง?',
-          options: [
-            'A. ห้ามใช้ Flap/Gear ขณะปล่อยเชื้อเพลิง และต้องอพยพภายใน 180 วินาที',
-            'B. เมื่อเริ่ม Fuel Jettison แล้วสามารถใช้งาน Flaps/Gear/Lift enhancers ได้ตามปกติ และการอพยพต้องทำให้เสร็จใน ≤ 90 วินาทีโดยปิดทางออก 50%',
-            'C. ต้องปลดล้อลงก่อนจึงจะเริ่ม Fuel Jettison ได้เสมอ'
-          ],
-          answer: 1,
-          exp: 'ระหว่าง Fuel Jettison ยังใช้งาน Flaps/Gear ได้ตามปกติ; และการรับรอง Emergency Evacuation Demo กำหนดไว้ที่ ≤ 90 วินาทีโดยมีทางออกใช้งานได้เพียง 50%'
-        },
-        {
-          id: 'q6_2',
-          prompt: '2. ถังดับเพลิงชนิดใดที่ปลอดภัยและเหมาะสมที่สุดสำหรับใช้ดับไฟอุปกรณ์ไฟฟ้า (Class C / Flight Deck) และห้ามใช้อะไรกับไฟน้ำมันเชื้อเพลิง (Class B)?',
-          options: [
-            'A. ใช้น้ำ (Water) ดับไฟไฟฟ้าในห้องนักบินได้ดีที่สุด',
-            'B. ใช้ Halon (BCF) ในห้องนักบินเพราะไม่นำไฟฟ้าและเป็นพิษน้อยกว่า CO₂ • ห้ามใช้น้ำกับไฟ Class B และ Class C',
-            'C. ใช้โฟมผสมน้ำกับแผงวงจรไฟฟ้า'
-          ],
-          answer: 1,
-          exp: 'Halon 1211 (BCF) เป็นมาตรฐานห้องนักบิน (ดับได้ทั้ง Class A/B/C และไม่ทำลาย Avionics); ห้ามใช้น้ำกับเชื้อเพลิง (B) และไฟฟ้า (C) เด็ดขาด!'
-        },
-        {
-          id: 'q6_3',
-          prompt: '3. หากเที่ยวบินมีการขนส่ง Dangerous Goods (วัตถุอันตราย ตาม ICAO Annex 18) ใครมีหน้าที่ส่งข้อมูลเป็นลายลักษณ์อักษร (NOTOC) ให้กับ Commander (PIC)?',
-          options: [
-            'A. Operator (ผู้ดำเนินการเดินอากาศ) ต้องจัดเตรียมข้อมูลตาม Technical Instructions มอบให้ Commander',
-            'B. เจ้าหน้าที่หอบังคับการบิน (ATC) เป็นผู้แจ้งทางวิทยุหลังวิ่งขึ้น',
-            'C. ไม่ต้องแจ้ง Commander หากบรรจุอยู่ในกล่องปิดผนึกแล้ว'
-          ],
-          answer: 0,
-          exp: 'The Operator ต้องมอบ Notification to Captain (NOTOC) เป็นลายลักษณ์อักษรตาม Technical Instructions ให้ PIC ก่อนออกบินเสมอ'
-        }
-      ]
-    };
-
-    const DEFAULT_FLAGS = {
-      m1_om_parts: false, m1_mel_mmel: false,
-      m2_cat_table: false, m2_mdh_rule: false,
-      m3_app_ban: false, m3_nadp: false,
-      m4_oxy_13k: false, m4_oxy_25k: false,
-      m5_wake_hl: false, m5_hot_fluid: false,
-      m6_fire_matrix: false, m6_evac_notoc: false
-    };
-
-    let lab;
-
-    /* =========================================================================
-       MODULE 1: MINDMAP (OM A-D, AOC, MEL)
-       ========================================================================= */
-    const M1_DATA = {
-      om_a: {
-        badge: 'OM-A',
-        title: 'Operations Manual — Part A (General / Basic)',
-        bullets: [
-          '<strong>เนื้อหาหลัก:</strong> นโยบายบริษัททั่วไป ไม่ผูกกับแบบเครื่องบิน (Non-type specific)',
-          '<strong>ข้อกำหนดที่ออกสอบบ่อย:</strong> หน้าที่/ความรับผิดชอบลูกเรือ, Flight Time Limitations (FTL), Operating Minima, Weather &amp; Oxygen Rules, Search Procedures (SOP), Security',
-          '<strong>Key Trap:</strong> กฎเกณฑ์การค้นหา (Search Procedure) และนโยบายความปลอดภัยทั่วไปอยู่ใน Part A!'
+        quickRef: [
+          {
+            title: '1. Operations Manual (A–D), AOC & MEL/MMEL',
+            color: 'cyan',
+            badge: 'ANNEX 6',
+            table: {
+              headers: ['Part / Doc', 'ขอบเขตเนื้อหา', 'จุดออกสอบสำคัญ'],
+              rows: [
+                ['<strong>OM Part A</strong>', 'General / Basic (ไม่ผูกแบบ)', 'FTL, Minima, Oxygen, Search SOP, Security'],
+                ['<strong>OM Part B</strong>', 'Aeroplane Operating (ผูกแบบ)', 'Checklists, Performance, MEL, <strong>Evac Drills</strong>'],
+                ['<strong>OM Part C</strong>', 'Route &amp; Aerodrome', 'En-route Freq, Min Alt, Airport Minima'],
+                ['<strong>OM Part D</strong>', 'Training', 'Type Rating, OPC/LPC, DG (ทุก 24 เดือน)'],
+                ['<strong>MMEL vs MEL</strong>', 'MMEL (ผู้ผลิต) → MEL (สายการบิน)', '<strong>MEL ห้ามผ่อนปรนกว่า MMEL!</strong> Cat B=3d, C=10d, D=120d']
+              ]
+            },
+            trap: 'Evacuation Drills อยู่ใน <strong>OM Part B</strong> • Search Procedures อยู่ใน <strong>OM Part A</strong> • AOC ออกโดย <strong>State of the Operator</strong>'
+          },
+          {
+            title: '2. Approach Categories (VAT = 1.3 × VS0 at MLW)',
+            color: 'indigo',
+            badge: 'PANS-OPS',
+            table: {
+              headers: ['Category', 'V<sub>AT</sub>', 'Max Circling', 'Min Vis', 'Circling MDH / MOC'],
+              rows: [
+                ['<span class="ref-badge ok">Cat A</span>', '&lt; 91 kt', '<strong>100 kt</strong>', '1,500 m', '400 ft / 295 ft'],
+                ['<span class="ref-badge ok">Cat B</span>', '91–120 kt', '<strong>135 kt</strong>', '1,600 m', '500 ft / 295 ft'],
+                ['<span class="ref-badge info">Cat C</span>', '121–140 kt', '<strong>180 kt</strong>', '2,400 m', '600 ft / 394 ft'],
+                ['<span class="ref-badge warn">Cat D</span>', '141–165 kt', '<strong>205 kt</strong>', '3,600 m', '700 ft / 394 ft'],
+                ['<span class="ref-badge bad">Cat E</span>', '166–210 kt', '<strong>240 kt</strong>', 'State', '800 ft / 492 ft']
+              ]
+            },
+            trap: 'หาก Runway Threshold ต่ำกว่า ARP <strong>&gt; 2 m (7 ft)</strong> ให้คำนวณ MDH อ้างอิงกับ <strong>Threshold</strong>!'
+          },
+          {
+            title: '3. All-Weather Operations (CAT I–III), Approach Ban & NADP',
+            color: 'emerald',
+            badge: 'MINIMA',
+            table: {
+              headers: ['Category', 'Decision Height (DH)', 'Min RVR', 'หมายเหตุ'],
+              rows: [
+                ['<strong>CAT I</strong>', '≥ 200 ft', '<strong>≥ 550 m</strong> (Vis 800 m)', 'Manual ILS ทั่วไป'],
+                ['<strong>CAT II</strong>', '100–199 ft', '<strong>≥ 300 m</strong> (Cat D 350 m)', 'ต้องมี RVR 3 จุด (TDZ/MID/END)'],
+                ['<strong>CAT IIIA</strong>', '&lt; 100 ft (or No DH)', '<strong>≥ 200 m</strong>', 'Fail-Passive / Active'],
+                ['<strong>CAT IIIB</strong>', '&lt; 50 ft (or No DH)', '<strong>≥ 75 m</strong> (50 m)', 'Rollout guidance'],
+                ['<strong>CAT IIIC</strong>', 'No DH', '<strong>No RVR (0 m)</strong>', 'Blind landing + taxi']
+              ]
+            },
+            bullets: [
+              '<strong>Approach Ban:</strong> ต่ำกว่า Minima <em>ก่อน</em> 1,000 ft AAL / OM = ห้ามเข้า Final; <em>ผ่าน</em> 1,000 ft AAL / OM แล้ว = บินต่อถึง DA/MDA ได้',
+              '<strong>NADP 1 (Close-In):</strong> คง V<sub>2</sub>+10..20 ถึง 3,000 ft ค่อยเก็บ Flap • <strong>NADP 2 (Distant):</strong> เก็บ Flap ก่อนที่ ~800 ft'
+            ]
+          },
+          {
+            title: '4. Oxygen Requirements (Pressurized & Unpressurized)',
+            color: 'amber',
+            badge: 'CABIN ALT',
+            table: {
+              headers: ['Cabin Pressure Alt', 'Flight Deck Crew', 'Cabin Crew', 'Passengers'],
+              rows: [
+                ['<strong>10,000–13,000 ft</strong> (&gt;30m)', '100% หลัง 30 นาที', '100% หลัง 30 นาที', '<strong>10%</strong> ช่วงเกิน 30 นาที'],
+                ['<strong>&gt; 13,000 ft</strong>', '<strong>100% ตลอดเวลา</strong>', '100% ตลอดเวลา', '100% (&gt;13k–15k EU/ICAO)'],
+                ['<strong>&gt; FL250 (25,000 ft)</strong>', 'Quick-Donning ≤ 5 s (มือเดียว)', 'Walk-around O<sub>2</sub>', 'สำรองฉุกเฉิน ≥ 10 นาที']
+              ]
+            },
+            trap: 'ตัวเลขที่สลับหลอกบ่อย: ช่วง 10,000–13,000 ft เกิน 30 นาที ผู้โดยสารใช้ <strong>10%</strong> (ไม่ใช่ 100%) และเหนือ FL250 หน้ากากนักบินต้องสวมได้ด้วย <strong>มือเดียวใน ≤ 5 วินาที</strong>'
+          },
+          {
+            title: '5. Wake Turbulence Separation, De-Icing & Windshear',
+            color: 'rose',
+            badge: 'HAZARDS',
+            table: {
+              headers: ['คู่เครื่องบิน (หน้า → หลัง)', 'Radar Separation', 'Non-Radar Departure Time'],
+              rows: [
+                ['<strong>Heavy → Heavy</strong>', '4 NM', 'Same/Parallel: ตามเกณฑ์วิ่งขึ้น'],
+                ['<strong>Heavy → Medium</strong>', '5 NM', '<strong>2 นาที</strong> (App 2 นาที)'],
+                ['<strong>Heavy → Light</strong>', '<strong>6 NM</strong>', '<strong>2 นาที</strong> (<strong>3 นาที</strong> ถ้าออกกลาง RWY)'],
+                ['<strong>Medium → Light</strong>', '5 NM', '<strong>2 นาที</strong> (<strong>3 นาที</strong> ถ้าออกกลาง RWY)'],
+                ['<strong>Super (A380) → Light</strong>', '<strong>8 NM</strong>', '<strong>3 นาที</strong> (<strong>4 นาที</strong> Intersection)']
+              ]
+            },
+            trap: '<strong>Holdover Time (HOT)</strong> เริ่มนับตั้งแต่ <em>"จุดเริ่มต้นของการฉีดน้ำยาขั้นสุดท้าย"</em> (ไม่ใช่ตอนฉีดเสร็จ!) • Windshear = TOGA + Pitch Up (คง Gear/Flaps)'
+          },
+          {
+            title: '6. Fire Classes, 90s Evac, Fuel Jettison & Dangerous Goods',
+            color: 'violet',
+            badge: 'EMERGENCY',
+            table: {
+              headers: ['Class', 'เชื้อเพลิง', 'สารดับเพลิงที่ใช้ / ห้ามใช้'],
+              rows: [
+                ['<span class="ref-badge info">Class A</span>', 'ของแข็ง (กระดาษ/เบาะ)', '<strong>Water</strong> ดีสุดสำหรับ Cooling / Halon / Dry Chem'],
+                ['<span class="ref-badge warn">Class B</span>', 'ของเหลวไวไฟ (Fuel/Oil)', 'Halon / CO<sub>2</sub> / Foam — <strong>ห้ามใช้น้ำ!</strong>'],
+                ['<span class="ref-badge bad">Class C</span>', 'อุปกรณ์ไฟฟ้า (Cockpit)', '<strong>Halon 1211 (BCF)</strong> — ไม่ทำลาย Avionics, <strong>ห้ามใช้น้ำ!</strong>'],
+                ['<span class="ref-badge bad">Class D</span>', 'โลหะ (ล้อแมกนีเซียม)', 'Special Dry Powder — <strong>ห้ามใช้น้ำ &amp; CO<sub>2</sub>!</strong>']
+              ]
+            },
+            bullets: [
+              '<strong>Evacuation Demo:</strong> ต้องอพยพหมดลำ <strong>≤ 90 วินาที</strong> โดยใช้ทางออกได้เพียง <strong>50%</strong>',
+              '<strong>Fuel Jettison:</strong> ระหว่างปล่อยทิ้งยังใช้งาน Flaps / Gear / Speedbrake ได้ตามปกติ',
+              '<strong>Dangerous Goods (Annex 18):</strong> <strong>Operator</strong> ต้องมอบเอกสาร <strong>NOTOC</strong> ให้ PIC ก่อนบิน'
+            ]
+          }
         ]
-      },
-      om_b: {
-        badge: 'OM-B',
-        title: 'Operations Manual — Part B (Aeroplane Operating Matters)',
-        bullets: [
-          '<strong>เนื้อหาหลัก:</strong> คู่มือปฏิบัติการเฉพาะแบบเครื่องบินแต่ละรุ่น (Type-related)',
-          '<strong>ข้อกำหนดที่ออกสอบบ่อย:</strong> Normal / Abnormal / Emergency Checklists, Aircraft Performance, Weight &amp; Balance, MEL และ <strong>Emergency Evacuation Procedures &amp; Drills</strong>',
-          '<strong>Key Trap:</strong> รายละเอียด Evacuation Drills (Part B section 11 ในข้อสอบ CAE) อยู่ใน Part B!'
-        ]
-      },
-      om_c: {
-        badge: 'OM-C',
-        title: 'Operations Manual — Part C (Route &amp; Aerodrome)',
-        bullets: [
-          '<strong>เนื้อหาหลัก:</strong> คู่มือเส้นทางบินและสนามบิน (Route Guide / Aerodrome Charts)',
-          '<strong>ข้อกำหนด:</strong> ความถี่วิทยุ En-route, Minimum Flight Altitudes, ขั้นตอนเข้าออกสนามบิน, Runway distances และ Aerodrome Operating Minima เฉพาะแห่ง'
-        ]
-      },
-      om_d: {
-        badge: 'OM-D',
-        title: 'Operations Manual — Part D (Training)',
-        bullets: [
-          '<strong>เนื้อหาหลัก:</strong> หลักสูตรฝึกอบรมและตรวจสอบมาตรฐาน (Training Syllabi &amp; Checking)',
-          '<strong>ข้อกำหนด:</strong> Type Rating, Recurrent OPC/LPC, Cabin Crew safety training, Dangerous Goods training (ทบทวนทุก 24 เดือน) และ LVO/ETOPS qualification'
-        ]
-      },
-      aoc: {
-        badge: 'AOC',
-        title: 'Air Operator Certificate (ใบรับรองผู้ดำเนินการเดินอากาศ)',
-        bullets: [
-          '<strong>ผู้ออกใบรับรอง:</strong> หน่วยงานการบินของ <strong>State of the Operator</strong> (ประเทศผู้ประกอบการ)',
-          '<strong>เงื่อนไขหลัก:</strong> เครื่องบินที่ใช้งานภายใต้ AOC ควรจดทะเบียนในรัฐที่ออก AOC นั้น (เว้นแต่มีข้อตกลง Dry/Wet Lease ตาม Article 83 bis)',
-          '<strong>ความปลอดภัย:</strong> Operator เป็นผู้รับผิดชอบในการประกันความปลอดภัยของเที่ยวบิน (Safe handling of flights)'
-        ]
-      },
-      mel: {
-        badge: 'MEL / MMEL',
-        title: 'Master MEL (MMEL) vs Minimum Equipment List (MEL)',
-        bullets: [
-          '<strong>MMEL:</strong> จัดทำโดยบริษัทผู้ผลิต (รับรองโดย State of Design) เป็นรายการอุปกรณ์พื้นฐานที่อาจเสียแล้วยังบินได้',
-          '<strong>MEL:</strong> จัดทำโดย <strong>Operator (สายการบิน)</strong> และอนุมัติโดย <strong>State of the Operator</strong> — <em>ห้ามผ่อนปรน (less restrictive) กว่า MMEL เด็ดขาด!</em>',
-          '<strong>Rectification Intervals:</strong> Cat A (ตามระบุใน MEL), Cat B (3 วันปฏิทิน), Cat C (10 วัน), Cat D (120 วัน)'
-        ]
-      }
-    };
-    const m1Visited = new Set(['om_a']);
-
-    function selectM1Node(key) {
-      m1Visited.add(key);
-      const d = M1_DATA[key];
-      document.querySelectorAll('[data-m1-node]').forEach(b => b.classList.toggle('active', b.dataset.m1Node === key));
-      document.getElementById('m1DetTitle').innerHTML = d.title;
-      document.getElementById('m1DetBadge').textContent = d.badge;
-      document.getElementById('m1DetList').innerHTML = d.bullets.map(x => `<li>${x}</li>`).join('');
-
-      if (m1Visited.has('om_a') && m1Visited.has('om_b') && m1Visited.has('om_c') && m1Visited.has('om_d')) {
-        lab.completeMission(1, 'm1_om_parts');
-      }
-      if (m1Visited.has('aoc') && m1Visited.has('mel')) {
-        lab.completeMission(1, 'm1_mel_mmel');
-      }
-    }
-
-    function initM1() {
-      document.querySelectorAll('[data-m1-node]').forEach(b => b.addEventListener('click', () => selectM1Node(b.dataset.m1Node)));
-      document.getElementById('m1Reset').addEventListener('click', () => selectM1Node('om_a'));
-      selectM1Node('om_a');
-    }
-
-    /* =========================================================================
-       MODULE 2: APPROACH CATEGORIES & MDH
-       ========================================================================= */
-    const M2_ROWS = [
-      { cat: 'A', vat: '&lt; 91 kt', app: '70–100 kt', circSpd: '100 kt', vis: '1,500 m', mdh: '400 ft / MOC 295 ft' },
-      { cat: 'B', vat: '91–120 kt', app: '85–130 kt', circSpd: '135 kt', vis: '1,600 m', mdh: '500 ft / MOC 295 ft' },
-      { cat: 'C', vat: '121–140 kt', app: '115–160 kt', circSpd: '180 kt', vis: '2,400 m', mdh: '600 ft / MOC 394 ft' },
-      { cat: 'D', vat: '141–165 kt', app: '130–185 kt', circSpd: '205 kt', vis: '3,600 m', mdh: '700 ft / MOC 394 ft' },
-      { cat: 'E', vat: '166–210 kt', app: '155–230 kt', circSpd: '240 kt', vis: 'State Auth', mdh: '800 ft / MOC 492 ft' }
-    ];
-    let m2Cat = 'C';
-    const m2VisitedCats = new Set(['C']);
-
-    function renderM2() {
-      const tbody = document.getElementById('m2TableBody');
-      tbody.innerHTML = M2_ROWS.map(r => `
-        <tr class="${r.cat === m2Cat ? 'dt-row-active' : ''}">
-          <td><span class="dt-badge ${r.cat === m2Cat ? 'accent' : 'ok'}">Cat ${r.cat}</span></td>
-          <td>${r.vat}</td>
-          <td>${r.app}</td>
-          <td><strong>${r.circSpd}</strong></td>
-          <td><strong>${r.vis}</strong></td>
-          <td>${r.mdh}</td>
-        </tr>`).join('');
-      const row = M2_ROWS.find(x => x.cat === m2Cat);
-      setBanner(document.getElementById('m2Banner'), 'info',
-        `<strong>Cat ${row.cat}:</strong> ${im('V<sub>AT</sub>')} = ${row.vat.replace('&lt;', '<')} • Circling Max Speed = <strong>${row.circSpd}</strong> • Min Visibility = <strong>${row.vis}</strong>!`);
-    }
-
-    function initM2() {
-      document.querySelectorAll('[data-m2-cat]').forEach(b => b.addEventListener('click', () => {
-        m2Cat = b.dataset.m2Cat;
-        m2VisitedCats.add(m2Cat);
-        document.querySelectorAll('[data-m2-cat]').forEach(x => x.classList.toggle('active', x === b));
-        renderM2();
-        if (m2VisitedCats.has('B') && m2VisitedCats.has('D')) lab.completeMission(2, 'm2_cat_table');
-      }));
-      document.querySelectorAll('[data-m2-thr]').forEach(b => b.addEventListener('click', () => {
-        const mode = b.dataset.m2Thr;
-        document.querySelectorAll('[data-m2-thr]').forEach(x => x.classList.toggle('active', x === b));
-        document.getElementById('m2MdhVal').textContent = mode === 'low' ? 'Threshold > 2 m Below ARP → Ref Threshold!' : 'Within ±2 m of ARP → Ref ARP';
-        if (mode === 'low') lab.completeMission(2, 'm2_mdh_rule');
-      }));
-      renderM2();
-    }
-
-    /* =========================================================================
-       MODULE 3: APPROACH BAN & NADP
-       ========================================================================= */
-    const m3VisitedBan = new Set(['above']);
-    const m3VisitedNadp = new Set(['1']);
-
-    function initM3() {
-      document.querySelectorAll('[data-m3-ban]').forEach(b => b.addEventListener('click', () => {
-        const mode = b.dataset.m3Ban;
-        m3VisitedBan.add(mode);
-        document.querySelectorAll('[data-m3-ban]').forEach(x => x.classList.toggle('active', x === b));
-        document.getElementById('m3BanDesc').innerHTML = mode === 'above'
-          ? 'หาก RVR ต่ำกว่า Minima ขณะ <strong>ยังไม่ผ่าน 1,000 ft AAL (หรือ Outer Marker)</strong>: ห้ามเริ่ม Final Approach (ต้อง Hold หรือ Divert)!'
-          : '<strong>ผ่าน 1,000 ft AAL / Outer Marker ไปแล้ว:</strong> สามารถบิน Final Approach ต่อไปจนถึง DA/MDA ได้ (Approach Ban อนุญาตให้ลงตรวจ Visual Ref)!';
-        if (m3VisitedBan.has('above') && m3VisitedBan.has('below')) lab.completeMission(3, 'm3_app_ban');
-      }));
-
-      document.querySelectorAll('[data-m3-nadp]').forEach(b => b.addEventListener('click', () => {
-        const mode = b.dataset.m3Nadp;
-        m3VisitedNadp.add(mode);
-        document.querySelectorAll('[data-m3-nadp]').forEach(x => x.classList.toggle('active', x === b));
-        document.getElementById('m3NadpDesc').innerHTML = mode === '1'
-          ? `<strong>NADP 1 (Close-In):</strong> ลดกำลังที่ ≥ 800 ft และคง ${im('V<sub>2</sub> + 10–20 kt')} จนถึง <strong>3,000 ft</strong> ค่อยเร่งความเร็วและเก็บ Flap!`
-          : '<strong>NADP 2 (Distant):</strong> เร่งความเร็วและเริ่มเก็บ Flap ก่อน (ที่ ~800 ft) แล้วไต่พ้นชุมชนที่อยู่ไกลออกไปจากสนามบิน!';
-        if (m3VisitedNadp.has('1') && m3VisitedNadp.has('2')) lab.completeMission(3, 'm3_nadp');
-      }));
-    }
-
-    /* =========================================================================
-       MODULE 4: OXYGEN RULES MATRIX
-       ========================================================================= */
-    const M4_ROWS = [
-      { key: '10k', alt: '10,000–13,000 ft (&gt; 30 min)', crew: '100% after 30 min', cabin: '100% after 30 min', pax: '10% after 30 min' },
-      { key: '13k', alt: 'Above 13,000 ft', crew: '100% Entire Flight Time', cabin: '100% Entire Flight Time', pax: '100% (Pressurized EU-OPS >13k–15k)' },
-      { key: '14k', alt: '14,000–15,000 ft (Unpress/Depress)', crew: '100% Continuous', cabin: '100% Continuous', pax: '100% Required (>15,000 ft / >14,000)' },
-      { key: '25k', alt: 'Above FL250 (25,000 ft)', crew: 'Quick-Donning Mask (≤ 5 s, 1-hand)', cabin: 'Portable O₂ / Walk-around', pax: 'Min 10 min Emergency Descent Reserve' }
-    ];
-    let m4Alt = '13k';
-    const m4Visited = new Set(['13k']);
-
-    function renderM4() {
-      document.getElementById('m4OxyBody').innerHTML = M4_ROWS.map(r => `
-        <tr class="${r.key === m4Alt ? 'dt-row-active' : ''}">
-          <td><strong>${r.alt}</strong></td>
-          <td>${r.crew}</td>
-          <td>${r.cabin}</td>
-          <td>${r.pax}</td>
-        </tr>`).join('');
-      const msg = m4Alt === '10k'
-        ? '10,000–13,000 ft นานเกิน 30 นาที: Crew 100% และ Pax <strong>10%</strong> เฉพาะช่วงเวลาที่เกิน 30 นาทีแรก'
-        : (m4Alt === '25k'
-          ? '<strong>FL250+ (25,000 ft):</strong> ต้องติดตั้ง <strong>Quick-Donning Mask</strong> ที่สวมได้ด้วยมือเดียวภายใน 5 วินาที และมีสำรอง Emergency Descent!'
-          : '<strong>Above 13,000 ft:</strong> Flight Deck Crew ต้องใช้ออกซิเจน <strong>100% ตลอดเวลาที่บินอยู่เหนือระดับนี้</strong> และต้องมีออกซิเจนผู้โดยสารครบ!');
-      setBanner(document.getElementById('m4Banner'), m4Alt === '25k' || m4Alt === '13k' ? 'warn' : 'info', msg);
-    }
-
-    function initM4() {
-      document.querySelectorAll('[data-m4-alt]').forEach(b => b.addEventListener('click', () => {
-        m4Alt = b.dataset.m4Alt;
-        m4Visited.add(m4Alt);
-        document.querySelectorAll('[data-m4-alt]').forEach(x => x.classList.toggle('active', x === b));
-        renderM4();
-        if (m4Visited.has('10k') && m4Visited.has('13k')) lab.completeMission(4, 'm4_oxy_13k');
-        if (m4Visited.has('25k')) lab.completeMission(4, 'm4_oxy_25k');
-      }));
-      renderM4();
-    }
-
-    /* =========================================================================
-       MODULE 5: WAKE TURBULENCE & DE-ICING
-       ========================================================================= */
-    const WAKE_TXT = {
-      hl: 'Heavy (≥136t) → Light (≤7t): Radar <strong>6 NM</strong> • Same/Parallel RWY Departure Time = <strong>2 min (3 min intersection)</strong>!',
-      hm: 'Heavy (≥136t) → Medium (7–136t): Radar <strong>5 NM</strong> • Approach Time = <strong>2 min</strong>!',
-      hh: 'Heavy (≥136t) → Heavy (≥136t): Radar <strong>4 NM</strong> (Minimum Wake Separation)!',
-      ml: 'Medium (7–136t) → Light (≤7t): Radar <strong>5 NM</strong> • Departure Time = <strong>2 min (3 min intersection)</strong>!'
-    };
-    const m5VisitedWake = new Set(['hl']);
-    const m5VisitedFluid = new Set(['t1']);
-
-    function initM5() {
-      document.querySelectorAll('[data-m5-wake]').forEach(b => b.addEventListener('click', () => {
-        const w = b.dataset.m5Wake;
-        m5VisitedWake.add(w);
-        document.querySelectorAll('[data-m5-wake]').forEach(x => x.classList.toggle('active', x === b));
-        document.getElementById('m5WakeDesc').innerHTML = WAKE_TXT[w];
-        if (m5VisitedWake.has('hl') && m5VisitedWake.has('hm')) lab.completeMission(5, 'm5_wake_hl');
-      }));
-      document.querySelectorAll('[data-m5-fluid]').forEach(b => b.addEventListener('click', () => {
-        const f = b.dataset.m5Fluid;
-        m5VisitedFluid.add(f);
-        document.querySelectorAll('[data-m5-fluid]').forEach(x => x.classList.toggle('active', x === b));
-        document.getElementById('m5FluidDesc').innerHTML = f === 't1'
-          ? '<strong>Type I (De-Icing Orange):</strong> ไหลตัวยาวน้อยมาก ใช้สำหรับฉีดร้อนเพื่อละลายน้ำแข็งเดิมเท่านั้น — HOT สั้นมาก!'
-          : '<strong>Type II / IV (Anti-Icing Thickened):</strong> มีสารเพิ่มความหนืด (Thickener) เกาะปีกได้นานและสะบัดหลุดตอน Rotate (VR ≥ 100 kt) — HOT เริ่มนับตอนเริ่มฉีดขั้นสุดท้าย!';
-        if (m5VisitedFluid.has('t1') && m5VisitedFluid.has('t2')) lab.completeMission(5, 'm5_hot_fluid');
-      }));
-    }
-
-    /* =========================================================================
-       MODULE 6: FIRE CLASSES & EMERGENCY SOP
-       ========================================================================= */
-    const M6_FIRE = [
-      { key: 'A', cls: 'Class A (Solid: Paper / Wood / Cloth)', agent: 'Water, Halon (BCF), Dry Chemical', trap: 'Cooling effect ด้วยน้ำดีสุดสำหรับเบาะ/กระดาษใน Cabin' },
-      { key: 'B', cls: 'Class B (Flammable Liquids / Fuel / Oil)', agent: 'Halon (BCF), CO₂, Dry Powder, Foam', trap: 'ห้ามใช้น้ำ (Water) เด็ดขาดเพราะน้ำมันจะลอยและลาม!' },
-      { key: 'C', cls: 'Class C (Electrical / Flight Deck)', agent: 'Halon (BCF) เป็นหลัก (หรือ CO₂)', trap: 'ห้ามใช้น้ำ! Halon ดับไฟไฟฟ้าได้โดยไม่ทำลาย Avionics' },
-      { key: 'D', cls: 'Class D (Combustible Metals / Brakes)', agent: 'Special Dry Powder (Sand/Graphite)', trap: 'ห้ามใช้น้ำหรือ CO₂ กับโลหะติดไฟ (เช่น ล้อแมกนีเซียม)' }
-    ];
-    let m6Fire = 'A';
-    const m6VisitedFire = new Set(['A']);
-    const m6VisitedSop = new Set(['evac']);
-
-    function renderM6() {
-      document.getElementById('m6TableBody').innerHTML = M6_FIRE.map(r => `
-        <tr class="${r.key === m6Fire ? 'dt-row-active' : ''}">
-          <td><strong>${r.cls}</strong></td>
-          <td>${r.agent}</td>
-          <td>${r.trap}</td>
-        </tr>`).join('');
-    }
-
-    function initM6() {
-      document.querySelectorAll('[data-m6-fire]').forEach(b => b.addEventListener('click', () => {
-        m6Fire = b.dataset.m6Fire;
-        m6VisitedFire.add(m6Fire);
-        document.querySelectorAll('[data-m6-fire]').forEach(x => x.classList.toggle('active', x === b));
-        renderM6();
-        if (m6VisitedFire.has('B') && m6VisitedFire.has('C')) lab.completeMission(6, 'm6_fire_matrix');
-      }));
-      document.querySelectorAll('[data-m6-sop]').forEach(b => b.addEventListener('click', () => {
-        m6VisitedSop.add(b.dataset.m6Sop);
-        document.querySelectorAll('[data-m6-sop]').forEach(x => x.classList.toggle('active', x === b));
-        setBanner(document.getElementById('m6Banner'), 'info',
-          b.dataset.m6Sop === 'evac'
-            ? '<strong>90-Second Evac Demo:</strong> ต้องอพยพผู้โดยสารเต็มลำภายใน 90 วินาที โดยปิดทางออก 50% (และระหว่าง Fuel Jettison ใช้งาน Flap/Gear ได้ปกติ!)'
-            : '<strong>Dangerous Goods (Annex 18):</strong> The Operator ต้องส่งมอบเอกสาร NOTOC ให้ Commander ล่วงหน้าก่อนออกบิน!');
-        if (m6VisitedSop.has('evac') && m6VisitedSop.has('notoc')) lab.completeMission(6, 'm6_evac_notoc');
-      }));
-      renderM6();
-    }
-
-    /* =========================================================================
-       BOOTSTRAP WITH SHARED SHELL
-       ========================================================================= */
-    lab = window.ATPLLabShell.createLab({
-      storageKey: 'lab_ops__state',
-      modulesMeta: MODULES_META,
-      missions: MISSIONS,
-      quizzes: QUIZZES,
-      defaultFlags: DEFAULT_FLAGS,
-      partLabels: {
-        1: { title: 'Part I • Regulations, Minima & Crew', badge: 'M1–M3' },
-        2: { title: 'Part II • Hazards, Oxygen & Emergencies', badge: 'M4–M6' }
-      },
-      onInit() {
-        initM1(); initM2(); initM3(); initM4(); initM5(); initM6();
-      }
-    });
-
-    lab.bootstrap();
-  })();
+      });
+    })();
   </script>
 </body>
 </html>
