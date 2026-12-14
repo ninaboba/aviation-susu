@@ -126,13 +126,31 @@
         this.catalog = await global.QuizCatalog.loadCatalog(this.cacheBuster);
         this.sections = this.catalog.sections || [];
 
+        const params = new URLSearchParams(global.location ? global.location.search : '');
+        const urlSection = params.get('section');
+        const urlSubject = params.get('subject');
+
         const savedSectionId = global.QuizStorage.getActiveSection();
         const savedSubjectKey = global.QuizStorage.getActiveSubject();
 
-        const targetSection = this.sections.find((s) => s.id === savedSectionId) || this.sections[0];
+        let targetSection = null;
+        if (urlSection) {
+          targetSection = this.sections.find((s) => s.id === urlSection) || null;
+        }
+        if (!targetSection && urlSubject) {
+          targetSection = this.sections.find((s) =>
+            (s.banks || []).some((b) => b.subjectKey === urlSubject && b.status === 'ready')
+          ) || this.sections.find((s) =>
+            (s.banks || []).some((b) => b.subjectKey === urlSubject)
+          ) || null;
+        }
+        if (!targetSection) {
+          targetSection = this.sections.find((s) => s.id === savedSectionId) || this.sections[0];
+        }
         if (!targetSection) throw new Error('No sections available in catalog');
 
-        await this.switchSection(targetSection.id, savedSubjectKey, true);
+        const preferredSubject = urlSubject || savedSubjectKey;
+        await this.switchSection(targetSection.id, preferredSubject, true);
       } catch (err) {
         console.error('Failed to load catalog:', err);
         const titleEl = document.getElementById('heroSubjectTitle');
@@ -201,6 +219,7 @@
         global.QuizDashboardView.renderSectionSwitcher(this);
         global.QuizDashboardView.renderSubjectSelectors(this);
         global.QuizDashboardView.renderWorkbenchVisibility(this);
+        global.QuizDashboardView.renderLabCallout(this);
         global.QuizDashboardView.renderTelemetryAndStats(this);
         global.QuizDashboardView.renderTopicGrid(this);
         global.QuizDashboardView.renderModeAndTimerUI(this);

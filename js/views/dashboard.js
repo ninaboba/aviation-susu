@@ -464,10 +464,60 @@
     }
   }
 
+  function renderLabCallout(app) {
+    const box = document.getElementById('subjectLabCallout');
+    if (!box) return;
+
+    const labsApi = global.ATPLLabs;
+    const bank = app.currentBank;
+    const lab = labsApi && bank ? labsApi.getBySubjectKey(bank.subjectKey) : null;
+
+    if (!lab || lab.status !== 'ready') {
+      box.classList.add('hidden');
+      box.innerHTML = '';
+      return;
+    }
+
+    const esc = global.QuizUtils.escapeHtml;
+    const prog = labsApi.getProgress(lab);
+
+    box.classList.remove('hidden');
+    box.innerHTML = `
+      <div class="efb-panel rounded-2xl p-3.5 sm:p-4 border-accent-border bg-accent-soft/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-start sm:items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-xl status-accent flex items-center justify-center shrink-0">
+            <i data-lucide="${esc(lab.icon || 'book-open')}" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-mono text-[10px] font-bold uppercase px-1.5 py-0.5 rounded status-accent">Interactive Lab Ready</span>
+              <h2 class="text-xs sm:text-sm font-bold text-ink truncate">บทเรียนจำลองภาพประจำวิชา ${esc(lab.code)} · ${esc(lab.shortTitle)} (${lab.moduleCount} บท)</h2>
+            </div>
+            <p class="text-[11px] text-ink-secondary mt-0.5 truncate">
+              ${esc(lab.subtitle)} • <span class="font-mono font-semibold text-accent-ink">Mastery ${prog.doneAll}/${prog.totalAll} (${prog.pct}%)</span>
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="./labs.html" class="btn-surface px-3 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+            <span>รวมเนื้อหา</span>
+          </a>
+          <a href="${esc(lab.file)}" class="btn-accent px-3.5 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
+            <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+            <span>เปิด Interactive Lab</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+    `;
+    global.QuizIcons.render(box);
+  }
+
   global.QuizDashboardView = {
     renderSectionSwitcher,
     renderSubjectSelectors,
     renderWorkbenchVisibility,
+    renderLabCallout,
     renderTelemetryAndStats,
     renderTopicGrid,
     renderModeAndTimerUI,

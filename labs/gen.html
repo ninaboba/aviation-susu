@@ -1,0 +1,3015 @@
+<!DOCTYPE html>
+<html lang="th" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>061 • General Navigation Interactive Lab (Ch. 1–30)</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('quiz_theme');
+        var pl = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (t === 'light' || (!t && pl)) {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.classList.add('light');
+        } else {
+          document.documentElement.classList.remove('light');
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./lab-shell.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- Inline SVG Symbol Sprite (Zero CDN) -->
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-sigma" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7V5H6l6 7-6 7h12v-2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-1.04"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-1.04"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  </svg>
+
+  <!-- Sticky EFB Command Header -->
+  <header class="efb-header">
+    <div class="efb-header-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 10 L12 4 L22 10"/>
+          </svg>
+          <span>061</span>
+        </div>
+        <div>
+          <div class="brand-title">061 • GEN Interactive Lab</div>
+          <div class="brand-sub">General Navigation (Ch. 1–30)</div>
+        </div>
+        <nav class="workspace-switcher" aria-label="สลับโหมดใช้งาน">
+          <a href="../index.html?section=cae_oxford&subject=general_navigation" class="workspace-tab" data-active="false" title="ไปหน้ากดข้อสอบ 061">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>
+            <span>กดข้อสอบ</span>
+          </a>
+          <a href="../labs.html" class="workspace-tab" data-active="true" title="กลับหน้ารวมเนื้อหา &amp; Labs">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
+            <span>เนื้อหา &amp; Lab</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <div class="progress-pill" id="globalProgressPill" aria-live="polite">
+          <span class="pill-metric">
+            <span>Missions</span>
+            <strong id="missionCountBadge">0/16</strong>
+            <span class="mini-track" aria-hidden="true"><span class="mini-fill ok" id="missionBarFill"></span></span>
+          </span>
+          <span aria-hidden="true">•</span>
+          <span class="pill-metric">
+            <span>Quiz</span>
+            <strong id="quizCountBadge">0/24</strong>
+            <span class="mini-track" aria-hidden="true"><span class="mini-fill" id="quizBarFill"></span></span>
+          </span>
+        </div>
+        <button class="btn" id="btnSimPause" type="button" aria-pressed="false" title="Pause or Resume Canvas Motion">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pause"/></svg>
+          <span>Pause</span>
+        </button>
+        <button class="btn" id="btnOpenFormula" type="button" title="Open Formula & Units Drawer (F)">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>
+          <span>สูตร &amp; หน่วย</span>
+          <span class="kbd-hint">F</span>
+        </button>
+        <button class="btn" id="btnThemeToggle" type="button" title="Toggle Night Deck / Daylight Chart">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sun"/></svg>
+          <span>Daylight</span>
+        </button>
+        <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=general_navigation" title="ฝึกทำข้อสอบ 061 GEN">
+          <span>ฝึกข้อสอบ 061</span>
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Module Navigation">
+      <div class="mastery-card">
+        <div class="ring-wrap" aria-hidden="true">
+          <svg viewBox="0 0 46 46">
+            <circle class="ring-bg" cx="23" cy="23" r="18"></circle>
+            <circle class="ring-fill" id="masteryRingFill" cx="23" cy="23" r="18" stroke-dasharray="113.1" stroke-dashoffset="113.1"></circle>
+          </svg>
+          <span class="ring-pct" id="masteryPct">0%</span>
+        </div>
+        <div>
+          <div class="mastery-meta-title">061 GEN Mastery</div>
+          <div class="mastery-meta-sub" id="masterySummary">0 / 40 items completed</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="sidebarNav" aria-label="Modules"></nav>
+
+      <div class="sidebar-footer">
+        <a class="btn btn-sm" href="../labs.html">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
+          <span>← รวมวิชา &amp; Labs</span>
+        </a>
+        <button class="btn btn-sm" id="btnResetProgress" type="button">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg>
+          <span>รีเซ็ตความคืบหน้า</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="mainContent" tabindex="-1">
+      <div class="mobile-nav" id="mobileNav" aria-label="Mobile Module Navigation"></div>
+
+      <!-- ==================== MODULE 1 ==================== -->
+      <section class="module-view active" id="mod-1" data-module="1">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 1 • Ch. 1, 15</span>
+            <span class="tag tag-neutral" id="m1StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Earth Geometry, Lat/Long &amp; Departure</h1>
+          <p class="mod-lead">โลกเป็นทรงแป้น (Oblate Spheroid) ที่เส้นแวงลู่เข้าหากันที่ขั้วโลก — ระยะทางตามแนวเหนือ–ใต้ (<span class="im">1′ Lat = 1 NM</span>) คงที่เสมอ แต่ระยะทางตามแนวตะวันออก–ตะวันตก (<strong>Departure</strong>) หดสั้นลงตาม <span class="im">cos(Lat)</span> จนที่ <strong>60° เหลือครึ่งเดียว</strong>!</p>
+
+          <div class="formula-studio" data-formula-box="1">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Latitude Distance</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="1′ Lat = 1 NM" data-unit="1,852 m" data-exp="1 Nautical Mile: นิยามคือความยาวส่วนโค้ง 1 ลิปดา (1′) ของวงกลมใหญ่ (Meridian หรือ Equator) — เฉลี่ย 1,852 เมตร">
+                    <span class="m-rm">1′ Lat</span><span class="m-op">=</span><span class="m-rm">1 NM</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Nm">1° Lat = <strong>60 NM</strong> (111.1 km)</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Departure Formula</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Dep = Δλ′ · cos(Lat)" data-unit="Nautical Miles (NM)" data-exp="Departure (Dep): ระยะทางจริงตามแนวตะวันออก–ตะวันตกบนเส้นขนานละติจูด แปลง Δλ เป็นลิปดา (× 60) แล้วคูณ cos(Lat)">
+                    <span class="m-rm">Dep</span>
+                    <span class="m-op">=</span>
+                    <span class="m-op">Δ</span><span class="m-var">λ</span><span class="m-rm">′</span>
+                    <span class="m-op">·</span>
+                    <span class="m-fn">cos</span><span class="m-paren">(</span><span class="m-rm">Lat</span><span class="m-paren">)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Dep">600′ × cos(60°) = <strong>300 NM</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Earth Compression</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="f ≈ 1 / 297" data-unit="Oblate Spheroid" data-exp="Earth Compression (WGS-84 ≈ 1/298, CAE Oxford ≈ 1/297): เส้นผ่านศูนย์กลางเส้นศูนย์สูตรยาวกว่าขั้วโลกประมาณ 23 NM (43 km)">
+                    <span class="m-var">f</span>
+                    <span class="m-op">=</span>
+                    <span class="m-frac"><span class="m-num"><span class="m-var">a</span><span class="m-op">−</span><span class="m-var">b</span></span><span class="m-den"><span class="m-var">a</span></span></span>
+                    <span class="m-op">≈</span>
+                    <span class="m-frac"><span class="m-num">1</span><span class="m-den">297</span></span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Comp">Equatorial radius &gt; Polar by <strong>~21 km</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Antipodal Vertex</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="N↔S, 180° − λ (E↔W)" data-unit="Opposite Vertex" data-exp="Antipodal Point: จุดตรงข้ามบนโลก (เช่น ปลายยอดขั้วใต้ของ Great Circle) ให้สลับ N↔S และเอา 180° ลบ Longitude แล้วสลับ E↔W">
+                    <span class="m-rm">Lat (N↔S) • 180°−λ (E↔W)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Anti">60°N 010°E ↔ <strong>60°S 170°W</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-1" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span>Interactive Lab: 3D Graticule, Departure &amp; Box Flight Trap</span></div>
+              <div class="card-subtitle">ปรับ Latitude และ ΔLongitude เพื่อดูการหดตัวของ Departure และลองเปิด "Box Flight Trap" (บิน 300 NM S→E→N)</div>
+            </div>
+            <button class="btn btn-sm" id="m1Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Earth Graticule • Equator vs Parallel Departure &amp; Meridian Convergence</div>
+                <canvas class="sim-canvas tall" id="c1Globe" role="img" aria-label="Earth globe showing latitude parallel circle, departure arc, and box flight longitude offset"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Departure (Dep)</div><div class="efb-gauge-val" id="g1Dep">300 NM</div><div class="efb-gauge-sub">At Selected Lat</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Equator Dist (0°)</div><div class="efb-gauge-val" id="g1EqDist">600 NM</div><div class="efb-gauge-sub">Δλ × 60′</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Cosine Factor</div><div class="efb-gauge-val" id="g1Cos">0.500</div><div class="efb-gauge-sub">cos(Lat)</div></div>
+                <div class="efb-gauge" id="g1BoxGauge"><div class="efb-gauge-label">Box Trap Offset</div><div class="efb-gauge-val" id="g1BoxGap">Off</div><div class="efb-gauge-sub" id="g1BoxSub">300 NM S→E→N</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m1Lat">Latitude (φ)</label><span class="ctrl-val" id="m1LatVal">60° N</span></div>
+                <input type="range" id="m1Lat" min="0" max="80" step="5" value="60">
+                <div class="preset-row">
+                  <button class="btn btn-sm" type="button" data-m1-lat="0">0° Eq</button>
+                  <button class="btn btn-sm" type="button" data-m1-lat="45">45°</button>
+                  <button class="btn btn-sm" type="button" data-m1-lat="60">60° (½)</button>
+                  <button class="btn btn-sm" type="button" data-m1-lat="75">75°</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m1Dlon">Change of Longitude (Δλ)</label><span class="ctrl-val" id="m1DlonVal">10° (600′)</span></div>
+                <input type="range" id="m1Dlon" min="2" max="60" step="2" value="10">
+              </div>
+              <label class="switch-row accent-box">
+                <span class="switch-label"><span>Box Flight Trap (300 NM South → East → North)</span></span>
+                <span class="switch-ctrl">
+                  <input type="checkbox" id="m1BoxMode">
+                  <span class="switch-track" aria-hidden="true"></span>
+                </span>
+              </label>
+              <div class="alert-banner ok" id="m1Banner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">ที่ละติจูด 60°: cos(60°) = 0.500 → ระยะทางตะวันออก–ตะวันตกเหลือครึ่งเดียวของเส้นศูนย์สูตร!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-1">0/2</span>
+            </div>
+            <div id="missions-1"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-1">0/3</span>
+            </div>
+            <div id="quiz-1"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-compass"/></svg><span>บทถัดไป (Earth → Great Circles &amp; Convergency)</span></div>
+            <p class="bridge-text">เพราะเส้นแวง (Meridians) ไม่ได้ขนานกัน แต่ลู่เข้าหากันด้วยมุม <strong>Earth Convergency</strong> เส้นทางที่สั้นที่สุด (<strong>Great Circle</strong>) จึงตัดเส้นแวงด้วยมุมไม่คงที่ ต่างจาก <strong>Rhumb Line</strong></p>
+          </div>
+          <button class="btn btn-primary" data-goto-mod="2" type="button">
+            <span>บทถัดไป: Great Circles &amp; Convergency</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 2 ==================== -->
+      <section class="module-view" id="mod-2" data-module="2">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 2 • Ch. 2, 14</span>
+            <span class="tag tag-neutral" id="m2StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Great Circles, Rhumb Lines &amp; Convergency</h1>
+          <p class="mod-lead"><strong>Great Circle</strong> คือเส้นทางที่สั้นที่สุดและโค้งเข้าหาขั้วโลกที่ใกล้กว่าเสมอ ส่วน <strong>Rhumb Line</strong> ตัดทุกเส้นแวงด้วยมุมคงที่ (และโค้งเข้าหาเส้นศูนย์สูตรเทียบกับ GC) — ผลต่างระหว่างมุม Initial GC กับ RL คือ <strong>Conversion Angle (CA = ½ × Convergency)</strong></p>
+
+          <div class="formula-studio" data-formula-box="2">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Earth Convergency</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="Conv = Δλ · sin(Lat_m)" data-unit="degrees (°)" data-exp="Earth Convergency: มุมเอียงเข้าหากันระหว่างเส้นแวง 2 เส้นที่ Mean Latitude (φ_m) — ที่ Equator = 0° และที่ Pole = Δλ เต็ม">
+                    <span class="m-rm">Conv</span>
+                    <span class="m-op">=</span>
+                    <span class="m-op">Δ</span><span class="m-var">λ</span>
+                    <span class="m-op">·</span>
+                    <span class="m-fn">sin</span><span class="m-paren">(</span><span class="m-var">φ</span><span class="m-sub">m</span><span class="m-paren">)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Conv">20° × sin(45°) = <strong>14.1°</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Conversion Angle</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="CA = ½ · Conv" data-unit="degrees (°)" data-exp="Conversion Angle (CA): มุมระหว่างเส้น Rhumb Line กับ Initial/Final Great Circle Bearing ที่จุด A หรือ B (= ครึ่งหนึ่งของ Convergency)">
+                    <span class="m-rm">CA</span>
+                    <span class="m-op">=</span>
+                    <span class="m-frac"><span class="m-num">1</span><span class="m-den">2</span></span>
+                    <span class="m-rm">Conv</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Ca">½ × 14.1° = <strong>7.1°</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Pole Convexity Rule</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="GC bulges toward Pole" data-unit="Direction Rule" data-exp="กฎทองคำ: Great Circle โค้งเข้าหาขั้วโลกเสมอ! ในซีกโลกเหนือบินไปทิศตะวันออก (090° RL) จุดเริ่มต้น GC จะเฉียงขึ้นเหนือ (< 090°) แล้วค่อยโค้งลง; ซีกโลกใต้จะกลับด้าน!">
+                    <span class="m-rm">GC closer to Pole than RL</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Rule">N Hemi East → Init GC <strong>&lt; RL</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">GC Track Change (A → B)</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Track_B = Track_A ± Conv" data-unit="degrees (°)" data-exp="Change of GC Track: เมื่อบินไปทางตะวันออกในซีกโลกเหนือ ทิศ GC จะเพิ่มขึ้น (เช่น 083° → 097° เพิ่มขึ้น +14.1° = Conv); ซีกโลกใต้จะลดลง">
+                    <span class="m-rm">ΔGC Track</span><span class="m-op">=</span><span class="m-rm">Conv</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Ba">082.9° → <strong>097.1°</strong> (Δ = 14.1°)</div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-2" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg><span>Interactive Lab: Great Circle vs Rhumb Line &amp; Convergency</span></div>
+              <div class="card-subtitle">สลับซีกโลกเหนือ–ใต้ และทิศทาง East/West เพื่อสังเกต Initial GC Bearing เทียบกับ Rhumb Line</div>
+            </div>
+            <button class="btn btn-sm" id="m2Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Converging Meridians • Great Circle (Shortest) vs Rhumb Line (Constant Bearing)</div>
+                <canvas class="sim-canvas tall" id="c2GcRl" role="img" aria-label="Great circle versus rhumb line tracks between two converging meridians"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge"><div class="efb-gauge-label">Convergency</div><div class="efb-gauge-val" id="g2Conv">14.1°</div><div class="efb-gauge-sub">Δλ · sin(Lat)</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Conv. Angle (CA)</div><div class="efb-gauge-val" id="g2Ca">7.1°</div><div class="efb-gauge-sub">½ × Conv</div></div>
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Initial GC (at A)</div><div class="efb-gauge-val" id="g2InitGc">082.9°</div><div class="efb-gauge-sub" id="g2RlSub">RL: 090.0°</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Final GC (at B)</div><div class="efb-gauge-val" id="g2FinalGc">097.1°</div><div class="efb-gauge-sub">Reciprocal ± 180°</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><span>Hemisphere</span></div>
+                <div class="preset-row">
+                  <button class="btn btn-sm active" type="button" data-m2-hemi="N">Northern (N)</button>
+                  <button class="btn btn-sm" type="button" data-m2-hemi="S">Southern (S)</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m2Lat">Mean Latitude (<span class="im"><var>φ</var><sub>m</sub></span>)</label><span class="ctrl-val" id="m2LatVal">45° N</span></div>
+                <input type="range" id="m2Lat" min="10" max="75" step="5" value="45">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m2Dlon">Change of Long (Δλ)</label><span class="ctrl-val" id="m2DlonVal">20°</span></div>
+                <input type="range" id="m2Dlon" min="5" max="60" step="5" value="20">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m2RlBrg">Rhumb Line Track (A → B)</label><span class="ctrl-val" id="m2RlBrgVal">090° (East)</span></div>
+                <input type="range" id="m2RlBrg" min="0" max="355" step="5" value="90">
+                <div class="preset-row">
+                  <button class="btn btn-sm" type="button" data-m2-brg="90">090° East</button>
+                  <button class="btn btn-sm" type="button" data-m2-brg="270">270° West</button>
+                </div>
+              </div>
+              <div class="alert-banner ok" id="m2Banner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">ซีกโลกเหนือบินไปตะวันออก: GC โค้งขึ้นเหนือ ดังนั้น Initial GC (082.9°) น้อยกว่า Rhumb Line (090.0°)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-2">0/2</span>
+            </div>
+            <div id="missions-2"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-2">0/3</span>
+            </div>
+            <div id="quiz-2"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-compass"/></svg><span>บทถัดไป (True North → Magnetic &amp; Compass Errors)</span></div>
+            <p class="bridge-text">หลังจากรู้ทิศทางจริง (True) แล้ว บนเครื่องบินเข็มทิศชี้ไปที่ <strong>Magnetic / Compass North</strong> — บทถัดไปคือการแปลง <strong>CDMVT</strong>, ค่า <strong>Magnetic Dip</strong> และกับดัก <strong>ANDS / UNOS</strong></p>
+          </div>
+          <button class="btn btn-primary" data-goto-mod="3" type="button">
+            <span>บทถัดไป: Earth Magnetism &amp; Compass</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 3 ==================== -->
+      <section class="module-view" id="mod-3" data-module="3">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 3 • Ch. 3, 30</span>
+            <span class="tag tag-neutral" id="m3StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Earth Magnetism, CDMVT &amp; Compass Errors</h1>
+          <p class="mod-lead">แปลงทิศทาง <strong>C – D – M – V – T</strong> ด้วยกฎ <em>"Variation West, Magnetic Best"</em> (ค่าตะวันตกให้บวกเมื่อแปลงจาก True → Mag → Compass) และจำให้แม่นเรื่องความไวเข็มทิศ (สูงสุดที่ <strong>Magnetic Equator</strong>) รวมถึง Error จาก Dip อย่าง <strong>ANDS</strong> และ <strong>UNOS</strong></p>
+
+          <div class="formula-studio" data-formula-box="3">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">CDMVT Conversion</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="T ± V = M ± D = C" data-unit="West +, East −" data-exp="CDMVT Rule: จาก True ไป Magnetic/Compass ถ้า Variation/Deviation เป็น West (+) ให้บวกเพิ่ม, ถ้า East (−) ให้ลบออก ('East is Least, West is Best')">
+                    <span class="m-rm">T → M → C (W: +, E: −)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Cdmvt">090°T + 10°W = 100°M − 4°E = <strong>096°C</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Magnetic Dip &amp; Directive Force</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="H = F · cos(Dip)" data-unit="Sensitivity" data-exp="Directive Force (H): แรงแม่เหล็กแนวราบที่ดึงเข็มทิศ สูงสุดที่ Magnetic Equator (Dip 0°) และลดเหลือ 0 ที่ Magnetic Poles (Dip 90°)">
+                    <span class="m-var">H</span>
+                    <span class="m-op">=</span>
+                    <span class="m-var">F</span>
+                    <span class="m-op">·</span>
+                    <span class="m-fn">cos</span><span class="m-paren">(</span><span class="m-rm">Dip</span><span class="m-paren">)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Dip">Mag Lat 45° → Dip ~63° (<strong>Mod Sensitivity</strong>)</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Acceleration Error (E/W)</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="ANDS (N. Hemisphere)" data-unit="On East / West" data-exp="ANDS (ซีกโลกเหนือ, บิน E/W): Accelerate → เข็มชี้เบี่ยงไป North, Decelerate → เข็มชี้เบี่ยงไป South (0° ที่ N/S และซีกโลกใต้กลับทิศ!)">
+                    <span class="m-rm">Accelerate → North • Decel → South</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Ands">NH Accel on 090° → <strong>Turns North (080°)</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Turning Error (N/S)</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="UNOS (N. Hemisphere)" data-unit="Through N / S" data-exp="UNOS (ซีกโลกเหนือ): เลี้ยวผ่าน North ให้ Undershoot (หยุดเลี้ยวก่อนถึงเป้า), เลี้ยวผ่าน South ให้ Overshoot (เลยเป้าแล้วค่อยคืน)">
+                    <span class="m-rm">Undershoot North • Overshoot South</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Unos">NH Turn through N → <strong>Compass Lags</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-3" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg><span>Interactive Lab: CDMVT Rose &amp; Dip Error Simulator</span></div>
+              <div class="tab-bar" role="tablist" aria-label="Module 3 Sub-labs">
+                <button class="tab-btn active" id="m3TabCdmvt" type="button" role="tab" aria-selected="true" aria-controls="m3PanelCdmvt">A. CDMVT &amp; Magnetic Dip</button>
+                <button class="tab-btn" id="m3TabErr" type="button" role="tab" aria-selected="false" aria-controls="m3PanelErr">B. ANDS &amp; UNOS Compass Errors</button>
+              </div>
+            </div>
+            <button class="btn btn-sm" id="m3Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+
+          <!-- Tab A: CDMVT -->
+          <div id="m3PanelCdmvt" class="lab-layout" role="tabpanel" aria-labelledby="m3TabCdmvt">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">True vs Magnetic vs Compass North • Variation, Deviation &amp; Dip Needle</div>
+                <canvas class="sim-canvas tall" id="c3Compass" role="img" aria-label="Triple compass rose showing True, Magnetic, and Compass headings with Variation and Deviation"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge"><div class="efb-gauge-label">True Heading</div><div class="efb-gauge-val" id="g3True">090°(T)</div><div class="efb-gauge-sub">Reference Meridian</div></div>
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Magnetic Heading</div><div class="efb-gauge-val" id="g3Mag">100°(M)</div><div class="efb-gauge-sub" id="g3VarSub">Var 10°W</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Compass Heading</div><div class="efb-gauge-val" id="g3Comp">096°(C)</div><div class="efb-gauge-sub" id="g3DevSub">Dev 4°E</div></div>
+                <div class="efb-gauge" id="g3SensBox"><div class="efb-gauge-label">Sensitivity (H)</div><div class="efb-gauge-val" id="g3Sens">High</div><div class="efb-gauge-sub" id="g3DipVal">Dip 63°</div></div>
+              </div>
+            </div>
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m3True">True Heading</label><span class="ctrl-val" id="m3TrueVal">090°(T)</span></div>
+                <input type="range" id="m3True" min="0" max="355" step="5" value="90">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m3Var">Magnetic Variation (-W / +E)</label><span class="ctrl-val" id="m3VarVal">10° W</span></div>
+                <input type="range" id="m3Var" min="-25" max="25" step="1" value="-10">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m3Dev">Compass Deviation (-W / +E)</label><span class="ctrl-val" id="m3DevVal">4° E</span></div>
+                <input type="range" id="m3Dev" min="-10" max="10" step="1" value="4">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m3MagLat">Magnetic Latitude (Dip)</label><span class="ctrl-val" id="m3MagLatVal">45°</span></div>
+                <input type="range" id="m3MagLat" min="0" max="85" step="5" value="45">
+              </div>
+              <div class="alert-banner ok" id="m3CdmvtBanner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">Variation 10°W (West is Best): 090°(T) + 10° = 100°(M) จากนั้น Deviation 4°E (East is Least): 100° − 4° = 096°(C)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab B: ANDS & UNOS -->
+          <div id="m3PanelErr" class="lab-layout" role="tabpanel" aria-labelledby="m3TabErr" style="display:none">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Direct-Reading Compass Card • Acceleration (ANDS) &amp; Turning (UNOS) Error</div>
+                <canvas class="sim-canvas tall" id="c3Errors" role="img" aria-label="Direct reading magnetic compass showing ANDS acceleration error and UNOS turning error"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge warn"><div class="efb-gauge-label">Apparent Indication</div><div class="efb-gauge-val" id="g3Apparent">Swings North</div><div class="efb-gauge-sub">Reads ~075°</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Mnemonic Rule</div><div class="efb-gauge-val" id="g3Rule">ANDS</div><div class="efb-gauge-sub">N. Hemisphere</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Cause</div><div class="efb-gauge-val" id="g3DipForce">Dip Inertia</div><div class="efb-gauge-sub">Vertical Component Z</div></div>
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Pilot Action</div><div class="efb-gauge-val" id="g3Action">Hold Level</div><div class="efb-gauge-sub">Wait steady speed</div></div>
+              </div>
+            </div>
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><span>Hemisphere</span></div>
+                <div class="preset-row">
+                  <button class="btn btn-sm active" type="button" data-m3-hemi="N">Northern (N)</button>
+                  <button class="btn btn-sm" type="button" data-m3-hemi="S">Southern (S)</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><span>Flight Maneuver</span></div>
+                <div class="preset-row">
+                  <button class="btn btn-sm active" type="button" data-m3-man="accel">Accelerate</button>
+                  <button class="btn btn-sm" type="button" data-m3-man="decel">Decelerate</button>
+                  <button class="btn btn-sm" type="button" data-m3-man="turnN">Turn via North</button>
+                  <button class="btn btn-sm" type="button" data-m3-man="turnS">Turn via South</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><span>Reference Heading</span></div>
+                <div class="preset-row">
+                  <button class="btn btn-sm active" type="button" data-m3-hdg="90">090° East</button>
+                  <button class="btn btn-sm" type="button" data-m3-hdg="270">270° West</button>
+                  <button class="btn btn-sm" type="button" data-m3-hdg="0">000° North</button>
+                  <button class="btn btn-sm" type="button" data-m3-hdg="180">180° South</button>
+                </div>
+              </div>
+              <div class="alert-banner warn" id="m3ErrBanner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg>
+                <span class="alert-text"><strong>ANDS (NH):</strong> เร่งความเร็วบนหัว 090°(E) ด้านหางเข็มทิศหน่วงหลัง → เข็มหมุนชี้ขึ้นไปทาง North (~075°) หลอกว่าเลี้ยวซ้าย!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-3">0/2</span>
+            </div>
+            <div id="missions-3"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-3">0/3</span>
+            </div>
+            <div id="quiz-3"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-compass"/></svg><span>บทถัดไป (Magnetism → Chart Scale &amp; Mercator)</span></div>
+            <p class="bridge-text">เมื่อแปลงทรงกลมโลกมาแบนเป็นแผนที่ <strong>Direct Mercator</strong> ใช้ทรงกระบอกครอบเส้นศูนย์สูตร ทำให้ Scale ขยายตัวตาม <span class="im">sec(Lat)</span> จนที่ <strong>60° ขยายเป็น 2 เท่า</strong>!</p>
+          </div>
+          <button class="btn btn-primary" data-goto-mod="4" type="button">
+            <span>บทถัดไป: Chart Scale &amp; Mercator</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 4 ==================== -->
+      <section class="module-view" id="mod-4" data-module="4">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 4 • Ch. 16, 18–20</span>
+            <span class="tag tag-neutral" id="m4StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Chart Scale &amp; Mercator Projection</h1>
+          <p class="mod-lead">แผนที่ <strong>Direct Mercator</strong> เป็นแบบ <em>Cylindrical, Non-Perspective, Conformal</em> (มุมถูกต้อง) โดยตั้ง <strong>Rhumb Line เป็นเส้นตรง</strong> — แต่สเกลที่ละติจูดสูงจะขยายตัวเป็น <span class="im">Scale<sub>Lat</sub> = Scale<sub>Eq</sub> × sec(Lat)</span> หรือตัวส่วนเล็กลงตาม <span class="im">cos(Lat)</span>!</p>
+
+          <div class="formula-studio" data-formula-box="4">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Representative Fraction</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="RF = Chart / Earth" data-unit="1 : Denominator" data-exp="Chart Scale (RF): อัตราส่วนระยะบนแผนที่ต่อระยะจริงบนโลก (ต้องแปลงให้อยู่ในหน่วยเดียวกันก่อนหาร เช่น 1 NM = 1,852 m = 185,200 cm)">
+                    <span class="m-rm">Scale</span>
+                    <span class="m-op">=</span>
+                    <span class="m-frac"><span class="m-num"><span class="m-rm">Chart Dist</span></span><span class="m-den"><span class="m-rm">Earth Dist</span></span></span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Rf">10 cm on 1:1,000,000 = <strong>54.0 NM</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Mercator Scale Expansion</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Scale_Lat = Scale_Eq · sec(Lat)" data-unit="1 / cos(Lat)" data-exp="Mercator Expansion: เพราะเส้นแวงถูกกางให้ขนานกัน แผนที่จึงยืดทั้งแนวนอนและแนวตั้งเท่ากับ sec(Lat) = 1/cos(Lat) เพื่อให้เป็น Conformal">
+                    <span class="m-rm">Scale</span><span class="m-sub">Lat</span>
+                    <span class="m-op">=</span>
+                    <span class="m-rm">Scale</span><span class="m-sub">Eq</span>
+                    <span class="m-op">·</span>
+                    <span class="m-fn">sec</span><span class="m-paren">(</span><span class="m-rm">Lat</span><span class="m-paren">)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Scale">At 60°: sec(60°) = <strong>2.00× Larger</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Scale Denominator Shortcut</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Denom_Lat = Denom_Eq · cos(Lat)" data-unit="1 : D_Lat" data-exp="Denominator Rule: ระวังหลงกล! สเกล 'ใหญ่ขึ้น' แปลว่าตัวส่วน 'เล็กลง' เช่น 1:2,000,000 ที่ Equator → 1:1,000,000 ที่ 60°">
+                    <span class="m-var">D</span><span class="m-sub">Lat</span>
+                    <span class="m-op">=</span>
+                    <span class="m-var">D</span><span class="m-sub">Eq</span>
+                    <span class="m-op">·</span>
+                    <span class="m-fn">cos</span><span class="m-paren">(</span><span class="m-rm">Lat</span><span class="m-paren">)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Denom">1:2,000,000 × 0.50 = <strong>1:1,000,000</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Exam Unit Constants</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="1 NM = 1,852 m = 72,913 in" data-unit="Conversions" data-exp="ค่าคงที่ต้องจำสำหรับคำนวณ Scale: 1 NM = 1,852 m = 185,200 cm = 6,076 ft = 72,913 inches">
+                    <span class="m-rm">1 NM = 185,200 cm</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Conv">1 NM = <strong>72,913 in</strong> • 6,076 ft</div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-4" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span>Interactive Lab: Direct Mercator Scale &amp; Graticule Explorer</span></div>
+              <div class="card-subtitle">ปรับ Latitude เพื่อดูช่องสี่เหลี่ยมจัตุรัสขยายตัวเป็น <span class="im">sec(Lat)</span> และดูระยะจริงบนโลกจากความยาวบนแผนที่</div>
+            </div>
+            <button class="btn btn-sm" id="m4Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Direct Mercator Graticule • Parallel Spacing Expansion &amp; GC vs RL</div>
+                <canvas class="sim-canvas tall" id="c4Mercator" role="img" aria-label="Direct Mercator projection showing latitude spacing expansion sec(Lat) and Great Circle curvature"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Scale at Lat</div><div class="efb-gauge-val" id="g4ScaleLat">1 : 1,000,000</div><div class="efb-gauge-sub" id="g4EqSub">Eq: 1 : 2,000,000</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Expansion sec(Lat)</div><div class="efb-gauge-val" id="g4Expand">2.00×</div><div class="efb-gauge-sub">Scale Multiplier</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Earth Distance</div><div class="efb-gauge-val" id="g4EarthNm">54.0 NM</div><div class="efb-gauge-sub" id="g4CmSub">From 10 cm on chart</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Chart Convergency</div><div class="efb-gauge-val" id="g4Prop">0° (Parallel)</div><div class="efb-gauge-sub">RL = Straight Line</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m4ScaleEq">Equator Scale (1 : D)</label><span class="ctrl-val" id="m4ScaleEqVal">1 : 2,000,000</span></div>
+                <input type="range" id="m4ScaleEq" min="1000000" max="5000000" step="250000" value="2000000">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m4Lat">Test Latitude (φ)</label><span class="ctrl-val" id="m4LatVal">60°</span></div>
+                <input type="range" id="m4Lat" min="0" max="75" step="5" value="60">
+                <div class="preset-row">
+                  <button class="btn btn-sm" type="button" data-m4-lat="0">0° (1×)</button>
+                  <button class="btn btn-sm" type="button" data-m4-lat="45">45° (1.41×)</button>
+                  <button class="btn btn-sm" type="button" data-m4-lat="60">60° (2×)</button>
+                  <button class="btn btn-sm" type="button" data-m4-lat="75">75° (3.86×)</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m4ChartCm">Measured Chart Line (cm)</label><span class="ctrl-val" id="m4ChartCmVal">10 cm</span></div>
+                <input type="range" id="m4ChartCm" min="2" max="20" step="1" value="10">
+              </div>
+              <div class="alert-banner ok" id="m4Banner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">ที่ 60° สเกลขยาย 2.00 เท่า → ตัวส่วนลดลงครึ่งหนึ่งจาก 1:2,000,000 เหลือ 1:1,000,000!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-4">0/2</span>
+            </div>
+            <div id="missions-4"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-4">0/3</span>
+            </div>
+            <div id="quiz-4"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-compass"/></svg><span>บทถัดไป (Mercator → Lambert Conformal &amp; Polar)</span></div>
+            <p class="bridge-text">เพราะ Mercator เพี้ยนมากในละติจูดกลาง–สูง แผนที่เดินอากาศจึงใช้ <strong>Lambert Conformal</strong> (Conic, เส้นตรง ≈ Great Circle) และ <strong>Polar Stereographic</strong> สำหรับบินข้ามขั้วโลก!</p>
+          </div>
+          <button class="btn btn-primary" data-goto-mod="5" type="button">
+            <span>บทถัดไป: Lambert &amp; Polar Charts</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 5 ==================== -->
+      <section class="module-view" id="mod-5" data-module="5">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 5 • Ch. 18, 22, 27</span>
+            <span class="tag tag-neutral" id="m5StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Lambert Conformal &amp; Polar Stereographic</h1>
+          <p class="mod-lead"><strong>Lambert Conformal Conic</strong> มีค่า Constant of the Cone <span class="im"><var>n</var> = sin(Lat<sub>0</sub>)</span> โดยสเกล "หดตัว" ระหว่าง Standard Parallels และ "ขยายตัว" ด้านนอก — ส่วน <strong>Polar Stereographic</strong> มี <span class="im"><var>n</var> = 1.0</span> (Chart Conv = Earth Conv ที่ขั้ว) และต้องใช้ <strong>Grid Navigation</strong></p>
+
+          <div class="formula-studio" data-formula-box="5">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Constant of the Cone (n)</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="n = sin(Lat_0)" data-unit="Convergency Factor" data-exp="Constant of the Cone (n = sin Lat_0): ค่า Lat_0 คือ Parallel of Origin อยู่กึ่งกลางระหว่าง Standard Parallels ทั้งสอง (n อยู่ระหว่าง 0 ถึง 1)">
+                    <span class="m-var">n</span>
+                    <span class="m-op">=</span>
+                    <span class="m-fn">sin</span><span class="m-paren">(</span><span class="m-rm">Lat</span><span class="m-sub">0</span><span class="m-paren">)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5N">Lat₀ = 50° → n = <strong>0.766</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Lambert Chart Convergency</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Chart Conv = Δλ · n" data-unit="Constant Everywhere" data-exp="Chart Convergency: บนแผ่น Lambert ค่า n คงที่ทั้งแผ่น และเส้นตรงบนแผนที่ ≈ Great Circle ณ Parallel of Origin (Lat_0)">
+                    <span class="m-rm">Conv</span><span class="m-sub">chart</span>
+                    <span class="m-op">=</span>
+                    <span class="m-op">Δ</span><span class="m-var">λ</span>
+                    <span class="m-op">·</span>
+                    <span class="m-var">n</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5Conv">20° × 0.766 = <strong>15.3°</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Lambert Scale Zone</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Inside SPs: Contracted • Outside: Expanded" data-unit="Conformal Secant" data-exp="Scale Distortion: พอดีเป๊ะบน Standard Parallels ทั้ง 2 เส้น, ระหว่าง SPs สเกลหดเล็กน้อย (Contracted), และด้านนอก SPs สเกลขยายออก (Expanded)">
+                    <span class="m-rm">Between SPs: Scale ↓ • Outside: ↑</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5Scale">50° inside (35°–65°) → <strong>Contracted (-3.4%)</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Polar Grid Track</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="N.Pole: Grid = True + W / − E" data-unit="Polar n = 1.0" data-exp="Polar Grid (ขนานกับ Greenwich): ที่ขั้วโลกเหนือ Grid = True + Long(W) หรือ − Long(E); ที่ขั้วโลกใต้เครื่องหมายกลับกัน (Grid = True + Long(E) / − Long(W))">
+                    <span class="m-rm">N: G = T + W − E • S: G = T + E − W</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5Grid">N Pole 060°E, 090°T → <strong>030°(G)</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-5" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><span>Interactive Lab: Lambert Conic &amp; Polar Stereographic</span></div>
+              <div class="tab-bar" role="tablist" aria-label="Module 5 Sub-labs">
+                <button class="tab-btn active" id="m5TabLamb" type="button" role="tab" aria-selected="true" aria-controls="m5PanelLamb">A. Lambert Conformal Conic</button>
+                <button class="tab-btn" id="m5TabPolar" type="button" role="tab" aria-selected="false" aria-controls="m5PanelPolar">B. Polar Stereographic &amp; Grid Nav</button>
+              </div>
+            </div>
+            <button class="btn btn-sm" id="m5Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+
+          <!-- Tab A: Lambert -->
+          <div id="m5PanelLamb" class="lab-layout" role="tabpanel" aria-labelledby="m5TabLamb">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Lambert Conformal Graticule • Standard Parallels &amp; Scale Zone</div>
+                <canvas class="sim-canvas tall" id="c5Lambert" role="img" aria-label="Lambert conformal conic projection showing standard parallels, contracted and expanded scale zones"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Cone Factor (n)</div><div class="efb-gauge-val" id="g5N">0.766</div><div class="efb-gauge-sub" id="g5Lat0">Lat₀ = 50.0°</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Chart Convergency</div><div class="efb-gauge-val" id="g5Conv">15.3°</div><div class="efb-gauge-sub">Δλ × n</div></div>
+                <div class="efb-gauge" id="g5ZoneBox"><div class="efb-gauge-label">Scale Status</div><div class="efb-gauge-val" id="g5ScaleZone">Contracted</div><div class="efb-gauge-sub" id="g5ScalePct">-3.4% vs SP</div></div>
+              </div>
+            </div>
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m5Sp1">Lower Standard Parallel (SP₁)</label><span class="ctrl-val" id="m5Sp1Val">35° N</span></div>
+                <input type="range" id="m5Sp1" min="20" max="50" step="5" value="35">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m5Sp2">Upper Standard Parallel (SP₂)</label><span class="ctrl-val" id="m5Sp2Val">65° N</span></div>
+                <input type="range" id="m5Sp2" min="50" max="80" step="5" value="65">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m5TestLat">Test Latitude</label><span class="ctrl-val" id="m5TestLatVal">50° N</span></div>
+                <input type="range" id="m5TestLat" min="15" max="85" step="5" value="50">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m5Dlon">ΔLongitude (Δλ)</label><span class="ctrl-val" id="m5DlonVal">20°</span></div>
+                <input type="range" id="m5Dlon" min="5" max="40" step="5" value="20">
+              </div>
+              <div class="alert-banner ok" id="m5LambBanner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">อยู่ระหว่าง Standard Parallels (35°–65°): สเกลหดตัวเล็กน้อย (Contracted) — เส้นตรงบนแผนที่ ≈ Great Circle</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab B: Polar Stereographic -->
+          <div id="m5PanelPolar" class="lab-layout" role="tabpanel" aria-labelledby="m5TabPolar" style="display:none">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Polar Stereographic • Parallel Grid North vs Radial True North</div>
+                <canvas class="sim-canvas tall" id="c5Polar" role="img" aria-label="Polar stereographic projection showing radial meridians and Greenwich parallel Grid North"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge"><div class="efb-gauge-label">Cone Constant (n)</div><div class="efb-gauge-val" id="g5PolarN">1.000</div><div class="efb-gauge-sub">Conv = Δλ</div></div>
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Grid Track</div><div class="efb-gauge-val" id="g5GridTrk">030°(G)</div><div class="efb-gauge-sub">Aligned 000°/180°</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Grivation / Offset</div><div class="efb-gauge-val" id="g5Griv">-60°</div><div class="efb-gauge-sub">True → Grid</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Scale Rule</div><div class="efb-gauge-val" id="g5PolarScale">Min at Pole</div><div class="efb-gauge-sub">Expands sec²(½co-lat)</div></div>
+              </div>
+            </div>
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><span>Polar Chart Hemisphere</span></div>
+                <div class="preset-row">
+                  <button class="btn btn-sm active" type="button" data-m5-pole="N">North Pole</button>
+                  <button class="btn btn-sm" type="button" data-m5-pole="S">South Pole</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m5Lon">Aircraft Longitude (λ)</label><span class="ctrl-val" id="m5LonVal">060° E</span></div>
+                <input type="range" id="m5Lon" min="-180" max="180" step="10" value="60">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m5TrueTrk">True Track</label><span class="ctrl-val" id="m5TrueTrkVal">090°(T)</span></div>
+                <input type="range" id="m5TrueTrk" min="0" max="350" step="10" value="90">
+              </div>
+              <div class="alert-banner ok" id="m5PolarBanner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">ขั้วโลกเหนือที่ 060°E: Grid Track = True − Long(E) = 090° − 60° = 030°(G)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-5">0/2</span>
+            </div>
+            <div id="missions-5"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-5">0/3</span>
+            </div>
+            <div id="quiz-5"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-compass"/></svg><span>เข้าสู่ Part II: Wind Triangle, 1-in-60 &amp; Time (M6–M8)</span></div>
+            <p class="bridge-text">เมื่ออ่านแผนที่เป็นแล้ว ขั้นต่อไปคือการแก้ <strong>Wind Triangle (CRP-5)</strong> เพื่อหา Heading, Groundspeed และ Drift Angle จากลมจริงในอากาศ</p>
+          </div>
+          <button class="btn btn-primary" data-goto-mod="6" type="button">
+            <span>บทถัดไป: Wind Triangle &amp; CRP-5</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 6 ==================== -->
+      <section class="module-view" id="mod-6" data-module="6">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 6 • Dead Reckoning &amp; CRP-5</span>
+            <span class="tag tag-neutral" id="m6StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Wind Triangle &amp; CRP-5 Flight Computer</h1>
+          <p class="mod-lead">เวกเตอร์การบินเชื่อม 3 เวกเตอร์เข้าด้วยกัน: <strong>Heading / TAS</strong> (เวกเตอร์เครื่องบินในอากาศ) + <strong>Wind Vector (W/V)</strong> = <strong>Track / Groundspeed</strong> — กฎทองคือ <em>"Heading ต้องหันสู้ลม (Into the Wind)"</em> และ <strong>Max Drift ≈ (60 / TAS) × W<sub>v</sub></strong></p>
+
+          <div class="formula-studio" data-formula-box="6">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Vector Addition</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="HDG/TAS + W/V = TRK/GS" data-unit="Vector Sum" data-exp="Triangle of Velocities: เวกเตอร์ลม W/V พัดจาก 'ปลาย Heading' ไปสู่ 'ปลาย Track' เสมอ (จำ: Wind blows from Heading to Track)">
+                    <span class="m-rm">Air Vector + Wind = Ground Vector</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6Vec">HDG 100° / 240 kt → <strong>TRK 090° / 237 kt</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Drift Angle Sign</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Drift = TRK − HDG" data-unit="Port / Stbd" data-exp="Drift Angle: ถ้าลมดันให้ Track มากกว่า Heading = Right (Starboard) Drift; ถ้า Track น้อยกว่า Heading = Left (Port) Drift (เช่น HDG 100°, TRK 090° = 10° Port Drift)">
+                    <span class="m-rm">Drift</span>
+                    <span class="m-op">=</span>
+                    <span class="m-rm">TRK − HDG</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6Drift">090° − 100° = <strong>10° Left (Port)</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Headwind / Crosswind</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="HW = W_v · cos(α), XW = W_v · sin(α)" data-unit="kt" data-exp="Wind Components: แยกความเร็วลม W_v ด้วยมุมระหว่าง Wind กับ Track (α) เพื่อหาลมต้าน/ลมส่ง (HW/TW) และลมขวาง (XW)">
+                    <span class="m-rm">HW = W</span><span class="m-sub">v</span><span class="m-fn">cos</span><span class="m-var">α</span><span class="m-op">,</span>&nbsp;<span class="m-rm">XW = W</span><span class="m-sub">v</span><span class="m-fn">sin</span><span class="m-var">α</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6Comp">HW: <strong>0 kt</strong> • XW: <strong>40 kt (R)</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Maximum Drift Rule</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Max Drift ≈ (60 / TAS) · W_v" data-unit="degrees (°)" data-exp="Max Drift Formula (Mental CRP-5): เกิดเมื่อลมพัดขวาง 90° เต็ม สามารถคิดในใจได้ด้วย (60 / TAS) × Wind Speed เช่น TAS 240 kt, ลม 40 kt → (60/240)×40 = 10°">
+                    <span class="m-rm">Max Drift</span>
+                    <span class="m-op">≈</span>
+                    <span class="m-frac"><span class="m-num">60</span><span class="m-den"><span class="m-rm">TAS</span></span></span>
+                    <span class="m-op">·</span>
+                    <span class="m-var">W</span><span class="m-sub">v</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6MaxD">(60 / 240) × 40 = <strong>10.0°</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-6" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-wind"/></svg><span>Interactive Lab: Vector Wind Triangle &amp; CRP-5 Solver</span></div>
+              <div class="card-subtitle">ปรับ Desired Track, TAS และ Wind Vector (W/V) เพื่อเห็นมุม Heading ที่ต้องหันสู้ลมและ Groundspeed สด</div>
+            </div>
+            <button class="btn btn-sm" id="m6Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Triangle of Velocities • Heading/TAS + Wind Vector = Track/GS</div>
+                <canvas class="sim-canvas tall" id="c6Wind" role="img" aria-label="Vector wind triangle showing Heading/TAS, Wind vector, Track/GS, and Drift angle"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Heading Req.</div><div class="efb-gauge-val" id="g6Hdg">100°</div><div class="efb-gauge-sub">Into the Wind</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Groundspeed (GS)</div><div class="efb-gauge-val" id="g6Gs">237 kt</div><div class="efb-gauge-sub" id="g6TasSub">TAS: 240 kt</div></div>
+                <div class="efb-gauge warn"><div class="efb-gauge-label">Drift Angle</div><div class="efb-gauge-val" id="g6Drift">10° L</div><div class="efb-gauge-sub">Port / Starboard</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Wind Comp.</div><div class="efb-gauge-val" id="g6HwXw">0 HW / 40 XW</div><div class="efb-gauge-sub" id="g6MaxDrift">Max Drift: 10°</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m6Trk">Desired Track (TRK)</label><span class="ctrl-val" id="m6TrkVal">090°</span></div>
+                <input type="range" id="m6Trk" min="0" max="355" step="5" value="90">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m6Tas">True Airspeed (TAS)</label><span class="ctrl-val" id="m6TasVal">240 kt</span></div>
+                <input type="range" id="m6Tas" min="100" max="480" step="10" value="240">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m6Wdir">Wind From (W/V Dir)</label><span class="ctrl-val" id="m6WdirVal">180°</span></div>
+                <input type="range" id="m6Wdir" min="0" max="355" step="5" value="180">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m6Wspd">Wind Speed (<span class="im"><var>W</var><sub>v</sub></span>)</label><span class="ctrl-val" id="m6WspdVal">40 kt</span></div>
+                <input type="range" id="m6Wspd" min="0" max="120" step="5" value="40">
+              </div>
+              <div class="alert-banner ok" id="m6Banner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">ลมมาจากขวา (180°): เครื่องบินต้องหันหัวสู้ลมไปที่ 100° เพื่อรักษา Track 090° เกิด Drift ซ้าย (10° Port)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-6">0/2</span>
+            </div>
+            <div id="missions-6"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-6">0/3</span>
+            </div>
+            <div id="quiz-6"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-compass"/></svg><span>บทถัดไป (Wind → 1-in-60 Rule &amp; Glide Slope)</span></div>
+            <p class="bridge-text">ถ้าลมพัดเปลี่ยนจนเครื่องบินหลุดออกนอกเส้นทางไป <span class="im"><var>d</var><sub>off</sub></span> ไมล์ เราไม่ต้องใช้เครื่องคิดเลข — ใช้ <strong>กฎ 1-in-60 Rule</strong> แก้หัวกลับเข้าจุดหมายได้ใน 5 วินาที!</p>
+          </div>
+          <button class="btn btn-primary" data-goto-mod="7" type="button">
+            <span>บทถัดไป: The 1-in-60 Rule &amp; Glide</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 7 ==================== -->
+      <section class="module-view" id="mod-7" data-module="7">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 7 • Ch. 12–14</span>
+            <span class="tag tag-neutral" id="m7StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">The 1-in-60 Rule &amp; Glide Slope</h1>
+          <p class="mod-lead">ที่มุม 1° ระยะเบี่ยงเบนจะเท่ากับ <strong>1 NM ต่อระยะทาง 60 NM</strong> (<span class="im">sin 1° ≈ 1/57.3 ≈ 1/60</span>) — เพื่อหักหัวกลับเข้าจุดหมาย B ต้องหมุนหัวแก้เป็น <strong>Track Error (TE) + Closing Angle (CA)</strong> ส่วนแนวร่อน 3° ใช้สูตรลัด <strong>ROD ≈ 5 × GS</strong></p>
+
+          <div class="formula-studio" data-formula-box="7">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Track Error (TE)</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="TE = (d_off × 60) / d_gone" data-unit="degrees (°)" data-exp="Track Error (TE): มุมที่บินเบี่ยงออกมาจากเส้นทางที่ตั้งใจไว้ คำนวณจากระยะที่หลุด (NM) × 60 หารด้วยระยะที่บินมาแล้ว (Distance Gone)">
+                    <span class="m-rm">TE</span>
+                    <span class="m-op">=</span>
+                    <span class="m-frac"><span class="m-num"><span class="m-var">d</span><span class="m-sub">off</span><span class="m-op">×</span><span class="m-rm">60</span></span><span class="m-den"><span class="m-var">d</span><span class="m-sub">gone</span></span></span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Te">(4 × 60) / 40 = <strong>6.0°</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Closing Angle (CA)</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="CA = (d_off × 60) / d_togo" data-unit="degrees (°)" data-exp="Closing Angle (CA): มุมเพิ่มเติมเพื่อหุบกลับไปหาจุดหมาย B (คำนวณจากระยะที่เหลือ d_togo); ถ้าอยู่กึ่งกลางพอดี CA = TE">
+                    <span class="m-rm">CA</span>
+                    <span class="m-op">=</span>
+                    <span class="m-frac"><span class="m-num"><span class="m-var">d</span><span class="m-sub">off</span><span class="m-op">×</span><span class="m-rm">60</span></span><span class="m-den"><span class="m-var">d</span><span class="m-sub">togo</span></span></span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Ca">(4 × 60) / 80 = <strong>3.0°</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Total Heading Correction</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Total = TE + CA" data-unit="Direct to B" data-exp="Total Correction: TE แค่ทำให้บิน 'ขนาน' เส้นทางเดิม จึงต้องบวก CA เพื่อเบนหัว 'มุ่งตรงสู่จุดหมาย B' (เช่น หลุดขวา ต้องหันซ้าย TE + CA)">
+                    <span class="m-rm">ΔHDG = TE + CA</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Tot">6.0° + 3.0° = <strong>9.0° Left</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">3° Glide Slope ROD</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="ROD (3°) ≈ 5 × GS" data-unit="ft/min (fpm)" data-exp="1-in-60 Glide Rule: มุม 3° มี Gradient ≈ 5% (~318 ft/NM) ดังนั้น Rate of Descent (fpm) ≈ 5 × Groundspeed (kt) เช่น GS 120 kt → 600 fpm">
+                    <span class="m-rm">ROD (3°) ≈ 5 × GS</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Rod">GS 120 kt @ 3.0° → <strong>637 fpm</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-7" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg><span>Interactive Lab: 1-in-60 Off-Track &amp; Glide Slope</span></div>
+              <div class="tab-bar" role="tablist" aria-label="Module 7 Sub-labs">
+                <button class="tab-btn active" id="m7TabTrack" type="button" role="tab" aria-selected="true" aria-controls="m7PanelTrack">A. Off-Track Correction (TE + CA)</button>
+                <button class="tab-btn" id="m7TabGlide" type="button" role="tab" aria-selected="false" aria-controls="m7PanelGlide">B. Glide Slope &amp; Rate of Descent</button>
+              </div>
+            </div>
+            <button class="btn btn-sm" id="m7Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+
+          <!-- Tab A: Off-Track -->
+          <div id="m7PanelTrack" class="lab-layout" role="tabpanel" aria-labelledby="m7TabTrack">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Navigation Leg A → B • Track Error (TE) + Closing Angle (CA)</div>
+                <canvas class="sim-canvas tall" id="c7Track" role="img" aria-label="1-in-60 rule off-track navigation leg showing Track Error, Closing Angle, and direct intercept to B"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge"><div class="efb-gauge-label">Track Error (TE)</div><div class="efb-gauge-val" id="g7Te">6.0°</div><div class="efb-gauge-sub">Parallel Track</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Closing Angle (CA)</div><div class="efb-gauge-val" id="g7Ca">3.0°</div><div class="efb-gauge-sub" id="g7TogoSub">80 NM To Go</div></div>
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Total Correction</div><div class="efb-gauge-val" id="g7TotCorr">9.0° L</div><div class="efb-gauge-sub">TE + CA to B</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Position Status</div><div class="efb-gauge-val" id="g7Side">4 NM Right</div><div class="efb-gauge-sub">Turn Left to Intercept</div></div>
+              </div>
+            </div>
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m7TotalDist">Total Leg Distance (A → B)</label><span class="ctrl-val" id="m7TotalDistVal">120 NM</span></div>
+                <input type="range" id="m7TotalDist" min="60" max="300" step="10" value="120">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m7Gone">Distance Gone (<span class="im"><var>d</var><sub>gone</sub></span>)</label><span class="ctrl-val" id="m7GoneVal">40 NM</span></div>
+                <input type="range" id="m7Gone" min="15" max="180" step="5" value="40">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m7Off">Off-Track Error (−Left / +Right)</label><span class="ctrl-val" id="m7OffVal">+4 NM (Right)</span></div>
+                <input type="range" id="m7Off" min="-15" max="15" step="1" value="4">
+              </div>
+              <div class="alert-banner ok" id="m7TrackBanner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">บินหลุดขวา 4 NM ที่ระยะ 40 NM (เหลือ 80 NM): TE = 6.0°, CA = 3.0° → แก้หัว <strong>9.0° Left</strong> เพื่อบินตรงเข้าจุด B!</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab B: Glide Slope -->
+          <div id="m7PanelGlide" class="lab-layout" role="tabpanel" aria-labelledby="m7TabGlide" style="display:none">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Final Approach Profile • Glide Angle, Gradient &amp; ROD</div>
+                <canvas class="sim-canvas tall" id="c7Glide" role="img" aria-label="Approach glideslope profile showing descent angle, distance to touchdown, and required rate of descent"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Required ROD</div><div class="efb-gauge-val" id="g7Rod">637 fpm</div><div class="efb-gauge-sub">~5 × GS at 3°</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Gradient</div><div class="efb-gauge-val" id="g7Grad">5.24%</div><div class="efb-gauge-sub">~318 ft / NM</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Distance to Rwy</div><div class="efb-gauge-val" id="g7Tod">9.4 NM</div><div class="efb-gauge-sub" id="g7AltSub">From 3,000 ft</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Height / NM Check</div><div class="efb-gauge-val" id="g7FpmPerDeg">318 ft/NM</div><div class="efb-gauge-sub">100 ft/NM per 1°</div></div>
+              </div>
+            </div>
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m7Gs">Groundspeed (GS)</label><span class="ctrl-val" id="m7GsVal">120 kt</span></div>
+                <input type="range" id="m7Gs" min="80" max="240" step="5" value="120">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m7Angle">Glide Slope Angle</label><span class="ctrl-val" id="m7AngleVal">3.0°</span></div>
+                <input type="range" id="m7Angle" min="2.5" max="4.5" step="0.1" value="3.0">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m7Alt">Starting Altitude</label><span class="ctrl-val" id="m7AltVal">3,000 ft</span></div>
+                <input type="range" id="m7Alt" min="1000" max="10000" step="500" value="3000">
+              </div>
+              <div class="alert-banner ok" id="m7GlideBanner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">แนวร่อน 3.0° (Gradient 5.2% ≈ 318 ft/NM) ที่ GS 120 kt ต้องลดระดับ ~637 fpm (สูตรลัด 5 × GS = 600 fpm)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-7">0/2</span>
+            </div>
+            <div id="missions-7"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-7">0/3</span>
+            </div>
+            <div id="quiz-7"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-compass"/></svg><span>บทสุดท้าย (1-in-60 → Solar Time &amp; Sunrise/Sunset)</span></div>
+            <p class="bridge-text">บทสุดท้ายของ 061 General Navigation คือการแปลง <strong>Arc ↔ Time (<span class="im">15° = 1 hr</span>)</strong>, เวลา <strong>UTC vs LMT</strong>, ฤดูกาลจากแกนโลกเอียง <strong>23.5°</strong> และ <strong>Civil Twilight (−6°)</strong></p>
+          </div>
+          <button class="btn btn-primary" data-goto-mod="8" type="button">
+            <span>บทสุดท้าย: Solar System &amp; Time</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 8 ==================== -->
+      <section class="module-view" id="mod-8" data-module="8">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 8 • Ch. 24–28</span>
+            <span class="tag tag-neutral" id="m8StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Solar System, Time (UTC/LMT) &amp; Twilight</h1>
+          <p class="mod-lead">โลกหมุน 360° ใน 24 ชั่วโมง (<strong><span class="im">15° = 1 ชั่วโมง</span>, <span class="im">1° = 4 นาที</span></strong>) — ฝั่งตะวันออกเวลา <strong>LMT เร็วกว่า UTC</strong>, ฝั่งตะวันตกช้ากว่า และแกนโลกเอียง <strong>23.5°</strong> ทำให้เกิดพระอาทิตย์เที่ยงคืน (Midnight Sun) เหนือเส้น <strong>66.5°</strong> ในฤดูร้อน</p>
+
+          <div class="formula-studio" data-formula-box="8">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรในสูตรเพื่อดูความหมายทางกายภาพและหน่วย</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Arc to Time Conversion</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="15° = 1 hr • 1° = 4 min" data-unit="1′ = 4 sec" data-exp="Arc to Time: 360° / 24h = 15° ต่อชั่วโมง, 1° = 4 นาที, และ 1′ = 4 วินาที — สำคัญมากสำหรับแปลง Longitude เป็นผลต่างเวลา LMT vs UTC">
+                    <span class="m-rm">15° = 1h • 1° = 4m • 1′ = 4s</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8Arc">105° E = <strong>+07:00</strong> vs UTC</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Local Mean Time (LMT)</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="LMT = UTC ± Long/15" data-unit="E: + / W: −" data-exp="Longitude East, Greenwich Least; Longitude West, Greenwich Best — ทางตะวันออกดวงอาทิตย์ขึ้นก่อน LMT จึงมากกว่า UTC, ทางตะวันตก LMT น้อยกว่า UTC">
+                    <span class="m-rm">LMT</span>
+                    <span class="m-op">=</span>
+                    <span class="m-rm">UTC</span>
+                    <span class="m-op">±</span>
+                    <span class="m-frac"><span class="m-num"><span class="m-var">λ</span></span><span class="m-den">15</span></span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8Lmt">12:00 UTC @ 105°E = <strong>19:00 LMT</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Axial Tilt &amp; Polar Circles</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Tilt 23.5° → 90° − 23.5° = 66.5°" data-unit="Seasons & Orbit" data-exp="Seasons & Orbit: Perihelion (ใกล้ดวงอาทิตย์สุด) เกิดต้นเดือน ม.ค., Aphelion ต้นเดือน ก.ค. — แกนเอียง 23.5° ทำให้เกิด Arctic/Antarctic Circle ที่ 66.5°">
+                    <span class="m-rm">Polar Circle = 66.5° N/S</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8Season">Jun 21: Decl <strong>+23.5° N</strong> (Summer Solstice)</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Civil Twilight Definition</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Sun Centre 6° below Horizon" data-unit="Morning & Evening" data-exp="Civil Twilight: ช่วงที่จุดศูนย์กลางดวงอาทิตย์อยู่ต่ำกว่าขอบฟ้า 0° ถึง 6° (รวม Sunrise/Sunset ที่ขอบบนดวงอาทิตย์แตะขอบฟ้า ~50′ ต่ำกว่าศูนย์กลาง)">
+                    <span class="m-rm">Civil Twilight: Sun −6°</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8Twil">Max Day Length @ 50°N: <strong>16.4 hrs</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-8" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Interactive Lab: Day/Night Terminator, UTC vs LMT &amp; Seasons</span></div>
+              <div class="card-subtitle">เลือกวันที่/ฤดูกาล, ปรับ Longitude และ Latitude เพื่อดูเส้นแบ่งกลางวัน–กลางคืนและเวลา LMT เทียบ UTC</div>
+            </div>
+            <button class="btn btn-sm" id="m8Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Solar Illumination • Tilted Day/Night Terminator &amp; Meridian LMT</div>
+                <canvas class="sim-canvas tall" id="c8Solar" role="img" aria-label="Earth solar illumination showing seasonal axial tilt, terminator, midnight sun zone, and UTC vs LMT clocks"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge"><div class="efb-gauge-label">UTC Time</div><div class="efb-gauge-val" id="g8Utc">12:00 UTC</div><div class="efb-gauge-sub">Greenwich (000°)</div></div>
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Local Mean Time</div><div class="efb-gauge-val" id="g8Lmt">19:00 LMT</div><div class="efb-gauge-sub" id="g8OffsetSub">+07:00 (105°E)</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Daylight Duration</div><div class="efb-gauge-val" id="g8Daylight">16.4 hrs</div><div class="efb-gauge-sub" id="g8LatSub">At 50° N</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Solar Declination</div><div class="efb-gauge-val" id="g8Decl">+23.5° N</div><div class="efb-gauge-sub" id="g8SeasonSub">Jun 21 Solstice</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-top"><span>Season / Solar Declination</span></div>
+                <div class="preset-row">
+                  <button class="btn btn-sm active" type="button" data-m8-season="jun21">Jun 21 (+23.5°)</button>
+                  <button class="btn btn-sm" type="button" data-m8-season="sep22">Sep 22 (0°)</button>
+                  <button class="btn btn-sm" type="button" data-m8-season="dec21">Dec 21 (-23.5°)</button>
+                  <button class="btn btn-sm" type="button" data-m8-season="mar21">Mar 21 (0°)</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m8Lon">Observer Longitude (−W / +E)</label><span class="ctrl-val" id="m8LonVal">105° E</span></div>
+                <input type="range" id="m8Lon" min="-180" max="180" step="15" value="105">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m8Utc">UTC Time</label><span class="ctrl-val" id="m8UtcVal">12:00 UTC</span></div>
+                <input type="range" id="m8Utc" min="0" max="23.5" step="0.5" value="12">
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-top"><label for="m8Lat">Observer Latitude (−S / +N)</label><span class="ctrl-val" id="m8LatVal">50° N</span></div>
+                <input type="range" id="m8Lat" min="-75" max="75" step="5" value="50">
+              </div>
+              <div class="alert-banner ok" id="m8Banner" role="status">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span class="alert-text">105° E เร็วกว่า UTC +7 ชั่วโมง (105 ÷ 15 = 7h) • วันที่ 21 มิ.ย. แสงแดดส่องเกินขั้วโลกเหนือเกิด Midnight Sun เหนือ 66.5°N!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span></div>
+              <span class="tag tag-neutral" id="mCount-8">0/2</span>
+            </div>
+            <div id="missions-8"></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check</span></div>
+              <span class="tag tag-neutral" id="qCount-8">0/3</span>
+            </div>
+            <div id="quiz-8"></div>
+          </div>
+        </div>
+
+        <div class="bridge-card">
+          <div>
+            <div class="bridge-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span>ครบทั้งเล่ม 061 General Navigation (8 Modules) แล้ว!</span></div>
+            <p class="bridge-text">พร้อมลุยข้อสอบจริง CAE Oxford <strong>061 General Navigation (191 ข้อ)</strong> แล้วหรือยัง? กดสลับไปหน้าฝึกทำข้อสอบหรือกลับหน้ารวม Interactive Labs ได้เลย</p>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+            <a class="btn" href="../labs.html">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
+              <span>กลับหน้ารวม Labs</span>
+            </a>
+            <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=general_navigation">
+              <span>ฝึกข้อสอบ 061 GEN</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Formula & Units Quick-Reference Drawer -->
+  <div class="drawer-backdrop" id="formulaDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div class="card-title-row" id="drawerTitle">
+          <svg class="icon" aria-hidden="true"><use href="#i-sigma"/></svg>
+          <span>061 GEN Core Formulas &amp; Rules</span>
+        </div>
+        <button class="btn btn-sm" id="btnCloseFormula" type="button" aria-label="ปิดหน้าต่างสูตร">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-x"/></svg>
+          <span>ปิด</span>
+        </button>
+      </div>
+
+      <div class="drawer-filters" role="group" aria-label="Filter formulas by topic">
+        <button class="btn btn-sm active" type="button" data-drawer-cat="all">All</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="earth">Earth &amp; GC/RL</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="mag">Magnetism</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="charts">Charts &amp; Scale</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="wind">Wind &amp; 1-in-60</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="time">Solar &amp; Time</button>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="earth">
+        <h4>1. Earth Geometry, Departure &amp; Convergency</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">Dep</span><span class="m-op">=</span><span class="m-op">Δ</span><span class="m-var">λ</span><span class="m-rm">′</span><span class="m-op">·</span><span class="m-fn">cos</span><span class="m-paren">(</span><span class="m-rm">Lat</span><span class="m-paren">)</span><span class="m-op">,</span>&nbsp;<span class="m-rm">1′ Lat = 1 NM</span>
+          </div>
+          <div class="drawer-eq-note">Earth Compression <span class="im">≈ 1/297</span> • Polar diameter shorter by ~23 NM</div>
+        </div>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">Conv</span><span class="m-op">=</span><span class="m-op">Δ</span><span class="m-var">λ</span><span class="m-op">·</span><span class="m-fn">sin</span><span class="m-paren">(</span><span class="m-var">φ</span><span class="m-sub">m</span><span class="m-paren">)</span><span class="m-op">,</span>&nbsp;<span class="m-rm">CA</span><span class="m-op">=</span><span class="m-frac"><span class="m-num">1</span><span class="m-den">2</span></span><span class="m-rm">Conv</span>
+          </div>
+          <div class="drawer-eq-note">Great Circle โค้งเข้าหาขั้วโลกที่ใกล้กว่าเสมอ</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="mag">
+        <h4>2. Magnetism, CDMVT &amp; Compass Errors</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">T → M → C (West +, East −)</span>
+          </div>
+          <div class="drawer-eq-note">ANDS (Accel N / Decel S on E/W) • UNOS (Undershoot N / Overshoot S) ในซีกโลกเหนือ</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="charts">
+        <h4>3. Chart Scale, Mercator, Lambert &amp; Polar</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">Mercator:</span>&nbsp;<span class="m-var">D</span><span class="m-sub">Lat</span><span class="m-op">=</span><span class="m-var">D</span><span class="m-sub">Eq</span><span class="m-op">·</span><span class="m-fn">cos</span><span class="m-paren">(</span><span class="m-rm">Lat</span><span class="m-paren">)</span>
+          </div>
+          <div class="drawer-eq-note">1 NM = 1,852 m = 185,200 cm = 72,913 in • Scale doubles at 60°</div>
+        </div>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">Lambert:</span>&nbsp;<span class="m-var">n</span><span class="m-op">=</span><span class="m-fn">sin</span><span class="m-paren">(</span><span class="m-rm">Lat</span><span class="m-sub">0</span><span class="m-paren">)</span><span class="m-op">,</span>&nbsp;<span class="m-rm">Polar:</span>&nbsp;<span class="m-var">n</span><span class="m-op">=</span><span class="m-rm">1.0</span>
+          </div>
+          <div class="drawer-eq-note">N.Pole Grid = True + W / − E • S.Pole Grid = True + E / − W</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="wind">
+        <h4>4. Wind Triangle &amp; 1-in-60 Rule</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">Max Drift</span><span class="m-op">≈</span><span class="m-frac"><span class="m-num">60</span><span class="m-den"><span class="m-rm">TAS</span></span></span><span class="m-op">·</span><span class="m-var">W</span><span class="m-sub">v</span><span class="m-op">,</span>&nbsp;<span class="m-rm">ROD (3°) ≈ 5 × GS</span>
+          </div>
+          <div class="drawer-eq-note"><span class="im">TE = (d<sub>off</sub>×60)/d<sub>gone</sub></span>, <span class="im">CA = (d<sub>off</sub>×60)/d<sub>togo</sub></span>, Total = TE + CA</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="time">
+        <h4>5. Solar System &amp; Time</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">15° = 1 hr • 1° = 4 min • 1′ = 4 sec</span>
+          </div>
+          <div class="drawer-eq-note">LMT = UTC + East / − West • Tilt 23.5° (Polar Circle 66.5°) • Civil Twilight −6°</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-box" id="toastBox" role="status" aria-live="polite">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="./lab-shell.js"></script>
+  <script>
+  (() => {
+    'use strict';
+
+    const { im, setBanner, syncAllRangeTracks, prepCanvas, drawArrow, drawSubLabel } = window.ATPLLabShell;
+
+    const MODULES_META = [
+      { id: 1, part: 1, short: 'Earth & Departure', sub: `Ch. 1, 15 • ${im('cos Lat')}` },
+      { id: 2, part: 1, short: 'Great Circle & Conv.', sub: `Ch. 2, 14 • ${im('Δλ sin φ')}` },
+      { id: 3, part: 1, short: 'Magnetism & Compass', sub: 'Ch. 3, 30 • CDMVT, ANDS' },
+      { id: 4, part: 1, short: 'Scale & Mercator', sub: `Ch. 16–20 • ${im('sec Lat')}` },
+      { id: 5, part: 1, short: 'Lambert & Polar', sub: `Ch. 18–27 • ${im('<var>n</var> = sin φ₀')}` },
+      { id: 6, part: 2, short: 'Wind & CRP-5', sub: 'DR • Triangle, Drift' },
+      { id: 7, part: 2, short: '1-in-60 & Glide', sub: 'Ch. 12–14 • TE+CA, ROD' },
+      { id: 8, part: 2, short: 'Solar Time & Twilight', sub: 'Ch. 24–28 • UTC, LMT' }
+    ];
+
+    const MISSIONS = {
+      1: [
+        {
+          id: 'm1_cos60',
+          title: 'ภารกิจ 1.1: พิสูจน์กฎครึ่งหนึ่งที่ Lat 60°',
+          desc: 'ปรับ Latitude เป็น 60° (ด้วย Δλ ใดก็ได้) แล้วเปรียบเทียบค่า Departure กับ Equator Distance',
+          aha: `สำเร็จ! เพราะ ${im('cos(60°) = 0.500')} เส้นขนานละติจูด 60° จึงมีความยาวรอบโลกเพียงครึ่งเดียวของเส้นศูนย์สูตร!`
+        },
+        {
+          id: 'm1_box_trap',
+          title: 'ภารกิจ 1.2: กับดักบินสี่เหลี่ยม 300 NM (S→E→N)',
+          desc: 'เปิด "Box Flight Trap" ที่ละติจูด ≥ 50° เพื่อดูว่าเมื่อบิน 300 NM ใต้ → ตะวันออก → เหนือ จะกลับมาจุดเดิมหรือไม่',
+          aha: 'สำเร็จ! ขาตะวันออกบินที่ละติจูดต่ำกว่า (เส้นแวงกว้างกว่า) จึงข้ามเส้นแวงได้น้อยกว่าตอนบินกลับขึ้นเหนือ ทำให้จุดจบอยู่ฝั่ง "ตะวันตก" ของจุดเริ่มต้นเสมอในซีกโลกเหนือ!'
+        }
+      ],
+      2: [
+        {
+          id: 'm2_north_east',
+          title: 'ภารกิจ 2.1: ซีกโลกเหนือบินไปทิศตะวันออก',
+          desc: 'เลือก Northern Hemisphere แล้วตั้ง Rhumb Line Track = 090° (East) เพื่อดู Initial GC vs Final GC',
+          aha: 'สำเร็จ! ในซีกโลกเหนือ Great Circle โค้งขึ้นเหนือ ดังนั้น Initial GC (< 090°) และค่อยๆ เพิ่มขึ้นจน Final GC (> 090°)!'
+        },
+        {
+          id: 'm2_south_flip',
+          title: 'ภารกิจ 2.2: สลับสู่ซีกโลกใต้ (South Pole Bulge)',
+          desc: 'สลับเป็น Southern Hemisphere ที่ 090° East เพื่อดูการกลับด้านของ Initial GC Bearing',
+          aha: 'สำเร็จ! ในซีกโลกใต้ Great Circle โค้งลงใต้เข้าหา South Pole ดังนั้นบิน 090° East จะเริ่มด้วย Initial GC (> 090°) แล้วค่อยๆ ลดลง!'
+        }
+      ],
+      3: [
+        {
+          id: 'm3_cdmvt_west',
+          title: 'ภารกิจ 3.1: กฎ Variation West, Magnetic Best',
+          desc: 'ในแท็บ A ปรับ Variation เป็น ≤ -15° (West) เพื่อดูว่า Magnetic Heading สูงกว่า True Heading',
+          aha: 'สำเร็จ! เมื่อ Variation เป็น West ค่า Magnetic Heading จะมากกว่า True Heading (แปลง T → M ให้บวก West, ลบ East)!'
+        },
+        {
+          id: 'm3_ands_unos',
+          title: 'ภารกิจ 3.2: ทดสอบทั้ง ANDS และ UNOS ในแท็บ B',
+          desc: 'ในแท็บ B ทดลองกดทั้ง "Accelerate" (บนทิศ E/W) และ "Turn via North" เพื่อสังเกตอาการเข็มทิศ',
+          aha: 'สำเร็จ! ซีกโลกเหนือ: ANDS (เร่งหันเหนือ, ชะลอหันใต้) และ UNOS (เลี้ยวผ่าน North ให้ Undershoot เพราะเข็มทิศหน่วงช้ากว่าจริง)!'
+        }
+      ],
+      4: [
+        {
+          id: 'm4_scale60',
+          title: 'ภารกิจ 4.1: สเกลขยาย 2 เท่าที่ Lat 60°',
+          desc: 'ปรับ Test Latitude ไปที่ 60° เพื่อดู Scale Expansion (2.00×) และตัวส่วน Scale ที่ลดลงครึ่งหนึ่ง',
+          aha: `สำเร็จ! เพราะ ${im('sec(60°) = 2.0')} สเกลที่ 60° จึงใหญ่ขึ้น 2 เท่า (ตัวส่วนเล็กลงครึ่งหนึ่ง เช่น 1:2,000,000 → 1:1,000,000)!`
+        },
+        {
+          id: 'm4_highlat',
+          title: 'ภารกิจ 4.2: ความเพี้ยนมหาศาลใกล้ขั้วโลก',
+          desc: 'เลื่อน Test Latitude ขึ้นไปที่ ≥ 70° เพื่อสังเกตการยืดตัวของช่อง Graticule บนแผนที่ Mercator',
+          aha: 'สำเร็จ! ที่ละติจูด ≥ 70° สเกลขยายตัวเกิน 2.9× และจะพุ่งสู่อนันต์ที่ขั้วโลก (90°) ทำให้ใช้ Mercator บินใกล้ขั้วโลกไม่ได้!'
+        }
+      ],
+      5: [
+        {
+          id: 'm5_lambert_zone',
+          title: 'ภารกิจ 5.1: สเกลหด vs ขยายบนแผ่น Lambert',
+          desc: 'ในแท็บ A เลื่อน Test Lat ให้เข้าไป "ระหว่าง" Standard Parallels แล้วเลื่อนออกไป "ด้านนอก" Standard Parallels',
+          aha: 'สำเร็จ! ระหว่าง SP₁–SP₂ สเกล "หดตัว" (Contracted) เล็กกว่าปกติ ส่วนด้านนอก SPs สเกลจะ "ขยายตัว" (Expanded)!'
+        },
+        {
+          id: 'm5_polar_grid',
+          title: 'ภารกิจ 5.2: ทดสอบ Polar Grid Navigation',
+          desc: 'ในแท็บ B (Polar Stereographic) ปรับ Longitude ไปที่ ≥ 60°E หรือ ≤ 60°W เพื่อเทียบ Grid Track กับ True Track',
+          aha: 'สำเร็จ! เพราะขั้วโลกเส้นแวงรวมศูนย์เป็นจุดเดียว แผนที่ Polar จึงใช้เส้น Grid ขนานกับ 000°/180° เพื่อให้บินรักษาทิศ Grid คงที่ได้!'
+        }
+      ],
+      6: [
+        {
+          id: 'm6_crosswind',
+          title: 'ภารกิจ 6.1: ลมขวาง 90° และการหันหัวสู้ลม',
+          desc: 'ตั้ง Desired Track = 090° แล้วตั้งลมขวาง 90° (180° หรือ 000°) ความเร็ว ≥ 40 kt เพื่อดู Heading และ Max Drift',
+          aha: `สำเร็จ! เครื่องบินต้องหันหัวเข้าหาลมเสมอ (Into the Wind) โดยขนาด Drift ≈ ${im('(60/TAS) × W<sub>v</sub>')}!`
+        },
+        {
+          id: 'm6_headwind',
+          title: 'ภารกิจ 6.2: ทดสอบ Headwind ตรงหน้า',
+          desc: 'ตั้งทิศลม (Wind From) ให้ตรงกับ Desired Track (เช่น TRK 090°, ลม 090° ≥ 40 kt) เพื่อดูผลต่อ GS และ Drift',
+          aha: 'สำเร็จ! ลมสวนตรงหน้าไม่ทำให้เกิด Drift (Drift = 0°, Heading = Track) แต่ Groundspeed ลดลงเท่ากับความเร็วลมเต็มๆ!'
+        }
+      ],
+      7: [
+        {
+          id: 'm7_offtrack',
+          title: 'ภารกิจ 7.1: แก้หลุดเส้นทางกลับเข้าจุดหมาย B',
+          desc: `ในแท็บ A ปรับ Off-Track Error ${im('|d<sub>off</sub>| ≥ 6 NM')} เพื่อดูค่า TE, CA และมุมแก้หัวรวม (TE + CA)`,
+          aha: 'สำเร็จ! การแก้แค่ TE ทำให้บินขนานเส้นทางเดิมเท่านั้น ต้องบวก Closing Angle (CA) เข้าไปด้วยจึงจะหักกลับเข้าจุด B ได้!'
+        },
+        {
+          id: 'm7_glide3',
+          title: 'ภารกิจ 7.2: สูตรลัด 5 × GS บนแนวร่อน 3°',
+          desc: 'ในแท็บ B ตั้ง Glide Slope = 3.0° ที่ Groundspeed = 120 kt เพื่อตรวจดู Required ROD และ Gradient',
+          aha: 'สำเร็จ! มุม 3° ให้ Gradient ~5.24% (~318 ft/NM) จึงคิด ROD ในใจได้ทันทีด้วย 5 × GS (120 × 5 ≈ 600 fpm)!'
+        }
+      ],
+      8: [
+        {
+          id: 'm8_arc_time',
+          title: 'ภารกิจ 8.1: East เร็วกว่า — West ช้ากว่า UTC',
+          desc: 'ปรับ Longitude ไปที่ ≥ 105°E หรือ ≤ 105°W เพื่อเปรียบเทียบเวลา LMT กับ UTC (15° = 1 ชั่วโมง)',
+          aha: 'สำเร็จ! โลกหมุนจากตะวันตกไปตะวันออก ฝั่ง East เห็นดวงอาทิตย์ก่อน (LMT > UTC) ส่วนฝั่ง West ช้ากว่า UTC!'
+        },
+        {
+          id: 'm8_midnight_sun',
+          title: 'ภารกิจ 8.2: พระอาทิตย์เที่ยงคืน (Midnight Sun)',
+          desc: 'เลือก Jun 21 (+23.5°) แล้วเลื่อน Latitude ไปที่ ≥ 70° N เพื่อสังเกตชั่วโมงกลางวัน 24 ชั่วโมงเต็ม',
+          aha: 'สำเร็จ! เหนือ Arctic Circle (66.5°N) ในวัน Summer Solstice (21 มิ.ย.) ดวงอาทิตย์ไม่ตกขอบฟ้าตลอด 24 ชั่วโมง!'
+        }
+      ]
+    };
+
+    const QUIZZES = {
+      1: [
+        {
+          id: 'q1_1',
+          prompt: '1. ค่าความแป้นของโลก (Earth Compression) มีค่าประมาณเท่าใด และเส้นผ่านศูนย์กลางแนวใดยาวกว่า?',
+          options: ['A. ~1/297 และ Equatorial Diameter ยาวกว่า Polar Diameter ประมาณ 23 NM', 'B. ~1/297 และ Polar Diameter ยาวกว่า Equatorial Diameter', 'C. ~1/100 และทั้งสองแนวเท่ากันทุกประการ'],
+          answer: 0,
+          exp: 'โลกเป็นทรง Oblate Spheroid มี Compression ≈ 1/297 ทำให้เส้นผ่านศูนย์กลางที่เส้นศูนย์สูตรยาวกว่าขั้วโลก ~23 NM (43 km)'
+        },
+        {
+          id: 'q1_2',
+          prompt: `2. ระยะทาง Departure ระหว่าง 60°00′N 010°00′E ถึง 60°00′N 020°00′E มีค่าเท่ากับกี่ NM?`,
+          options: ['A. 600 NM', 'B. 300 NM', 'C. 150 NM'],
+          answer: 1,
+          exp: `Δλ = 10° = 600′ → Departure = 600 × cos(60°) = 600 × 0.5 = 300 NM`
+        },
+        {
+          id: 'q1_3',
+          prompt: '3. หาก Great Circle มีจุดยอดเหนือ (Northern Vertex) ที่ 50°N 100°W จุดยอดใต้ (Southern Vertex) อยู่ที่พิกัดใด?',
+          options: ['A. 50°S 100°W', 'B. 50°S 080°E', 'C. 40°S 080°E'],
+          answer: 1,
+          exp: 'Antipodal Vertex สลับ N↔S (50°N → 50°S) และเอา 180° − 100°W = 080°E'
+        }
+      ],
+      2: [
+        {
+          id: 'q2_1',
+          prompt: '1. ข้อใดคือสูตรคำนวณ Earth Convergency และ Conversion Angle (CA) ที่ถูกต้อง?',
+          options: [`A. Conv = Δλ · cos(φ), CA = 2 × Conv`, `B. Conv = Δλ · sin(${im('φ<sub>m</sub>')}), CA = ½ × Conv`, `C. Conv = Δλ / sin(${im('φ<sub>m</sub>')}), CA = Conv`],
+          answer: 1,
+          exp: `Earth Convergency = Δλ × sin(Mean Lat) และ Conversion Angle (มุมระหว่าง RL กับ GC) = ครึ่งหนึ่งของ Convergency`
+        },
+        {
+          id: 'q2_2',
+          prompt: '2. ในซีกโลกเหนือ หาก Rhumb Line จาก A ไป B (อยู่ละติจูดเดียวกัน) มีทิศ 090°(T) ค่า Initial Great Circle Track ที่ A จะเป็นอย่างไร?',
+          options: ['A. น้อยกว่า 090°(T) เพราะ Great Circle โค้งเข้าหาขั้วโลกเหนือ', 'B. มากกว่า 090°(T) เพราะ Great Circle โค้งลงใต้', 'C. เท่ากับ 090°(T) พอดีตลอดเส้นทาง'],
+          answer: 0,
+          exp: 'ในซีกโลกเหนือ Great Circle โค้งเข้าหา North Pole เสมอ เมื่อบินไปตะวันออก จึงออกตัวเฉียงเหนือ (< 090°) แล้วค่อยโค้งเพิ่มองศาไปทางขวา'
+        },
+        {
+          id: 'q2_3',
+          prompt: '3. หากเครื่องบินบินจาก 30°S 165°E ไป B (30°S) ด้วย Great Circle Bearing 100°(T) และ Convergency = 12° ค่า Rhumb Line Bearing คือเท่าใด?',
+          options: ['A. 094°(T)', 'B. 106°(T)', 'C. 088°(T)'],
+          answer: 0,
+          exp: 'CA = ½ × 12° = 6° — ซีกโลกใต้ GC โค้งลงใต้ (เมื่อไปตะวันออก GC เริ่มต้น 100° จึง > RL) ดังนั้น RL อยู่ฝั่งเหนือกว่า GC = 100° − 6° = 094°(T)!'
+        }
+      ],
+      3: [
+        {
+          id: 'q3_1',
+          prompt: '1. กำหนด True Heading = 090°, Variation = 12°W, Deviation = 3°E ค่า Magnetic และ Compass Heading คือข้อใด?',
+          options: ['A. 078°(M), 081°(C)', 'B. 102°(M), 099°(C)', 'C. 102°(M), 105°(C)'],
+          answer: 1,
+          exp: 'T → M (Variation West = +): 090° + 12° = 102°(M) จากนั้น M → C (Deviation East = −): 102° − 3° = 099°(C)'
+        },
+        {
+          id: 'q3_2',
+          prompt: '2. ความไว (Sensitivity) ของ Direct-Reading Magnetic Compass สูงที่สุดที่บริเวณใดของโลก?',
+          options: ['A. ที่ Magnetic Equator (Dip = 0°) เพราะ Horizontal Component (H) สูงสุด', 'B. ที่ Magnetic Poles (Dip = 90°) เพราะ Vertical Component (Z) สูงสุด', 'C. เท่ากันทุกที่ทั่วโลก'],
+          answer: 0,
+          exp: 'แรงแนวดิ่ง Z ไม่ได้หมุนเข็มในแนวราบ — มีเพียง Horizontal Component H = F·cos(Dip) เท่านั้นที่บังคับเข็มทิศ จึงไวสุดที่ Magnetic Equator!'
+        },
+        {
+          id: 'q3_3',
+          prompt: '3. ในซีกโลกเหนือ ขณะบินหัวทิศ 270°(West) แล้วนักบินเร่งความเร็ว เข็ม Magnetic Compass จะแสดงอาการอย่างไร (ANDS)?',
+          options: ['A. ชี้เบี่ยงไปทาง North (อ่านเกิน 270° เช่น 285°)', 'B. ชี้เบี่ยงไปทาง South (อ่านต่ำกว่า 270°)', 'C. ไม่เกิด Error เลยเพราะไม่ได้บิน 000° หรือ 180°'],
+          answer: 0,
+          exp: 'ANDS (ซีกโลกเหนือ บนทิศ E/W): Accelerate → North (บนหัว 270°W การเบี่ยงไป North คือเลขเข็มขยับขึ้นทาง 285°–300°)'
+        }
+      ],
+      4: [
+        {
+          id: 'q4_1',
+          prompt: '1. แผนที่ Direct Mercator มีคุณสมบัติพื้นฐานตรงกับข้อใด?',
+          options: ['A. Conical, Perspective, Rhumb Line เป็นเส้นโค้ง', 'B. Cylindrical, Non-perspective, Conformal โดย Rhumb Line เป็นเส้นตรง', 'C. Azimuthal, Polar, Great Circle เป็นเส้นตรงทุกเส้น'],
+          answer: 1,
+          exp: 'Normal/Direct Mercator เป็น Cylindrical, Non-perspective (ปรับคณิตศาสตร์ให้ y ขยายเท่า sec Lat), Conformal และ Rhumb Line เป็นเส้นตรง'
+        },
+        {
+          id: 'q4_2',
+          prompt: '2. แผนที่ Mercator มี Scale ที่ Equator = 1:2,000,000 อยากทราบว่า Scale ที่ละติจูด 60°N เป็นเท่าใด?',
+          options: ['A. 1:4,000,000', 'B. 1:1,000,000 (สเกลใหญ่ขึ้น 2 เท่า)', 'C. 1:2,000,000 เท่าเดิม'],
+          answer: 1,
+          exp: `${im('D<sub>Lat</sub> = D<sub>Eq</sub> × cos(60°)')} = 2,000,000 × 0.5 = 1,000,000 → สเกล 1:1,000,000`
+        },
+        {
+          id: 'q4_3',
+          prompt: '3. บนแผนที่ Direct Mercator เส้น Great Circle ระหว่าง 2 จุดในซีกโลกเดียวกันจะปรากฏเป็นรูปทรงใด?',
+          options: ['A. เส้นตรงเชื่อมระหว่าง 2 จุด', 'B. เส้นโค้งที่นูนเข้าหาขั้วโลกที่ใกล้กว่า (Concave to Equator)', 'C. เส้นโค้งที่นูนเข้าหา Equator'],
+          answer: 1,
+          exp: 'บน Mercator Rhumb Line เป็นเส้นตรง ดังนั้น Great Circle จึงโค้งนูนไปทางขั้วโลก (ด้านเว้าหันเข้าหา Equator)'
+        }
+      ],
+      5: [
+        {
+          id: 'q5_1',
+          prompt: '1. แผนที่ Lambert Conformal Conic มี Standard Parallels ที่ 41°N และ 63°N ค่า Constant of the Cone (n) คือเท่าใด?',
+          options: ['A. sin(52°)', 'B. cos(52°)', 'C. sin(22°)'],
+          answer: 0,
+          exp: 'Parallel of Origin (Lat₀) = (41° + 63°) / 2 = 52°N → Constant of the Cone n = sin(Lat₀) = sin(52°) ≈ 0.788'
+        },
+        {
+          id: 'q5_2',
+          prompt: '2. ข้อใดกล่าวถูกต้องเกี่ยวกับ Scale บนแผนที่ Lambert Conformal Conic ที่มี 2 Standard Parallels?',
+          options: ['A. สเกลถูกต้อง 100% ที่จุดระหว่าง Standard Parallels เท่านั้น', 'B. สเกลหดตัว (Contracted) ระหว่าง Standard Parallels และขยายตัว (Expanded) ด้านนอกทั้งสองฝั่ง', 'C. สเกลขยายตัวตาม sec(Lat) เหมือน Mercator'],
+          answer: 1,
+          exp: 'เพราะกรวยตัดทะลุผิวโลกที่ Standard Parallels ทั้ง 2 เส้น พื้นที่ระหว่าง 2 เส้นจึงอยู่ใต้กรวย (Scale Contracted) และด้านนอกอยู่เหนือกรวย (Scale Expanded)'
+        },
+        {
+          id: 'q5_3',
+          prompt: '3. บนแผ่น North Polar Stereographic ที่มี Grid North ขนาน Prime Meridian: ที่ 060°E บิน True Track 100°(T) ค่า Grid Track คือเท่าใด?',
+          options: ['A. 160°(G)', 'B. 040°(G)', 'C. 100°(G)'],
+          answer: 1,
+          exp: 'ขั้วโลกเหนือ: Grid Track = True − Long(E) (หรือ + Long W) → 100° − 60° = 040°(G)'
+        }
+      ],
+      6: [
+        {
+          id: 'q6_1',
+          prompt: '1. หากต้องการ Track 270°(T) โดยที่เครื่องบินหันหัว Heading 260°(T) แสดงว่าเกิด Drift กี่องศาและลมพัดมาจากฝั่งไหน?',
+          options: ['A. 10° Right (Starboard) Drift — ลมพัดมาจากฝั่งซ้าย (Port)', 'B. 10° Left (Port) Drift — ลมพัดมาจากฝั่งขวา (Starboard)', 'C. 10° Right Drift — ลมพัดมาจากฝั่งขวา'],
+          answer: 0,
+          exp: 'Drift = TRK − HDG = 270° − 260° = +10° (พัดพาไปทางขวา/Starboard) แสดงว่าลมพัดมาจากฝั่งซ้ายทำให้ต้องหันหัวซ้ายสู้ลมที่ 260°'
+        },
+        {
+          id: 'q6_2',
+          prompt: '2. เครื่องบิน TAS 300 kt เจอลมขวาง 90° ความเร็ว 45 kt ค่า Maximum Drift ประมาณกี่องศา?',
+          options: ['A. 6°', 'B. 9°', 'C. 15°'],
+          answer: 1,
+          exp: `Max Drift ≈ ${im('(60 / TAS) × W<sub>v</sub>')} = (60 / 300) × 45 = 0.2 × 45 = 9°`
+        },
+        {
+          id: 'q6_3',
+          prompt: '3. บน Wind Triangle (CRP-5) เวกเตอร์ลม (Wind Vector) เชื่อมต่อระหว่างปลายเวกเตอร์ใด?',
+          options: ['A. จาก Origin ไปยังปลาย Heading', 'B. จากปลาย Heading/TAS ไปยังปลาย Track/GS', 'C. จากปลาย Track/GS กลับมาที่ Origin'],
+          answer: 1,
+          exp: 'Air Vector (HDG/TAS) + Wind Vector (W/V) = Ground Vector (TRK/GS) ดังนั้น Wind Vector พุ่งจากปลาย Heading ไปยังปลาย Track เสมอ'
+        }
+      ],
+      7: [
+        {
+          id: 'q7_1',
+          prompt: '1. บินจาก A ไป B (ระยะรวม 100 NM) เมื่อบินไปได้ 40 NM พบว่าหลุดออก "ขวา" ของเส้นทาง 2 NM ต้องแก้หัวกี่องศาเพื่อบินตรงเข้า B?',
+          options: ['A. 3° Left', 'B. 5° Left', 'C. 5° Right'],
+          answer: 1,
+          exp: `TE = (2 × 60)/40 = 3° • เหลือ ${im('d<sub>togo</sub> = 60 NM')} → CA = (2 × 60)/60 = 2° • รวมแก้หัว = 3° + 2° = 5° Left!`
+        },
+        {
+          id: 'q7_2',
+          prompt: '2. เครื่องบินเข้าแนวร่อน 3° Glide Slope ด้วย Groundspeed 140 kt ควรตั้ง Rate of Descent (ROD) ประมาณเท่าใด?',
+          options: ['A. ~420 fpm', 'B. ~700 fpm', 'C. ~950 fpm'],
+          answer: 1,
+          exp: 'สูตรลัด 1-in-60 สำหรับ 3° Glide Slope: ROD ≈ 5 × GS = 5 × 140 = 700 fpm (ค่าแม่นยำ ~743 fpm)'
+        },
+        {
+          id: 'q7_3',
+          prompt: '3. หากบินมาถึง "กึ่งกลาง" เส้นทางพอดี (Distance Gone = Distance To Go) มุมแก้หัวรวมเพื่อบินตรงเข้า B เท่ากับเท่าใด?',
+          options: ['A. TE เท่าเดิม (1 × TE)', 'B. 2 × TE (เพราะ CA = TE)', 'C. ½ × TE'],
+          answer: 1,
+          exp: `ที่จุดกึ่งกลาง ${im('d<sub>gone</sub> = d<sub>togo</sub>')} ทำให้ Closing Angle = Track Error ดังนั้นมุมแก้หัวรวม = TE + CA = 2 × TE!`
+        }
+      ],
+      8: [
+        {
+          id: 'q8_1',
+          prompt: '1. แปลงมุมลองจิจูด 153°30′ ให้เป็นเวลา (Arc to Time) ได้เท่ากับข้อใด?',
+          options: ['A. 10 ชั่วโมง 14 นาที', 'B. 10 ชั่วโมง 30 นาที', 'C. 9 ชั่วโมง 54 นาที'],
+          answer: 0,
+          exp: '150° ÷ 15 = 10h; เหลือ 3° × 4 min = 12m; 30′ × 4 sec = 120s = 2m → รวม 10h 14m!'
+        },
+        {
+          id: 'q8_2',
+          prompt: '2. โลกโคจรใกล้ดวงอาทิตย์ที่สุด (Perihelion) และไกลสุด (Aphelion) ในช่วงเดือนใดตามลำดับ?',
+          options: ['A. ต้นเดือนมกราคม (Perihelion) และต้นเดือนกรกฎาคม (Aphelion)', 'B. ต้นเดือนมิถุนายน และต้นเดือนธันวาคม', 'C. 21 มีนาคม และ 22 กันยายน'],
+          answer: 0,
+          exp: 'โลกอยู่ใกล้ดวงอาทิตย์ที่สุดต้นเดือน Jan (Perihelion ~3 Jan) และไกลสุดต้นเดือน Jul (Aphelion ~4 Jul)'
+        },
+        {
+          id: 'q8_3',
+          prompt: '3. Civil Twilight จบลงในตอนเย็นเมื่อจุดศูนย์กลางดวงอาทิตย์อยู่ต่ำกว่าขอบฟ้ากี่องศา และละติจูดต่ำสุดที่มี Midnight Sun คือเท่าใด?',
+          options: ['A. 12° และ 60°', 'B. 6° และ 66.5° (66°33′)', 'C. 18° และ 23.5°'],
+          answer: 1,
+          exp: 'Civil Twilight: ศูนย์กลางดวงอาทิตย์อยู่ 6° ใต้ขอบฟ้า; Midnight Sun เกิดตั้งแต่ Arctic/Antarctic Circle (90° − 23.5° = 66.5°)'
+        }
+      ]
+    };
+
+    const DEFAULT_FLAGS = {
+      m3SeenAccel: false,
+      m3SeenTurnN: false,
+      m5SeenInside: false,
+      m5SeenOutside: false
+    };
+
+    let lab = null;
+    function redrawActiveModule(dt = 0.016, timeSec = 0) {
+      if (lab) lab.redraw(dt, timeSec);
+    }
+
+    /* =========================================================================
+       MODULE 1: EARTH GEOMETRY & DEPARTURE
+       ========================================================================= */
+    const m1 = { lat: 60, dlon: 10, boxMode: false };
+
+    function updateM1() {
+      const cosL = Math.cos(m1.lat * Math.PI / 180);
+      const eqDist = m1.dlon * 60;
+      const dep = eqDist * cosL;
+
+      document.getElementById('m1LatVal').textContent = `${m1.lat}° N`;
+      document.getElementById('m1DlonVal').textContent = `${m1.dlon}° (${eqDist}′)`;
+      document.getElementById('g1Dep').textContent = `${Math.round(dep)} NM`;
+      document.getElementById('g1EqDist').textContent = `${eqDist} NM`;
+      document.getElementById('g1Cos').textContent = cosL.toFixed(3);
+      document.getElementById('live1Dep').innerHTML = `${eqDist}′ × cos(${m1.lat}°) = <strong>${Math.round(dep)} NM</strong>`;
+
+      const boxGauge = document.getElementById('g1BoxGauge');
+      const boxGap = document.getElementById('g1BoxGap');
+      const boxSub = document.getElementById('g1BoxSub');
+      const ban = document.getElementById('m1Banner');
+
+      if (m1.boxMode) {
+        const southLat = Math.max(0, m1.lat - 5);
+        const startLat = m1.lat;
+        const dLonEast = 300 / (60 * Math.max(0.1, Math.cos(southLat * Math.PI / 180)));
+        const topDep = dLonEast * 60 * Math.cos(startLat * Math.PI / 180);
+        const gapNm = Math.max(0, Math.round(300 - topDep));
+        boxGauge.className = 'efb-gauge warn';
+        boxGap.textContent = `${gapNm} NM West`;
+        boxSub.textContent = `Short of start!`;
+        setBanner(ban, 'warn', `<strong>Box Flight Trap:</strong> บิน 300 NM ใต้ (ถึง ${southLat}°) → ตะวันออก → กลับเหนือ (${startLat}°) จบที่ฝั่ง <strong>ตะวันตก ${gapNm} NM</strong> ของจุดเริ่มต้น!`);
+        if (m1.lat >= 50) lab.completeMission(1, 'm1_box_trap');
+      } else {
+        boxGauge.className = 'efb-gauge';
+        boxGap.textContent = 'Off';
+        boxSub.textContent = '300 NM S→E→N';
+        setBanner(ban, m1.lat === 60 ? 'ok' : 'ok', m1.lat === 60
+          ? 'ที่ละติจูด 60°: cos(60°) = 0.500 → ระยะทางตะวันออก–ตะวันตกเหลือครึ่งเดียวของเส้นศูนย์สูตร!'
+          : `Departure ที่ ${m1.lat}° = ${Math.round(dep)} NM (เทียบกับ ${eqDist} NM ที่ Equator)`);
+      }
+
+      if (m1.lat === 60) lab.completeMission(1, 'm1_cos60');
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM1();
+    }
+
+    function drawM1() {
+      const p = prepCanvas(document.getElementById('c1Globe'));
+      if (!p) return;
+      const { ctx, w, h } = p;
+      ctx.clearRect(0, 0, w, h);
+
+      const cx = w * 0.48, cy = h * 0.50;
+      const R = Math.min(w * 0.34, h * 0.42);
+
+      // Globe body
+      const grad = ctx.createRadialGradient(cx - R * 0.3, cy - R * 0.3, R * 0.1, cx, cy, R);
+      grad.addColorStop(0, 'rgba(56,189,248,0.22)');
+      grad.addColorStop(1, 'rgba(15,23,42,0.85)');
+      ctx.fillStyle = grad;
+      ctx.strokeStyle = '#64748b';
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+      // Equator
+      ctx.strokeStyle = 'rgba(148,163,184,0.55)';
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath(); ctx.ellipse(cx, cy, R, R * 0.22, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Converging Meridians
+      for (const lonF of [-0.55, 0, 0.55]) {
+        ctx.strokeStyle = lonF === 0 ? 'rgba(56,189,248,0.45)' : 'rgba(148,163,184,0.25)';
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        for (let a = -90; a <= 90; a += 5) {
+          const rad = a * Math.PI / 180;
+          const x = cx + Math.sin(lonF) * R * Math.cos(rad);
+          const y = cy - Math.sin(rad) * R;
+          if (a === -90) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+      }
+
+      // Parallel circle at selected Lat
+      const latRad = m1.lat * Math.PI / 180;
+      const py = cy - Math.sin(latRad) * R;
+      const prx = Math.cos(latRad) * R;
+      ctx.strokeStyle = '#10b981';
+      ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.ellipse(cx, py, prx, prx * 0.22, 0, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // Highlight Δλ arc
+      const arcSpan = Math.min(0.85, (m1.dlon / 60) * 0.85);
+      ctx.strokeStyle = '#fbbf24';
+      ctx.lineWidth = 4.5;
+      ctx.beginPath();
+      ctx.ellipse(cx, py, prx, prx * 0.22, 0, Math.PI * 0.5 - arcSpan, Math.PI * 0.5 + arcSpan);
+      ctx.stroke();
+
+      // Box flight trap overlay
+      if (m1.boxMode) {
+        const yTop = py;
+        const yBot = Math.min(cy, py + 28);
+        const xLeft = cx - prx * 0.35;
+        const xRightBot = cx + Math.cos(Math.max(0, m1.lat - 5) * Math.PI / 180) * R * 0.35;
+        drawArrow(ctx, xLeft, yTop, xLeft, yBot, '#f59e0b', 2.4, 6);
+        drawArrow(ctx, xLeft, yBot, xRightBot, yBot, '#f59e0b', 2.4, 6);
+        drawArrow(ctx, xRightBot, yBot, xRightBot * 0.94 + cx * 0.06, yTop, '#f43f5e', 2.4, 6);
+        ctx.fillStyle = '#fda4af'; ctx.font = 'bold 10px monospace';
+        ctx.fillText('Ends West of Start!', cx + prx * 0.15, yTop - 10);
+      }
+
+      ctx.font = 'bold 11px monospace';
+      ctx.fillStyle = '#6ee7b7';
+      ctx.fillText(`Parallel ${m1.lat}°N (r = R·cos ${m1.lat}° = ${Math.cos(latRad).toFixed(2)}R)`, 16, h - 14);
+    }
+
+    function initM1() {
+      const latEl = document.getElementById('m1Lat');
+      const dlonEl = document.getElementById('m1Dlon');
+      const boxEl = document.getElementById('m1BoxMode');
+      latEl.addEventListener('input', () => { m1.lat = Number(latEl.value); updateM1(); });
+      dlonEl.addEventListener('input', () => { m1.dlon = Number(dlonEl.value); updateM1(); });
+      boxEl.addEventListener('change', () => { m1.boxMode = boxEl.checked; updateM1(); });
+      document.querySelectorAll('[data-m1-lat]').forEach(b => b.addEventListener('click', () => {
+        m1.lat = Number(b.dataset.m1Lat); latEl.value = m1.lat; updateM1();
+      }));
+      document.getElementById('m1Reset').addEventListener('click', () => {
+        m1.lat = 60; m1.dlon = 10; m1.boxMode = false;
+        latEl.value = 60; dlonEl.value = 10; boxEl.checked = false;
+        updateM1();
+      });
+      updateM1();
+    }
+
+    /* =========================================================================
+       MODULE 2: GREAT CIRCLES, RHUMB LINES & CONVERGENCY
+       ========================================================================= */
+    const m2 = { hemi: 'N', lat: 45, dlon: 20, rlBrg: 90 };
+
+    function updateM2() {
+      const conv = m2.dlon * Math.sin(m2.lat * Math.PI / 180);
+      const ca = conv * 0.5;
+      const goingEast = m2.rlBrg > 0 && m2.rlBrg < 180;
+      const goingWest = m2.rlBrg > 180 && m2.rlBrg < 360;
+      let sign = 0;
+      if (goingEast) sign = m2.hemi === 'N' ? -1 : +1;
+      else if (goingWest) sign = m2.hemi === 'N' ? +1 : -1;
+
+      const wrap = (d) => ((d % 360) + 360) % 360;
+      const initGc = wrap(m2.rlBrg + sign * ca);
+      const finalGc = wrap(m2.rlBrg - sign * ca);
+
+      document.getElementById('m2LatVal').textContent = `${m2.lat}° ${m2.hemi}`;
+      document.getElementById('m2DlonVal').textContent = `${m2.dlon}°`;
+      document.getElementById('m2RlBrgVal').textContent = `${String(m2.rlBrg).padStart(3, '0')}° ${goingEast ? '(East)' : (goingWest ? '(West)' : '')}`;
+
+      document.getElementById('g2Conv').textContent = `${conv.toFixed(1)}°`;
+      document.getElementById('g2Ca').textContent = `${ca.toFixed(1)}°`;
+      document.getElementById('g2InitGc').textContent = `${String(Math.round(initGc)).padStart(3, '0')}°`;
+      document.getElementById('g2FinalGc').textContent = `${String(Math.round(finalGc)).padStart(3, '0')}°`;
+      document.getElementById('g2RlSub').textContent = `RL: ${String(m2.rlBrg).padStart(3, '0')}°`;
+
+      document.getElementById('live2Conv').innerHTML = `${m2.dlon}° × sin(${m2.lat}°) = <strong>${conv.toFixed(1)}°</strong>`;
+      document.getElementById('live2Ca').innerHTML = `½ × ${conv.toFixed(1)}° = <strong>${ca.toFixed(1)}°</strong>`;
+      document.getElementById('live2Rule').innerHTML = `${m2.hemi} Hemi ${goingEast ? 'East' : 'West'} → Init GC <strong>${sign < 0 ? '< RL' : (sign > 0 ? '> RL' : '= RL')}</strong>`;
+      document.getElementById('live2Ba').innerHTML = `${initGc.toFixed(1)}° → <strong>${finalGc.toFixed(1)}°</strong> (Δ ${conv.toFixed(1)}°)`;
+
+      const ban = document.getElementById('m2Banner');
+      if (m2.hemi === 'N' && goingEast) {
+        setBanner(ban, 'ok', `ซีกโลกเหนือบินไปตะวันออก: GC โค้งขึ้นเหนือ ดังนั้น Initial GC (${initGc.toFixed(1)}°) &lt; Rhumb Line (${m2.rlBrg}°)`);
+        lab.completeMission(2, 'm2_north_east');
+      } else if (m2.hemi === 'S' && goingEast) {
+        setBanner(ban, 'warn', `ซีกโลกใต้บินไปตะวันออก: GC โค้งลงใต้ ดังนั้น Initial GC (${initGc.toFixed(1)}°) &gt; Rhumb Line (${m2.rlBrg}°)`);
+        lab.completeMission(2, 'm2_south_flip');
+      } else {
+        setBanner(ban, 'ok', `Great Circle โค้งเข้าหา ${m2.hemi === 'N' ? 'North Pole' : 'South Pole'} เสมอ ด้วย Conversion Angle ±${ca.toFixed(1)}°`);
+      }
+
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM2();
+    }
+
+    function drawM2() {
+      const p = prepCanvas(document.getElementById('c2GcRl'));
+      if (!p) return;
+      const { ctx, w, h } = p;
+      ctx.clearRect(0, 0, w, h);
+
+      const isN = m2.hemi === 'N';
+      const cx = w * 0.5;
+      const apexY = isN ? 22 : h - 22;
+      const baseY = isN ? h - 34 : 34;
+      const spread = 0.25 + (m2.dlon / 60) * 0.45;
+      const conv = m2.dlon * Math.sin(m2.lat * Math.PI / 180);
+
+      // Meridians converging toward Pole
+      const xA = cx - w * spread * 0.42;
+      const xB = cx + w * spread * 0.42;
+      const yMid = h * 0.52;
+
+      ctx.strokeStyle = 'rgba(148,163,184,0.35)';
+      ctx.lineWidth = 1.6;
+      for (const xm of [xA, cx, xB]) {
+        const tilt = (xm - cx) * (0.28 + (m2.lat / 75) * 0.45);
+        ctx.beginPath(); ctx.moveTo(cx + tilt * 0.35, apexY); ctx.lineTo(xm, baseY); ctx.stroke();
+      }
+
+      // Compute A and B points on meridians at yMid
+      const ax = xA - (xA - cx) * 0.16;
+      const bx = xB - (xB - cx) * 0.16;
+      const bulge = (isN ? -1 : 1) * (18 + conv * 1.45);
+
+      // Rhumb line (straight-ish across, concave to Pole relative to GC)
+      ctx.save();
+      ctx.setLineDash([6, 4]);
+      ctx.strokeStyle = '#fbbf24';
+      ctx.lineWidth = 2.4;
+      ctx.beginPath(); ctx.moveTo(ax, yMid); ctx.lineTo(bx, yMid); ctx.stroke();
+      ctx.restore();
+
+      // Great Circle (bulging toward Pole)
+      ctx.strokeStyle = '#38bdf8';
+      ctx.lineWidth = 3.2;
+      ctx.beginPath();
+      ctx.moveTo(ax, yMid);
+      ctx.quadraticCurveTo(cx, yMid + bulge, bx, yMid);
+      ctx.stroke();
+
+      for (const [px, lbl] of [[ax, 'A'], [bx, 'B']]) {
+        ctx.fillStyle = '#10b981'; ctx.beginPath(); ctx.arc(px, yMid, 6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#ffffff'; ctx.font = 'bold 11px monospace'; ctx.fillText(lbl, px - 4, yMid + 18);
+      }
+
+      ctx.font = 'bold 10px monospace';
+      ctx.fillStyle = '#38bdf8'; ctx.fillText(`━━ Great Circle (Bulges toward ${isN ? 'North' : 'South'} Pole)`, 16, 26);
+      ctx.fillStyle = '#fbbf24'; ctx.fillText('--- Rhumb Line (Constant Bearing)', 16, 42);
+      ctx.fillStyle = '#cbd5e1'; ctx.fillText(`Conv = ${conv.toFixed(1)}°  |  CA = ${(conv*0.5).toFixed(1)}°`, 16, h - 12);
+    }
+
+    function initM2() {
+      const latEl = document.getElementById('m2Lat');
+      const dlonEl = document.getElementById('m2Dlon');
+      const brgEl = document.getElementById('m2RlBrg');
+      latEl.addEventListener('input', () => { m2.lat = Number(latEl.value); updateM2(); });
+      dlonEl.addEventListener('input', () => { m2.dlon = Number(dlonEl.value); updateM2(); });
+      brgEl.addEventListener('input', () => { m2.rlBrg = Number(brgEl.value); updateM2(); });
+      document.querySelectorAll('[data-m2-hemi]').forEach(b => b.addEventListener('click', () => {
+        m2.hemi = b.dataset.m2Hemi;
+        document.querySelectorAll('[data-m2-hemi]').forEach(x => x.classList.toggle('active', x === b));
+        updateM2();
+      }));
+      document.querySelectorAll('[data-m2-brg]').forEach(b => b.addEventListener('click', () => {
+        m2.rlBrg = Number(b.dataset.m2Brg); brgEl.value = m2.rlBrg; updateM2();
+      }));
+      document.getElementById('m2Reset').addEventListener('click', () => {
+        m2.hemi = 'N'; m2.lat = 45; m2.dlon = 20; m2.rlBrg = 90;
+        latEl.value = 45; dlonEl.value = 20; brgEl.value = 90;
+        document.querySelectorAll('[data-m2-hemi]').forEach(x => x.classList.toggle('active', x.dataset.m2Hemi === 'N'));
+        updateM2();
+      });
+      updateM2();
+    }
+
+    /* =========================================================================
+       MODULE 3: EARTH MAGNETISM, CDMVT & COMPASS ERRORS
+       ========================================================================= */
+    const m3 = { tab: 'cdmvt', trueH: 90, vari: -10, dev: 4, magLat: 45, hemi: 'N', man: 'accel', hdg: 90 };
+
+    function updateM3() {
+      const wrap = (d) => ((d % 360) + 360) % 360;
+      const magH = wrap(m3.trueH - m3.vari); // West is negative -> subtracting negative adds!
+      const compH = wrap(magH - m3.dev);
+      const dipDeg = Math.atan(2 * Math.tan(m3.magLat * Math.PI / 180)) * 180 / Math.PI;
+      const hFrac = Math.cos(dipDeg * Math.PI / 180);
+
+      document.getElementById('m3TrueVal').textContent = `${String(m3.trueH).padStart(3,'0')}°(T)`;
+      document.getElementById('m3VarVal').textContent = `${Math.abs(m3.vari)}° ${m3.vari < 0 ? 'W' : (m3.vari > 0 ? 'E' : '')}`;
+      document.getElementById('m3DevVal').textContent = `${Math.abs(m3.dev)}° ${m3.dev < 0 ? 'W' : (m3.dev > 0 ? 'E' : '')}`;
+      document.getElementById('m3MagLatVal').textContent = `${m3.magLat}°`;
+
+      document.getElementById('g3True').textContent = `${String(m3.trueH).padStart(3,'0')}°(T)`;
+      document.getElementById('g3Mag').textContent = `${String(magH).padStart(3,'0')}°(M)`;
+      document.getElementById('g3VarSub').textContent = `Var ${Math.abs(m3.vari)}°${m3.vari < 0 ? 'W' : 'E'}`;
+      document.getElementById('g3Comp').textContent = `${String(compH).padStart(3,'0')}°(C)`;
+      document.getElementById('g3DevSub').textContent = `Dev ${Math.abs(m3.dev)}°${m3.dev < 0 ? 'W' : 'E'}`;
+      document.getElementById('g3Sens').textContent = hFrac > 0.7 ? 'Max (Equator)' : (hFrac < 0.25 ? 'Sluggish (Pole)' : 'Moderate');
+      document.getElementById('g3DipVal').textContent = `Dip ${Math.round(dipDeg)}°`;
+      document.getElementById('g3SensBox').className = 'efb-gauge ' + (hFrac < 0.25 ? 'err' : (hFrac > 0.7 ? 'ok' : ''));
+
+      document.getElementById('live3Cdmvt').innerHTML = `${String(m3.trueH).padStart(3,'0')}°T → ${String(magH).padStart(3,'0')}°M → <strong>${String(compH).padStart(3,'0')}°C</strong>`;
+      document.getElementById('live3Dip').innerHTML = `Mag Lat ${m3.magLat}° → Dip ${Math.round(dipDeg)}° (<strong>H = ${(hFrac*100).toFixed(0)}%</strong>)`;
+
+      if (m3.vari <= -15) lab.completeMission(3, 'm3_cdmvt_west');
+
+      // Tab B ANDS / UNOS
+      const isN = m3.hemi === 'N';
+      let apparent = 'No Dip Error', rule = isN ? 'ANDS / UNOS' : 'Reversed (SH)', action = 'Steady';
+      if (m3.man === 'accel' || m3.man === 'decel') {
+        rule = isN ? 'ANDS (NH)' : 'Reversed ANDS (SH)';
+        if (m3.hdg === 0 || m3.hdg === 180) {
+          apparent = 'None on N/S'; action = 'Zero Error';
+        } else {
+          const swingsNorth = (m3.man === 'accel') ? isN : !isN;
+          apparent = swingsNorth ? 'Swings North' : 'Swings South';
+          action = 'Hold Level Speed';
+          if (m3.man === 'accel') lab.state.flags.m3SeenAccel = true;
+        }
+      } else {
+        rule = isN ? 'UNOS (NH)' : 'Reversed UNOS (SH)';
+        const isNorthTurn = m3.man === 'turnN';
+        if ((isNorthTurn && isN) || (!isNorthTurn && !isN)) {
+          apparent = 'Lags (Undershoot)'; action = 'Stop Turn Early';
+          if (isNorthTurn) lab.state.flags.m3SeenTurnN = true;
+        } else {
+          apparent = 'Leads (Overshoot)'; action = 'Turn Past Target';
+        }
+      }
+      document.getElementById('g3Apparent').textContent = apparent;
+      document.getElementById('g3Rule').textContent = rule;
+      document.getElementById('g3Action').textContent = action;
+      setBanner(document.getElementById('m3ErrBanner'), 'warn',
+        `<strong>${rule}:</strong> ${apparent} — <strong>Action:</strong> ${action}`);
+
+      if (lab.state.flags.m3SeenAccel && lab.state.flags.m3SeenTurnN) lab.completeMission(3, 'm3_ands_unos');
+      lab.saveState();
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM3();
+    }
+
+    function drawM3() {
+      if (m3.tab === 'cdmvt') {
+        const p = prepCanvas(document.getElementById('c3Compass'));
+        if (!p) return;
+        const { ctx, w, h } = p;
+        ctx.clearRect(0, 0, w, h);
+
+        const cx = w * 0.42, cy = h * 0.50, r = Math.min(w * 0.30, h * 0.38);
+        ctx.strokeStyle = 'rgba(148,163,184,0.35)';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke();
+
+        const drawRay = (deg, col, lbl) => {
+          const rad = (deg - 90) * Math.PI / 180;
+          const ex = cx + Math.cos(rad) * r, ey = cy + Math.sin(rad) * r;
+          drawArrow(ctx, cx, cy, ex, ey, col, 2.6, 8);
+          ctx.fillStyle = col; ctx.font = 'bold 10px monospace';
+          ctx.fillText(lbl, ex + Math.cos(rad) * 14 - 10, ey + Math.sin(rad) * 14 + 4);
+        };
+        drawRay(0, '#38bdf8', 'TN');
+        drawRay(m3.vari, '#10b981', 'MN');
+        drawRay(m3.vari + m3.dev, '#fbbf24', 'CN');
+
+        // Aircraft Heading Ray
+        const hdgRad = (m3.trueH - 90) * Math.PI / 180;
+        drawArrow(ctx, cx, cy, cx + Math.cos(hdgRad) * r * 0.72, cy + Math.sin(hdgRad) * r * 0.72, '#f43f5e', 3, 9);
+
+        // Dip gauge on right
+        const dipDeg = Math.atan(2 * Math.tan(m3.magLat * Math.PI / 180)) * 180 / Math.PI;
+        const dx = w * 0.80, dy = h * 0.50;
+        ctx.strokeStyle = '#64748b'; ctx.beginPath(); ctx.arc(dx, dy, 48, 0, Math.PI * 2); ctx.stroke();
+        ctx.save(); ctx.translate(dx, dy); ctx.rotate(dipDeg * Math.PI / 180);
+        drawArrow(ctx, -38, 0, 38, 0, '#10b981', 3, 7);
+        ctx.restore();
+        ctx.fillStyle = '#cbd5e1'; ctx.font = 'bold 10px monospace';
+        ctx.fillText(`Dip: ${Math.round(dipDeg)}°`, dx - 28, dy + 68);
+      } else {
+        const p = prepCanvas(document.getElementById('c3Errors'));
+        if (!p) return;
+        const { ctx, w, h } = p;
+        ctx.clearRect(0, 0, w, h);
+        const cx = w * 0.5, cy = h * 0.5, r = Math.min(w, h) * 0.36;
+
+        ctx.fillStyle = 'rgba(15,23,42,0.9)'; ctx.strokeStyle = '#64748b'; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+        const isN = m3.hemi === 'N';
+        let errDeg = 0;
+        if (m3.man === 'accel' && (m3.hdg === 90 || m3.hdg === 270)) {
+          errDeg = (m3.hdg === 90 ? -18 : 18) * (isN ? 1 : -1);
+        } else if (m3.man === 'decel' && (m3.hdg === 90 || m3.hdg === 270)) {
+          errDeg = (m3.hdg === 90 ? 18 : -18) * (isN ? 1 : -1);
+        } else if (m3.man === 'turnN') {
+          errDeg = isN ? -16 : 16;
+        } else if (m3.man === 'turnS') {
+          errDeg = isN ? 16 : -16;
+        }
+
+        // Lubber line
+        ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.moveTo(cx, cy - r - 8); ctx.lineTo(cx, cy - r + 14); ctx.stroke();
+
+        ctx.fillStyle = '#38bdf8'; ctx.font = 'bold 14px monospace';
+        const disp = ((m3.hdg + errDeg) + 360) % 360;
+        ctx.fillText(`Reads: ${String(disp).padStart(3,'0')}° (True Ref: ${String(m3.hdg).padStart(3,'0')}°)`, cx - 120, cy + 5);
+        ctx.fillStyle = '#fda4af'; ctx.font = 'bold 11px monospace';
+        ctx.fillText(errDeg === 0 ? 'Zero Dip Error on this Heading/Maneuver' : `Dip Shift: ${errDeg >= 0 ? '+' : ''}${errDeg}°`, cx - 90, cy + 28);
+      }
+    }
+
+    function initM3() {
+      const tC = document.getElementById('m3TabCdmvt');
+      const tE = document.getElementById('m3TabErr');
+      const pC = document.getElementById('m3PanelCdmvt');
+      const pE = document.getElementById('m3PanelErr');
+      const setTab = (t) => {
+        m3.tab = t;
+        tC.classList.toggle('active', t === 'cdmvt'); tE.classList.toggle('active', t === 'err');
+        tC.setAttribute('aria-selected', String(t === 'cdmvt')); tE.setAttribute('aria-selected', String(t === 'err'));
+        pC.style.display = t === 'cdmvt' ? 'grid' : 'none'; pE.style.display = t === 'err' ? 'grid' : 'none';
+        updateM3();
+        requestAnimationFrame(() => redrawActiveModule());
+      };
+      tC.addEventListener('click', () => setTab('cdmvt'));
+      tE.addEventListener('click', () => setTab('err'));
+
+      const trEl = document.getElementById('m3True');
+      const vEl = document.getElementById('m3Var');
+      const dEl = document.getElementById('m3Dev');
+      const mlEl = document.getElementById('m3MagLat');
+
+      trEl.addEventListener('input', () => { m3.trueH = Number(trEl.value); updateM3(); });
+      vEl.addEventListener('input', () => { m3.vari = Number(vEl.value); updateM3(); });
+      dEl.addEventListener('input', () => { m3.dev = Number(dEl.value); updateM3(); });
+      mlEl.addEventListener('input', () => { m3.magLat = Number(mlEl.value); updateM3(); });
+
+      document.querySelectorAll('[data-m3-hemi]').forEach(b => b.addEventListener('click', () => {
+        m3.hemi = b.dataset.m3Hemi;
+        document.querySelectorAll('[data-m3-hemi]').forEach(x => x.classList.toggle('active', x === b));
+        updateM3();
+      }));
+      document.querySelectorAll('[data-m3-man]').forEach(b => b.addEventListener('click', () => {
+        m3.man = b.dataset.m3Man;
+        document.querySelectorAll('[data-m3-man]').forEach(x => x.classList.toggle('active', x === b));
+        updateM3();
+      }));
+      document.querySelectorAll('[data-m3-hdg]').forEach(b => b.addEventListener('click', () => {
+        m3.hdg = Number(b.dataset.m3Hdg);
+        document.querySelectorAll('[data-m3-hdg]').forEach(x => x.classList.toggle('active', x === b));
+        updateM3();
+      }));
+      document.getElementById('m3Reset').addEventListener('click', () => {
+        m3.trueH = 90; m3.vari = -10; m3.dev = 4; m3.magLat = 45; m3.hemi = 'N'; m3.man = 'accel'; m3.hdg = 90;
+        trEl.value = 90; vEl.value = -10; dEl.value = 4; mlEl.value = 45;
+        document.querySelectorAll('[data-m3-hemi]').forEach(x => x.classList.toggle('active', x.dataset.m3Hemi === 'N'));
+        document.querySelectorAll('[data-m3-man]').forEach(x => x.classList.toggle('active', x.dataset.m3Man === 'accel'));
+        document.querySelectorAll('[data-m3-hdg]').forEach(x => x.classList.toggle('active', x.dataset.m3Hdg === '90'));
+        updateM3();
+      });
+      updateM3();
+    }
+
+    /* =========================================================================
+       MODULE 4: CHART SCALE & MERCATOR PROJECTION
+       ========================================================================= */
+    const m4 = { scaleEq: 2000000, lat: 60, chartCm: 10 };
+
+    function updateM4() {
+      const cosL = Math.cos(m4.lat * Math.PI / 180);
+      const secL = 1 / cosL;
+      const denomLat = Math.round(m4.scaleEq * cosL);
+      const earthCm = m4.chartCm * denomLat;
+      const earthNm = earthCm / 185200;
+
+      document.getElementById('m4ScaleEqVal').textContent = `1 : ${m4.scaleEq.toLocaleString()}`;
+      document.getElementById('m4LatVal').textContent = `${m4.lat}°`;
+      document.getElementById('m4ChartCmVal').textContent = `${m4.chartCm} cm`;
+
+      document.getElementById('g4ScaleLat').textContent = `1 : ${denomLat.toLocaleString()}`;
+      document.getElementById('g4EqSub').textContent = `Eq: 1 : ${m4.scaleEq.toLocaleString()}`;
+      document.getElementById('g4Expand').textContent = `${secL.toFixed(2)}×`;
+      document.getElementById('g4EarthNm').textContent = `${earthNm.toFixed(1)} NM`;
+      document.getElementById('g4CmSub').textContent = `From ${m4.chartCm} cm on chart`;
+
+      document.getElementById('live4Rf').innerHTML = `${m4.chartCm} cm on 1:${denomLat.toLocaleString()} = <strong>${earthNm.toFixed(1)} NM</strong>`;
+      document.getElementById('live4Scale').innerHTML = `At ${m4.lat}°: sec(${m4.lat}°) = <strong>${secL.toFixed(2)}× Larger</strong>`;
+      document.getElementById('live4Denom').innerHTML = `1:${m4.scaleEq.toLocaleString()} × ${cosL.toFixed(2)} = <strong>1:${denomLat.toLocaleString()}</strong>`;
+
+      const ban = document.getElementById('m4Banner');
+      if (m4.lat >= 70) {
+        setBanner(ban, 'warn', `ที่ละติจูด ${m4.lat}° สเกลขยายถึง ${secL.toFixed(2)}×! พื้นที่ขั้วโลกถูกยืดมหาศาลจนใช้งาน Mercator ไม่สะดวก`);
+        lab.completeMission(4, 'm4_highlat');
+      } else {
+        setBanner(ban, 'ok', `ที่ ${m4.lat}° สเกลขยาย ${secL.toFixed(2)}× → ตัวส่วนลดลงเหลือ 1 : ${denomLat.toLocaleString()}`);
+      }
+      if (m4.lat === 60) lab.completeMission(4, 'm4_scale60');
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM4();
+    }
+
+    function drawM4() {
+      const p = prepCanvas(document.getElementById('c4Mercator'));
+      if (!p) return;
+      const { ctx, w, h } = p;
+      ctx.clearRect(0, 0, w, h);
+
+      const pad = { l: 54, r: 24, t: 34, b: 30 };
+      const pw = w - pad.l - pad.r, ph = h - pad.t - pad.b;
+      const yEq = pad.t + ph;
+
+      // Vertical parallel meridians (Mercator)
+      ctx.strokeStyle = 'rgba(148,163,184,0.28)';
+      ctx.lineWidth = 1.3;
+      for (let i = 0; i <= 6; i++) {
+        const x = pad.l + (i / 6) * pw;
+        ctx.beginPath(); ctx.moveTo(x, pad.t); ctx.lineTo(x, yEq); ctx.stroke();
+      }
+
+      // Expanding latitude spacing: integral of sec(phi) = ln(tan(pi/4 + phi/2))
+      const mercY = (deg) => {
+        const rad = deg * Math.PI / 180;
+        const m = Math.log(Math.tan(Math.PI / 4 + rad / 2));
+        const mMax = Math.log(Math.tan(Math.PI / 4 + (75 * Math.PI / 180) / 2));
+        return yEq - (m / mMax) * ph;
+      };
+
+      ctx.font = '10px monospace';
+      for (const deg of [0, 15, 30, 45, 60, 75]) {
+        const y = mercY(deg);
+        ctx.strokeStyle = deg === m4.lat ? '#10b981' : 'rgba(148,163,184,0.28)';
+        ctx.lineWidth = deg === m4.lat ? 2.8 : 1.2;
+        ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(w - pad.r, y); ctx.stroke();
+        ctx.fillStyle = deg === m4.lat ? '#6ee7b7' : '#94a3b8';
+        ctx.fillText(`${deg}°`, 14, y + 4);
+      }
+
+      // Straight Rhumb Line & Curved Great Circle across selected latitude
+      const ySel = mercY(m4.lat);
+      ctx.save(); ctx.setLineDash([5, 4]); ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(pad.l + pw * 0.16, ySel); ctx.lineTo(pad.l + pw * 0.84, ySel); ctx.stroke();
+      ctx.restore();
+
+      const bulge = m4.lat > 0 ? Math.max(12, m4.lat * 0.55) : 0;
+      ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.moveTo(pad.l + pw * 0.16, ySel);
+      ctx.quadraticCurveTo(w * 0.5, Math.max(pad.t + 6, ySel - bulge), pad.l + pw * 0.84, ySel);
+      ctx.stroke();
+
+      ctx.fillStyle = '#38bdf8'; ctx.fillText('━━ Great Circle (Concave to Equator)', pad.l + 8, pad.t + 14);
+      ctx.fillStyle = '#fbbf24'; ctx.fillText('--- Rhumb Line (Straight)', pad.l + 8, pad.t + 28);
+    }
+
+    function initM4() {
+      const sEl = document.getElementById('m4ScaleEq');
+      const lEl = document.getElementById('m4Lat');
+      const cEl = document.getElementById('m4ChartCm');
+      sEl.addEventListener('input', () => { m4.scaleEq = Number(sEl.value); updateM4(); });
+      lEl.addEventListener('input', () => { m4.lat = Number(lEl.value); updateM4(); });
+      cEl.addEventListener('input', () => { m4.chartCm = Number(cEl.value); updateM4(); });
+      document.querySelectorAll('[data-m4-lat]').forEach(b => b.addEventListener('click', () => {
+        m4.lat = Number(b.dataset.m4Lat); lEl.value = m4.lat; updateM4();
+      }));
+      document.getElementById('m4Reset').addEventListener('click', () => {
+        m4.scaleEq = 2000000; m4.lat = 60; m4.chartCm = 10;
+        sEl.value = 2000000; lEl.value = 60; cEl.value = 10;
+        updateM4();
+      });
+      updateM4();
+    }
+
+    /* =========================================================================
+       MODULE 5: LAMBERT CONFORMAL & POLAR STEREOGRAPHIC
+       ========================================================================= */
+    const m5 = { tab: 'lamb', sp1: 35, sp2: 65, testLat: 50, dlon: 20, pole: 'N', lon: 60, trueTrk: 90 };
+
+    function updateM5() {
+      const lo = Math.min(m5.sp1, m5.sp2), hi = Math.max(m5.sp1, m5.sp2);
+      const lat0 = (lo + hi) * 0.5;
+      const n = Math.sin(lat0 * Math.PI / 180);
+      const conv = m5.dlon * n;
+      const inZone = m5.testLat > lo && m5.testLat < hi;
+      const onSp = m5.testLat === lo || m5.testLat === hi;
+      const zoneTxt = onSp ? 'Exact (On SP)' : (inZone ? 'Contracted' : 'Expanded');
+      const errPct = onSp ? 0 : (inZone ? -Math.abs(m5.testLat - lat0 < 15 ? 3.4 : 1.5) : +Math.min(12, Math.abs(m5.testLat - (m5.testLat > hi ? hi : lo)) * 0.45));
+
+      document.getElementById('m5Sp1Val').textContent = `${m5.sp1}° N`;
+      document.getElementById('m5Sp2Val').textContent = `${m5.sp2}° N`;
+      document.getElementById('m5TestLatVal').textContent = `${m5.testLat}° N`;
+      document.getElementById('m5DlonVal').textContent = `${m5.dlon}°`;
+
+      document.getElementById('g5N').textContent = n.toFixed(3);
+      document.getElementById('g5Lat0').textContent = `Lat₀ = ${lat0.toFixed(1)}°`;
+      document.getElementById('g5Conv').textContent = `${conv.toFixed(1)}°`;
+      document.getElementById('g5ScaleZone').textContent = zoneTxt;
+      document.getElementById('g5ScalePct').textContent = `${errPct >= 0 ? '+' : ''}${errPct.toFixed(1)}% vs SP`;
+      document.getElementById('g5ZoneBox').className = 'efb-gauge ' + (onSp ? 'ok' : (inZone ? 'ok' : 'warn'));
+
+      document.getElementById('live5N').innerHTML = `Lat₀ = ${lat0.toFixed(1)}° → n = <strong>${n.toFixed(3)}</strong>`;
+      document.getElementById('live5Conv').innerHTML = `${m5.dlon}° × ${n.toFixed(3)} = <strong>${conv.toFixed(1)}°</strong>`;
+      document.getElementById('live5Scale').innerHTML = `${m5.testLat}° (${lo}°–${hi}°) → <strong>${zoneTxt}</strong>`;
+
+      if (inZone) lab.state.flags.m5SeenInside = true;
+      if (!inZone && !onSp) lab.state.flags.m5SeenOutside = true;
+      if (lab.state.flags.m5SeenInside && lab.state.flags.m5SeenOutside) lab.completeMission(5, 'm5_lambert_zone');
+
+      setBanner(document.getElementById('m5LambBanner'), inZone || onSp ? 'ok' : 'warn',
+        onSp ? `บน Standard Parallel: สเกลถูกต้อง 100%!`
+             : (inZone ? `อยู่ระหว่าง SP₁–SP₂ (${lo}°–${hi}°): สเกลหดตัวเล็กน้อย (Contracted)`
+                       : `อยู่นอก SP₁–SP₂: สเกลขยายตัวมากขึ้น (Expanded ${errPct.toFixed(1)}%)`));
+
+      // Tab B Polar
+      const griv = m5.pole === 'N' ? -m5.lon : m5.lon;
+      const gridTrk = ((m5.trueTrk + griv) % 360 + 360) % 360;
+      document.getElementById('m5LonVal').textContent = `${Math.abs(m5.lon)}° ${m5.lon > 0 ? 'E' : (m5.lon < 0 ? 'W' : '')}`;
+      document.getElementById('m5TrueTrkVal').textContent = `${String(m5.trueTrk).padStart(3,'0')}°(T)`;
+      document.getElementById('g5GridTrk').textContent = `${String(gridTrk).padStart(3,'0')}°(G)`;
+      document.getElementById('g5Griv').textContent = `${griv >= 0 ? '+' : ''}${griv}°`;
+      document.getElementById('live5Grid').innerHTML = `${m5.pole} Pole ${Math.abs(m5.lon)}°${m5.lon >= 0 ? 'E' : 'W'}, ${String(m5.trueTrk).padStart(3,'0')}°T → <strong>${String(gridTrk).padStart(3,'0')}°(G)</strong>`;
+
+      setBanner(document.getElementById('m5PolarBanner'), 'ok',
+        `${m5.pole === 'N' ? 'ขั้วโลกเหนือ' : 'ขั้วโลกใต้'} ที่ ${Math.abs(m5.lon)}°${m5.lon >= 0 ? 'E' : 'W'}: Grid Track = ${String(m5.trueTrk).padStart(3,'0')}° ${griv >= 0 ? '+' : '−'} ${Math.abs(griv)}° = <strong>${String(gridTrk).padStart(3,'0')}°(G)</strong>`);
+
+      if (m5.tab === 'polar' && Math.abs(m5.lon) >= 60) lab.completeMission(5, 'm5_polar_grid');
+      lab.saveState();
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM5();
+    }
+
+    function drawM5() {
+      if (m5.tab === 'lamb') {
+        const p = prepCanvas(document.getElementById('c5Lambert'));
+        if (!p) return;
+        const { ctx, w, h } = p;
+        ctx.clearRect(0, 0, w, h);
+
+        const cx = w * 0.5, apexY = -40;
+        const lo = Math.min(m5.sp1, m5.sp2), hi = Math.max(m5.sp1, m5.sp2);
+        const lat0 = (lo + hi) * 0.5;
+        const n = Math.sin(lat0 * Math.PI / 180);
+        const maxAngle = (m5.dlon * n) * Math.PI / 180;
+        const mapR = (lat) => 95 + ((90 - lat) / 75) * (h - 60);
+
+        // Shaded contracted band between SPs
+        const rHi = mapR(hi), rLo = mapR(lo);
+        ctx.fillStyle = 'rgba(16,185,129,0.16)';
+        ctx.beginPath();
+        ctx.arc(cx, apexY, rLo, Math.PI * 0.5 - maxAngle, Math.PI * 0.5 + maxAngle);
+        ctx.arc(cx, apexY, rHi, Math.PI * 0.5 + maxAngle, Math.PI * 0.5 - maxAngle, true);
+        ctx.closePath();
+        ctx.fill();
+
+        // Radial meridians
+        ctx.strokeStyle = 'rgba(148,163,184,0.32)'; ctx.lineWidth = 1.4;
+        for (const f of [-1, -0.5, 0, 0.5, 1]) {
+          const ang = Math.PI * 0.5 + f * maxAngle;
+          ctx.beginPath();
+          ctx.moveTo(cx + Math.cos(ang) * 70, apexY + Math.sin(ang) * 70);
+          ctx.lineTo(cx + Math.cos(ang) * (h + 15), apexY + Math.sin(ang) * (h + 15));
+          ctx.stroke();
+        }
+
+        // SP1, SP2, Test Lat arcs
+        for (const [lat, col, lw] of [[lo, '#38bdf8', 2.4], [hi, '#38bdf8', 2.4], [m5.testLat, '#fbbf24', 3]]) {
+          const rad = mapR(lat);
+          ctx.strokeStyle = col; ctx.lineWidth = lw;
+          ctx.beginPath();
+          ctx.arc(cx, apexY, rad, Math.PI * 0.5 - maxAngle, Math.PI * 0.5 + maxAngle);
+          ctx.stroke();
+        }
+        ctx.fillStyle = '#38bdf8'; ctx.font = 'bold 10px monospace';
+        ctx.fillText(`SP₂ ${hi}° & SP₁ ${lo}° (Shaded = Contracted)`, 14, 26);
+        ctx.fillStyle = '#fbbf24';
+        ctx.fillText(`Test Lat: ${m5.testLat}°N`, 14, h - 12);
+      } else {
+        const p = prepCanvas(document.getElementById('c5Polar'));
+        if (!p) return;
+        const { ctx, w, h } = p;
+        ctx.clearRect(0, 0, w, h);
+
+        const cx = w * 0.5, cy = h * 0.52, R = Math.min(w, h) * 0.38;
+        // Grid lines parallel to 000/180
+        ctx.strokeStyle = 'rgba(16,185,129,0.28)'; ctx.lineWidth = 1.2;
+        for (let x = cx - R; x <= cx + R; x += 28) {
+          ctx.beginPath(); ctx.moveTo(x, cy - R); ctx.lineTo(x, cy + R); ctx.stroke();
+        }
+        ctx.strokeStyle = '#64748b'; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
+
+        // Radial meridians
+        for (let a = 0; a < 360; a += 30) {
+          const rad = (a - 90) * Math.PI / 180;
+          ctx.strokeStyle = a === 0 || a === 180 ? '#38bdf8' : 'rgba(148,163,184,0.28)';
+          ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(rad) * R, cy + Math.sin(rad) * R); ctx.stroke();
+        }
+
+        // Observer point & track arrow
+        const lonAng = m5.pole === 'N' ? (90 + m5.lon) : (90 - m5.lon);
+        const radLon = lonAng * Math.PI / 180;
+        const px = cx + Math.cos(radLon) * R * 0.55, py = cy + Math.sin(radLon) * R * 0.55;
+        ctx.fillStyle = '#fbbf24'; ctx.beginPath(); ctx.arc(px, py, 6, 0, Math.PI * 2); ctx.fill();
+
+        const griv = m5.pole === 'N' ? -m5.lon : m5.lon;
+        const gridTrk = ((m5.trueTrk + griv) % 360 + 360) % 360;
+        const trkRad = (gridTrk - 90) * Math.PI / 180;
+        drawArrow(ctx, px, py, px + Math.cos(trkRad) * 48, py + Math.sin(trkRad) * 48, '#fbbf24', 2.8, 7);
+
+        ctx.fillStyle = '#6ee7b7'; ctx.font = 'bold 10px monospace';
+        ctx.fillText('Green Vertical Lines = Grid North (000°/180°)', 14, 24);
+        ctx.fillStyle = '#38bdf8';
+        ctx.fillText(`${m5.pole} Pole Center (000° Top / 180° Bottom)`, 14, h - 12);
+      }
+    }
+
+    function initM5() {
+      const tL = document.getElementById('m5TabLamb');
+      const tP = document.getElementById('m5TabPolar');
+      const pL = document.getElementById('m5PanelLamb');
+      const pP = document.getElementById('m5PanelPolar');
+      const setTab = (t) => {
+        m5.tab = t;
+        tL.classList.toggle('active', t === 'lamb'); tP.classList.toggle('active', t === 'polar');
+        tL.setAttribute('aria-selected', String(t === 'lamb')); tP.setAttribute('aria-selected', String(t === 'polar'));
+        pL.style.display = t === 'lamb' ? 'grid' : 'none'; pP.style.display = t === 'polar' ? 'grid' : 'none';
+        updateM5();
+        requestAnimationFrame(() => redrawActiveModule());
+      };
+      tL.addEventListener('click', () => setTab('lamb'));
+      tP.addEventListener('click', () => setTab('polar'));
+
+      const sp1 = document.getElementById('m5Sp1'), sp2 = document.getElementById('m5Sp2');
+      const tl = document.getElementById('m5TestLat'), dl = document.getElementById('m5Dlon');
+      const lon = document.getElementById('m5Lon'), tt = document.getElementById('m5TrueTrk');
+      sp1.addEventListener('input', () => { m5.sp1 = Number(sp1.value); updateM5(); });
+      sp2.addEventListener('input', () => { m5.sp2 = Number(sp2.value); updateM5(); });
+      tl.addEventListener('input', () => { m5.testLat = Number(tl.value); updateM5(); });
+      dl.addEventListener('input', () => { m5.dlon = Number(dl.value); updateM5(); });
+      lon.addEventListener('input', () => { m5.lon = Number(lon.value); updateM5(); });
+      tt.addEventListener('input', () => { m5.trueTrk = Number(tt.value); updateM5(); });
+
+      document.querySelectorAll('[data-m5-pole]').forEach(b => b.addEventListener('click', () => {
+        m5.pole = b.dataset.m5Pole;
+        document.querySelectorAll('[data-m5-pole]').forEach(x => x.classList.toggle('active', x === b));
+        updateM5();
+      }));
+      document.getElementById('m5Reset').addEventListener('click', () => {
+        m5.sp1 = 35; m5.sp2 = 65; m5.testLat = 50; m5.dlon = 20; m5.pole = 'N'; m5.lon = 60; m5.trueTrk = 90;
+        sp1.value = 35; sp2.value = 65; tl.value = 50; dl.value = 20; lon.value = 60; tt.value = 90;
+        document.querySelectorAll('[data-m5-pole]').forEach(x => x.classList.toggle('active', x.dataset.m5Pole === 'N'));
+        updateM5();
+      });
+      updateM5();
+    }
+
+    /* =========================================================================
+       MODULE 6: WIND TRIANGLE & CRP-5
+       ========================================================================= */
+    const m6 = { trk: 90, tas: 240, wdir: 180, wspd: 40 };
+
+    function computeM6() {
+      const toRad = (d) => d * Math.PI / 180;
+      const trkRad = toRad(m6.trk);
+      // Wind blows FROM wdir -> TO (wdir + 180)
+      const wToRad = toRad(m6.wdir + 180);
+      const wx = m6.wspd * Math.sin(wToRad);
+      const wy = -m6.wspd * Math.cos(wToRad);
+      // Solve GS along Desired Track unit vector (ux, uy)
+      const ux = Math.sin(trkRad), uy = -Math.cos(trkRad);
+      // Air vector + Wind = GS * u => Air = GS*u - Wind, |Air| = TAS
+      // |GS*u - W|^2 = TAS^2 => GS^2 - 2*GS*(u.W) + |W|^2 - TAS^2 = 0
+      const uDotW = ux * wx + uy * wy;
+      const disc = Math.max(0, uDotW * uDotW - (m6.wspd * m6.wspd - m6.tas * m6.tas));
+      const gs = Math.max(10, uDotW + Math.sqrt(disc));
+      const ax = gs * ux - wx, ay = gs * uy - wy;
+      let hdg = Math.atan2(ax, -ay) * 180 / Math.PI;
+      hdg = ((hdg % 360) + 360) % 360;
+      let drift = m6.trk - hdg;
+      if (drift > 180) drift -= 360;
+      if (drift < -180) drift += 360;
+      const relW = toRad(m6.wdir - m6.trk);
+      const hw = Math.round(m6.wspd * Math.cos(relW));
+      const xw = Math.round(m6.wspd * Math.sin(relW));
+      const maxD = (60 / m6.tas) * m6.wspd;
+      return { gs, hdg, drift, hw, xw, maxD, ux, uy, wx, wy, ax, ay };
+    }
+
+    function updateM6() {
+      const d = computeM6();
+      const fmtH = (deg) => String(Math.round(deg) % 360).padStart(3, '0') + '°';
+      document.getElementById('m6TrkVal').textContent = fmtH(m6.trk);
+      document.getElementById('m6TasVal').textContent = `${m6.tas} kt`;
+      document.getElementById('m6WdirVal').textContent = fmtH(m6.wdir);
+      document.getElementById('m6WspdVal').textContent = `${m6.wspd} kt`;
+
+      document.getElementById('g6Hdg').textContent = fmtH(d.hdg);
+      document.getElementById('g6Gs').textContent = `${Math.round(d.gs)} kt`;
+      document.getElementById('g6TasSub').textContent = `TAS: ${m6.tas} kt`;
+      const dAbs = Math.abs(d.drift).toFixed(1);
+      const dSide = Math.abs(d.drift) < 0.3 ? 'Zero' : (d.drift > 0 ? `${dAbs}° R` : `${dAbs}° L`);
+      document.getElementById('g6Drift').textContent = dSide;
+      document.getElementById('g6HwXw').textContent = `${d.hw >= 0 ? d.hw + ' HW' : -d.hw + ' TW'} / ${Math.abs(d.xw)} XW`;
+      document.getElementById('g6MaxDrift').textContent = `Max Drift: ${d.maxD.toFixed(1)}°`;
+
+      document.getElementById('live6Vec').innerHTML = `HDG ${fmtH(d.hdg)} / ${m6.tas} kt → <strong>TRK ${fmtH(m6.trk)} / ${Math.round(d.gs)} kt</strong>`;
+      document.getElementById('live6Drift').innerHTML = `${fmtH(m6.trk)} − ${fmtH(d.hdg)} = <strong>${dSide}</strong>`;
+      document.getElementById('live6Comp').innerHTML = `${d.hw >= 0 ? 'HW ' + d.hw : 'TW ' + (-d.hw)} kt • XW <strong>${Math.abs(d.xw)} kt</strong>`;
+      document.getElementById('live6MaxD').innerHTML = `(60 / ${m6.tas}) × ${m6.wspd} = <strong>${d.maxD.toFixed(1)}°</strong>`;
+
+      const relAng = Math.abs(((m6.wdir - m6.trk + 540) % 360) - 180);
+      if (m6.wspd >= 40 && relAng >= 75 && relAng <= 105) lab.completeMission(6, 'm6_crosswind');
+      if (m6.wspd >= 40 && relAng <= 10) lab.completeMission(6, 'm6_headwind');
+
+      setBanner(document.getElementById('m6Banner'), 'ok',
+        Math.abs(d.drift) < 0.5
+          ? `ลมตรงแนวบิน (Drift = 0°): Heading = Track (${fmtH(m6.trk)}) และ Groundspeed = ${Math.round(d.gs)} kt`
+          : `หันหัวสู้ลมที่ ${fmtH(d.hdg)} เพื่อรักษา Track ${fmtH(m6.trk)} (Drift ${d.drift > 0 ? 'Right/Starboard' : 'Left/Port'} ${dAbs}°)`);
+
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM6();
+    }
+
+    function drawM6() {
+      const p = prepCanvas(document.getElementById('c6Wind'));
+      if (!p) return;
+      const { ctx, w, h } = p;
+      ctx.clearRect(0, 0, w, h);
+
+      const d = computeM6();
+      const ox = w * 0.34, oy = h * 0.56;
+      const scale = Math.min(w, h) * 0.52 / Math.max(m6.tas, d.gs, 150);
+
+      // Reference ring
+      ctx.strokeStyle = 'rgba(148,163,184,0.18)';
+      ctx.beginPath(); ctx.arc(ox, oy, m6.tas * scale * 0.5, 0, Math.PI * 2); ctx.stroke();
+
+      const gx = ox + d.gs * d.ux * scale, gy = oy + d.gs * d.uy * scale;
+      const ax = ox + d.ax * scale, ay = oy + d.ay * scale;
+
+      // Air Vector (Heading / TAS)
+      drawArrow(ctx, ox, oy, ax, ay, '#38bdf8', 3, 8);
+      // Wind Vector (from tip of Air to tip of Ground)
+      drawArrow(ctx, ax, ay, gx, gy, '#fbbf24', 2.8, 8);
+      // Ground Vector (Track / GS)
+      drawArrow(ctx, ox, oy, gx, gy, '#10b981', 3.2, 9);
+
+      ctx.font = 'bold 10px monospace';
+      ctx.fillStyle = '#38bdf8'; ctx.fillText(`HDG/TAS (${Math.round(d.hdg)}°/${m6.tas})`, 16, 26);
+      ctx.fillStyle = '#fbbf24'; ctx.fillText(`W/V (${m6.wdir}°/${m6.wspd}kt)`, 16, 42);
+      ctx.fillStyle = '#6ee7b7'; ctx.fillText(`TRK/GS (${m6.trk}°/${Math.round(d.gs)}kt)`, 16, 58);
+    }
+
+    function initM6() {
+      const trk = document.getElementById('m6Trk'), tas = document.getElementById('m6Tas');
+      const wd = document.getElementById('m6Wdir'), ws = document.getElementById('m6Wspd');
+      trk.addEventListener('input', () => { m6.trk = Number(trk.value); updateM6(); });
+      tas.addEventListener('input', () => { m6.tas = Number(tas.value); updateM6(); });
+      wd.addEventListener('input', () => { m6.wdir = Number(wd.value); updateM6(); });
+      ws.addEventListener('input', () => { m6.wspd = Number(ws.value); updateM6(); });
+      document.getElementById('m6Reset').addEventListener('click', () => {
+        m6.trk = 90; m6.tas = 240; m6.wdir = 180; m6.wspd = 40;
+        trk.value = 90; tas.value = 240; wd.value = 180; ws.value = 40;
+        updateM6();
+      });
+      updateM6();
+    }
+
+    /* =========================================================================
+       MODULE 7: THE 1-IN-60 RULE & GLIDE SLOPE
+       ========================================================================= */
+    const m7 = { tab: 'track', total: 120, gone: 40, off: 4, gs: 120, angle: 3.0, alt: 3000 };
+
+    function updateM7() {
+      const gone = Math.min(m7.total - 10, m7.gone);
+      const togo = Math.max(10, m7.total - gone);
+      const absOff = Math.abs(m7.off);
+      const te = (absOff * 60) / gone;
+      const ca = (absOff * 60) / togo;
+      const tot = te + ca;
+      const turnDir = m7.off > 0 ? 'L' : (m7.off < 0 ? 'R' : '');
+
+      document.getElementById('m7TotalDistVal').textContent = `${m7.total} NM`;
+      document.getElementById('m7GoneVal').textContent = `${gone} NM`;
+      document.getElementById('m7OffVal').textContent = m7.off === 0 ? 'On Track (0 NM)' : `${m7.off > 0 ? '+' : ''}${m7.off} NM (${m7.off > 0 ? 'Right' : 'Left'})`;
+
+      document.getElementById('g7Te').textContent = `${te.toFixed(1)}°`;
+      document.getElementById('g7Ca').textContent = `${ca.toFixed(1)}°`;
+      document.getElementById('g7TogoSub').textContent = `${togo} NM To Go`;
+      document.getElementById('g7TotCorr').textContent = tot === 0 ? '0.0°' : `${tot.toFixed(1)}° ${turnDir}`;
+      document.getElementById('g7Side').textContent = m7.off === 0 ? 'On Track' : `${absOff} NM ${m7.off > 0 ? 'Right' : 'Left'}`;
+
+      document.getElementById('live7Te').innerHTML = `(${absOff} × 60) / ${gone} = <strong>${te.toFixed(1)}°</strong>`;
+      document.getElementById('live7Ca').innerHTML = `(${absOff} × 60) / ${togo} = <strong>${ca.toFixed(1)}°</strong>`;
+      document.getElementById('live7Tot').innerHTML = `${te.toFixed(1)}° + ${ca.toFixed(1)}° = <strong>${tot.toFixed(1)}° ${turnDir}</strong>`;
+
+      setBanner(document.getElementById('m7TrackBanner'), absOff > 0 ? 'ok' : 'ok',
+        absOff === 0 ? 'อยู่ตรงเส้นทางที่ตั้งใจ (On Desired Track)' : `หลุด${m7.off > 0 ? 'ขวา' : 'ซ้าย'} ${absOff} NM: TE = ${te.toFixed(1)}°, CA = ${ca.toFixed(1)}° → แก้หัวรวม <strong>${tot.toFixed(1)}° ${m7.off > 0 ? 'Left' : 'Right'}</strong> เข้าจุด B`);
+
+      if (absOff >= 6) lab.completeMission(7, 'm7_offtrack');
+
+      // Tab B: Glide Slope
+      const gradPct = Math.tan(m7.angle * Math.PI / 180) * 100;
+      const rod = Math.round((m7.gs * 6076 / 60) * Math.tan(m7.angle * Math.PI / 180));
+      const ftPerNm = Math.round(6076 * Math.tan(m7.angle * Math.PI / 180));
+      const todNm = m7.alt / ftPerNm;
+
+      document.getElementById('m7GsVal').textContent = `${m7.gs} kt`;
+      document.getElementById('m7AngleVal').textContent = `${m7.angle.toFixed(1)}°`;
+      document.getElementById('m7AltVal').textContent = `${m7.alt.toLocaleString()} ft`;
+      document.getElementById('g7Rod').textContent = `${rod.toLocaleString()} fpm`;
+      document.getElementById('g7Grad').textContent = `${gradPct.toFixed(2)}%`;
+      document.getElementById('g7Tod').textContent = `${todNm.toFixed(1)} NM`;
+      document.getElementById('g7AltSub').textContent = `From ${m7.alt.toLocaleString()} ft`;
+      document.getElementById('g7FpmPerDeg').textContent = `${ftPerNm} ft/NM`;
+      document.getElementById('live7Rod').innerHTML = `GS ${m7.gs} kt @ ${m7.angle.toFixed(1)}° → <strong>${rod.toLocaleString()} fpm</strong>`;
+
+      setBanner(document.getElementById('m7GlideBanner'), 'ok',
+        `แนวร่อน ${m7.angle.toFixed(1)}° (${gradPct.toFixed(2)}% = ${ftPerNm} ft/NM): ที่ GS ${m7.gs} kt ต้องลดระดับ ${rod} fpm (ระยะร่อน ${todNm.toFixed(1)} NM)`);
+
+      if (m7.tab === 'glide' && Math.abs(m7.angle - 3.0) < 0.05 && m7.gs === 120) lab.completeMission(7, 'm7_glide3');
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM7();
+    }
+
+    function drawM7() {
+      if (m7.tab === 'track') {
+        const p = prepCanvas(document.getElementById('c7Track'));
+        if (!p) return;
+        const { ctx, w, h } = p;
+        ctx.clearRect(0, 0, w, h);
+
+        const xA = 44, xB = w - 44, cy = h * 0.50;
+        const gone = Math.min(m7.total - 10, m7.gone);
+        const xCur = xA + (gone / m7.total) * (xB - xA);
+        const yOff = cy + (m7.off / 15) * (h * 0.34);
+
+        // Desired Track
+        ctx.save(); ctx.setLineDash([6, 4]); ctx.strokeStyle = 'rgba(148,163,184,0.5)'; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(xA, cy); ctx.lineTo(xB, cy); ctx.stroke();
+        ctx.restore();
+
+        // Flown off-track leg + intercept leg to B
+        drawArrow(ctx, xA, cy, xCur, yOff, '#f59e0b', 2.8, 7);
+        drawArrow(ctx, xCur, yOff, xB, cy, '#10b981', 2.8, 8);
+
+        // Perpendicular offset line
+        ctx.strokeStyle = '#f43f5e'; ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.moveTo(xCur, cy); ctx.lineTo(xCur, yOff); ctx.stroke();
+
+        for (const [px, py, lbl, col] of [[xA, cy, 'A', '#38bdf8'], [xB, cy, 'B', '#10b981'], [xCur, yOff, 'AC', '#fbbf24']]) {
+          ctx.fillStyle = col; ctx.beginPath(); ctx.arc(px, py, 6, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#ffffff'; ctx.font = 'bold 11px monospace'; ctx.fillText(lbl, px - 6, py - 10);
+        }
+      } else {
+        const p = prepCanvas(document.getElementById('c7Glide'));
+        if (!p) return;
+        const { ctx, w, h } = p;
+        ctx.clearRect(0, 0, w, h);
+
+        const gndY = h - 38, rwyX = w - 48, acX = 56;
+        const acY = gndY - Math.min(h - 90, (m7.alt / 10000) * (h - 90));
+        ctx.fillStyle = 'rgba(16,185,129,0.14)'; ctx.fillRect(0, gndY, w, h - gndY);
+        ctx.strokeStyle = '#64748b'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(0, gndY); ctx.lineTo(w, gndY); ctx.stroke();
+
+        ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.moveTo(acX, acY); ctx.lineTo(rwyX, gndY); ctx.stroke();
+        ctx.fillStyle = '#fbbf24'; ctx.beginPath(); ctx.arc(acX, acY, 6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#e2e8f0'; ctx.font = 'bold 11px monospace';
+        ctx.fillText(`Alt: ${m7.alt.toLocaleString()} ft`, acX + 10, acY - 8);
+        ctx.fillText(`Angle: ${m7.angle.toFixed(1)}°`, w * 0.45, gndY - 14);
+      }
+    }
+
+    function initM7() {
+      const tT = document.getElementById('m7TabTrack'), tG = document.getElementById('m7TabGlide');
+      const pT = document.getElementById('m7PanelTrack'), pG = document.getElementById('m7PanelGlide');
+      const setTab = (t) => {
+        m7.tab = t;
+        tT.classList.toggle('active', t === 'track'); tG.classList.toggle('active', t === 'glide');
+        tT.setAttribute('aria-selected', String(t === 'track')); tG.setAttribute('aria-selected', String(t === 'glide'));
+        pT.style.display = t === 'track' ? 'grid' : 'none'; pG.style.display = t === 'glide' ? 'grid' : 'none';
+        updateM7();
+        requestAnimationFrame(() => redrawActiveModule());
+      };
+      tT.addEventListener('click', () => setTab('track'));
+      tG.addEventListener('click', () => setTab('glide'));
+
+      const td = document.getElementById('m7TotalDist'), gn = document.getElementById('m7Gone'), of = document.getElementById('m7Off');
+      const gs = document.getElementById('m7Gs'), an = document.getElementById('m7Angle'), al = document.getElementById('m7Alt');
+      td.addEventListener('input', () => { m7.total = Number(td.value); updateM7(); });
+      gn.addEventListener('input', () => { m7.gone = Number(gn.value); updateM7(); });
+      of.addEventListener('input', () => { m7.off = Number(of.value); updateM7(); });
+      gs.addEventListener('input', () => { m7.gs = Number(gs.value); updateM7(); });
+      an.addEventListener('input', () => { m7.angle = Number(an.value); updateM7(); });
+      al.addEventListener('input', () => { m7.alt = Number(al.value); updateM7(); });
+
+      document.getElementById('m7Reset').addEventListener('click', () => {
+        m7.total = 120; m7.gone = 40; m7.off = 4; m7.gs = 120; m7.angle = 3.0; m7.alt = 3000;
+        td.value = 120; gn.value = 40; of.value = 4; gs.value = 120; an.value = 3.0; al.value = 3000;
+        updateM7();
+      });
+      updateM7();
+    }
+
+    /* =========================================================================
+       MODULE 8: SOLAR SYSTEM, TIME (UTC/LMT) & TWILIGHT
+       ========================================================================= */
+    const m8 = { season: 'jun21', lon: 105, utc: 12.0, lat: 50 };
+    const SEASONS = {
+      jun21: { decl: +23.5, label: 'Jun 21 Solstice' },
+      sep22: { decl: 0.0,   label: 'Sep 22 Equinox' },
+      dec21: { decl: -23.5, label: 'Dec 21 Solstice' },
+      mar21: { decl: 0.0,   label: 'Mar 21 Equinox' }
+    };
+
+    function fmtHm(hours) {
+      const h = ((hours % 24) + 24) % 24;
+      const hh = Math.floor(h);
+      const mm = Math.round((h - hh) * 60);
+      return `${String(hh).padStart(2,'0')}:${String(mm === 60 ? 0 : mm).padStart(2,'0')}`;
+    }
+
+    function updateM8() {
+      const s = SEASONS[m8.season];
+      const offsetHrs = m8.lon / 15;
+      const lmt = m8.utc + offsetHrs;
+      const latR = m8.lat * Math.PI / 180;
+      const declR = s.decl * Math.PI / 180;
+      const cosH = -Math.tan(latR) * Math.tan(declR);
+      let dayHrs = 12;
+      if (cosH <= -1) dayHrs = 24;
+      else if (cosH >= 1) dayHrs = 0;
+      else dayHrs = (2 * Math.acos(cosH) * 180 / Math.PI) / 15;
+
+      document.getElementById('m8LonVal').textContent = m8.lon === 0 ? '000° (GMT)' : `${Math.abs(m8.lon)}° ${m8.lon > 0 ? 'E' : 'W'}`;
+      document.getElementById('m8UtcVal').textContent = `${fmtHm(m8.utc)} UTC`;
+      document.getElementById('m8LatVal').textContent = m8.lat === 0 ? '0° Eq' : `${Math.abs(m8.lat)}° ${m8.lat > 0 ? 'N' : 'S'}`;
+
+      document.getElementById('g8Utc').textContent = `${fmtHm(m8.utc)} UTC`;
+      document.getElementById('g8Lmt').textContent = `${fmtHm(lmt)} LMT`;
+      const signH = offsetHrs >= 0 ? '+' : '−';
+      const absH = Math.abs(offsetHrs);
+      document.getElementById('g8OffsetSub').textContent = `${signH}${String(Math.floor(absH)).padStart(2,'0')}:00 (${Math.abs(m8.lon)}°${m8.lon>=0?'E':'W'})`;
+      document.getElementById('g8Daylight').textContent = dayHrs === 24 ? '24.0 hrs (Midnight Sun)' : (dayHrs === 0 ? '0.0 hrs (Polar Night)' : `${dayHrs.toFixed(1)} hrs`);
+      document.getElementById('g8LatSub').textContent = `At ${Math.abs(m8.lat)}° ${m8.lat >= 0 ? 'N' : 'S'}`;
+      document.getElementById('g8Decl').textContent = `${s.decl >= 0 ? '+' : ''}${s.decl.toFixed(1)}°`;
+      document.getElementById('g8SeasonSub').textContent = s.label;
+
+      document.getElementById('live8Arc').innerHTML = `${Math.abs(m8.lon)}° ${m8.lon >= 0 ? 'E' : 'W'} = <strong>${signH}${absH.toFixed(0)}h</strong> vs UTC`;
+      document.getElementById('live8Lmt').innerHTML = `${fmtHm(m8.utc)} UTC → <strong>${fmtHm(lmt)} LMT</strong>`;
+      document.getElementById('live8Season').innerHTML = `${s.label} • Decl <strong>${s.decl >= 0 ? '+' : ''}${s.decl.toFixed(1)}°</strong>`;
+      document.getElementById('live8Twil').innerHTML = `Daylight @ ${Math.abs(m8.lat)}°${m8.lat>=0?'N':'S'}: <strong>${dayHrs.toFixed(1)} hrs</strong>`;
+
+      if (Math.abs(m8.lon) >= 105) lab.completeMission(8, 'm8_arc_time');
+      if (m8.season === 'jun21' && m8.lat >= 70) lab.completeMission(8, 'm8_midnight_sun');
+
+      setBanner(document.getElementById('m8Banner'), dayHrs === 24 || dayHrs === 0 ? 'warn' : 'ok',
+        dayHrs === 24 ? `<strong>Midnight Sun!</strong> ที่ ${m8.lat}°N ในช่วง ${s.label} ดวงอาทิตย์ไม่ตกตลอด 24 ชั่วโมง!`
+                      : (dayHrs === 0 ? `<strong>Polar Night!</strong> ที่ ${Math.abs(m8.lat)}°${m8.lat>=0?'N':'S'} ในช่วง ${s.label} มืดตลอด 24 ชั่วโมง!`
+                                       : `ที่ ${Math.abs(m8.lon)}°${m8.lon >= 0 ? 'E (เร็วกว่า UTC)' : 'W (ช้ากว่า UTC)'}: เวลา LMT = ${fmtHm(lmt)} (${dayHrs.toFixed(1)} ชม. กลางวัน)`));
+
+      syncAllRangeTracks();
+      if (lab.isPaused()) drawM8();
+    }
+
+    function drawM8() {
+      const p = prepCanvas(document.getElementById('c8Solar'));
+      if (!p) return;
+      const { ctx, w, h } = p;
+      ctx.clearRect(0, 0, w, h);
+
+      const s = SEASONS[m8.season];
+      const cx = w * 0.44, cy = h * 0.50, R = Math.min(w * 0.30, h * 0.38);
+
+      // Sun rays from left
+      for (let y = cy - R * 0.7; y <= cy + R * 0.7; y += R * 0.35) {
+        drawArrow(ctx, 18, y, cx - R - 14, y, '#fbbf24', 1.8, 6);
+      }
+
+      // Earth circle: Left half illuminated, Right half night
+      ctx.save();
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.clip();
+      ctx.fillStyle = 'rgba(251,191,36,0.22)'; ctx.fillRect(cx - R, cy - R, R, R * 2);
+      ctx.fillStyle = 'rgba(15,23,42,0.88)'; ctx.fillRect(cx, cy - R, R, R * 2);
+
+      // Tilted Earth axis & latitude lines
+      ctx.translate(cx, cy);
+      ctx.rotate((-s.decl) * Math.PI / 180);
+      ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(0, -R); ctx.lineTo(0, R); ctx.stroke();
+      ctx.strokeStyle = 'rgba(148,163,184,0.45)'; ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.moveTo(-R, 0); ctx.lineTo(R, 0); ctx.stroke(); // Equator
+      const obsY = -Math.sin(m8.lat * Math.PI / 180) * R;
+      ctx.strokeStyle = '#10b981'; ctx.lineWidth = 2.4;
+      ctx.beginPath(); ctx.moveTo(-R, obsY); ctx.lineTo(R, obsY); ctx.stroke();
+      ctx.restore();
+
+      ctx.strokeStyle = '#64748b'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
+
+      ctx.fillStyle = '#fbbf24'; ctx.font = 'bold 10px monospace';
+      ctx.fillText('SUN RAYS', 16, 26);
+      ctx.fillStyle = '#6ee7b7';
+      ctx.fillText(`Observer ${Math.abs(m8.lat)}°${m8.lat >= 0 ? 'N' : 'S'} • LMT ${fmtHm(m8.utc + m8.lon / 15)}`, 16, h - 12);
+    }
+
+    function initM8() {
+      const lon = document.getElementById('m8Lon'), utc = document.getElementById('m8Utc'), lat = document.getElementById('m8Lat');
+      lon.addEventListener('input', () => { m8.lon = Number(lon.value); updateM8(); });
+      utc.addEventListener('input', () => { m8.utc = Number(utc.value); updateM8(); });
+      lat.addEventListener('input', () => { m8.lat = Number(lat.value); updateM8(); });
+      document.querySelectorAll('[data-m8-season]').forEach(b => b.addEventListener('click', () => {
+        m8.season = b.dataset.m8Season;
+        document.querySelectorAll('[data-m8-season]').forEach(x => x.classList.toggle('active', x === b));
+        updateM8();
+      }));
+      document.getElementById('m8Reset').addEventListener('click', () => {
+        m8.season = 'jun21'; m8.lon = 105; m8.utc = 12.0; m8.lat = 50;
+        lon.value = 105; utc.value = 12; lat.value = 50;
+        document.querySelectorAll('[data-m8-season]').forEach(x => x.classList.toggle('active', x.dataset.m8Season === 'jun21'));
+        updateM8();
+      });
+      updateM8();
+    }
+
+    /* =========================================================================
+       BOOTSTRAP WITH SHARED SHELL
+       ========================================================================= */
+    lab = window.ATPLLabShell.createLab({
+      storageKey: 'lab_gen__state',
+      modulesMeta: MODULES_META,
+      missions: MISSIONS,
+      quizzes: QUIZZES,
+      defaultFlags: DEFAULT_FLAGS,
+      partLabels: {
+        1: { title: 'Part I • Earth, Magnetism & Charts', badge: 'M1–M5' },
+        2: { title: 'Part II • Wind, 1-in-60 & Solar Time', badge: 'M6–M8' }
+      },
+      onInit() {
+        initM1(); initM2(); initM3(); initM4();
+        initM5(); initM6(); initM7(); initM8();
+      },
+      onDraw(modId) {
+        switch (modId) {
+          case 1: drawM1(); break;
+          case 2: drawM2(); break;
+          case 3: drawM3(); break;
+          case 4: drawM4(); break;
+          case 5: drawM5(); break;
+          case 6: drawM6(); break;
+          case 7: drawM7(); break;
+          case 8: drawM8(); break;
+        }
+      }
+    });
+
+    lab.bootstrap();
+  })();
+  </script>
+</body>
+</html>

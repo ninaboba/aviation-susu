@@ -72,6 +72,17 @@
             </select>
             <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-ink-muted absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none"></i>
           </div>
+
+          <nav class="hidden md:inline-flex workspace-switcher shrink-0" aria-label="สลับโหมดใช้งาน">
+            <span class="workspace-tab" data-active="true" aria-current="page">
+              <i data-lucide="list-checks" class="w-3.5 h-3.5"></i>
+              <span>กดข้อสอบ</span>
+            </span>
+            <a href="./labs.html" class="workspace-tab" data-active="false" title="เปิดคลังเนื้อหา &amp; Interactive Labs">
+              <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+              <span>เนื้อหา &amp; Lab</span>
+            </a>
+          </nav>
         </div>
       </div>
 
@@ -174,6 +185,16 @@
             </button>
 
             <div class="border-t border-line my-1"></div>
+
+            <!-- Study Hub & Interactive Labs -->
+            <a href="./labs.html" role="menuitem"
+              class="w-full px-3 py-2 rounded-xl hover:bg-muted text-ink-secondary hover:text-ink transition text-xs flex items-center justify-between touch-target">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="book-open" class="w-4 h-4 text-accent-ink"></i>
+                <span class="font-semibold text-ink">เนื้อหา &amp; Interactive Labs</span>
+              </span>
+              <span class="font-mono text-[10px] px-1.5 py-0.5 rounded status-accent font-bold">Study</span>
+            </a>
 
             <!-- Q-Search Quick Bottom Sheet -->
             <button type="button" data-action="open-qsearch" role="menuitem"
@@ -315,6 +336,9 @@
           <!-- Rendered dynamically by QuizDashboardView.renderSubjectSelectors -->
         </div>
       </div>
+
+      <!-- CONTEXTUAL SUBJECT LAB CALLOUT (Shown when active subject has an Interactive Lab) -->
+      <div id="subjectLabCallout" class="hidden"></div>
 
       <!-- COMING SOON PANEL (Displayed for ATPL CAE Oxford subjects awaiting PDF import) -->
       <div id="comingSoonPanel" class="hidden"></div>
@@ -1382,6 +1406,7 @@
   <script src="./js/storage.js?v=3.0.0"></script>
   <script src="./js/sound.js?v=3.0.0"></script>
   <script src="./js/catalog.js?v=3.0.0"></script>
+  <script src="./js/labs-manifest.js?v=3.0.0"></script>
   <script src="./js/components/toast.js?v=3.0.0"></script>
   <script src="./js/components/modals.js?v=3.0.0"></script>
   <script src="./js/components/pagination.js?v=3.0.0"></script>

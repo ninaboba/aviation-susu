@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="th" class="dark" data-section-accent="cyan">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ATPL Interactive Study Labs — คลังเนื้อหาและห้องทดลองจำลอง</title>
+  <meta name="description" content="Dedicated Study & Interactive Simulation Hub for ATPL ground school subjects (081 PoF, 061 GEN, 062 RNAV, 032 PERF), separated cleanly from the MCQ quiz app.">
+
+  <!-- Anti-FOUC Theme Detector (Synced with Quiz App via quiz_theme) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('quiz_theme') || localStorage.getItem('pof_fundamentals__theme') || localStorage.getItem('pof_theme');
+        var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.classList.add('light');
+        } else {
+          document.documentElement.classList.remove('light');
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./css/app.css?v=3.0.0">
+</head>
+
+<body class="min-h-screen font-sans antialiased flex flex-col justify-between selection:bg-cyan-500/30">
+
+  <!-- GLOBAL EFB HEADER WITH WORKSPACE SWITCHER -->
+  <header class="efb-header sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2 sm:gap-4">
+
+      <div class="flex items-center gap-2.5 min-w-0">
+        <a href="./index.html" aria-label="กลับหน้ากดข้อสอบ"
+          class="w-9 h-9 rounded-xl btn-accent flex items-center justify-center shrink-0 shadow-efb-sm">
+          <i data-lucide="plane" class="w-4 h-4"></i>
+        </a>
+
+        <div class="min-w-0 hidden xs:block">
+          <div class="text-xs sm:text-sm font-bold text-ink truncate leading-tight">ATPL Study Hub</div>
+          <div class="text-[10px] font-mono text-ink-muted truncate">Interactive Physics &amp; Ground Labs</div>
+        </div>
+
+        <nav class="workspace-switcher shrink-0 ml-1" aria-label="สลับโหมดใช้งาน">
+          <a href="./index.html" class="workspace-tab" data-active="false" title="สลับไปหน้าฝึกทำข้อสอบ">
+            <i data-lucide="list-checks" class="w-3.5 h-3.5"></i>
+            <span>กดข้อสอบ</span>
+          </a>
+          <span class="workspace-tab" data-active="true" aria-current="page">
+            <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+            <span>เนื้อหา &amp; Lab</span>
+          </span>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" id="hubThemeToggleBtn" aria-label="สลับโหมดสว่าง/มืด"
+          class="p-2 rounded-xl btn-surface flex items-center justify-center" title="สลับโหมดสว่าง/มืด">
+          <i id="hubThemeIcon" data-lucide="sun" class="w-4 h-4 text-amber-500"></i>
+        </button>
+
+        <a href="./index.html" class="btn-accent px-3 py-1.5 rounded-xl text-xs inline-flex items-center gap-1.5">
+          <span>ไปหน้ากดข้อสอบ</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-3 sm:px-6 py-6 sm:py-8 flex-grow w-full space-y-6">
+
+    <!-- HERO SUMMARY -->
+    <section class="efb-panel rounded-2xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+      <div class="space-y-2 max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full status-accent font-mono text-[11px] font-bold uppercase tracking-wide">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>Interactive Study Workspace</span>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-extrabold text-ink tracking-tight">
+          ATPL Interactive Study Labs — เรียนให้เข้าใจก่อนลงสนามข้อสอบ
+        </h1>
+        <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+          หน้านี้แยกออกมาเพื่อการทำความเข้าใจหลักการทางฟิสิกส์ กราฟ เครื่องวัด และกลไกการบินแบบปรับตัวแปรสด (Canvas Simulators + สมการ + ภารกิจทดลอง) แยกชัดเจนจากหน้ากดข้อสอบจับเวลาใน <a href="./index.html" class="text-accent-ink font-semibold underline underline-offset-2">โหมดกดข้อสอบ</a>
+        </p>
+      </div>
+
+      <div class="efb-card rounded-2xl p-4 flex items-center gap-4 shrink-0 min-w-[240px]">
+        <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 46 46" class="w-14 h-14 -rotate-90">
+            <circle cx="23" cy="23" r="18" fill="none" stroke="var(--bg-muted)" stroke-width="4"></circle>
+            <circle id="hubMasteryRing" cx="23" cy="23" r="18" fill="none" stroke="var(--accent-primary)" stroke-width="4" stroke-linecap="round" stroke-dasharray="113.1" stroke-dashoffset="113.1"></circle>
+          </svg>
+          <span id="hubMasteryPct" class="absolute font-mono text-xs font-extrabold text-ink tabular-nums">0%</span>
+        </div>
+        <div class="min-w-0">
+          <div class="text-xs font-bold text-ink">Ready Labs Mastery</div>
+          <div id="hubMasterySub" class="text-[11px] font-mono text-ink-muted mt-0.5 tabular-nums">0 / 57 items</div>
+          <div id="hubReadyCount" class="text-[10px] font-mono text-accent-ink font-semibold mt-0.5">1 Ready • 3 Upcoming</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE INTERACTIVE LABS ROADMAP GRID -->
+    <section class="space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2 px-0.5">
+        <div class="flex items-center gap-2">
+          <i data-lucide="layers" class="w-4 h-4 text-accent-ink"></i>
+          <h2 class="text-sm sm:text-base font-bold text-ink">รายวิชา Interactive Labs (ตามแผน Phase 1–4)</h2>
+        </div>
+        <span class="text-[11px] font-mono text-ink-muted">081 PoF → 061 GEN → 062 RNAV → 032 PERF</span>
+      </div>
+
+      <div id="hubLabsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Rendered by inline script from ATPLLabs.getAll() -->
+      </div>
+    </section>
+
+    <!-- EXTRA STUDY GUIDES -->
+    <section class="space-y-3">
+      <div class="flex items-center gap-2 px-0.5">
+        <i data-lucide="file-text" class="w-4 h-4 text-accent-ink"></i>
+        <h2 class="text-sm sm:text-base font-bold text-ink">คู่มือและเทคนิคเสริมเฉพาะทาง</h2>
+      </div>
+      <div id="hubGuidesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Rendered from ATPLLabs.getGuides() -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-line py-4 mt-8">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 flex flex-wrap items-center justify-between gap-2 text-[11px] text-ink-muted font-mono">
+      <span>ATPL Interactive Study Hub • Zero-CDN Offline Ready</span>
+      <a href="./index.html" class="text-accent-ink hover:underline font-semibold">กลับสู่หน้าฝึกข้อสอบ →</a>
+    </div>
+  </footer>
+
+  <script src="./js/icons.js?v=3.0.0"></script>
+  <script src="./js/labs-manifest.js?v=3.0.0"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // Synced Light / Dark Theme
+      const html = document.documentElement;
+      const themeBtn = document.getElementById('hubThemeToggleBtn');
+      const themeIcon = document.getElementById('hubThemeIcon');
+
+      function syncThemeUI() {
+        const isLight = html.classList.contains('light');
+        if (themeIcon) {
+          themeIcon.setAttribute('data-lucide', isLight ? 'moon' : 'sun');
+          if (themeBtn) window.QuizIcons.render(themeBtn);
+        }
+        if (themeBtn) themeBtn.title = isLight ? 'สลับเป็น Dark Mode' : 'สลับเป็น Light Mode';
+      }
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          const nextLight = !html.classList.contains('light');
+          html.classList.toggle('light', nextLight);
+          html.classList.toggle('dark', !nextLight);
+          const mode = nextLight ? 'light' : 'dark';
+          try {
+            localStorage.setItem('quiz_theme', mode);
+            localStorage.setItem('pof_fundamentals__theme', mode);
+          } catch (_) {}
+          syncThemeUI();
+        });
+      }
+
+      // Render Labs & Aggregate Mastery
+      const labs = window.ATPLLabs ? window.ATPLLabs.getAll() : [];
+      const guides = window.ATPLLabs ? window.ATPLLabs.getGuides() : [];
+
+      let readyCount = 0;
+      let plannedCount = 0;
+      let aggDone = 0;
+      let aggTotal = 0;
+
+      const grid = document.getElementById('hubLabsGrid');
+      if (grid) {
+        grid.innerHTML = labs.map((lab) => {
+          const isReady = lab.status === 'ready';
+          const prog = window.ATPLLabs.getProgress(lab);
+          if (isReady) {
+            readyCount++;
+            aggDone += prog.doneAll;
+            aggTotal += prog.totalAll;
+          } else {
+            plannedCount++;
+          }
+
+          const examHref = `./index.html?section=${encodeURIComponent(lab.sectionId || 'cae_oxford')}&subject=${encodeURIComponent(lab.subjectKey)}`;
+          const badgeHtml = isReady
+            ? `<span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-bold uppercase status-ok">Phase ${lab.phase} • Ready</span>`
+            : `<span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-bold uppercase status-warn">Phase ${lab.phase} • Planned</span>`;
+
+          const topicsHtml = (lab.topics || [])
+            .map((t) => `<span class="px-2 py-0.5 rounded-md bg-muted border border-line text-[10px] font-medium text-ink-secondary">${esc(t)}</span>`)
+            .join('');
+
+          const progressBlock = isReady
+            ? `
+              <div class="space-y-1.5 pt-1">
+                <div class="flex items-center justify-between text-[11px] font-mono">
+                  <span class="text-ink-muted">Missions ${prog.doneM}/${prog.totalM} • Quiz ${prog.doneQ}/${prog.totalQ}</span>
+                  <span class="font-bold text-accent-ink tabular-nums">${prog.pct}%</span>
+                </div>
+                <div class="h-1.5 w-full rounded-full bg-muted overflow-hidden">
+                  <div class="h-full rounded-full transition-all duration-300" style="width:${prog.pct}%; background-color: var(--accent-primary);"></div>
+                </div>
+              </div>`
+            : `
+              <div class="pt-1 text-[11px] font-mono text-ink-muted">
+                แผนพัฒนา: ${lab.moduleCount} Interactive Modules • ${lab.missionCount} Missions • ${lab.quizCount} Concept Quizzes
+              </div>`;
+
+          const actionButtons = isReady
+            ? `
+              <a href="${esc(lab.file)}" class="btn-accent flex-1 py-2.5 px-3.5 rounded-xl text-xs inline-flex items-center justify-center gap-1.5">
+                <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+                <span>เปิด Interactive Lab</span>
+              </a>
+              <a href="${esc(examHref)}" class="btn-surface py-2.5 px-3.5 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5">
+                <i data-lucide="list-checks" class="w-3.5 h-3.5 text-accent-ink"></i>
+                <span>ฝึกข้อสอบ ${esc(lab.code)}</span>
+              </a>`
+            : `
+              <span class="btn-surface py-2.5 px-3.5 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5 opacity-60 cursor-default">
+                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                <span>รอสร้างใน Phase ${lab.phase}</span>
+              </span>
+              <a href="${esc(examHref)}" class="btn-surface flex-1 py-2.5 px-3.5 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5 hover:border-accent-border">
+                <i data-lucide="list-checks" class="w-3.5 h-3.5 text-accent-ink"></i>
+                <span>ฝึกข้อสอบ ${esc(lab.code)} รอไว้ก่อน →</span>
+              </a>`;
+
+          return `
+            <article class="efb-panel rounded-2xl p-5 flex flex-col justify-between gap-4 ${isReady ? 'border-accent-border' : 'border-dashed'}">
+              <div class="space-y-3">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 ${isReady ? 'status-accent' : 'bg-muted text-ink-secondary'}">
+                      <i data-lucide="${esc(lab.icon || 'book-open')}" class="w-5 h-5"></i>
+                    </div>
+                    <div class="min-w-0">
+                      <div class="font-mono text-[11px] font-bold text-accent-ink">Subject ${esc(lab.code)}</div>
+                      <h3 class="text-base font-bold text-ink truncate">${esc(lab.title)}</h3>
+                    </div>
+                  </div>
+                  ${badgeHtml}
+                </div>
+
+                <p class="text-xs text-ink-secondary leading-relaxed">${esc(lab.subtitle)}</p>
+
+                <div class="flex flex-wrap gap-1.5">${topicsHtml}</div>
+
+                ${progressBlock}
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-line">
+                ${actionButtons}
+              </div>
+            </article>`;
+        }).join('');
+      }
+
+      // Aggregate Mastery Ring
+      const aggPct = aggTotal > 0 ? Math.round((aggDone / aggTotal) * 100) : 0;
+      const ringEl = document.getElementById('hubMasteryRing');
+      const pctEl = document.getElementById('hubMasteryPct');
+      const subEl = document.getElementById('hubMasterySub');
+      const cntEl = document.getElementById('hubReadyCount');
+      if (ringEl && aggTotal > 0) {
+        ringEl.style.strokeDashoffset = (113.1 * (1 - aggDone / aggTotal)).toFixed(2);
+      }
+      if (pctEl) pctEl.textContent = `${aggPct}%`;
+      if (subEl) subEl.textContent = `${aggDone} / ${aggTotal} items`;
+      if (cntEl) cntEl.textContent = `${readyCount} Ready • ${plannedCount} Upcoming`;
+
+      // Extra Study Guides
+      const guidesGrid = document.getElementById('hubGuidesGrid');
+      if (guidesGrid) {
+        guidesGrid.innerHTML = guides.map((g) => {
+          const examHref = `./index.html?section=${encodeURIComponent(g.sectionId || 'caat')}&subject=${encodeURIComponent(g.subjectKey)}`;
+          return `
+            <article class="efb-panel rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-start gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl status-info flex items-center justify-center shrink-0">
+                  <i data-lucide="${esc(g.icon || 'file-text')}" class="w-5 h-5"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="font-mono text-[10px] font-bold text-accent-ink uppercase">Subject ${esc(g.code)} • Strategy Guide</div>
+                  <h3 class="text-sm font-bold text-ink truncate">${esc(g.title)}</h3>
+                  <p class="text-xs text-ink-secondary mt-0.5">${esc(g.subtitle)}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <a href="${esc(g.file)}" class="btn-surface px-3.5 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+                  <span>เปิดอ่าน</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+                <a href="${esc(examHref)}" class="btn-accent px-3 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
+                  <span>ฝึก ${esc(g.code)}</span>
+                </a>
+              </div>
+            </article>`;
+        }).join('');
+      }
+
+      window.QuizIcons.render(document);
+      syncThemeUI();
+    })();
+  </script>
+</body>
+</html>

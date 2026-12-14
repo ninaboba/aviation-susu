@@ -1,0 +1,2878 @@
+<!DOCTYPE html>
+<html lang="th" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>032 • Performance (Aeroplanes) Interactive Lab (Ch. 2–18)</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('quiz_theme');
+        var pl = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (t === 'light' || (!t && pl)) {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.classList.add('light');
+        } else {
+          document.documentElement.classList.remove('light');
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./lab-shell.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- Inline SVG Symbol Sprite (Zero CDN) -->
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-sigma" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7V5H6l6 7-6 7h12v-2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-1.04"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-1.04"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  </svg>
+
+  <!-- Sticky EFB Command Header -->
+  <header class="efb-header">
+    <div class="efb-header-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2 11 9 6 14 8 22 3"/>
+          </svg>
+          <span>032</span>
+        </div>
+        <div>
+          <div class="brand-title">032 • PERF Interactive Lab</div>
+          <div class="brand-sub">Performance — Aeroplanes (Ch. 2–18)</div>
+        </div>
+        <nav class="workspace-switcher" aria-label="สลับโหมดใช้งาน">
+          <a href="../index.html?section=cae_oxford&subject=performance" class="workspace-tab" data-active="false" title="ไปหน้ากดข้อสอบ 032">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>
+            <span>กดข้อสอบ</span>
+          </a>
+          <a href="../labs.html" class="workspace-tab" data-active="true" title="กลับหน้ารวมเนื้อหา &amp; Labs">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
+            <span>เนื้อหา &amp; Lab</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <div class="progress-pill" id="globalProgressPill" aria-live="polite">
+          <span class="pill-metric">
+            <span>Missions</span>
+            <strong id="missionCountBadge">0/16</strong>
+            <span class="mini-track" aria-hidden="true"><span class="mini-fill ok" id="missionBarFill"></span></span>
+          </span>
+          <span aria-hidden="true">•</span>
+          <span class="pill-metric">
+            <span>Quiz</span>
+            <strong id="quizCountBadge">0/24</strong>
+            <span class="mini-track" aria-hidden="true"><span class="mini-fill" id="quizBarFill"></span></span>
+          </span>
+        </div>
+        <button class="btn" id="btnSimPause" type="button" aria-pressed="false" title="Pause or Resume Canvas Motion">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pause"/></svg>
+          <span>Pause</span>
+        </button>
+        <button class="btn" id="btnOpenFormula" type="button" title="Open Formula &amp; Units Drawer (F)">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>
+          <span>สูตร &amp; หน่วย</span>
+          <span class="kbd-hint">F</span>
+        </button>
+        <button class="btn" id="btnThemeToggle" type="button" title="Toggle Night Deck / Daylight Chart">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sun"/></svg>
+          <span>Daylight</span>
+        </button>
+        <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=performance" title="ฝึกทำข้อสอบ 032 PERF">
+          <span>ฝึกข้อสอบ 032</span>
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Module Navigation">
+      <div class="mastery-card">
+        <div class="ring-wrap" aria-hidden="true">
+          <svg viewBox="0 0 46 46">
+            <circle class="ring-bg" cx="23" cy="23" r="18"></circle>
+            <circle class="ring-fill" id="masteryRingFill" cx="23" cy="23" r="18" stroke-dasharray="113.1" stroke-dashoffset="113.1"></circle>
+          </svg>
+          <span class="ring-pct" id="masteryPct">0%</span>
+        </div>
+        <div>
+          <div class="mastery-meta-title">032 PERF Mastery</div>
+          <div class="mastery-meta-sub" id="masterySummary">0 / 40 items completed</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="sidebarNav" aria-label="Modules"></nav>
+
+      <div class="sidebar-footer">
+        <a class="btn btn-sm" href="../labs.html">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
+          <span>← รวมวิชา &amp; Labs</span>
+        </a>
+        <button class="btn btn-sm" id="btnResetProgress" type="button">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg>
+          <span>รีเซ็ตความคืบหน้า</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="mainContent" tabindex="-1">
+      <div class="mobile-nav" id="mobileNav" aria-label="Mobile Module Navigation"></div>
+
+      <!-- ==================== MODULE 1 ==================== -->
+      <section class="module-view active" id="mod-1" data-module="1">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 1 • Ch. 2, 14</span>
+            <span class="tag tag-neutral" id="m1StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Runway Declared Distances &amp; AFM Wind Factors</h1>
+          <p class="mod-lead">ก่อนคำนวณ Take-off ต้องเข้าใจ 4 ระยะทางประกาศบนทางวิ่ง: <strong>TORA</strong> (พื้นรับน้ำหนักวิ่งขึ้น), <strong>ASDA</strong> (TORA + Stopway ใช้เบรก), <strong>TODA</strong> (TORA + Clearway สูงสุดไม่เกิน <span class="im">1.5 × TORA</span>) และ <strong>LDA</strong> (หัก Displaced Threshold) รวมถึงกฎ Safety Margin ลมใน AFM: ใช้ <strong>Headwind ≤ 50%</strong> แต่ต้องคิด <strong>Tailwind ≥ 150%</strong>!</p>
+
+          <div class="formula-studio" data-formula-box="1">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อดูนิยาม TORA / TODA / ASDA / LDA และ AFM Wind Factor</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Take-off Distance Available</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="TODA = TORA + Clearway (≤ 1.5·TORA)" data-unit="Metres (CWY Obstacle-Free)" data-exp="TODA = ระยะ TORA บวก Clearway (เขตโล่งพ้นสิ่งกีดขวางไม่จำเป็นต้องรับน้ำหนักล้อได้) โดยตามกฎหมายนับ Clearway ได้สูงสุดไม่เกิน 0.5 × TORA (TODA ≤ 1.5 × TORA)">
+                    <span class="m-rm">TODA = TORA + CWY</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Toda">TODA = <strong>2,400 m</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Accelerate-Stop Dist. Avail.</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="ASDA = TORA + Stopway" data-unit="Metres (Load-Bearing SWY)" data-exp="ASDA = ระยะ TORA บวก Stopway (ต้องรับน้ำหนักเครื่องบินเมื่อยกเลิกขึ้นบิน RTO ได้โดยไม่เสียหาย) — มักทาสีบั้งเหลืองท้ายรันเวย์">
+                    <span class="m-rm">ASDA = TORA + SWY</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Asda">ASDA = <strong>2,400 m</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Landing Distance Available</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="LDA = TORA − Displaced Threshold" data-unit="Metres" data-exp="LDA เริ่มนับจาก Threshold (รวมจุด Displaced Threshold ที่ห้ามสัมผัสล้อร่อนลง) ไปจนสุดทางวิ่งที่รับน้ำหนักได้ (ไม่รวม Stopway หรือ Clearway)">
+                    <span class="m-rm">LDA = TORA − Disp.</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Lda">LDA = <strong>2,400 m</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">AFM Factored Wind Rule</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="≤ 50% Headwind • ≥ 150% Tailwind" data-unit="Built-in Safety Margin" data-exp="ในตาราง Take-off / Landing ของ AFM ต้องลดทอนประโยชน์จาก Headwind ให้ไม่เกิน 50% และคูณโทษของ Tailwind ให้ไม่น้อยกว่า 150% เพื่อเป็น safety margin!">
+                    <span class="m-rm">≤50% HW • ≥150% TW</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live1Wind">Factored: <strong>0 kt</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-1" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span>Interactive Lab: Declared Distances &amp; Factored Wind Visualizer</span></div>
+              <div class="card-subtitle">ปรับ Stopway, Clearway, Displaced Threshold และลม เพื่อดูระยะทางประกาศและผลต่อระยะวิ่งขึ้น (TOD)</div>
+            </div>
+            <button class="btn btn-sm" id="m1Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Runway Geometry • TORA, Stopway (ASDA), Clearway (TODA) &amp; Displaced Threshold (LDA)</div>
+                <canvas class="sim-canvas tall" id="c1Rwy" role="img" aria-label="Runway geometry diagram showing TORA, stopway ASDA, clearway TODA, and displaced threshold LDA"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">TORA / LDA</div><div class="efb-gauge-val" id="g1Tora">2,400 / 2,400</div><div class="efb-gauge-sub">Metres</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">ASDA (Brake)</div><div class="efb-gauge-val" id="g1Asda">2,400 m</div><div class="efb-gauge-sub" id="g1SwySub">SWY 0 m</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">TODA (Climb)</div><div class="efb-gauge-val" id="g1Toda">2,400 m</div><div class="efb-gauge-sub" id="g1CwySub">CWY 0 m</div></div>
+                <div class="efb-gauge" id="g1WindBox"><div class="efb-gauge-label">Factored AFM Wind</div><div class="efb-gauge-val" id="g1Wind">0 kt</div><div class="efb-gauge-sub" id="g1WindSub">Report 0 kt</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m1Tora">TORA (Runway Length)</label><span class="ctrl-val" id="m1ToraVal">2,400 m</span></div>
+                <input type="range" id="m1Tora" min="1800" max="3400" step="100" value="2400">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m1Swy">Stopway (SWY)</label><span class="ctrl-val" id="m1SwyVal">0 m</span></div>
+                <input type="range" id="m1Swy" min="0" max="400" step="50" value="0">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m1Cwy">Clearway (CWY)</label><span class="ctrl-val" id="m1CwyVal">0 m</span></div>
+                <input type="range" id="m1Cwy" min="0" max="600" step="50" value="0">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m1Disp">Displaced Threshold</label><span class="ctrl-val" id="m1DispVal">0 m</span></div>
+                <input type="range" id="m1Disp" min="0" max="400" step="50" value="0">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m1Wind">Reported Wind (+HW / −TW)</label><span class="ctrl-val" id="m1WindVal">0 kt (Calm)</span></div>
+                <input type="range" id="m1Wind" min="-15" max="30" step="5" value="0">
+              </div>
+
+              <div class="alert-banner info" id="m1Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">ทางวิ่งปกติไม่มี Stopway/Clearway → TORA = ASDA = TODA = 2,400 m</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-1">0/2</span></div>
+            <div class="mission-list" id="missions-1"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-1">0/3</span></div>
+            <div id="quiz-1"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" disabled type="button">← Previous</button>
+          <button class="btn btn-primary" data-goto-mod="2" type="button">Next: M2 Balanced V₁ &amp; BFL →</button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 2 ==================== -->
+      <section class="module-view" id="mod-2" data-module="2">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 2 • Ch. 14</span>
+            <span class="tag tag-neutral" id="m2StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Balanced Field Length, <span class="im">V<sub>1</sub></span> &amp; Take-off Limit Speeds</h1>
+          <p class="mod-lead">ยิ่งตั้ง <strong>V<sub>1</sub></strong> สูง ระยะเร่ง-เบรก (<strong>ASDR</strong>) ยิ่งยาวขึ้น แต่ระยะวิ่งขึ้นเครื่องยนต์ดับ (<strong>TODR OEI</strong>) ยิ่งสั้นลง จุดตัดที่ <span class="im">ASDR = TODR</span> คือ <strong>Balanced V<sub>1</sub> &amp; Balanced Field Length (BFL)</strong> โดยต้องอยู่ภายใต้กรอบ <span class="im">V<sub>MCG</sub> ≤ V<sub>1</sub> ≤ V<sub>R</sub> ≤ V<sub>MBE</sub></span> เสมอ!</p>
+
+          <div class="formula-studio" data-formula-box="2">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อดูกรอบความเร็วและอิทธิพลของ Wet Runway / Density Altitude</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Balanced Field Length</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="ASDR = TODR (OEI)" data-unit="Minimum Field Required" data-exp="เมื่อตั้ง V₁ ตรงจุดตัดของกราฟ ASDR กับ TODR (OEI) จะได้ความยาวสนามบินที่ต้องการสั้นที่สุด (Balanced Field Length) และรับน้ำหนักบรรทุก (Field TOM) สูงสุดเมื่อไม่มี SWY/CWY">
+                    <span class="m-rm">ASDR = TODR</span><span class="m-sub">OEI</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Bfl">Balanced V₁ ≈ <strong>136 kt</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Speed Envelope</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="V_MCG ≤ V₁ ≤ V_R ≤ V_MBE" data-unit="Airworthiness Limits" data-exp="V_MCG: ความเร็วต่ำสุดที่คุมทิศบนพื้นด้วย Rudder ได้ • V₁ ≤ V_R: ห้ามยกหัวก่อนตัดสินใจ • V₁ ≤ V_MBE: ห้ามเกินขีดจำกัดพลังงานความร้อนเบรก">
+                    <span class="m-var">V</span><span class="m-sub">MCG</span><span class="m-op">≤</span><span class="m-var">V</span><span class="m-sub">1</span><span class="m-op">≤</span><span class="m-var">V</span><span class="m-sub">MBE</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Lim"><span class="im">V<sub>MCG</sub></span> <strong>112</strong> • <span class="im">V<sub>MBE</sub></span> <strong>154 kt</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label"><span class="im">V<sub>MBE</sub></span> Altitude/Temp Effect</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Alt↑ or OAT↑ → V_MBE (IAS)↓" data-unit="TAS Constant-Energy Limit" data-exp="ความเร็วเบรก (V_MBE) จำกัดด้วยพลังงานจลน์ (½mV² ~ TAS): เมื่อ Altitude หรือ OAT สูงขึ้น ค่า IAS ที่สัมพันธ์กับ TAS เดิมจะลดลง!">
+                    <span class="m-rm">Alt↑ / OAT↑ → V</span><span class="m-sub">MBE</span><span class="m-rm">(IAS)↓</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Vmbe">TAS↑ for same IAS → IAS Limit↓</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Wet Runway Rules</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Wet: Screen 15 ft &amp; Reverse Allowed" data-unit="Lower Balanced V₁" data-exp="บนทางวิ่งเปียกแรงเสียดทานลดลง (ASDR พุ่งขึ้น): จึงต้องลด V₁ ลง และกฎหมายอนุญาตให้ลด Screen Height เหลือ 15 ft (จาก 35 ft) พร้อมนับ Reverse Thrust ช่วยเบรก เพื่อลดการเสีย TOM">
+                    <span class="m-rm">Wet Screen = 15 ft</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live2Screen">Screen Height: <strong>35 ft (Dry)</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-2" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-trend"/></svg><span>Interactive Lab: ASDR vs TODR X-Graph &amp; V<sub>1</sub> / V<sub>MBE</sub> Envelope</span></div>
+              <div class="card-subtitle">เลื่อนหาจุดตัด Balanced V₁ และสลับระหว่าง Dry vs Wet หรือเพิ่ม Altitude / OAT เพื่อดู <span class="im">V<sub>MBE</sub></span> ลดลง</div>
+            </div>
+            <button class="btn btn-sm" id="m2Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">ASDR vs TODR (OEI) Curve • Balanced V₁ Intersection, <span class="im">V<sub>MCG</sub></span> Floor &amp; <span class="im">V<sub>MBE</sub></span> Ceiling</div>
+                <canvas class="sim-canvas tall" id="c2Bfl" role="img" aria-label="ASDR and TODR vs V1 intersecting graph showing Balanced Field Length, VMCG and VMBE limits"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok" id="g2BalBox"><div class="efb-gauge-label">Selected V₁ vs BFL</div><div class="efb-gauge-val" id="g2V1">136 kt</div><div class="efb-gauge-sub" id="g2BalSub">Balanced! (Δ 0 m)</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">ASDR / TODR</div><div class="efb-gauge-val" id="g2Dists">2,250 / 2,250</div><div class="efb-gauge-sub">Metres</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label"><span class="im">V<sub>MBE</sub></span> Limit (IAS)</div><div class="efb-gauge-val" id="g2Vmbe">154 kt</div><div class="efb-gauge-sub" id="g2VmcgSub"><span class="im">V<sub>MCG</sub></span> 112 kt</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Screen Height</div><div class="efb-gauge-val" id="g2Scr">35 ft</div><div class="efb-gauge-sub" id="g2SurfSub">Dry Runway</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m2V1">Selected <span class="im">V<sub>1</sub></span> (IAS)</label><span class="ctrl-val" id="m2V1Val">136 kt</span></div>
+                <input type="range" id="m2V1" min="108" max="158" step="1" value="136">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Runway Surface State</span><span class="ctrl-val" id="m2SurfVal">Dry (35 ft)</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m2-surf="dry">Dry (35 ft Screen)</button>
+                  <button class="btn btn-xs" type="button" data-m2-surf="wet">Wet (15 ft Screen)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m2Alt">Aerodrome Pressure Alt</label><span class="ctrl-val" id="m2AltVal">0 ft</span></div>
+                <input type="range" id="m2Alt" min="0" max="8000" step="1000" value="0">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m2Oat">Ambient OAT</label><span class="ctrl-val" id="m2OatVal">15 °C</span></div>
+                <input type="range" id="m2Oat" min="0" max="45" step="5" value="15">
+              </div>
+
+              <div class="alert-banner info" id="m2Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">V₁ = 136 kt อยู่ตรงจุด Balanced Field Length (ASDR = TODR ≈ 2,250 m) พอดี!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-2">0/2</span></div>
+            <div class="mission-list" id="missions-2"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-2">0/3</span></div>
+            <div id="quiz-2"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" data-goto-mod="1" type="button">← M1 Declared Distances &amp; Wind</button>
+          <button class="btn btn-primary" data-goto-mod="3" type="button">Next: M3 Class A Climb Segments →</button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 3 ==================== -->
+      <section class="module-view" id="mod-3" data-module="3">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 3 • Ch. 16</span>
+            <span class="tag tag-neutral" id="m3StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Class A Take-off Climb: 4 Segments, Gross vs Net &amp; Flap Trade-off</h1>
+          <p class="mod-lead">หลังเครื่องยนต์ดับตอนขึ้นบิน เส้นทางไต่ Class A แบ่งเป็น <strong>4 Segments</strong> โดย <strong>Segment 2</strong> (กาง Flap, เก็บ Gear, ไต่ด้วย <span class="im">V<sub>2</sub></span> ถึง ≥ 400 ft) สำคัญที่สุด: ต้องมี Gross Gradient ≥ <strong>2.4% (2-eng) / 2.7% (3-eng) / 3.0% (4-eng)</strong> และเมื่อหักเผื่อความปลอดภัยจะได้ <strong>Net Flight Path</strong> ที่ต้องผ่านยอดสิ่งกีดขวางสูงกว่าอย่างน้อย <strong>35 ft</strong>!</p>
+
+          <div class="formula-studio" data-formula-box="3">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อดูตารางเกณฑ์ Seg 2, Gross vs Net และกลยุทธ์เลือก Flap</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">2nd-Segment OEI Gross Gradient</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="2.4% (2-Eng) • 2.7% (3-Eng) • 3.0% (4-Eng)" data-unit="Gear Up • V₂ • 400 ft Min" data-exp="Segment 2 เริ่มเมื่อเก็บ Landing Gear เสร็จจนถึงความสูงเร่งความเร็ว (อย่างน้อย 400 ft AAL) ด้วยความเร็ว V₂ และกำลัง Take-off OEI — เป็นช่วงที่มักจำกัด Climb TOM มากที่สุด">
+                    <span class="m-rm">2.4% / 2.7% / 3.0%</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Gross">2-Engine Gross: <strong>2.4%</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Net Flight Path Deduction</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Net = Gross − 0.8% / 0.9% / 1.0%" data-unit="Smaller Than Gross Always" data-exp="Net Flight Path Gradient จะน้อยกว่า Gross เสมอ (หัก 0.8% สำหรับ 2-eng, 0.9% สำหรับ 3-eng, 1.0% สำหรับ 4-eng) และใช้ตรวจสอบว่าพ้นสิ่งกีดขวาง ≥ 35 ft">
+                    <span class="m-rm">−0.8% / −0.9% / −1.0%</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Net">2-Engine Net Min: <strong>1.6%</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Gradient-Mass Equation</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="sin γ ≈ (T − D) / (m · g)" data-unit="Class A Mass Limit" data-exp="ในโจทย์คำนวณ CS-25 OEI Climb: นำแรงขับสุทธิของเครื่องยนต์ที่เหลือลบ Drag (T − D) หารด้วย m·g = Gradient (เช่น 0.027 สำหรับ 3-engine Seg 2) เพื่อหา Maximum Climb-Limited TOM!">
+                    <span class="m-rm">Grad = (T − D) / (m·g)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Mass">T↑ or D↓ → Climb TOM↑</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Flap Setting Optimization</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Field-Limited &lt; Climb-Limited → Flap↑" data-unit="Max Performance TOM" data-exp="กฎออกสอบ: Flap มาก (Higher Flap) ช่วยให้ Field TOM เพิ่ม (TOD สั้นลง) แต่ Climb TOM ลด (Drag มากขึ้น); ดังนั้นถ้า Field TOM ต่ำกว่า Climb TOM มาก (ไม่มีสิ่งกีดขวาง) ให้เพิ่ม Flap เพื่อยกน้ำหนักรวมขึ้น!">
+                    <span class="m-rm">High Flap → Field↑ / Climb↓</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live3Flap">Low Flap (5°) Balanced</div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-3" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-plane"/></svg><span>Interactive Lab: 4-Segment Climb Path &amp; Flap TOM Trade-off</span></div>
+              <div class="card-subtitle">เปลี่ยนจำนวนเครื่องยนต์ (2/3/4) เพื่อดูเกณฑ์ Seg 2 และทดลองสลับ Low Flap vs High Flap ดูกราฟ Field TOM vs Climb TOM</div>
+            </div>
+            <button class="btn btn-sm" id="m3Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Take-off Flight Path (4 Segments) • Gross vs Net Path (35 ft Clearance) &amp; TOM Trade-off</div>
+                <canvas class="sim-canvas tall" id="c3Climb" role="img" aria-label="Four segment takeoff climb profile showing gross and net flight paths and obstacle clearance"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Seg 2 Gross / Net</div><div class="efb-gauge-val" id="g3Grad">2.4% / 1.6%</div><div class="efb-gauge-sub" id="g3EngSub">2-Engine Minimum</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Field-Limited TOM</div><div class="efb-gauge-val" id="g3FieldTom">68.0 t</div><div class="efb-gauge-sub" id="g3FlapSub">Low Flap (5°)</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Climb-Limited TOM</div><div class="efb-gauge-val" id="g3ClimbTom">76.0 t</div><div class="efb-gauge-sub">Seg 2 OEI</div></div>
+                <div class="efb-gauge" id="g3ClearBox"><div class="efb-gauge-label">Net Obstacle Margin</div><div class="efb-gauge-val" id="g3Clear">+95 ft</div><div class="efb-gauge-sub">Req ≥ 35 ft</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Engine Configuration</span><span class="ctrl-val" id="m3EngVal">2 Engines</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m3-eng="2">2-Engine (2.4%)</button>
+                  <button class="btn btn-xs" type="button" data-m3-eng="3">3-Engine (2.7%)</button>
+                  <button class="btn btn-xs" type="button" data-m3-eng="4">4-Engine (3.0%)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Take-off Flap Setting</span><span class="ctrl-val" id="m3FlapVal">Low Flap (5°)</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m3-flap="low">Low Flap (5°)</button>
+                  <button class="btn btn-xs" type="button" data-m3-flap="high">High Flap (15°)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m3Obs">Obstacle Height (@ 2.5 NM)</label><span class="ctrl-val" id="m3ObsVal">200 ft</span></div>
+                <input type="range" id="m3Obs" min="100" max="550" step="50" value="200">
+              </div>
+
+              <div class="alert-banner info" id="m3Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">Low Flap (5°): Climb-Limited TOM (76 t) สูงกว่า Field-Limited TOM (68 t) มาก → เลือก High Flap เพื่อเพิ่ม Performance TOM รวมได้!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-3">0/2</span></div>
+            <div class="mission-list" id="missions-3"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-3">0/3</span></div>
+            <div id="quiz-3"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" data-goto-mod="2" type="button">← M2 Balanced V₁ &amp; BFL</button>
+          <button class="btn btn-primary" data-goto-mod="4" type="button">Next: M4 Flex, Derate &amp; Contam →</button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 4 ==================== -->
+      <section class="module-view" id="mod-4" data-module="4">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 4 • Ch. 15</span>
+            <span class="tag tag-neutral" id="m4StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Assumed Temperature (Flex) vs Fixed Derate &amp; Contaminated Runways</h1>
+          <p class="mod-lead">การลดแรงขับตอนวิ่งขึ้นช่วยยืดอายุเครื่องยนต์ (EGTต่ำลง): <strong>Assumed Temp (Flex)</strong> ยังคงค่า <span class="im">V<sub>MCG</sub></span> ของกำลังเต็มไว้และดันคันเร่งขึ้น <strong>TOGA ได้ตลอดเวลา</strong> ส่วน <strong>Fixed Derate</strong> เปลี่ยนพิกัดกำลังเครื่องยนต์จึงลด <span class="im">V<sub>MCG</sub></span> ลงได้ (และห้ามดันเกินใต้ความเร็ว V<sub>MC</sub>) — และกฎเหล็ก: <strong>ห้ามใช้ Reduced Thrust บนทางวิ่ง Contaminated!</strong></p>
+
+          <div class="formula-studio" data-formula-box="4">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อเทียบ Flex vs Derate และข้อห้าม Contaminated Runway</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Assumed Temperature (Flex)</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="T_Flex &gt; T_OAT (Max 25% Red.)" data-unit="V_MCG = Full Thrust Value" data-exp="ป้อนอุณหภูมิสมมติ (เช่น 50°C เมื่อ OAT จริง 15°C) เพื่อให้ FADEC ลดแรงขับเท่าอุณหภูมินั้น: ยังคงใช้ V_MCG ของกำลังเต็ม จึงสามารถดัน TOGA เต็มกำลังได้ทุกเมื่อ">
+                    <span class="m-rm">Flex: Full V</span><span class="m-sub">MCG</span><span class="m-rm"> • TOGA OK</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Flex">Flex Reduction: <strong>Up to 25%</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Fixed Derated Thrust</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Derate = Lower Certified Rating" data-unit="V_MCG Decreases!" data-exp="Fixed Derate (เช่น TO-1 / TO-2) ถือเป็นพิกัดแรงขับใหม่ที่ลดลง ทำให้ V_MCG ลดลงตาม (เหมาะกับทางวิ่งสั้น/ลื่นหรือ Crosswind) แต่ห้ามดันเกินค่า Derate หากยังไม่พ้น V_MCG!">
+                    <span class="m-rm">Derate: Lower V</span><span class="m-sub">MCG</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Derate">Derate: <strong>Reduced <span class="im">V<sub>MCG</sub></span></strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Prohibition on Contaminated</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Contaminated Runway → Full TOGA ONLY" data-unit="Water / Slush / Ice / Snow" data-exp="ห้ามใช้ Reduced Take-off Thrust (ทั้ง Flex และ Derate ขึ้นอยู่กับผู้ผลิต/กฎ) เมื่อทางวิ่ง Contaminated (น้ำขัง/หิมะ/โคลน > 3 mm) เพื่อความปลอดภัยสูงสุดและป้องกัน Hydroplaning!">
+                    <span class="m-rm">Contam = NO Flex / Reduced</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Contam">Contam Rule: <strong>Mandatory Full Thrust</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Contaminated Data Basis</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Calculated + Few Verification Flight Tests" data-unit="CAE Ch. 15 Rule" data-exp="ข้อมูลสมรรถนะบน Contaminated Runway ส่วนใหญ่ได้มาจากการคำนวณทางคณิตศาสตร์ (Impingement &amp; Displacement drag) และทดสอบบินจริงเพื่อยืนยันเพียงบางจุดเท่านั้น">
+                    <span class="m-rm">Calculated + Few Flight Tests</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live4Data">Standing Water ≥ <strong>3 mm</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-4" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg><span>Interactive Lab: Flat-Rated Thrust Curve &amp; Flex vs Derate Policy</span></div>
+              <div class="card-subtitle">เปรียบเทียบกราฟแรงขับ Flex vs Derate และทดสอบเลือกทางวิ่ง Contaminated ขณะเปิด Reduced Thrust</div>
+            </div>
+            <button class="btn btn-sm" id="m4Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Flat-Rated Engine Thrust vs Temperature • Assumed Temp (Flex) vs Fixed Derate</div>
+                <canvas class="sim-canvas tall" id="c4Flex" role="img" aria-label="Engine thrust versus OAT flat-rated curve comparing Flex assumed temperature and Fixed Derate"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok" id="g4StatBox"><div class="efb-gauge-label">Dispatch Legality</div><div class="efb-gauge-val" id="g4Legal">LEGAL</div><div class="efb-gauge-sub" id="g4ModeSub">Full TOGA (100%)</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Thrust Setting</div><div class="efb-gauge-val" id="g4Thr">100%</div><div class="efb-gauge-sub" id="g4EgtSub">Max EGT</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Effective <span class="im">V<sub>MCG</sub></span></div><div class="efb-gauge-val" id="g4Vmcg">112 kt</div><div class="efb-gauge-sub" id="g4TogaSub">TOGA Always OK</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Runway Condition</div><div class="efb-gauge-val" id="g4Rwy">Dry</div><div class="efb-gauge-sub">Contam Ban</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Take-off Thrust Mode</span><span class="ctrl-val" id="m4ModeVal">Assumed Temp (Flex)</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs" type="button" data-m4-mode="full">Full TOGA</button>
+                  <button class="btn btn-xs active" type="button" data-m4-mode="flex">Assumed Temp (Flex)</button>
+                  <button class="btn btn-xs" type="button" data-m4-mode="derate">Fixed Derate (-20%)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m4Tflex">Assumed Temp (<span class="im">T<sub>flex</sub></span>, OAT = 15°C)</label><span class="ctrl-val" id="m4TflexVal">45 °C</span></div>
+                <input type="range" id="m4Tflex" min="25" max="60" step="5" value="45">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Runway Surface Condition</span><span class="ctrl-val" id="m4RwyVal">Dry</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m4-rwy="dry">Dry</button>
+                  <button class="btn btn-xs" type="button" data-m4-rwy="wet">Wet</button>
+                  <button class="btn btn-xs" type="button" data-m4-rwy="contam">Contaminated (&gt;3 mm)</button>
+                </div>
+              </div>
+
+              <div class="alert-banner info" id="m4Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">Flex 45°C: ลดแรงขับลงตามเส้น Flat-rate แต่ยังคงใช้ <span class="im">V<sub>MCG</sub></span> ของกำลังเต็ม (112 kt) และดัน TOGA 100% ได้ทันที!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-4">0/2</span></div>
+            <div class="mission-list" id="missions-4"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-4">0/3</span></div>
+            <div id="quiz-4"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" data-goto-mod="3" type="button">← M3 Class A Climb Segments</button>
+          <button class="btn btn-primary" data-goto-mod="5" type="button">Next: M5 Climb <span class="im">V<sub>X</sub></span>/<span class="im">V<sub>Y</sub></span> &amp; Wind →</button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 5 ==================== -->
+      <section class="module-view" id="mod-5" data-module="5">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 5 • Ch. 3</span>
+            <span class="tag tag-neutral" id="m5StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Climb Physics: <span class="im">V<sub>X</sub></span> vs <span class="im">V<sub>Y</sub></span>, Ceilings &amp; Wind Gradient</h1>
+          <p class="mod-lead">การไต่ข้ามสิ่งกีดขวางใช้ความเร็ว <strong>V<sub>X</sub></strong> (Best Angle of Climb — จากส่วนต่าง Thrust มากสุด) ส่วนการไต่ทำเวลาให้ถึงระดับสูงเร็วสุดใช้ <strong>V<sub>Y</sub></strong> (Best Rate of Climb — จากส่วนต่าง Power มากสุด) เมื่อไต่สูงขึ้น <strong>V<sub>X</sub> กับ V<sub>Y</sub> จะลู่เข้าหากันจนบรรจบที่ Absolute Ceiling</strong> — และจำไว้ว่า <strong>ลม (Wind) เพิ่ม Ground Gradient แต่ไม่เปลี่ยน ROC!</strong></p>
+
+          <div class="formula-studio" data-formula-box="5">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อดูความแตกต่าง Thrust-based <span class="im">V<sub>X</sub></span> กับ Power-based <span class="im">V<sub>Y</sub></span></span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Best Angle vs Best Rate Speeds</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="V_X (Max ΔT) &lt; V_Y (Max ΔP)" data-unit="IAS Converges at Ceiling" data-exp="V_X ให้มุมไต่ชันสุด (Gradient = (T−D)/W); V_Y ให้อัตราไต่ ROC สูงสุด (ROC = (PA−PR)/W); เมื่อความสูงเพิ่มจนถึง Absolute Ceiling (ROC = 0) ค่า V_X และ V_Y จะเท่ากันพอดี">
+                    <span class="m-var">V</span><span class="m-sub">X</span><span class="m-op">&lt;</span><span class="m-var">V</span><span class="m-sub">Y</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5VxVy"><span class="im">V<sub>X</sub></span> <strong>195 kt</strong> • <span class="im">V<sub>Y</sub></span> <strong>265 kt</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Service vs Absolute Ceiling</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Service: 500 fpm (Jet) / 100 fpm (Prop)" data-unit="Absolute: ROC = 0 fpm" data-exp="เพดานบินใช้งาน (Service Ceiling) คือระดับที่ ROC สูงสุดเหลือเพียง 500 fpm (Jet) หรือ 100 fpm (Piston); ส่วน Absolute Ceiling คือ ROC = 0">
+                    <span class="m-rm">500 fpm (Jet) / 100 fpm</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5Roc">Max ROC: <strong>3,200 fpm</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Jet Climb Constant IAS</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Constant IAS &amp; Mass → Drag ≈ Constant" data-unit="TAS↑ &amp; Mach↑ as Alt↑" data-exp="ระหว่างไต่ระดับด้วย IAS คงที่, Mass &amp; Configuration คงที่ ค่า C_L และ Drag (รวม Induce + Parasite) จะมีค่าเกือบคงที่ แต่ TAS และ Mach จะเพิ่มขึ้นตามความสูง!">
+                    <span class="m-rm">Const IAS Climb → Drag ≈ Const</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5Drag"><span class="im">C<sub>L</sub></span> &amp; Drag unchanged with Const IAS</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Wind Effect on Climb Path</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Headwind → Ground Gradient↑ • ROC Unchanged" data-unit="Still-Air ROC Constant" data-exp="ลมต้าน (Headwind) ลด Groundspeed จึงทำให้มุมไต่เทียบพื้นดิน (Ground Climb Gradient) ชันขึ้น แต่ไม่มีผลต่ออัตราการไต่ (ROC) และ Air Climb Gradient!">
+                    <span class="m-rm">HW → Ground Grad↑ (ROC Same)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live5Grad">Ground Grad: <strong>12.8%</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-5" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-gauge"/></svg><span>Interactive Lab: Excess Thrust/Power Curves &amp; Ceiling Convergence</span></div>
+              <div class="card-subtitle">ปรับความสูงเพื่อสังเกต <span class="im">V<sub>X</sub></span> กับ <span class="im">V<sub>Y</sub></span> วิ่งมาชนกันที่เพดานบิน และปรับ Headwind เพื่อดู Ground Climb Gradient</div>
+            </div>
+            <button class="btn btn-sm" id="m5Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Thrust/Power Available vs Required • <span class="im">V<sub>X</sub></span> &amp; <span class="im">V<sub>Y</sub></span> Convergence Toward Ceiling</div>
+                <canvas class="sim-canvas tall" id="c5Climb" role="img" aria-label="Thrust and power curves showing VX and VY convergence with altitude and wind effect on climb gradient"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok"><div class="efb-gauge-label"><span class="im">V<sub>X</sub></span> / <span class="im">V<sub>Y</sub></span> (IAS)</div><div class="efb-gauge-val" id="g5Spds">195 / 265 kt</div><div class="efb-gauge-sub" id="g5SpreadSub">Spread 70 kt</div></div>
+                <div class="efb-gauge" id="g5RocBox"><div class="efb-gauge-label">Max ROC (at <span class="im">V<sub>Y</sub></span>)</div><div class="efb-gauge-val" id="g5Roc">2,400 fpm</div><div class="efb-gauge-sub" id="g5CeilSub">Below Ceiling</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Ground Gradient</div><div class="efb-gauge-val" id="g5Ggrad">8.9%</div><div class="efb-gauge-sub" id="g5WindSub">Wind 0 kt</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Air Gradient (<span class="im">V<sub>X</sub></span>)</div><div class="efb-gauge-val" id="g5Agrad">8.9%</div><div class="efb-gauge-sub">Unchanged by Wind</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Aircraft Propulsion</span><span class="ctrl-val" id="m5TypeVal">Turbojet</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m5-type="jet">Turbojet</button>
+                  <button class="btn btn-xs" type="button" data-m5-type="prop">Piston / Turboprop</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m5Alt">Climb Altitude</label><span class="ctrl-val" id="m5AltVal">10,000 ft</span></div>
+                <input type="range" id="m5Alt" min="0" max="42000" step="2000" value="10000">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m5Wind">Wind Component (+HW / −TW)</label><span class="ctrl-val" id="m5WindVal">0 kt</span></div>
+                <input type="range" id="m5Wind" min="-30" max="40" step="5" value="0">
+              </div>
+
+              <div class="alert-banner info" id="m5Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">ที่ 10,000 ft มีระยะห่าง <span class="im">V<sub>X</sub></span> กับ <span class="im">V<sub>Y</sub></span> ชัดเจน (70 kt); ยิ่งไต่สูงขึ้น <span class="im">V<sub>X</sub></span>↑ เล็กน้อยและ <span class="im">V<sub>Y</sub></span>↓ (ในไอพ่น) จนมาบรรจบที่เพดานบิน!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-5">0/2</span></div>
+            <div class="mission-list" id="missions-5"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-5">0/3</span></div>
+            <div id="quiz-5"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" data-goto-mod="4" type="button">← M4 Flex, Derate &amp; Contam</button>
+          <button class="btn btn-primary" data-goto-mod="6" type="button">Next: M6 Cruise SR, CG &amp; 1.3g →</button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 6 ==================== -->
+      <section class="module-view" id="mod-6" data-module="6">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 6 • Ch. 5, 17</span>
+            <span class="tag tag-neutral" id="m6StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Cruise Optimization: Specific Range, CG, Cost Index &amp; 1.3g Step Climb</h1>
+          <p class="mod-lead">ประสิทธิภาพระยะไกลวัดด้วย <strong>Specific Range (<span class="im">SR = GS / FF</span>)</strong>: การเลื่อน <strong>CG ไปด้านหลัง (Aft CG)</strong> ช่วยลด Tailplane Downforce และ Induced Drag; การไต่สูงขึ้นใต้ Optimum Altitude ช่วยเพิ่ม SR ของเครื่องบินไอพ่น แต่ตอนบินหนักระดับสูงจะถูกจำกัดด้วย <strong>1.3g Buffet Altitude</strong> จนต้องรอใช้น้ำมันเบาลงเพื่อทำ <strong>Step Climb</strong>!</p>
+
+          <div class="formula-studio" data-formula-box="6">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อดูสมการ Specific Range, Cost Index และ 1.3g Step Climb Limit</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Specific Range (SR)</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="SR = GS / Fuel Flow" data-unit="NM per kg/tonne of Fuel" data-exp="SR คือระยะทางที่บินได้ต่อหน่วยเชื้อเพลิง 1 kg: บน Jet ที่บินต่ำกว่า Optimum Altitude การไต่สูงขึ้นทำให้ Fuel Flow ลดลง/TAS คงที่ → SR เพิ่มขึ้นสูงสุดที่ MRC (Long Range Cruise = 99% ของ MRC)">
+                    <span class="m-rm">SR = GS / FF</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6Sr">SR: <strong>0.145 NM/kg</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Cost Index (CI)</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="CI = Time Cost / Fuel Cost" data-unit="CI 0 = MRC • High CI = Max Speed" data-exp="Cost Index = 0 เน้นประหยัดน้ำมันสุด (Minimum Fuel = Maximum Range Cruise MRC); CI ยิ่งสูงแปลว่าค่าเวลาแพงกว่าน้ำมัน → บินเร็วขึ้นและ Optimum Altitude ต่ำลง">
+                    <span class="m-rm">CI = 0 → MRC (Min Fuel)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6Ci">CI = 25 • ECON Cruise</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Aft CG Advantage</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Aft CG → Downforce↓ → Lift↓ → Di↓ → Fuel↓" data-unit="Higher SR &amp; Range" data-exp="การวาง CG ค่อนไปทางท้าย (ในขีดจำกัด) ลดแรงกดที่หางเสือระดับ ทำให้ปีกสร้าง Lift น้อยลง ลด Induced Drag และลด Fuel Flow แต่ลด Longitudinal Stability">
+                    <span class="m-rm">Aft CG → Drag↓ → SR↑</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6Cg">CG: <strong>Forward</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">1.3g Step Climb Ceiling</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="1.3g Buffet Altitude (25° Bank + Gust)" data-unit="Coffin Corner Protection" data-exp="การทำ Step Climb ขึ้นระดับสูงถูกจำกัดด้วยเพดาน 1.3g Buffet Margin (เผื่อการเอียงตัวและลมกระโชก 1.3g โดยไม่ Stall/Buffet) จนกว่าเครื่องจะเบาน้ำมันลง">
+                    <span class="m-rm">1.3g Buffet Ceiling Limit</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live6Step">1.3g Ceiling: <strong>FL380</strong></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-6" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-trend"/></svg><span>Interactive Lab: Specific Range / CG Optimizer &amp; 1.3g Step Climb</span></div>
+              <div class="card-subtitle">แท็บ A ทดลองผลของ Altitude, Cost Index, Aft CG และลมต่อ SR • แท็บ B ทดลอง Step Climb กับขีดจำกัด 1.3g Buffet</div>
+            </div>
+            <button class="btn btn-sm" id="m6Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="btn-group mb-12" role="tablist">
+            <button class="btn btn-sm active" id="btnM6TabSr" type="button" role="tab" aria-selected="true">A: Specific Range, CG &amp; Cost Index</button>
+            <button class="btn btn-sm" id="btnM6TabStep" type="button" role="tab" aria-selected="false">B: Step Climb &amp; 1.3g Buffet Ceiling</button>
+          </div>
+
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label" id="m6CanvasLbl">Specific Range (NM/kg) vs TAS • MRC, LRC (99%) &amp; Headwind Speed Shift</div>
+                <canvas class="sim-canvas tall" id="c6Cruise" role="img" aria-label="Cruise specific range optimization and 1.3g buffet step climb envelope"></canvas>
+              </div>
+              <div class="efb-strip" id="m6StripSr">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Specific Range</div><div class="efb-gauge-val" id="g6Sr">0.145 NM/kg</div><div class="efb-gauge-sub" id="g6ModeSub">ECON CI 25</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Cruise Alt</div><div class="efb-gauge-val" id="g6Fl">FL350</div><div class="efb-gauge-sub" id="g6WindSub">Wind 0 kt</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">CG Induced Drag</div><div class="efb-gauge-val" id="g6Cg">-0.0%</div><div class="efb-gauge-sub">Fwd vs Aft CG</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Target Mach</div><div class="efb-gauge-val" id="g6Mach">M 0.78</div><div class="efb-gauge-sub">Optimum Speed</div></div>
+              </div>
+              <div class="efb-strip" id="m6StripStep" style="display:none;">
+                <div class="efb-gauge ok" id="g6StepBox"><div class="efb-gauge-label">Step Climb Status</div><div class="efb-gauge-val" id="g6StepStat">CLEARED</div><div class="efb-gauge-sub" id="g6MarginSub">1.45g Margin</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">1.3g Buffet Ceiling</div><div class="efb-gauge-val" id="g6Ceil13">FL385</div><div class="efb-gauge-sub" id="g6MassSub">Mass 68 t</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Target FL</div><div class="efb-gauge-val" id="g6TargetFl">FL370</div><div class="efb-gauge-sub">Requested</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">1g Stall vs <span class="im">M<sub>MO</sub></span></div><div class="efb-gauge-val" id="g6Band">Safe Band</div><div class="efb-gauge-sub">Coffin Corner</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel" id="m6PanelSr">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m6Fl">Cruise Flight Level</label><span class="ctrl-val" id="m6FlVal">FL350</span></div>
+                <input type="range" id="m6Fl" min="200" max="410" step="10" value="350">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m6Ci">Cost Index (0 = MRC)</label><span class="ctrl-val" id="m6CiVal">CI 25</span></div>
+                <input type="range" id="m6Ci" min="0" max="100" step="5" value="25">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>CG Position</span><span class="ctrl-val" id="m6CgVal">Forward CG</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m6-cg="fwd">Forward CG</button>
+                  <button class="btn btn-xs" type="button" data-m6-cg="aft">Aft CG (Drag↓)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m6Wind">Cruise Wind (+HW / −TW)</label><span class="ctrl-val" id="m6WindVal">0 kt</span></div>
+                <input type="range" id="m6Wind" min="-60" max="60" step="10" value="0">
+              </div>
+
+              <div class="alert-banner info" id="m6Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">Specific Range สูงขึ้นเมื่อไต่ใกล้ Optimum FL และเมื่อวาง CG ค่อนไปทาง Aft!</div>
+              </div>
+            </div>
+
+            <div class="controls-panel" id="m6PanelStep" style="display:none;">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m6Mass">Current Aircraft Mass</label><span class="ctrl-val" id="m6MassVal">68 tonnes</span></div>
+                <input type="range" id="m6Mass" min="50" max="80" step="2" value="68">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m6StepFl">Requested Cruise FL</label><span class="ctrl-val" id="m6StepFlVal">FL370</span></div>
+                <input type="range" id="m6StepFl" min="310" max="430" step="10" value="370">
+              </div>
+
+              <div class="alert-banner info" id="m6StepBanner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">ที่ Mass 68 t เพดาน 1.3g Buffet Ceiling อยู่ที่ ~FL385 — จึงบินที่ FL370 ได้ปลอดภัย!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-6">0/2</span></div>
+            <div class="mission-list" id="missions-6"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-6">0/3</span></div>
+            <div id="quiz-6"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" data-goto-mod="5" type="button">← M5 Climb <span class="im">V<sub>X</sub></span>/<span class="im">V<sub>Y</sub></span> &amp; Wind</button>
+          <button class="btn btn-primary" data-goto-mod="7" type="button">Next: M7 Drift-Down &amp; Glide →</button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 7 ==================== -->
+      <section class="module-view" id="mod-7" data-module="7">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 7 • Ch. 4, 17</span>
+            <span class="tag tag-neutral" id="m7StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">En-Route OEI Drift-Down &amp; Constant-Mach Glide</h1>
+          <p class="mod-lead">หากเครื่องยนต์ดับกลางเส้นทางเหนือระดับบินเพดาน OEI เครื่องบินต้องทำ <strong>Drift-Down</strong> ลงสู่ระดับสมดุลใหม่ โดย Net Flight Path (หัก <strong>1.1% / 1.4% / 1.6%</strong>) ต้องพ้นยอดภูเขาอย่างน้อย <strong>2,000 ft</strong>! และในการร่อน (Glide): หากร่อนด้วย <strong>Constant Mach Number</strong> ความเร็ว IAS จะเพิ่มขึ้น ทำให้ค่า <strong><span class="im">C<sub>L</sub></span> ลดลง</strong>!</p>
+
+          <div class="formula-studio" data-formula-box="7">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อดูกฎ Drift-Down Clearance 2,000 ft และฟิสิกส์การร่อน Constant Mach</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">En-Route OEI Net Deduction</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="Net = Gross − 1.1% (2-Eng) / 1.4% / 1.6%" data-unit="Min 2,000 ft Above Terrain" data-exp="เส้นทาง Drift-Down Net Flight Path หัก 1.1% (2-eng), 1.4% (3-eng), 1.6% (4-eng) จาก Gross และต้องผ่านยอดภูเขาสูงกว่าอย่างน้อย 2,000 ft ตลอดเส้นทาง">
+                    <span class="m-rm">2,000 ft Clear • −1.1% / −1.6%</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Clear">Terrain Clearance: <strong>+2,400 ft</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Constant Mach Glide Physics</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Const Mach Descent → IAS↑ → C_L↓" data-unit="Air Density &amp; Pressure↑" data-exp="ระหว่างร่อนลงด้วย Mach คงที่ ความดันบรรยากาศที่เพิ่มขึ้นทำให้ IAS เพิ่มขึ้นมาก — และเมื่อ IAS เพิ่มขึ้นในขณะที่ Weight คงที่ Lift Coefficient (C_L) จึงต้องลดลง!">
+                    <span class="m-rm">Mach Const → IAS↑ → C</span><span class="m-sub">L</span><span class="m-rm">↓</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Cl">IAS 255 → 380 kt • <span class="im">C<sub>L</sub></span>↓</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Best Glide Angle (<span class="im">V<sub>MD</sub></span>)</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Max Range = (L/D)_max • Mass↑ → V_MD↑" data-unit="Still-Air Distance Constant" data-exp="มุมร่อนไกลสุดเกิดขึ้นที่ (L/D)_max หรือความเร็ว V_MD: การเพิ่มน้ำหนัก (Mass↑) ไม่ทำให้ระยะร่อนสูงสุดในอากาศนิ่งเปลี่ยน แต่ต้องร่อนด้วยความเร็ว V_MD ที่สูงขึ้น!">
+                    <span class="m-rm">Mass↑ → V</span><span class="m-sub">MD</span><span class="m-rm">↑ (Dist Same)</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Vmd">Still-Air Glide Ratio = <span class="im">(L/D)<sub>max</sub></span></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Descent Wind Strategy</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Headwind → Fly Faster • Tailwind → Fly Slower" data-unit="Maximize Ground Glide Dist" data-exp="เมื่อร่อนสู้ Headwind ให้เพิ่มความเร็วขึ้นเล็กน้อยเพื่อให้เวลาที่ลมต้านพัดถอยสั้นลง; แต่หากได้ Tailwind ให้ลดความเร็วใกล้ V_MP เพื่ออยู่ในอากาศนานรับลมส่ง">
+                    <span class="m-rm">HW: Speed↑ • TW: Speed↓</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live7Wind">Max Still-Air at <span class="im">V<sub>MD</sub></span></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-7" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-plane"/></svg><span>Interactive Lab: OEI Drift-Down Profile &amp; Constant-Mach Glide</span></div>
+              <div class="card-subtitle">แท็บ A ทดสอบระยะพ้นยอดเขา ≥ 2,000 ft ระหว่าง OEI Drift-Down • แท็บ B ทดสอบร่อน Constant Mach vs Constant IAS</div>
+            </div>
+            <button class="btn btn-sm" id="m7Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="btn-group mb-12" role="tablist">
+            <button class="btn btn-sm active" id="btnM7TabDrift" type="button" role="tab" aria-selected="true">A: OEI Drift-Down &amp; Terrain Clearance</button>
+            <button class="btn btn-sm" id="btnM7TabGlide" type="button" role="tab" aria-selected="false">B: Glide — Constant Mach vs <span class="im">V<sub>MD</sub></span></button>
+          </div>
+
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label" id="m7CanvasLbl">OEI En-Route Drift-Down • Gross vs Net Path &amp; 2,000 ft Ridge Clearance</div>
+                <canvas class="sim-canvas tall" id="c7Drift" role="img" aria-label="OEI drift-down terrain clearance profile and constant Mach glide IAS versus CL comparison"></canvas>
+              </div>
+              <div class="efb-strip" id="m7StripDrift">
+                <div class="efb-gauge ok" id="g7ClrBox"><div class="efb-gauge-label">Net Ridge Clearance</div><div class="efb-gauge-val" id="g7Clr">+2,600 ft</div><div class="efb-gauge-sub">Req ≥ 2,000 ft</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">OEI Level-Off Alt</div><div class="efb-gauge-val" id="g7Lvl">21,500 ft</div><div class="efb-gauge-sub" id="g7MassSub">Mass 65 t</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Net Deduction</div><div class="efb-gauge-val" id="g7Ded">-1.1%</div><div class="efb-gauge-sub" id="g7EngSub">2-Engine En-Route</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Ridge Peak</div><div class="efb-gauge-val" id="g7Ridge">16,000 ft</div><div class="efb-gauge-sub">Mountain Height</div></div>
+              </div>
+              <div class="efb-strip" id="m7StripGlide" style="display:none;">
+                <div class="efb-gauge ok"><div class="efb-gauge-label">Current IAS</div><div class="efb-gauge-val" id="g7Ias">360 kt</div><div class="efb-gauge-sub" id="g7ModeSub">Const Mach 0.78</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Lift Coefficient (<span class="im">C<sub>L</sub></span>)</div><div class="efb-gauge-val" id="g7Cl">0.24</div><div class="efb-gauge-sub" id="g7ClTrend">Decreasing!</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Flight Level</div><div class="efb-gauge-val" id="g7Fl">FL180</div><div class="efb-gauge-sub">Descent From FL360</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Angle of Attack</div><div class="efb-gauge-val" id="g7Aoa">1.8°</div><div class="efb-gauge-sub">Follows <span class="im">C<sub>L</sub></span></div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel" id="m7PanelDrift">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Engine Configuration</span><span class="ctrl-val" id="m7EngVal">2-Engine (−1.1%)</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m7-eng="2">2-Engine (−1.1%)</button>
+                  <button class="btn btn-xs" type="button" data-m7-eng="4">4-Engine (−1.6%)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m7Mass">Aircraft Mass</label><span class="ctrl-val" id="m7MassVal">65 tonnes</span></div>
+                <input type="range" id="m7Mass" min="55" max="80" step="1" value="65">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m7Terr">Terrain Ridge Height</label><span class="ctrl-val" id="m7TerrVal">16,000 ft</span></div>
+                <input type="range" id="m7Terr" min="12000" max="22000" step="1000" value="16000">
+              </div>
+
+              <div class="alert-banner info" id="m7Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">Net Drift-Down ผ่านยอดเขาสูงกว่า 2,000 ft อย่างปลอดภัย — ลองเพิ่มยอดเขา ≥ 19,000 ft เพื่อทดสอบ Terrain Conflict!</div>
+              </div>
+            </div>
+
+            <div class="controls-panel" id="m7PanelGlide" style="display:none;">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Glide Schedule</span><span class="ctrl-val" id="m7GlideVal">Constant Mach 0.78</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m7-glide="mach">Constant Mach 0.78</button>
+                  <button class="btn btn-xs" type="button" data-m7-glide="ias">Constant IAS (<span class="im">V<sub>MD</sub></span>)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m7DescFl">Descent Altitude</label><span class="ctrl-val" id="m7DescFlVal">FL240</span></div>
+                <input type="range" id="m7DescFl" min="100" max="360" step="20" value="240">
+              </div>
+
+              <div class="alert-banner info" id="m7GlideBanner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">Constant Mach Descent: ความหนาแน่น/ความดันเพิ่ม → IAS พุ่งขึ้นอย่างต่อเนื่อง → ค่า <span class="im">C<sub>L</sub></span> จึงค่อยๆ ลดลง!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-7">0/2</span></div>
+            <div class="mission-list" id="missions-7"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-7">0/3</span></div>
+            <div id="quiz-7"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" data-goto-mod="6" type="button">← M6 Cruise SR, CG &amp; 1.3g</button>
+          <button class="btn btn-primary" data-goto-mod="8" type="button">Next: M8 Class A Landing &amp; Hydroplaning →</button>
+        </div>
+      </section>
+
+      <!-- ==================== MODULE 8 ==================== -->
+      <section class="module-view" id="mod-8" data-module="8">
+        <div class="card">
+          <div class="hero-top-row">
+            <span class="tag">Module 8 • Ch. 6, 18</span>
+            <span class="tag tag-neutral" id="m8StatusPill">0/2 Missions • 0/3 Quiz</span>
+          </div>
+          <h1 class="mod-title">Class A Landing: 60%/70% LDA, Wet 1.15×, Approach Climb &amp; Hydroplaning</h1>
+          <p class="mod-lead">ตามกฎ EU-OPS บนทางวิ่งแห้ง เครื่องบิน <strong>Turbojet</strong> ต้องใช้ระยะลงจอดจริง ≤ <strong>60% ของ LDA</strong> (หรือ Factored RLD = <span class="im">ALD / 0.60</span>) ส่วน <strong>Turboprop</strong> ≤ <strong>70% ของ LDA</strong> และถ้าทางวิ่ง<strong>เปียก (Wet)</strong> ให้คูณระยะเพิ่มอีก <strong>× 1.15</strong>! นอกจากนี้ยังมี <strong>Approach Climb (OEI Go-around 2.1%+)</strong> ที่จำกัด Max Landing Mass ได้ และความเร็วเหินน้ำ <strong><span class="im">V<sub>p</sub> = 9√P</span></strong>!</p>
+
+          <div class="formula-studio" data-formula-box="8">
+            <div class="formula-studio-head">
+              <span class="formula-studio-title"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>Interactive Equation Studio</span>
+              <span class="formula-studio-hint">คลิกตัวแปรเพื่อดูแฟกเตอร์ 0.60 / 0.70 / 1.15 และสูตรความเร็ว Hydroplaning</span>
+            </div>
+            <div class="eq-grid">
+              <div class="eq-card">
+                <div class="eq-card-label">Dry &amp; Wet Landing Factors</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym active" aria-pressed="true" data-sym="Jet: 0.60·LDA • Prop: 0.70·LDA • Wet: ×1.15" data-unit="Max Allowable ALD" data-exp="ระยะลงจอดสูงสุดที่อนุญาตบนทางวิ่งแห้ง (ทั้ง Destination &amp; Alternate): Turbojet = 0.60 × LDA (หรือ RLD = ALD ÷ 0.6 = 1.67 × ALD), Turboprop = 0.70 × LDA (RLD = ALD ÷ 0.7 = 1.43 × ALD) — หาก Wet ให้คูณ 1.15">
+                    <span class="m-rm">0.60 (Jet) • 0.70 (Prop) • ×1.15 Wet</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8Rld">Required RLD: <strong>2,167 m</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Approach &amp; Landing Climb</div>
+                <div class="math-eq">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="App Climb OEI: 2.1/2.4/2.7% • Land Climb AEO: 3.2%" data-unit="May Limit Max Landing Mass" data-exp="Approach Climb (Go-around ที่เครื่องยนต์ดับ 1 เครื่องใน Approach Config): 2.1% (2-eng), 2.4% (3-eng), 2.7% (4-eng); Landing Climb (AEO 3.2% ทุกเครื่องยนต์) — อากาศร้อน/สูงอาจทำให้ Climb จำกัด MLM">
+                    <span class="m-rm">App OEI 2.1%+ • Land 3.2%</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8App">Approach Climb Check: PASS</div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">Dynamic Hydroplaning Speed</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="V_p = 9 · √P (knots)" data-unit="P = Tire Pressure (psi)" data-exp="เมื่อมีน้ำขัง (≥ 3 mm) ล้อจะลอยเหนือน้ำที่ความเร็ว V_p ≈ 9 × √P (เป็น knots เมื่อความดันลมยาง P เป็น psi): การเพิ่มลมยางช่วยเพิ่มความเร็วเริ่ม Hydroplaning">
+                    <span class="m-var">V</span><span class="m-sub">p</span><span class="m-op">=</span><span class="m-rm">9</span><span class="m-op">√</span><span class="m-var">P</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8Vp">Hydroplaning <span class="im">V<sub>p</sub></span> = <strong>120 kt</strong></div>
+              </div>
+
+              <div class="eq-card">
+                <div class="eq-card-label">50 ft Screen &amp; Touchdown</div>
+                <div class="math-eq math-sm">
+                  <button type="button" class="f-sym" aria-pressed="false" data-sym="Screen = 50 ft at V_REF (1.23 V_SR0)" data-unit="No Reverse Credit (Dry)" data-exp="ระยะลงจอด ALD นับตั้งแต่ผ่านหัวทางวิ่งสูง 50 ft จนหยุดสนิท (ห้ามใช้ Reverse Thrust ลดระยะบนทางวิ่งแห้ง)">
+                    <span class="m-rm">50 ft Screen • No Rev Credit</span>
+                  </button>
+                </div>
+                <div class="eq-live" id="live8Scr"><span class="im">V<sub>REF</sub></span> ≈ 1.23 <span class="im">V<sub>SR0</sub></span></div>
+              </div>
+            </div>
+            <div class="formula-inspector" id="fexp-8" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span>Interactive Lab: EU-OPS Landing Factored Distance &amp; Hydroplaning</span></div>
+              <div class="card-subtitle">ปรับ Jet vs Turboprop, Dry vs Wet (×1.15), Actual ALD และ Tire Pressure เพื่อตรวจการผ่านเกณฑ์ LDA และความเร็ว <span class="im">V<sub>p</sub></span></div>
+            </div>
+            <button class="btn btn-sm" id="m8Reset" type="button"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg><span>Reset Lab</span></button>
+          </div>
+          <div class="lab-layout">
+            <div class="canvas-stage">
+              <div class="canvas-wrap">
+                <div class="canvas-label">Landing Profile (50 ft Screen → Rollout) • Actual ALD vs Factored RLD vs Available LDA</div>
+                <canvas class="sim-canvas tall" id="c8Land" role="img" aria-label="Aircraft landing rollout profile comparing actual distance and EU-OPS factored distance against runway LDA"></canvas>
+              </div>
+              <div class="efb-strip">
+                <div class="efb-gauge ok" id="g8StatBox"><div class="efb-gauge-label">Required RLD</div><div class="efb-gauge-val" id="g8Rld">2,167 m</div><div class="efb-gauge-sub" id="g8StatSub">Margin +233 m</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Max Allowed ALD</div><div class="efb-gauge-val" id="g8MaxAld">1,440 m</div><div class="efb-gauge-sub" id="g8FactorSub">0.60 × LDA</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Hydroplane Speed (<span class="im">V<sub>p</sub></span>)</div><div class="efb-gauge-val" id="g8Vp">120 kt</div><div class="efb-gauge-sub" id="g8PsiSub">178 psi</div></div>
+                <div class="efb-gauge"><div class="efb-gauge-label">Approach OEI Climb</div><div class="efb-gauge-val">2.1% Min</div><div class="efb-gauge-sub">Limits Max Ldg Mass</div></div>
+              </div>
+            </div>
+
+            <div class="controls-panel">
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Aircraft Class Factor</span><span class="ctrl-val" id="m8TypeVal">Turbojet (0.60)</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m8-type="jet">Turbojet (0.60 × LDA)</button>
+                  <button class="btn btn-xs" type="button" data-m8-type="prop">Turboprop (0.70 × LDA)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><span>Runway Surface</span><span class="ctrl-val" id="m8SurfVal">Dry (×1.00)</span></div>
+                <div class="btn-group">
+                  <button class="btn btn-xs active" type="button" data-m8-surf="dry">Dry</button>
+                  <button class="btn btn-xs" type="button" data-m8-surf="wet">Wet (×1.15 RLD)</button>
+                </div>
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m8Ald">Actual Landing Dist (ALD)</label><span class="ctrl-val" id="m8AldVal">1,300 m</span></div>
+                <input type="range" id="m8Ald" min="900" max="2000" step="50" value="1300">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m8Lda">Available LDA</label><span class="ctrl-val" id="m8LdaVal">2,400 m</span></div>
+                <input type="range" id="m8Lda" min="1600" max="3200" step="100" value="2400">
+              </div>
+
+              <div class="ctrl-row">
+                <div class="ctrl-head"><label for="m8Psi">Main Tire Pressure (<span class="im">P</span>)</label><span class="ctrl-val" id="m8PsiVal">178 psi</span></div>
+                <input type="range" id="m8Psi" min="100" max="220" step="4" value="178">
+              </div>
+
+              <div class="alert-banner info" id="m8Banner">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <div class="alert-text">Factored RLD = 2,167 m ≤ LDA 2,400 m — ลงจอดได้ตามกฎหมาย EU-OPS!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assess-grid">
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-8">0/2</span></div>
+            <div class="mission-list" id="missions-8"></div>
+          </div>
+          <div class="card">
+            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-8">0/3</span></div>
+            <div id="quiz-8"></div>
+          </div>
+        </div>
+
+        <div class="module-nav">
+          <button class="btn" data-goto-mod="7" type="button">← M7 Drift-Down &amp; Glide</button>
+          <div class="btn-group">
+            <a class="btn" href="../labs.html">← รวมวิชา &amp; Labs</a>
+            <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=performance">
+              <span>ไปฝึกข้อสอบ 032 PERF (578 ข้อ)</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Formula & Units Quick-Reference Drawer -->
+  <div class="drawer-backdrop" id="formulaDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div class="card-title-row" id="drawerTitle">
+          <svg class="icon" aria-hidden="true"><use href="#i-sigma"/></svg>
+          <span>032 PERF Core Formulas &amp; Rules</span>
+        </div>
+        <button class="btn btn-sm" id="btnCloseFormula" type="button" aria-label="ปิดหน้าต่างสูตร">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-x"/></svg>
+          <span>ปิด</span>
+        </button>
+      </div>
+
+      <div class="drawer-filters" role="group" aria-label="Filter formulas by topic">
+        <button class="btn btn-sm active" type="button" data-drawer-cat="all">All</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="to">Distances &amp; Wind</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="vspeeds">BFL, V₁ &amp; Flex</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="climb">Climb &amp; Seg 2</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="cruise">Cruise &amp; Drift</button>
+        <button class="btn btn-sm" type="button" data-drawer-cat="land">Landing</button>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="to">
+        <h4>1. Declared Distances &amp; AFM Wind Factors</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">TODA = TORA + CWY (≤1.5·TORA) • ASDA = TORA + SWY</span>
+          </div>
+          <div class="drawer-eq-note">Wind Factors: ≤ 50% Headwind • ≥ 150% Tailwind</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="vspeeds">
+        <h4>2. Balanced Field Length, Speed Limits &amp; Flex vs Derate</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">BFL: ASDR = TODR • V</span><span class="m-sub">MCG</span><span class="m-op">≤</span><span class="m-var">V</span><span class="m-sub">1</span><span class="m-op">≤</span><span class="m-var">V</span><span class="m-sub">R</span><span class="m-op">≤</span><span class="m-var">V</span><span class="m-sub">MBE</span>
+          </div>
+          <div class="drawer-eq-note">Wet Screen = 15 ft • Flex keeps <span class="im">V<sub>MCG</sub></span> (TOGA OK) • Derate lowers <span class="im">V<sub>MCG</sub></span> • Contaminated = NO Reduced Thrust</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="climb">
+        <h4>3. Take-off Climb (Seg 2) &amp; <span class="im">V<sub>X</sub> / V<sub>Y</sub></span></h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">Seg 2 OEI Gross: 2.4% / 2.7% / 3.0% • Net −0.8 / 0.9 / 1.0%</span>
+          </div>
+          <div class="drawer-eq-note">Net Obstacle Clearance ≥ 35 ft • <span class="im">V<sub>X</sub></span> (Max ΔT) &lt; <span class="im">V<sub>Y</sub></span> (Max ΔP) converge at Ceiling (500 Jet / 100 Prop)</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="cruise">
+        <h4>4. Cruise SR, 1.3g Step Climb &amp; OEI Drift-Down</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">SR = GS / FF • Aft CG = Drag↓ • LRC = 99% MRC</span>
+          </div>
+          <div class="drawer-eq-note">1.3g Buffet Ceiling • En-Route OEI Net −1.1/1.4/1.6% &amp; 2,000 ft Clear • Const-Mach Glide: IAS↑ → <span class="im">C<sub>L</sub></span>↓</div>
+        </div>
+      </div>
+
+      <div class="drawer-card" data-drawer-section="land">
+        <h4>5. EU-OPS Landing, Approach Climb &amp; Hydroplaning</h4>
+        <div class="drawer-eq-row">
+          <div class="math-eq math-sm">
+            <span class="m-rm">Dry: 0.60 LDA (Jet) / 0.70 LDA (Prop) • Wet × 1.15 • V</span><span class="m-sub">p</span><span class="m-op">=</span><span class="m-rm">9√P</span>
+          </div>
+          <div class="drawer-eq-note">Approach Climb OEI (2.1/2.4/2.7%) &amp; Landing Climb AEO (3.2%) limit Max Landing Mass</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-box" id="toastBox" role="status" aria-live="polite">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="./lab-shell.js"></script>
+  <script>
+  (() => {
+    'use strict';
+
+    const { im, setBanner, syncAllRangeTracks, prepCanvas, drawArrow, drawSubLabel } = window.ATPLLabShell;
+
+    const MODULES_META = [
+      { id: 1, part: 1, short: 'Distances & Wind', sub: 'Ch. 2, 14 • TORA/TODA/ASDA' },
+      { id: 2, part: 1, short: 'Balanced V₁ & BFL', sub: `Ch. 14 • ASDR = TODR, ${im('V<sub>MBE</sub>')}` },
+      { id: 3, part: 1, short: 'Class A Climb Seg 1–4', sub: 'Ch. 16 • 2.4/2.7/3.0%, Net' },
+      { id: 4, part: 1, short: 'Flex, Derate & Contam', sub: `Ch. 15 • ${im('V<sub>MCG</sub>')}, Prohibited` },
+      { id: 5, part: 2, short: `${im('V<sub>X</sub>')} / ${im('V<sub>Y</sub>')} &amp; Ceilings`, sub: 'Ch. 3 • Thrust vs Power' },
+      { id: 6, part: 2, short: 'Cruise SR & 1.3g Step', sub: 'Ch. 5, 17 • CI, Aft CG' },
+      { id: 7, part: 2, short: 'Drift-Down & Glide', sub: `Ch. 4, 17 • 2,000 ft, ${im('C<sub>L</sub>')}↓` },
+      { id: 8, part: 2, short: `Class A Landing &amp; ${im('V<sub>p</sub>')}`, sub: `Ch. 6, 18 • 0.6/0.7 LDA, ${im('9√P')}` }
+    ];
+
+    const MISSIONS = {
+      1: [
+        {
+          id: 'm1_clear_stop',
+          title: 'ภารกิจ 1.1: แยกความต่าง TORA < ASDA < TODA',
+          desc: 'ปรับ Stopway ≥ 200 m และ Clearway ≥ 300 m (ให้ Clearway มากกว่า Stopway) เพื่อดูการขยาย ASDA และ TODA',
+          aha: 'สำเร็จ! Stopway ต้องรับน้ำหนักเครื่องเบรก (เพิ่ม ASDA), ส่วน Clearway เป็นเพียงเขตโล่งเหนือหัวหลังวิ่งขึ้น (เพิ่ม TODA ได้สูงสุด 1.5 × TORA)!'
+        },
+        {
+          id: 'm1_wind_factor',
+          title: 'ภารกิจ 1.2: พิสูจน์กฎ Tailwind ≥ 150%',
+          desc: 'ปรับ Reported Wind เป็น Tailwind ≤ -10 kt เพื่อดูค่า Factored AFM Wind ที่ถูกคูณโทษ 150%',
+          aha: 'สำเร็จ! ใน AFM ต้องคำนวณเผื่อความปลอดภัยโดยใช้ Headwind ไม่เกิน 50% แต่คิด Tailwind ไม่น้อยกว่า 150%!'
+        }
+      ],
+      2: [
+        {
+          id: 'm2_find_bfl',
+          title: 'ภารกิจ 2.1: หาจุดสมดุล Balanced Field Length (ASDR = TODR)',
+          desc: 'ปรับค่า V₁ ให้เข้าใกล้จุดตัดที่ |TODR − ASDR| ≤ 80 m เพื่อหา Balanced V₁ ที่ใช้ทางวิ่งสั้นที่สุด',
+          aha: 'สำเร็จ! จุดที่ ASDR เท่ากับ TODR (OEI) คือ Balanced Field Length (BFL) ที่ให้สมรรถนะสมดุลที่สุดระหว่างการเบรก vs การบินขึ้นต่อ!'
+        },
+        {
+          id: 'm2_wet_v1',
+          title: 'ภารกิจ 2.2: ทดสอบ Wet Runway (Screen 15 ft)',
+          desc: 'สลับ Runway Surface เป็น Wet แล้วปรับ V₁ เข้าหาจุด Balanced V₁ ใหม่ที่ต่ำกว่าทางวิ่งแห้ง',
+          aha: 'สำเร็จ! บนทางวิ่งเปียก ASDR ยาวขึ้นจึงต้องลด V₁ ลง และกฎหมายลด Screen Height จาก 35 ft เหลือ 15 ft เพื่อช่วยลด Mass Penalty!'
+        }
+      ],
+      3: [
+        {
+          id: 'm3_seg2_engines',
+          title: 'ภารกิจ 3.1: เทียบเกณฑ์ Seg 2 ของเครื่อง 3 หรือ 4 เครื่องยนต์',
+          desc: 'เลือก 3-Engine (2.7%) หรือ 4-Engine (3.0%) เพื่อดู Net Gradient ที่ถูกหักเผื่อความปลอดภัย 0.9% / 1.0%',
+          aha: 'สำเร็จ! 2-Eng = 2.4% (Net 1.6%), 3-Eng = 2.7% (Net 1.8%), 4-Eng = 3.0% (Net 2.0%) เพราะยิ่งหลายเครื่องแรงขับที่หายตอนดับ 1 เครื่องมีสัดส่วนน้อยกว่า!'
+        },
+        {
+          id: 'm3_flap_tradeoff',
+          title: 'ภารกิจ 3.2: ยก Performance TOM ด้วย Higher Flap Setting',
+          desc: 'สลับ Take-off Flap Setting จาก Low (5°) เป็น High (15°) เพื่อสังเกต Field TOM ที่พุ่งขึ้น (แลกกับ Climb TOM ที่ลดลง)',
+          aha: 'สำเร็จ! เมื่อ Climb TOM สูงกว่า Field TOM มาก (ไม่มีสิ่งกีดขวาง) การเลือก Flap มากขึ้นจะช่วยเพิ่ม Field-Limited TOM และ Performance TOM รวมได้!'
+        }
+      ],
+      4: [
+        {
+          id: 'm4_flex_vs_derate',
+          title: 'ภารกิจ 4.1: เทียบ Assumed Temp (Flex ≥ 45°C) กับ Fixed Derate',
+          desc: `ปรับ ${im('T<sub>flex</sub> ≥ 45°C')} ในโหมด Flex แล้วลองกดเทียบ Fixed Derate เพื่อดูค่า Effective ${im('V<sub>MCG</sub>')}`,
+          aha: `สำเร็จ! Flex ยังคง ${im('V<sub>MCG</sub>')} ของกำลังเต็มไว้และดัน TOGA ได้เสมอ ส่วน Fixed Derate เปลี่ยนพิกัดกำลังเครื่องทำให้ ${im('V<sub>MCG</sub>')} ลดลงจริง!`
+        },
+        {
+          id: 'm4_contam_ban',
+          title: 'ภารกิจ 4.2: กฎต้องห้าม Reduced Thrust บนทางวิ่ง Contaminated',
+          desc: 'เลือกทางวิ่ง Contaminated (>3 mm) ขณะเปิด Flex หรือ Fixed Derate เพื่อสังเกตสถานะ PROHIBITED',
+          aha: 'สำเร็จ! กฎการบินห้ามใช้ Reduced Take-off Thrust (ทั้ง Flex และ Derate) บนทางวิ่ง Contaminated โดยเด็ดขาด — ต้องใช้ Full TOGA เท่านั้น!'
+        }
+      ],
+      5: [
+        {
+          id: 'm5_vx_vy_ceiling',
+          title: `ภารกิจ 5.1: สังเกต ${im('V<sub>X</sub>')} และ ${im('V<sub>Y</sub>')} ลู่เข้าหากันใกล้เพดานบิน`,
+          desc: `เพิ่ม Climb Altitude เป็น ≥ 36,000 ft เพื่อดูส่วนต่าง ${im('V<sub>X</sub>')} กับ ${im('V<sub>Y</sub>')} แคบลงเมื่อ ROC เข้าใกล้ 500 fpm (Service Ceiling)`,
+          aha: `สำเร็จ! ยิ่งสูงขึ้นอากาศเบาบาง แรงขับส่วนเกินและกำลังส่วนเกินลดลง จน ${im('V<sub>X</sub>')} กับ ${im('V<sub>Y</sub>')} บรรจบเป็นจุดเดียวกันที่ Absolute Ceiling!`
+        },
+        {
+          id: 'm5_wind_climb',
+          title: 'ภารกิจ 5.2: พิสูจน์ Headwind เพิ่ม Ground Climb Gradient (แต่ ROC เท่าเดิม)',
+          desc: 'ปรับ Wind เป็น Headwind ≥ 25 kt เพื่อเปรียบเทียบ Ground Gradient ที่ชันขึ้นกับ Air Gradient และ ROC ที่ไม่เปลี่ยน',
+          aha: 'สำเร็จ! Headwind ลด Groundspeed ในระยะทางพื้น จึงไต่พ้นสิ่งกีดขวางในมุม Ground Gradient ที่ชันขึ้น แม้ ROC (ft/min) ยังคงเท่าเดิม!'
+        }
+      ],
+      6: [
+        {
+          id: 'm6_cg_sr',
+          title: 'ภารกิจ 6.1: เพิ่ม Specific Range ด้วย Aft CG ที่ความสูง FL350+',
+          desc: 'ในแท็บ A เลือก Aft CG (Drag↓) ที่ระดับบิน ≥ FL350 เพื่อสังเกตการลดลงของ Induced Drag และ Specific Range ที่สูงขึ้น',
+          aha: 'สำเร็จ! Aft CG ลด Downforce ที่หางเสือระดับ ทำให้ปีกสร้าง Lift และ Induced Drag น้อยลง จึงประหยัดน้ำมันและเพิ่ม Specific Range!'
+        },
+        {
+          id: 'm6_step_13g',
+          title: 'ภารกิจ 6.2: ทดสอบขีดจำกัด 1.3g Buffet Altitude ของ Step Climb',
+          desc: 'ในแท็บ B ตั้ง Aircraft Mass ≥ 74 t และ Requested FL ≥ FL390 เพื่อสังเกตการชนเพดาน 1.3g Buffet Ceiling',
+          aha: 'สำเร็จ! เครื่องบินหนักไม่สามารถทำ Step Climb ขึ้นระดับสูงเกิน 1.3g Altitude ได้ ต้องบินระดับล่างรอใช้น้ำมันเบาลงก่อน!'
+        }
+      ],
+      7: [
+        {
+          id: 'm7_drift_terrain',
+          title: 'ภารกิจ 7.1: ตรวจสอบ Net Drift-Down กับยอดเขา ≥ 19,000 ft',
+          desc: 'ในแท็บ A ตั้ง Terrain Ridge ≥ 19,000 ft และสังเกตระยะพ้น Net 2,000 ft เมื่อเครื่องหนัก vs เบา',
+          aha: 'สำเร็จ! Net Drift-Down Path (หัก 1.1%–1.6%) ต้องผ่านยอดเขาสูงกว่าอย่างน้อย 2,000 ft หากไม่พ้นต้องลด Mass หรือหลีกเลี่ยงเส้นทาง!'
+        },
+        {
+          id: 'm7_mach_glide',
+          title: `ภารกิจ 7.2: พิสูจน์การลดลงของ ${im('C<sub>L</sub>')} ระหว่างร่อน Constant Mach`,
+          desc: `ในแท็บ B เลือก Constant Mach 0.78 แล้วลด Descent Altitude ลง ≤ FL180 เพื่อดู IAS พุ่งขึ้นและ ${im('C<sub>L</sub>')} ลดลง`,
+          aha: `สำเร็จ! การร่อนด้วย Constant Mach ทำให้ IAS เพิ่มขึ้นเรื่อยๆ เมื่ออากาศหนาแน่นขึ้น ส่งผลให้ Lift Coefficient (${im('C<sub>L</sub>')}) ลดลง!`
+        }
+      ],
+      8: [
+        {
+          id: 'm8_jet_wet',
+          title: 'ภารกิจ 8.1: ทดสอบขีดจำกัด Turbojet 0.60 LDA บนทางวิ่ง Wet (×1.15)',
+          desc: 'เลือก Turbojet + Wet (×1.15) แล้วเพิ่ม Actual ALD จน Required RLD เกิน Available LDA เพื่อดูขีดจำกัดกฎหมาย',
+          aha: 'สำเร็จ! บนทางวิ่งแห้ง Jet ใช้ได้แค่ 60% ของ LDA (RLD = ALD/0.60) และถ้าเปียกต้องคูณเพิ่มอีก 1.15 ทำให้ระยะต้องการพุ่งเป็นเกือบ 2 เท่าของ ALD!'
+        },
+        {
+          id: 'm8_hydroplane',
+          title: 'ภารกิจ 8.2: คำนวณความเร็ว Hydroplaning และกฎ Turboprop 0.70',
+          desc: `ปรับ Tire Pressure ≥ 196 psi (${im('V<sub>p</sub> ≥ 126 kt')}) และลองกดสลับดูเกณฑ์ Turboprop 0.70 LDA`,
+          aha: 'สำเร็จ! ความเร็ว Dynamic Hydroplaning = 9 × √P (kt) ส่วน Turboprop ได้เปรียบกว่า Jet โดยอนุญาตใช้ได้ถึง 70% ของ LDA บนทางวิ่งแห้ง!'
+        }
+      ]
+    };
+
+    const QUIZZES = {
+      1: [
+        {
+          id: 'q1_1',
+          prompt: '1. ในตาราง Take-off Performance ของ Aeroplane Operations Manual (AFM) กำหนดให้คิดผลของลมอย่างไร?',
+          options: [
+            'A. คิด 100% ของ Headwind และ 100% ของ Tailwind ตามจริง',
+            'B. คิด Headwind ไม่เกิน 50% และคิด Tailwind ไม่น้อยกว่า 150%',
+            'C. คิด Headwind ไม่น้อยกว่า 150% และตัด Tailwind ทิ้ง'
+          ],
+          answer: 1,
+          exp: 'กฎความปลอดภัยใน AFM กำหนดให้ใช้ Headwind ไม่เกิน 50% และต้องคูณผลกระทบของ Tailwind อย่างน้อย 150%'
+        },
+        {
+          id: 'q1_2',
+          prompt: '2. ข้อใดคือนิยามที่ถูกต้องของ ASDA และ TODA รวมถึงข้อจำกัดของ Clearway?',
+          options: [
+            'A. ASDA = TORA + Stopway และ TODA = TORA + Clearway (โดย TODA สูงสุดไม่เกิน 1.5 × TORA)',
+            'B. ASDA = TORA + Clearway และ TODA = TORA + Stopway',
+            'C. LDA รวมความยาวของ Stopway และ Clearway เข้าไปด้วย'
+          ],
+          answer: 0,
+          exp: 'ASDA = TORA + Stopway (ต้องรับน้ำหนักได้), TODA = TORA + Clearway (จำกัด CWY ไม่เกิน 0.5 TORA), ส่วน LDA ใช้เฉพาะทางวิ่งไม่รวม SWY/CWY'
+        },
+        {
+          id: 'q1_3',
+          prompt: '3. เมื่อ Aerodrome Pressure Altitude สูงขึ้น หรือเมื่อเทียบการใช้ Zero Flap กับ Take-off Flap ข้อใดถูกต้อง?',
+          options: [
+            'A. Pressure Alt สูงขึ้นทำให้ TOD สั้นลง • Take-off Flap เพิ่ม TOD',
+            'B. Pressure Alt สูงขึ้นทำให้ TOD ยาวขึ้น • Take-off Flap ช่วยลด TOD ที่ต้องการและเพิ่ม Field-Limited TOM',
+            'C. Pressure Alt และ Flap ไม่มีผลต่อ Take-off Distance'
+          ],
+          answer: 1,
+          exp: 'ความสูงอากาศสูงขึ้นความหนาแน่นลด → TOD ยาวขึ้น; ส่วนการกาง Take-off Flap ช่วยให้ยกตัวที่ความเร็วต่ำลง → TOD สั้นลงและรับ Field TOM ได้มากขึ้น'
+        }
+      ],
+      2: [
+        {
+          id: 'q2_1',
+          prompt: `1. สำหรับ Take-off Mass คงที่ ค่า Maximum Brake Energy Limit Speed (${im('V<sub>MBE</sub>')}) ในรูปของ Indicated Airspeed (IAS) จะเปลี่ยนแปลงอย่างไรเมื่อ Altitude และ Temperature สูงขึ้น?`,
+          options: [
+            'A. เพิ่มขึ้นทั้งคู่เมื่อ Altitude สูงขึ้นและ Temperature สูงขึ้น',
+            'B. ลดลงเมื่อ Altitude สูงขึ้น และลดลงเมื่อ Temperature สูงขึ้น',
+            'C. คงที่ในรูป IAS เสมอไม่ขึ้นกับความสูงและอุณหภูมิ'
+          ],
+          answer: 1,
+          exp: `${im('V<sub>MBE</sub>')} ถูกจำกัดด้วยพลังงานจลน์ (TAS) สูงสุดที่เบรกรับไหว ดังนั้นเมื่อ Alt↑ หรือ OAT↑ ค่า IAS ที่ตรงกับ TAS ขีดจำกัดนั้นจะลดลง!`
+        },
+        {
+          id: 'q2_2',
+          prompt: `2. ที่ความเร็ว Minimum Control Speed in the Air (${im('V<sub>MCA</sub>')}) หลังจากเครื่องยนต์วิกฤตดับลง นักบินต้องสามารถรักษาสิ่งใดได้?`,
+          options: [
+            'A. อัตราการไต่บวกอย่างน้อย 500 fpm',
+            'B. การบินเป็นเส้นตรง (Straight flight) โดยเอียงปีกได้ไม่เกิน 5°',
+            'C. การหยุดเครื่องบนทางวิ่งโดยไม่ต้องใช้ Wheel Brake'
+          ],
+          answer: 1,
+          exp: `ที่ ${im('V<sub>MCA</sub>')} เครื่องบินต้องยังสามารถรักษาการบินตรง (Straight flight) ได้เมื่อเครื่องยนต์วิกฤตดับลงทันที`
+        },
+        {
+          id: 'q2_3',
+          prompt: '3. เกี่ยวกับการวิ่งขึ้นบนทางวิ่งเปียก (Wet Runway) ข้อใดกล่าวถูกต้อง?',
+          options: [
+            'A. สามารถลด Screen Height ลงเหลือ 15 ft เพื่อลด Mass Penalty และต้องลด Balanced V₁ ลงจากทางวิ่งแห้ง',
+            'B. ต้องเพิ่ม Screen Height เป็น 50 ft และเพิ่ม V₁ ให้สูงขึ้น',
+            'C. ห้ามใช้ Reverse Thrust ช่วยในการคำนวณ ASDR บนทางวิ่งเปียก'
+          ],
+          answer: 0,
+          exp: 'บนทางวิ่งเปียกแรงเบรกลดลง จึงลด Screen Height เหลือ 15 ft (จาก 35 ft), อนุญาตให้นับ Reverse Thrust และต้องลด Balanced V₁ ลง'
+        }
+      ],
+      3: [
+        {
+          id: 'q3_1',
+          prompt: '1. เกณฑ์ Net Flight Path Climb Gradient หลัง Take-off เมื่อเทียบกับ Gross Climb Gradient และค่า Minimum Gross ใน Segment 2 สำหรับเครื่อง 2, 3, 4 เครื่องยนต์คือเท่าใด?',
+          options: [
+            'A. Net มากกว่า Gross • Seg 2 คือ 1.6%, 1.8%, 2.0%',
+            'B. Net น้อยกว่า (Smaller) Gross เสมอ • Seg 2 Gross คือ 2.4% (2-eng), 2.7% (3-eng), 3.0% (4-eng)',
+            'C. Net เท่ากับ Gross • Seg 2 คือ 3.2% ทุกแบบ'
+          ],
+          answer: 1,
+          exp: 'Net gradient เล็กกว่า Gross เสมอ (หัก 0.8% / 0.9% / 1.0%) และต้องผ่านสิ่งกีดขวางสูงกว่าอย่างน้อย 35 ft; เกณฑ์ Gross Seg 2 = 2.4% / 2.7% / 3.0%'
+        },
+        {
+          id: 'q3_2',
+          prompt: '2. เครื่องบิน 3-Engine Turbojet มีแรงขับ 50,000 N ต่อเครื่องยนต์ (g = 10 m/s², Drag = 72,569 N) ใน OEI Segment 2 (Gradient 2.7%) มวล Take-off สูงสุดที่ไต่ได้ประมาณกี่กิโลกรัม?',
+          options: ['A. ~65,000 kg', 'B. ~101,596 kg', 'C. ~148,000 kg'],
+          answer: 1,
+          exp: 'เหลือ 2 เครื่องยนต์ → แรงขับ OEI = 100,000 N; m = (T − D) / (g · Gradient) = (100,000 − 72,569) / (10 × 0.027) = 27,431 / 0.27 ≈ 101,596 kg'
+        },
+        {
+          id: 'q3_3',
+          prompt: '3. ระหว่างวางแผนบิน พบว่า Climb-Limited TOM สูงกว่า Field-Limited TOM มาก (และไม่มีสิ่งกีดขวาง) จะเพิ่ม Performance-Limited TOM ได้อย่างไร?',
+          options: [
+            'A. เลือก Take-off Flap Setting ที่ "สูงขึ้น" (Higher flap setting)',
+            'B. เลือก Zero Flap Take-off',
+            'C. เพิ่ม V₁ ให้สูงกว่า V_R'
+          ],
+          answer: 0,
+          exp: 'Flap สูงขึ้นช่วยเพิ่ม CLmax ทำให้ทางวิ่งสั้นลง (Field TOM↑) แต่ Drag สูงขึ้น (Climb TOM↓) จึงนำส่วนเหลือจาก Climb TOM มาแลกให้ Performance TOM รวมสูงขึ้น!'
+        }
+      ],
+      4: [
+        {
+          id: 'q4_1',
+          prompt: '1. กฎการบินห้ามใช้ Reduced Take-off Thrust (Flex หรือ Derate) ในกรณีใดต่อไปนี้?',
+          options: [
+            'A. เมื่ออุณหภูมิ OAT สูงกว่า +15°C',
+            'B. เมื่อทางวิ่งอยู่ในสภาพ Contaminated (มีน้ำขัง/หิมะ/โคลน/น้ำแข็ง)',
+            'C. เมื่อความยาวทางวิ่งสั้นกว่า 3,000 m แต่น้ำหนักเบา'
+          ],
+          answer: 1,
+          exp: 'ห้ามใช้ Reduced Take-off Thrust เมื่อทางวิ่ง Contaminated โดยเด็ดขาด ต้องใช้ Full Rated TOGA Thrust เท่านั้น'
+        },
+        {
+          id: 'q4_2',
+          prompt: '2. ข้อใดกล่าวถูกต้องเกี่ยวกับการเปรียบเทียบ Assumed Temperature (Flex) กับ Fixed Derated Take-off Thrust?',
+          options: [
+            `A. Flex ยังใช้ ${im('V<sub>MCG</sub>')} ของ Full Thrust และดันขึ้น TOGA ได้เสมอ ส่วน Fixed Derate ลด ${im('V<sub>MCG</sub>')} ลงจริง (ห้ามดันเกินใต้ความเร็ว ${im('V<sub>MC</sub>')})`,
+            `B. Flex ลด ${im('V<sub>MCG</sub>')} ลงได้มากที่สุด ส่วน Fixed Derate ยังคง ${im('V<sub>MCG</sub>')} เท่าเดิม`,
+            'C. ทั้งสองแบบลดได้เฉพาะเวลา Landing'
+          ],
+          answer: 0,
+          exp: `Fixed Derate เป็นพิกัดแรงขับรับรองที่ต่ำลง จึงลด ${im('V<sub>MCG</sub>')} ได้ แต่ Flex เป็นการจำกัดแรงขับชั่วคราวตามอุณหภูมิสมมติจึงใช้ ${im('V<sub>MCG</sub>')} เดิมและดัน TOGA ได้ตลอดเวลา`
+        },
+        {
+          id: 'q4_3',
+          prompt: '3. ข้อมูลสมรรถนะการวิ่งขึ้นบน Contaminated Runway ในคู่มือการบินส่วนใหญ่มีที่มาอย่างไร?',
+          options: [
+            'A. ได้จากการทดสอบบินจริงครบทุกกรณีและทุกความลึกของน้ำ',
+            'B. ส่วนใหญ่ได้จากการคำนวณทางทฤษฎี และทดสอบบินจริงเพื่อยืนยันเพียงบางค่าเท่านั้น',
+            'C. ใช้ตัวเลขเดียวกับทางวิ่งแห้งทั้งหมดแล้วลบ 10%'
+          ],
+          answer: 1,
+          exp: 'ข้อมูล Contaminated Runway ใน AFM ถูกสร้างด้วยการคำนวณทางวิศวกรรมและทดสอบบินจริงเพื่อ verify เพียงบางกรณี (เนื่องจากความเสี่ยงสูงในการทดสอบจริง)'
+        }
+      ],
+      5: [
+        {
+          id: 'q5_1',
+          prompt: '1. ความเร็วสำหรับ Best Rate of Climb เรียกว่าอะไร และเมื่อเครื่องบินไอพ่นไต่ระดับด้วย Constant IAS, Constant Configuration & Mass ค่า Drag จะเป็นอย่างไร?',
+          options: [
+            'A. เรียกว่า V_X และ Drag เพิ่มขึ้นสองเท่า',
+            'B. เรียกว่า V_Y และ Drag มีค่าเกือบคงที่ (Almost constant)',
+            'C. เรียกว่า V_2 และ Drag ลดลงเหลือศูนย์'
+          ],
+          answer: 1,
+          exp: `${im('V<sub>Y</sub>')} คือ Best Rate of Climb (Max Excess Power); เมื่อไต่ด้วย Constant IAS (EAS) และมวลคงที่ ค่ามุมปะทะและ Drag จะมีค่าเกือบคงที่!`
+        },
+        {
+          id: 'q5_2',
+          prompt: `2. เมื่อเครื่องบินไต่ระดับสูงขึ้นจนเข้าใกล้ Absolute Ceiling ความเร็ว ${im('V<sub>X</sub>')} และ ${im('V<sub>Y</sub>')} มีแนวโน้มอย่างไร?`,
+          options: [
+            'A. ทั้ง V_X (IAS) และ V_Y (IAS) ลู่เข้าหากันจนมีค่าเท่ากันพอดีที่ Absolute Ceiling',
+            'B. V_X ลดลงเหลือ 0 และ V_Y พุ่งขึ้นเป็น M_MO',
+            'C. แยกห่างออกจากกันมากขึ้นเรื่อยๆ'
+          ],
+          answer: 0,
+          exp: `เมื่อความสูงเพิ่มขึ้น Excess Thrust และ Excess Power หดตัวลง จน ${im('V<sub>X</sub>')} (IAS) และ ${im('V<sub>Y</sub>')} (IAS) บรรจบเท่ากันที่ Absolute Ceiling (ซึ่ง ROC = 0)`
+        },
+        {
+          id: 'q5_3',
+          prompt: '3. การไต่ระดับในสภาพที่มี Headwind แรงเทียบกับสภาพลมสงบ ส่งผลอย่างไรต่อ Rate of Climb (ROC) และ Ground Climb Gradient?',
+          options: [
+            'A. ROC เพิ่มขึ้น และ Ground Gradient ลดลง',
+            'B. ROC คงเดิม (ไม่เปลี่ยน) แต่ Ground Climb Gradient เพิ่มขึ้นชัดเจน',
+            'C. ทั้ง ROC และ Ground Gradient เพิ่มขึ้นเท่ากัน'
+          ],
+          answer: 1,
+          exp: 'ลมไม่มีผลต่ออัตราการไต่ ROC หรือ Air Gradient (ขึ้นกับ Excess Power/Thrust ในมวลอากาศ) แต่ Headwind ลด GS จึงทำให้ Ground Gradient ชันขึ้นพ้นสิ่งกีดขวางเร็วขึ้น'
+        }
+      ],
+      6: [
+        {
+          id: 'q6_1',
+          prompt: '1. การย้าย Centre of Gravity (CG) จากขีดจำกัดหน้าไปยังขีดจำกัดหลัง (Within limits) โดยที่ Gross Mass, Altitude และ Speed คงที่ ส่งผลอย่างไร?',
+          options: [
+            'A. เพิ่ม Induced Drag และเพิ่ม Power/Fuel Required',
+            'B. ลด Induced Drag และลด Power/Fuel Required',
+            'C. ไม่มีผลต่อแรงต้านหรือเชื้อเพลิง'
+          ],
+          answer: 1,
+          exp: 'Aft CG ลดแรงกดลงที่ Tailplane ทำให้ปีกไม่ต้องสร้าง Lift ชดเชยมากเกินไป ส่งผลให้ Induced Drag และ Power/Fuel Required ลดลง!'
+        },
+        {
+          id: 'q6_2',
+          prompt: '2. สำหรับเครื่องบิน Turbojet ที่บินต่ำกว่า Optimum Altitude เมื่อเพิ่ม Cruise Altitude จะส่งผลอย่างไรต่อ Specific Range (SR) และ Cost Index = 0 หมายถึงอะไร?',
+          options: [
+            'A. SR เพิ่มขึ้น และ CI = 0 คือ Maximum Range Cruise (ประหยัดน้ำมันสูงสุด)',
+            'B. SR ลดลง และ CI = 0 คือ Max Operating Mach',
+            'C. SR คงที่ และ CI = 0 หมายถึงบินเร็วที่สุด'
+          ],
+          answer: 0,
+          exp: 'ใต้ Optimum Altitude การไต่สูงขึ้นเพิ่ม Specific Range (SR = TAS/FF) บนเครื่อง Jet; และ Cost Index = 0 เน้นประหยัดน้ำมันสูงสุด (MRC)'
+        },
+        {
+          id: 'q6_3',
+          prompt: '3. ข้อใดกล่าวถูกต้องเกี่ยวกับข้อจำกัดของการทำ Step Climb ในเครื่องบิน Jet ที่ระดับบินสูง?',
+          options: [
+            'A. มักถูกจำกัดด้วยเพดาน 1.3g Altitude (Buffet Onset ที่ Load Factor > 1g) จนกว่าเครื่องจะเบาน้ำมันลง',
+            'B. ถูกจำกัดด้วยความดันลมยาง V_p เสมอ',
+            'C. ทำ Step Climb ได้ทันทีหลังวิ่งขึ้นถึง FL430 ไม่ว่าหนักเท่าใด'
+          ],
+          answer: 0,
+          exp: 'ที่ระดับสูงใกล้ Coffin Corner การไต่ Step Climb เพื่อความประหยัดมักถูกจำกัดด้วย 1.3g Maneuver Margin / High-Speed & Low-Speed Buffet Onset!'
+        }
+      ],
+      7: [
+        {
+          id: 'q7_1',
+          prompt: '1. ในการคำนวณ OEI En-Route Drift-Down ตามกฎ CS-25 ต้องหัก Net Deduction เท่าใดสำหรับ 2 / 3 / 4 เครื่องยนต์ และต้องผ่านยอดเขาสูงกว่าอย่างน้อยกี่ฟุต?',
+          options: [
+            'A. หัก 1.1% / 1.4% / 1.6% และต้องสูงกว่ายอดเขาอย่างน้อย 2,000 ft',
+            'B. หัก 2.4% / 2.7% / 3.0% และต้องสูงกว่า 35 ft',
+            'C. หัก 0.8% / 0.9% / 1.0% และต้องสูงกว่า 500 ft'
+          ],
+          answer: 0,
+          exp: 'En-Route Drift-Down หัก Net Deduction = 1.1% (2-eng), 1.4% (3-eng), 1.6% (4-eng) และ Net Path ต้องพ้นภูมิประเทศอย่างน้อย 2,000 ft (ส่วน 0.8/0.9/1.0% & 35 ft เป็น Take-off)'
+        },
+        {
+          id: 'q7_2',
+          prompt: `2. ระหว่างการร่อน (Glide) โดยรักษาระดับ Constant Mach Number ค่า Lift Coefficient (${im('C<sub>L</sub>')}) จะเปลี่ยนแปลงอย่างไร?`,
+          options: [
+            'A. C_L เพิ่มขึ้น เพราะความเร็วเสียงสูงขึ้น',
+            'B. C_L ลดลง เพราะเมื่อลดความสูง IAS จะเพิ่มขึ้น',
+            'C. C_L คงที่ตลอดการร่อน'
+          ],
+          answer: 1,
+          exp: `การร่อนที่ Mach คงที่ เมื่อความดันอากาศด้านล่างสูงขึ้นจะทำให้ IAS เพิ่มขึ้น ดังนั้นจากสมการแรงยก ${im('C<sub>L</sub>')} จึงต้องลดลง!`
+        },
+        {
+          id: 'q7_3',
+          prompt: `3. หากเครื่องบินมีน้ำหนักมากขึ้นในสภาพอากาศนิ่ง ระยะร่อนไกลสุด (Max Still-Air Glide Distance) และความเร็วร่อนไกลสุด (${im('V<sub>MD</sub>')}) จะเปลี่ยนอย่างไร?`,
+          options: [
+            'A. ระยะร่อนไกลสุดลดลงครึ่งหนึ่ง และ V_MD ลดลง',
+            'B. ระยะร่อนไกลสุดในอากาศนิ่งยังคงเดิม (ขึ้นกับ (L/D)_max) แต่ความเร็ว V_MD เพิ่มขึ้น',
+            'C. ระยะร่อนไกลขึ้นเป็นสองเท่าที่ความเร็วเดิม'
+          ],
+          answer: 1,
+          exp: `Still-air glide ratio ขึ้นกับ ${im('(L/D)<sub>max</sub>')} ซึ่งไม่ขึ้นกับน้ำหนัก แต่ต้องเพิ่มความเร็ว ${im('V<sub>MD</sub>')} ขึ้นตามรากที่สองของน้ำหนัก (√W) เพื่อรักษา ${im('(L/D)<sub>max</sub>')}`
+        }
+      ],
+      8: [
+        {
+          id: 'q8_1',
+          prompt: '1. ตามกฎ EU-OPS บนทางวิ่งแห้ง (Destination & Alternate) อนุญาตให้ใช้ Actual Landing Distance (ALD) สูงสุดเท่าใดสำหรับ Turbojet และ Turboprop และเมื่อทางวิ่งเปียกต้องคูณเพิ่มเท่าใด?',
+          options: [
+            'A. Turbojet = 0.60 × LDA • Turboprop = 0.70 × LDA • Wet คูณระยะเพิ่ม 1.15',
+            'B. Turbojet = 0.70 × LDA • Turboprop = 0.60 × LDA • Wet คูณ 1.50',
+            'C. ทั้งคู่ = 0.85 × LDA • Wet ไม่ต้องคูณเพิ่ม'
+          ],
+          answer: 0,
+          exp: 'EU-OPS: Turbojet ≤ 60% ของ LDA (RLD = ALD/0.60), Turboprop (non-steep) ≤ 70% ของ LDA, และ Wet Runway ให้คูณ Landing Distance เพิ่ม 1.15!'
+        },
+        {
+          id: 'q8_2',
+          prompt: '2. เหตุใดจึงต้องมี Approach Climb Requirement ใน Class A Landing และอาจจำกัดสิ่งใด?',
+          options: [
+            'A. เพื่อประกันความสามารถทำ Go-around ขณะเครื่องยนต์ดับ 1 เครื่อง (OEI) ในท่า Approach Config — และอาจจำกัด Max Landing Mass ได้',
+            'B. เพื่อประกันการเบรกบนหิมะที่ความเร็ว V_1',
+            'C. ใช้สำหรับเครื่องยนต์ 1 เครื่องยนต์เท่านั้น'
+          ],
+          answer: 0,
+          exp: 'Approach Climb OEI (2.1% 2-eng, 2.4% 3-eng, 2.7% 4-eng) ประกัน Go-around เมื่อพลาดท่า และในสนามบินสูง/ร้อนอาจจำกัด Max Landing Mass แทนระยะรันเวย์!'
+        },
+        {
+          id: 'q8_3',
+          prompt: `3. ความเร็วเริ่มเกิด Dynamic Hydroplaning (${im('V<sub>p</sub>')} ≈ 9√P knots) จะเปลี่ยนแปลงอย่างไรหากเติมลมยางล้อหลัก (P psi) ให้แข็งขึ้น?`,
+          options: [
+            'A. ความเร็วเริ่มเหินน้ำ V_p จะสูงขึ้น (เกิด Hydroplaning ยากขึ้น)',
+            'B. ความเร็ว V_p จะลดลง',
+            'C. V_p ขึ้นกับความยาวทางวิ่งเท่านั้น'
+          ],
+          answer: 0,
+          exp: `${im('V<sub>p</sub> = 9√P')}: ความดันลมยางยิ่งสูง ความเร็วขั้นต่ำที่จะเกิด Dynamic Hydroplaning ยิ่งสูงขึ้นตามรากที่สองของ P`
+        }
+      ]
+    };
+
+    const DEFAULT_FLAGS = {
+      m1_clear_stop: false, m1_wind_factor: false,
+      m2_find_bfl: false, m2_wet_v1: false,
+      m3_seg2_engines: false, m3_flap_tradeoff: false,
+      m4_flex_vs_derate: false, m4_contam_ban: false,
+      m5_vx_vy_ceiling: false, m5_wind_climb: false,
+      m6_cg_sr: false, m6_step_13g: false,
+      m7_drift_terrain: false, m7_mach_glide: false,
+      m8_jet_wet: false, m8_hydroplane: false
+    };
+
+    let lab;
+    const lastArgs = {};
+    let m4VisitedDerate = false;
+    let m4VisitedFlexHi = false;
+
+    function getPalette() {
+      const isLight = document.documentElement.classList.contains('light');
+      return isLight ? {
+        ink: '#0f172a',
+        muted: '#475569',
+        grid: 'rgba(15, 23, 42, 0.12)',
+        panelAlt: '#f1f5f9',
+        accent: '#0284c7',
+        ok: '#059669',
+        warn: '#d97706',
+        bad: '#e11d48'
+      } : {
+        ink: '#f1f5f9',
+        muted: '#94a3b8',
+        grid: 'rgba(148, 163, 184, 0.16)',
+        panelAlt: '#0f172a',
+        accent: '#38bdf8',
+        ok: '#10b981',
+        warn: '#f59e0b',
+        bad: '#f43f5e'
+      };
+    }
+
+    /* =========================================================================
+       MODULE 1: DECLARED DISTANCES & WIND FACTORS
+       ========================================================================= */
+    const m1 = { tora: 2400, swy: 0, cwy: 0, disp: 0, wind: 0 };
+
+    function updateM1() {
+      const effCwy = Math.min(m1.cwy, Math.round(0.5 * m1.tora));
+      const asda = m1.tora + m1.swy;
+      const toda = m1.tora + effCwy;
+      const lda = Math.max(800, m1.tora - m1.disp);
+      const factoredWind = m1.wind >= 0 ? Math.floor(m1.wind * 0.5) : Math.ceil(m1.wind * 1.5);
+
+      document.getElementById('m1ToraVal').textContent = `${m1.tora.toLocaleString()} m`;
+      document.getElementById('m1SwyVal').textContent = `${m1.swy} m`;
+      document.getElementById('m1CwyVal').textContent = `${m1.cwy} m${m1.cwy > effCwy ? ` (Cap ${effCwy}m)` : ''}`;
+      document.getElementById('m1DispVal').textContent = `${m1.disp} m`;
+      document.getElementById('m1WindVal').textContent = m1.wind === 0 ? '0 kt (Calm)' : (m1.wind > 0 ? `+${m1.wind} kt HW` : `${m1.wind} kt TW`);
+
+      document.getElementById('live1Toda').innerHTML = `TODA = <strong>${toda.toLocaleString()} m</strong>`;
+      document.getElementById('live1Asda').innerHTML = `ASDA = <strong>${asda.toLocaleString()} m</strong>`;
+      document.getElementById('live1Lda').innerHTML = `LDA = <strong>${lda.toLocaleString()} m</strong>`;
+      document.getElementById('live1Wind').innerHTML = `Factored: <strong>${factoredWind >= 0 ? '+' : ''}${factoredWind} kt</strong>`;
+
+      document.getElementById('g1Tora').textContent = `${m1.tora.toLocaleString()} / ${lda.toLocaleString()}`;
+      document.getElementById('g1Asda').textContent = `${asda.toLocaleString()} m`;
+      document.getElementById('g1SwySub').textContent = `SWY ${m1.swy} m`;
+      document.getElementById('g1Toda').textContent = `${toda.toLocaleString()} m`;
+      document.getElementById('g1CwySub').textContent = `CWY ${effCwy} m`;
+      document.getElementById('g1Wind').textContent = `${factoredWind >= 0 ? '+' : ''}${factoredWind} kt`;
+      document.getElementById('g1WindSub').textContent = m1.wind >= 0 ? `≤50% of +${m1.wind} kt` : `≥150% of ${m1.wind} kt`;
+      document.getElementById('g1WindBox').className = `efb-gauge ${m1.wind < 0 ? 'bad' : 'ok'}`;
+
+      setBanner(document.getElementById('m1Banner'), m1.wind < 0 ? 'warn' : 'info',
+        m1.wind < 0
+          ? `<strong>Tailwind Penalty 150%!</strong> ลมส่งท้าย ${Math.abs(m1.wind)} kt ถูกคิดเป็น ${Math.abs(factoredWind)} kt ทำให้ TOD และ VR Groundspeed สูงขึ้นมาก!`
+          : `TORA ${m1.tora} m • ASDA ${asda} m • TODA ${toda} m • LDA ${lda} m (Factored Wind ${factoredWind >= 0 ? '+' : ''}${factoredWind} kt)`);
+
+      if (m1.swy >= 200 && m1.cwy >= 300 && toda > asda && asda > m1.tora) lab.completeMission(1, 'm1_clear_stop');
+      if (m1.wind <= -10) lab.completeMission(1, 'm1_wind_factor');
+
+      syncAllRangeTracks();
+      lastArgs.m1 = [asda, toda, lda, effCwy, factoredWind];
+      drawM1(...lastArgs.m1);
+    }
+
+    function drawM1(asda, toda, lda, effCwy, factoredWind) {
+      if (asda === undefined && lastArgs.m1) [asda, toda, lda, effCwy, factoredWind] = lastArgs.m1;
+      if (asda === undefined) return;
+      const c = document.getElementById('c1Rwy');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      const x0 = 40;
+      const scale = (w - 80) / 4200;
+      const rwyY = h * 0.38, rwyH = 44;
+
+      // Clearway band
+      const toraW = m1.tora * scale;
+      const swyW = m1.swy * scale;
+      const cwyW = effCwy * scale;
+      if (cwyW > 0) {
+        ctx.fillStyle = 'rgba(16,185,129,0.18)';
+        ctx.strokeStyle = p.ok; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.5;
+        ctx.fillRect(x0 + toraW, rwyY - 12, cwyW, rwyH + 24);
+        ctx.strokeRect(x0 + toraW, rwyY - 12, cwyW, rwyH + 24);
+        ctx.setLineDash([]);
+      }
+      // Runway pavement (TORA)
+      ctx.fillStyle = p.panelAlt;
+      ctx.strokeStyle = p.ink; ctx.lineWidth = 2;
+      ctx.fillRect(x0, rwyY, toraW, rwyH);
+      ctx.strokeRect(x0, rwyY, toraW, rwyH);
+
+      // Displaced threshold shading
+      if (m1.disp > 0) {
+        ctx.fillStyle = 'rgba(245,158,11,0.28)';
+        ctx.fillRect(x0, rwyY, m1.disp * scale, rwyH);
+      }
+
+      // Stopway chevrons
+      if (swyW > 0) {
+        ctx.fillStyle = 'rgba(245,158,11,0.22)';
+        ctx.strokeStyle = p.warn; ctx.lineWidth = 2;
+        ctx.fillRect(x0 + toraW, rwyY + 4, swyW, rwyH - 8);
+        ctx.strokeRect(x0 + toraW, rwyY + 4, swyW, rwyH - 8);
+      }
+
+      // Dimension bars below
+      const drawBar = (y, lenM, color, label) => {
+        const bw = lenM * scale;
+        ctx.strokeStyle = color; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.moveTo(x0 + (label.startsWith('LDA') ? m1.disp * scale : 0), y); ctx.lineTo(x0 + (label.startsWith('LDA') ? m1.disp * scale : 0) + bw, y); ctx.stroke();
+        ctx.fillStyle = color; ctx.font = 'bold 11px "Inter", sans-serif';
+        ctx.fillText(`${label}: ${lenM.toLocaleString()} m`, x0 + 6, y - 5);
+      };
+      drawBar(h * 0.62, m1.tora, p.accent, 'TORA');
+      drawBar(h * 0.72, asda, p.warn, 'ASDA');
+      drawBar(h * 0.82, toda, p.ok, 'TODA');
+      drawBar(h * 0.92, lda, p.muted, 'LDA');
+
+      // Wind arrow top right
+      ctx.fillStyle = m1.wind < 0 ? p.bad : p.ok;
+      ctx.font = 'bold 12px "Inter", sans-serif';
+      const wTxt = `AFM Wind: ${factoredWind >= 0 ? '+' : ''}${factoredWind} kt (Rep: ${m1.wind} kt)`;
+      ctx.fillText(wTxt, w - 255, 28);
+      if (m1.wind !== 0) {
+        drawArrow(ctx, m1.wind > 0 ? w - 60 : w - 130, 44, m1.wind > 0 ? w - 130 : w - 60, 44, m1.wind < 0 ? p.bad : p.ok, 3);
+      }
+    }
+
+    function initM1() {
+      const tora = document.getElementById('m1Tora'), swy = document.getElementById('m1Swy'), cwy = document.getElementById('m1Cwy'), disp = document.getElementById('m1Disp'), wind = document.getElementById('m1Wind');
+      tora.addEventListener('input', () => { m1.tora = Number(tora.value); updateM1(); });
+      swy.addEventListener('input', () => { m1.swy = Number(swy.value); updateM1(); });
+      cwy.addEventListener('input', () => { m1.cwy = Number(cwy.value); updateM1(); });
+      disp.addEventListener('input', () => { m1.disp = Number(disp.value); updateM1(); });
+      wind.addEventListener('input', () => { m1.wind = Number(wind.value); updateM1(); });
+      document.getElementById('m1Reset').addEventListener('click', () => {
+        m1.tora = 2400; m1.swy = 0; m1.cwy = 0; m1.disp = 0; m1.wind = 0;
+        tora.value = 2400; swy.value = 0; cwy.value = 0; disp.value = 0; wind.value = 0;
+        updateM1();
+      });
+      updateM1();
+    }
+
+    /* =========================================================================
+       MODULE 2: BALANCED FIELD LENGTH & V1 / VMBE
+       ========================================================================= */
+    const m2 = { v1: 136, surf: 'dry', alt: 0, oat: 15 };
+
+    function m2Asdr(v, surf, alt, oat) {
+      const daPenalty = 1 + (alt / 1000) * 0.03 + Math.max(0, oat - 15) * 0.005;
+      const surfPenalty = surf === 'wet' ? 1.24 : 1.0;
+      return Math.round((1050 + (v - 105) * 38.7) * daPenalty * surfPenalty);
+    }
+    function m2Todr(v, surf, alt, oat) {
+      const daPenalty = 1 + (alt / 1000) * 0.04 + Math.max(0, oat - 15) * 0.006;
+      const surfBonus = surf === 'wet' ? 0.94 : 1.0; // 15 ft wet screen reduces TODR slightly
+      return Math.round((3150 - (v - 105) * 29.0) * daPenalty * surfBonus);
+    }
+
+    function updateM2() {
+      const asdr = m2Asdr(m2.v1, m2.surf, m2.alt, m2.oat);
+      const todr = m2Todr(m2.v1, m2.surf, m2.alt, m2.oat);
+      // Find balanced V1 numerically
+      let balV1 = 136, minDiff = 99999;
+      for (let v = 108; v <= 158; v++) {
+        const diff = Math.abs(m2Todr(v, m2.surf, m2.alt, m2.oat) - m2Asdr(v, m2.surf, m2.alt, m2.oat));
+        if (diff < minDiff) { minDiff = diff; balV1 = v; }
+      }
+      const vmbe = Math.round(154 - (m2.alt / 1000) * 2.2 - Math.max(0, m2.oat - 15) * 0.35);
+      const vmcg = 112;
+      const diffM = todr - asdr;
+
+      document.getElementById('m2V1Val').textContent = `${m2.v1} kt`;
+      document.getElementById('m2SurfVal').textContent = m2.surf === 'dry' ? 'Dry (35 ft)' : 'Wet (15 ft)';
+      document.getElementById('m2AltVal').textContent = `${m2.alt.toLocaleString()} ft`;
+      document.getElementById('m2OatVal').textContent = `${m2.oat} °C`;
+
+      document.getElementById('live2Bfl').innerHTML = `Balanced V₁ ≈ <strong>${balV1} kt</strong>`;
+      document.getElementById('live2Lim').innerHTML = `${im('V<sub>MCG</sub>')} <strong>${vmcg}</strong> • ${im('V<sub>MBE</sub>')} <strong>${vmbe} kt</strong>`;
+      document.getElementById('live2Screen').innerHTML = `Screen Height: <strong>${m2.surf === 'dry' ? '35 ft (Dry)' : '15 ft (Wet)'}</strong>`;
+
+      document.getElementById('g2V1').textContent = `${m2.v1} kt`;
+      document.getElementById('g2BalSub').textContent = Math.abs(diffM) <= 80 ? 'Balanced! (BFL)' : `Δ = ${diffM > 0 ? '+' : ''}${diffM} m`;
+      document.getElementById('g2BalBox').className = `efb-gauge ${m2.v1 > vmbe || m2.v1 < vmcg ? 'bad' : (Math.abs(diffM) <= 80 ? 'ok' : 'warn')}`;
+      document.getElementById('g2Dists').textContent = `${asdr.toLocaleString()} / ${todr.toLocaleString()}`;
+      document.getElementById('g2Vmbe').textContent = `${vmbe} kt`;
+      document.getElementById('g2Scr').textContent = m2.surf === 'dry' ? '35 ft' : '15 ft';
+      document.getElementById('g2SurfSub').textContent = m2.surf === 'dry' ? 'Dry Runway' : 'Wet Runway';
+
+      setBanner(document.getElementById('m2Banner'),
+        m2.v1 > vmbe ? 'bad' : (Math.abs(diffM) <= 80 ? 'ok' : 'info'),
+        m2.v1 > vmbe
+          ? `<strong>เกิน ${im('V<sub>MBE</sub>')} (${vmbe} kt)!</strong> หากยกเลิกขึ้นบินที่ ${m2.v1} kt พลังงานความร้อนเบรกจะเกินขีดจำกัด (สังเกต ${im('V<sub>MBE</sub>')} IAS ลดลงเมื่อ Alt↑ / OAT↑)!`
+          : (Math.abs(diffM) <= 80 ? `อยู่ที่จุด Balanced Field Length (V₁ ≈ ${balV1} kt, BFL ≈ ${Math.max(asdr, todr).toLocaleString()} m)!` : `ค่าที่มากกว่าระหว่าง ASDR (${asdr} m) กับ TODR (${todr} m) จะจำกัดทางวิ่งที่ต้องการ — เลื่อนเข้าหา ${balV1} kt เพื่อสมดุล`));
+
+      if (Math.abs(diffM) <= 80) lab.completeMission(2, 'm2_find_bfl');
+      if (m2.surf === 'wet' && Math.abs(diffM) <= 100) lab.completeMission(2, 'm2_wet_v1');
+
+      syncAllRangeTracks();
+      lastArgs.m2 = [balV1, vmbe, vmcg];
+      drawM2(...lastArgs.m2);
+    }
+
+    function drawM2(balV1, vmbe, vmcg) {
+      if (balV1 === undefined && lastArgs.m2) [balV1, vmbe, vmcg] = lastArgs.m2;
+      if (balV1 === undefined) return;
+      const c = document.getElementById('c2Bfl');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      const padL = 54, padR = 24, padT = 28, padB = 34;
+      const gw = w - padL - padR, gh = h - padT - padB;
+      const xV = (v) => padL + ((v - 105) / 55) * gw;
+      const yD = (d) => padT + gh - ((d - 1000) / 3500) * gh;
+
+      // V_MCG & V_MBE limit zones
+      ctx.fillStyle = 'rgba(244,63,94,0.14)';
+      ctx.fillRect(padL, padT, xV(vmcg) - padL, gh);
+      if (vmbe < 160) ctx.fillRect(xV(vmbe), padT, padL + gw - xV(vmbe), gh);
+
+      ctx.strokeStyle = p.grid; ctx.lineWidth = 1;
+      [1500, 2500, 3500].forEach(d => {
+        ctx.beginPath(); ctx.moveTo(padL, yD(d)); ctx.lineTo(padL + gw, yD(d)); ctx.stroke();
+        ctx.fillStyle = p.muted; ctx.font = '10px "Inter", sans-serif';
+        ctx.fillText(`${d}`, 12, yD(d) + 3);
+      });
+
+      // ASDR curve (rising)
+      ctx.strokeStyle = p.warn; ctx.lineWidth = 2.8;
+      ctx.beginPath();
+      for (let v = 108; v <= 158; v += 2) {
+        const y = yD(m2Asdr(v, m2.surf, m2.alt, m2.oat));
+        if (v === 108) ctx.moveTo(xV(v), y); else ctx.lineTo(xV(v), y);
+      }
+      ctx.stroke();
+
+      // TODR curve (falling)
+      ctx.strokeStyle = p.accent; ctx.lineWidth = 2.8;
+      ctx.beginPath();
+      for (let v = 108; v <= 158; v += 2) {
+        const y = yD(m2Todr(v, m2.surf, m2.alt, m2.oat));
+        if (v === 108) ctx.moveTo(xV(v), y); else ctx.lineTo(xV(v), y);
+      }
+      ctx.stroke();
+
+      // Balanced intersection dot
+      const bY = yD(m2Asdr(balV1, m2.surf, m2.alt, m2.oat));
+      ctx.fillStyle = p.ok; ctx.beginPath(); ctx.arc(xV(balV1), bY, 6, 0, Math.PI * 2); ctx.fill();
+
+      // Selected V1 vertical marker
+      ctx.strokeStyle = p.ink; ctx.setLineDash([4, 4]); ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(xV(m2.v1), padT); ctx.lineTo(xV(m2.v1), padT + gh); ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.fillStyle = p.warn; ctx.font = 'bold 11px "Inter", sans-serif';
+      ctx.fillText('ASDR', xV(150), yD(m2Asdr(150, m2.surf, m2.alt, m2.oat)) - 8);
+      ctx.fillStyle = p.accent;
+      ctx.fillText('TODR (OEI)', xV(114), yD(m2Todr(114, m2.surf, m2.alt, m2.oat)) - 10);
+      ctx.fillStyle = p.bad;
+      drawSubLabel(ctx, [{ b: 'V', s: 'MCG' }], xV(106), padT + 14, p.bad, 'bold 11px "Inter", sans-serif');
+      if (vmbe < 160) drawSubLabel(ctx, [{ b: 'V', s: 'MBE' }, ` ${vmbe}`], Math.min(w - 64, xV(vmbe) + 4), padT + 14, p.bad, 'bold 11px "Inter", sans-serif');
+    }
+
+    function initM2() {
+      const v1 = document.getElementById('m2V1'), alt = document.getElementById('m2Alt'), oat = document.getElementById('m2Oat');
+      v1.addEventListener('input', () => { m2.v1 = Number(v1.value); updateM2(); });
+      alt.addEventListener('input', () => { m2.alt = Number(alt.value); updateM2(); });
+      oat.addEventListener('input', () => { m2.oat = Number(oat.value); updateM2(); });
+      document.querySelectorAll('[data-m2-surf]').forEach(b => b.addEventListener('click', () => {
+        m2.surf = b.dataset.m2Surf;
+        document.querySelectorAll('[data-m2-surf]').forEach(x => x.classList.toggle('active', x === b));
+        updateM2();
+      }));
+      document.getElementById('m2Reset').addEventListener('click', () => {
+        m2.v1 = 136; m2.surf = 'dry'; m2.alt = 0; m2.oat = 15;
+        v1.value = 136; alt.value = 0; oat.value = 15;
+        document.querySelectorAll('[data-m2-surf]').forEach(x => x.classList.toggle('active', x.dataset.m2Surf === 'dry'));
+        updateM2();
+      });
+      updateM2();
+    }
+
+    /* =========================================================================
+       MODULE 3: CLASS A 4-SEGMENT TAKEOFF CLIMB
+       ========================================================================= */
+    const m3 = { eng: 2, flap: 'low', obs: 200 };
+    const SEG2_REQ = {
+      2: { gross: 2.4, ded: 0.8, net: 1.6 },
+      3: { gross: 2.7, ded: 0.9, net: 1.8 },
+      4: { gross: 3.0, ded: 1.0, net: 2.0 }
+    };
+
+    function updateM3() {
+      const r = SEG2_REQ[m3.eng];
+      const fieldTom = m3.flap === 'low' ? 68.0 : 73.5;
+      const climbTom = m3.flap === 'low' ? 76.0 : 71.8;
+      const netEndFt = Math.round(35 + (m3.flap === 'low' ? 420 : 320) * (r.net / 1.6));
+      const marginFt = netEndFt - m3.obs;
+      const okClear = marginFt >= 35;
+
+      document.getElementById('m3EngVal').textContent = `${m3.eng} Engines`;
+      document.getElementById('m3FlapVal').textContent = m3.flap === 'low' ? 'Low Flap (5°)' : 'High Flap (15°)';
+      document.getElementById('m3ObsVal').textContent = `${m3.obs} ft`;
+
+      document.getElementById('live3Gross').innerHTML = `${m3.eng}-Engine Gross: <strong>${r.gross.toFixed(1)}%</strong>`;
+      document.getElementById('live3Net').innerHTML = `${m3.eng}-Engine Net Min: <strong>${r.net.toFixed(1)}%</strong>`;
+      document.getElementById('live3Flap').textContent = m3.flap === 'low' ? 'Low Flap (5°): Field < Climb' : 'High Flap (15°): Balanced!';
+
+      document.getElementById('g3Grad').textContent = `${r.gross.toFixed(1)}% / ${r.net.toFixed(1)}%`;
+      document.getElementById('g3EngSub').textContent = `${m3.eng}-Engine Minimum`;
+      document.getElementById('g3FieldTom').textContent = `${fieldTom.toFixed(1)} t`;
+      document.getElementById('g3FlapSub').textContent = m3.flap === 'low' ? 'Low Flap (5°)' : 'High Flap (15°)';
+      document.getElementById('g3ClimbTom').textContent = `${climbTom.toFixed(1)} t`;
+      document.getElementById('g3Clear').textContent = `${marginFt >= 0 ? '+' : ''}${marginFt} ft`;
+      document.getElementById('g3ClearBox').className = `efb-gauge ${okClear ? 'ok' : 'bad'}`;
+
+      setBanner(document.getElementById('m3Banner'), okClear ? 'ok' : 'bad',
+        !okClear
+          ? `<strong>OBSTACLE CONFLICT!</strong> Net Path พ้นสิ่งกีดขวางแค่ ${marginFt} ft (ต้องการ ≥ 35 ft) — ต้องลดน้ำหนักหรือลด Flap!`
+          : (m3.flap === 'low' ? `Low Flap (5°): Climb TOM (${climbTom} t) > Field TOM (${fieldTom} t) → เปลี่ยนเป็น High Flap ยก Performance TOM จาก 68 t เป็น 71.8 t ได้!` : `High Flap (15°): เพิ่ม Field TOM ขึ้นเป็น 73.5 t ทำให้ Performance TOM รวมเพิ่มขึ้นจาก 68 t → 71.8 t!`));
+
+      if (m3.eng >= 3) lab.completeMission(3, 'm3_seg2_engines');
+      if (m3.flap === 'high') lab.completeMission(3, 'm3_flap_tradeoff');
+
+      syncAllRangeTracks();
+      lastArgs.m3 = [r, fieldTom, climbTom, netEndFt, okClear];
+      drawM3(...lastArgs.m3);
+    }
+
+    function drawM3(r, fieldTom, climbTom, netEndFt, okClear) {
+      if (r === undefined && lastArgs.m3) [r, fieldTom, climbTom, netEndFt, okClear] = lastArgs.m3;
+      if (r === undefined) return;
+      const c = document.getElementById('c3Climb');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      const gndY = h * 0.85, x0 = 32;
+      const toY = (ft) => gndY - (ft / 650) * (gndY - 30);
+
+      // Ground
+      ctx.strokeStyle = p.ink; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(20, gndY); ctx.lineTo(w * 0.68, gndY); ctx.stroke();
+
+      // Gross Path (4 segments sketch)
+      const pScr = { x: x0 + 50, y: toY(35) };
+      const pSeg2 = { x: x0 + 230, y: toY(netEndFt + 120) };
+      const pNet2 = { x: x0 + 230, y: toY(netEndFt) };
+
+      ctx.strokeStyle = p.accent; ctx.lineWidth = 2.6;
+      ctx.beginPath(); ctx.moveTo(x0, gndY); ctx.lineTo(pScr.x, pScr.y); ctx.lineTo(pSeg2.x, pSeg2.y); ctx.stroke();
+      ctx.fillStyle = p.accent; ctx.font = 'bold 11px "Inter", sans-serif';
+      ctx.fillText(`Gross Seg 2 (${r.gross.toFixed(1)}%)`, pSeg2.x - 105, pSeg2.y - 10);
+
+      // Net Path (lower by deduction)
+      ctx.strokeStyle = p.warn; ctx.setLineDash([5, 4]); ctx.lineWidth = 2.6;
+      ctx.beginPath(); ctx.moveTo(pScr.x, pScr.y); ctx.lineTo(pNet2.x, pNet2.y); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = p.warn;
+      ctx.fillText(`Net Path (−${r.ded.toFixed(1)}% = ${r.net.toFixed(1)}%)`, pNet2.x - 95, pNet2.y + 16);
+
+      // Obstacle
+      const obsX = x0 + 225, obsY = toY(m3.obs);
+      ctx.fillStyle = okClear ? p.muted : p.bad;
+      ctx.fillRect(obsX - 8, obsY, 16, gndY - obsY);
+      ctx.fillText(`Obs ${m3.obs} ft`, obsX - 24, gndY + 14);
+
+      // Right: Field vs Climb TOM Trade-off bars
+      const bx = w * 0.74;
+      ctx.fillStyle = p.ink; ctx.font = 'bold 11.5px "Inter", sans-serif';
+      ctx.fillText('TOM Limit Trade-off', bx, 30);
+      const drawTom = (x, val, col, lbl) => {
+        const bh = ((val - 60) / 20) * (h * 0.52);
+        ctx.fillStyle = col;
+        ctx.fillRect(x, h * 0.76 - bh, 38, bh);
+        ctx.fillStyle = p.ink; ctx.font = 'bold 10.5px "Inter", sans-serif';
+        ctx.fillText(`${val}t`, x + 5, h * 0.76 - bh - 6);
+        ctx.fillStyle = p.muted;
+        ctx.fillText(lbl, x + 2, h * 0.84);
+      };
+      drawTom(bx + 10, fieldTom, p.accent, 'Field');
+      drawTom(bx + 68, climbTom, p.ok, 'Climb');
+    }
+
+    function initM3() {
+      const obs = document.getElementById('m3Obs');
+      obs.addEventListener('input', () => { m3.obs = Number(obs.value); updateM3(); });
+      document.querySelectorAll('[data-m3-eng]').forEach(b => b.addEventListener('click', () => {
+        m3.eng = Number(b.dataset.m3Eng);
+        document.querySelectorAll('[data-m3-eng]').forEach(x => x.classList.toggle('active', x === b));
+        updateM3();
+      }));
+      document.querySelectorAll('[data-m3-flap]').forEach(b => b.addEventListener('click', () => {
+        m3.flap = b.dataset.m3Flap;
+        document.querySelectorAll('[data-m3-flap]').forEach(x => x.classList.toggle('active', x === b));
+        updateM3();
+      }));
+      document.getElementById('m3Reset').addEventListener('click', () => {
+        m3.eng = 2; m3.flap = 'low'; m3.obs = 200; obs.value = 200;
+        document.querySelectorAll('[data-m3-eng]').forEach(x => x.classList.toggle('active', Number(x.dataset.m3Eng) === 2));
+        document.querySelectorAll('[data-m3-flap]').forEach(x => x.classList.toggle('active', x.dataset.m3Flap === 'low'));
+        updateM3();
+      });
+      updateM3();
+    }
+
+    /* =========================================================================
+       MODULE 4: FLEX vs DERATE & CONTAMINATED RUNWAY
+       ========================================================================= */
+    const m4 = { mode: 'flex', tflex: 45, rwy: 'dry' };
+
+    function updateM4() {
+      const prohibited = m4.rwy === 'contam' && m4.mode !== 'full';
+      const thrPct = m4.mode === 'full' ? 100 : (m4.mode === 'derate' ? 80 : Math.round(100 - Math.max(0, m4.tflex - 30) * 0.8));
+      const vmcg = m4.mode === 'derate' ? 102 : 112;
+
+      document.getElementById('m4ModeVal').textContent = m4.mode === 'full' ? 'Full TOGA' : (m4.mode === 'flex' ? 'Assumed Temp (Flex)' : 'Fixed Derate (-20%)');
+      document.getElementById('m4TflexVal').textContent = `${m4.tflex} °C`;
+      document.getElementById('m4RwyVal').textContent = m4.rwy === 'dry' ? 'Dry' : (m4.rwy === 'wet' ? 'Wet' : 'Contaminated');
+
+      document.getElementById('g4Legal').textContent = prohibited ? 'PROHIBITED!' : 'LEGAL';
+      document.getElementById('g4StatBox').className = `efb-gauge ${prohibited ? 'bad' : 'ok'}`;
+      document.getElementById('g4ModeSub').textContent = m4.mode === 'full' ? 'Full TOGA (100%)' : (m4.mode === 'flex' ? `Flex ${m4.tflex}°C` : 'Derate (-20%)');
+      document.getElementById('g4Thr').textContent = `${thrPct}%`;
+      document.getElementById('g4EgtSub').textContent = thrPct < 100 ? 'Lower Engine EGT' : 'Max EGT';
+      document.getElementById('g4Vmcg').textContent = `${vmcg} kt`;
+      document.getElementById('g4TogaSub').innerHTML = m4.mode === 'derate' ? `No TOGA below ${im('V<sub>MC</sub>')}!` : 'TOGA Always OK';
+      document.getElementById('g4Rwy').textContent = m4.rwy === 'dry' ? 'Dry' : (m4.rwy === 'wet' ? 'Wet' : 'Contam');
+
+      setBanner(document.getElementById('m4Banner'), prohibited ? 'bad' : 'ok',
+        prohibited
+          ? `<strong>PROHIBITED BY REGULATION!</strong> ห้ามใช้ ${m4.mode === 'flex' ? 'Assumed Temp (Flex)' : 'Fixed Derate'} บนทางวิ่ง Contaminated เด็ดขาด — ต้องเปลี่ยนเป็น Full TOGA เท่านั้น!`
+          : (m4.mode === 'derate' ? `Fixed Derate ลดพิกัดกำลังถาวร (${im('V<sub>MCG</sub>')} ลดเหลือ 102 kt เหมาะกับทางวิ่งลื่น/สั้น) แต่ห้ามดัน TOGA เกินค่า Derate หากความเร็วต่ำกว่า ${im('V<sub>MC</sub>')}!` : `Flex ${m4.tflex}°C: ลดแรงขับเป็น ${thrPct}% ถนอมเครื่องยนต์ แต่คงค่า ${im('V<sub>MCG</sub>')} (112 kt) ไว้และดัน TOGA เต็มกำลังได้ทุกเมื่อ!`));
+
+      if (m4.mode === 'flex' && m4.tflex >= 45) m4VisitedFlexHi = true;
+      if (m4.mode === 'derate') m4VisitedDerate = true;
+      if (m4VisitedFlexHi && m4VisitedDerate) lab.completeMission(4, 'm4_flex_vs_derate');
+      if (prohibited) lab.completeMission(4, 'm4_contam_ban');
+
+      syncAllRangeTracks();
+      lastArgs.m4 = [prohibited, thrPct, vmcg];
+      drawM4(...lastArgs.m4);
+    }
+
+    function drawM4(prohibited, thrPct, vmcg) {
+      if (prohibited === undefined && lastArgs.m4) [prohibited, thrPct, vmcg] = lastArgs.m4;
+      if (prohibited === undefined) return;
+      const c = document.getElementById('c4Flex');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      const padL = 56, padR = 26, padT = 34, padB = 36;
+      const gw = w - padL - padR, gh = h - padT - padB;
+      const xT = (t) => padL + (t / 65) * gw;
+      const yP = (pct) => padT + gh - ((pct - 60) / 50) * gh;
+
+      // Full Thrust flat-rated curve (100% up to 30°C, then drops)
+      ctx.strokeStyle = p.accent; ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(xT(0), yP(100));
+      ctx.lineTo(xT(30), yP(100));
+      ctx.lineTo(xT(60), yP(76));
+      ctx.stroke();
+
+      // Fixed Derate curve (80% flat-rated)
+      ctx.strokeStyle = p.warn; ctx.setLineDash([5, 4]); ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.moveTo(xT(0), yP(80));
+      ctx.lineTo(xT(42), yP(80));
+      ctx.lineTo(xT(60), yP(70));
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Operating point
+      const opX = m4.mode === 'flex' ? xT(m4.tflex) : xT(15);
+      const opY = yP(thrPct);
+      ctx.fillStyle = prohibited ? p.bad : p.ok;
+      ctx.beginPath(); ctx.arc(opX, opY, 7, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = p.ink; ctx.font = 'bold 11.5px "Inter", sans-serif';
+      drawSubLabel(ctx, [`Active: ${thrPct}% (`, { b: 'V', s: 'MCG' }, ` ${vmcg} kt)`], Math.min(w - 220, opX + 10), opY - 10, p.ink, 'bold 11.5px "Inter", sans-serif');
+
+      ctx.fillStyle = p.accent; ctx.fillText('Full TOGA Flat-Rate (Tref 30°C)', padL + 8, yP(100) - 8);
+      ctx.fillStyle = p.warn; ctx.fillText('Fixed Derate Rating (-20%)', padL + 8, yP(80) + 16);
+
+      if (prohibited) {
+        ctx.fillStyle = 'rgba(244,63,94,0.22)';
+        ctx.fillRect(padL, padT, gw, gh);
+        ctx.fillStyle = p.bad; ctx.font = 'bold 18px "Inter", sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText('REDUCED THRUST PROHIBITED ON CONTAMINATED RUNWAY!', padL + gw / 2, padT + gh / 2);
+        ctx.textAlign = 'left';
+      }
+    }
+
+    function initM4() {
+      const tf = document.getElementById('m4Tflex');
+      tf.addEventListener('input', () => { m4.tflex = Number(tf.value); updateM4(); });
+      document.querySelectorAll('[data-m4-mode]').forEach(b => b.addEventListener('click', () => {
+        m4.mode = b.dataset.m4Mode;
+        document.querySelectorAll('[data-m4-mode]').forEach(x => x.classList.toggle('active', x === b));
+        updateM4();
+      }));
+      document.querySelectorAll('[data-m4-rwy]').forEach(b => b.addEventListener('click', () => {
+        m4.rwy = b.dataset.m4Rwy;
+        document.querySelectorAll('[data-m4-rwy]').forEach(x => x.classList.toggle('active', x === b));
+        updateM4();
+      }));
+      document.getElementById('m4Reset').addEventListener('click', () => {
+        m4.mode = 'flex'; m4.tflex = 45; m4.rwy = 'dry'; tf.value = 45;
+        document.querySelectorAll('[data-m4-mode]').forEach(x => x.classList.toggle('active', x.dataset.m4Mode === 'flex'));
+        document.querySelectorAll('[data-m4-rwy]').forEach(x => x.classList.toggle('active', x.dataset.m4Rwy === 'dry'));
+        updateM4();
+      });
+      updateM4();
+    }
+
+    /* =========================================================================
+       MODULE 5: CLIMB PHYSICS VX / VY & WIND
+       ========================================================================= */
+    const m5 = { type: 'jet', alt: 10000, wind: 0 };
+
+    function updateM5() {
+      const absCeil = m5.type === 'jet' ? 42000 : 24000;
+      const altRatio = Math.min(1, m5.alt / absCeil);
+      const vxBase = m5.type === 'jet' ? 195 : 85;
+      const vyBase = m5.type === 'jet' ? 275 : 115;
+      const convSpd = m5.type === 'jet' ? 235 : 98;
+      const vx = Math.round(vxBase + (convSpd - vxBase) * altRatio);
+      const vy = Math.round(vyBase - (vyBase - convSpd) * altRatio);
+      const maxRoc = Math.max(0, Math.round((m5.type === 'jet' ? 3600 : 1200) * (1 - altRatio)));
+      const tasKt = Math.round(vy * (1 + (m5.alt / 1000) * 0.017));
+      const gsKt = Math.max(40, tasKt - m5.wind);
+      const airGrad = (maxRoc / (tasKt * 101.27)) * 100;
+      const gndGrad = (maxRoc / (gsKt * 101.27)) * 100;
+      const svcFpm = m5.type === 'jet' ? 500 : 100;
+
+      document.getElementById('m5TypeVal').textContent = m5.type === 'jet' ? 'Turbojet' : 'Piston / Prop';
+      document.getElementById('m5AltVal').textContent = `${m5.alt.toLocaleString()} ft`;
+      document.getElementById('m5WindVal').textContent = m5.wind === 0 ? '0 kt' : (m5.wind > 0 ? `+${m5.wind} kt HW` : `${m5.wind} kt TW`);
+
+      document.getElementById('live5VxVy').innerHTML = `${im('V<sub>X</sub>')} <strong>${vx} kt</strong> • ${im('V<sub>Y</sub>')} <strong>${vy} kt</strong>`;
+      document.getElementById('live5Roc').innerHTML = `Max ROC: <strong>${maxRoc.toLocaleString()} fpm</strong>`;
+      document.getElementById('live5Grad').innerHTML = `Ground Grad: <strong>${gndGrad.toFixed(1)}%</strong>`;
+
+      document.getElementById('g5Spds').textContent = `${vx} / ${vy} kt`;
+      document.getElementById('g5SpreadSub').textContent = `Spread ${Math.abs(vy - vx)} kt`;
+      document.getElementById('g5Roc').textContent = `${maxRoc.toLocaleString()} fpm`;
+      document.getElementById('g5CeilSub').textContent = maxRoc === 0 ? 'Absolute Ceiling!' : (maxRoc <= svcFpm ? 'At/Above Service Ceil' : 'Below Ceiling');
+      document.getElementById('g5RocBox').className = `efb-gauge ${maxRoc <= svcFpm ? 'warn' : 'ok'}`;
+      document.getElementById('g5Ggrad').textContent = `${gndGrad.toFixed(1)}%`;
+      document.getElementById('g5WindSub').textContent = m5.wind === 0 ? 'Wind 0 kt' : `Wind ${m5.wind > 0 ? '+' : ''}${m5.wind} kt`;
+      document.getElementById('g5Agrad').textContent = `${airGrad.toFixed(1)}%`;
+
+      setBanner(document.getElementById('m5Banner'), maxRoc <= svcFpm ? 'warn' : 'info',
+        m5.wind >= 20
+          ? `Headwind +${m5.wind} kt: ทำให้ Ground Climb Gradient เพิ่มเป็น <strong>${gndGrad.toFixed(1)}%</strong> เทียบกับ Air Gradient ${airGrad.toFixed(1)}% โดย ROC ยังเท่าเดิม (${maxRoc.toLocaleString()} fpm)!`
+          : `V_X = ${vx} kt, V_Y = ${vy} kt (ห่างกัน ${Math.abs(vy - vx)} kt) • Max ROC = ${maxRoc.toLocaleString()} fpm`);
+
+      if (m5.alt >= 36000) lab.completeMission(5, 'm5_vx_vy_ceiling');
+      if (m5.wind >= 25) lab.completeMission(5, 'm5_wind_climb');
+
+      syncAllRangeTracks();
+      lastArgs.m5 = [vx, vy, maxRoc, gndGrad, airGrad];
+      drawM5(...lastArgs.m5);
+    }
+
+    function drawM5(vx, vy, maxRoc, gndGrad, airGrad) {
+      if (vx === undefined && lastArgs.m5) [vx, vy, maxRoc, gndGrad, airGrad] = lastArgs.m5;
+      if (vx === undefined) return;
+      const c = document.getElementById('c5Climb');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      // Left: Ceiling convergence graph
+      const gx0 = 48, gw = w * 0.48, gyTop = 28, gyBot = h - 34;
+      const yA = (a) => gyBot - (a / 44000) * (gyBot - gyTop);
+      const xS = (s) => gx0 + ((s - 70) / 230) * gw;
+
+      ctx.strokeStyle = p.grid; ctx.lineWidth = 1;
+      ctx.strokeRect(gx0, gyTop, gw, gyBot - gyTop);
+
+      const absCeil = m5.type === 'jet' ? 42000 : 24000;
+      const vx0 = m5.type === 'jet' ? 195 : 85;
+      const vy0 = m5.type === 'jet' ? 275 : 115;
+      const vc = m5.type === 'jet' ? 235 : 98;
+
+      ctx.strokeStyle = p.accent; ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(xS(vx0), yA(0)); ctx.lineTo(xS(vc), yA(absCeil)); ctx.stroke();
+      ctx.strokeStyle = p.ok;
+      ctx.beginPath(); ctx.moveTo(xS(vy0), yA(0)); ctx.lineTo(xS(vc), yA(absCeil)); ctx.stroke();
+
+      ctx.fillStyle = p.warn;
+      ctx.beginPath(); ctx.arc(xS(vx), yA(m5.alt), 5.5, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(xS(vy), yA(m5.alt), 5.5, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = p.accent; ctx.font = 'bold 11px "Inter", sans-serif';
+      drawSubLabel(ctx, [{ b: 'V', s: 'X' }, ` (${vx})`], xS(vx) - 46, yA(m5.alt) - 8, p.accent, 'bold 11px "Inter", sans-serif');
+      ctx.fillStyle = p.ok;
+      drawSubLabel(ctx, [{ b: 'V', s: 'Y' }, ` (${vy})`], xS(vy) + 8, yA(m5.alt) - 8, p.ok, 'bold 11px "Inter", sans-serif');
+
+      // Right: Ground vs Air Climb Angle
+      const ox = w * 0.64, oy = h * 0.78;
+      ctx.strokeStyle = p.ink; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(ox - 10, oy); ctx.lineTo(w - 20, oy); ctx.stroke();
+      const len = 110;
+      const airAng = Math.min(0.45, airGrad * 0.02);
+      const gndAng = Math.min(0.65, gndGrad * 0.02);
+      drawArrow(ctx, ox, oy, ox + Math.cos(airAng) * len, oy - Math.sin(airAng) * len, p.muted, 2.2);
+      drawArrow(ctx, ox, oy, ox + Math.cos(gndAng) * len, oy - Math.sin(gndAng) * len, p.ok, 3);
+      ctx.fillStyle = p.ok;
+      ctx.fillText(`Ground Grad: ${gndGrad.toFixed(1)}%`, ox + 10, oy - 75);
+      ctx.fillStyle = p.muted;
+      ctx.fillText(`Air Grad: ${airGrad.toFixed(1)}%`, ox + 10, oy - 95);
+    }
+
+    function initM5() {
+      const alt = document.getElementById('m5Alt'), wind = document.getElementById('m5Wind');
+      alt.addEventListener('input', () => { m5.alt = Number(alt.value); updateM5(); });
+      wind.addEventListener('input', () => { m5.wind = Number(wind.value); updateM5(); });
+      document.querySelectorAll('[data-m5-type]').forEach(b => b.addEventListener('click', () => {
+        m5.type = b.dataset.m5Type;
+        document.querySelectorAll('[data-m5-type]').forEach(x => x.classList.toggle('active', x === b));
+        updateM5();
+      }));
+      document.getElementById('m5Reset').addEventListener('click', () => {
+        m5.type = 'jet'; m5.alt = 10000; m5.wind = 0; alt.value = 10000; wind.value = 0;
+        document.querySelectorAll('[data-m5-type]').forEach(x => x.classList.toggle('active', x.dataset.m5Type === 'jet'));
+        updateM5();
+      });
+      updateM5();
+    }
+
+    /* =========================================================================
+       MODULE 6: CRUISE SR, CG, COST INDEX & 1.3G STEP CLIMB
+       ========================================================================= */
+    const m6 = { tab: 'sr', fl: 350, ci: 25, cg: 'fwd', wind: 0, mass: 68, stepFl: 370 };
+
+    function updateM6() {
+      const optFl = 370;
+      const altFactor = 1 - Math.abs(m6.fl - optFl) * 0.0022;
+      const cgBonus = m6.cg === 'aft' ? 1.035 : 1.0;
+      const windFactor = (450 - m6.wind) / 450;
+      const sr = 0.145 * altFactor * cgBonus * windFactor;
+      const targetMach = 0.74 + (m6.ci / 100) * 0.08;
+
+      const ceil13 = Math.round(455 - m6.mass * 1.05); // e.g. 68t -> 384 (FL385), 76t -> 375
+      const stepClear = m6.stepFl <= ceil13;
+      const marginG = (1.3 + (ceil13 - m6.stepFl) * 0.015).toFixed(2);
+
+      document.getElementById('m6FlVal').textContent = `FL${m6.fl}`;
+      document.getElementById('m6CiVal').textContent = `CI ${m6.ci}`;
+      document.getElementById('m6CgVal').textContent = m6.cg === 'fwd' ? 'Forward CG' : 'Aft CG (Drag↓)';
+      document.getElementById('m6WindVal').textContent = m6.wind === 0 ? '0 kt' : (m6.wind > 0 ? `+${m6.wind} kt HW` : `${m6.wind} kt TW`);
+      document.getElementById('m6MassVal').textContent = `${m6.mass} tonnes`;
+      document.getElementById('m6StepFlVal').textContent = `FL${m6.stepFl}`;
+
+      document.getElementById('live6Sr').innerHTML = `SR: <strong>${sr.toFixed(3)} NM/kg</strong>`;
+      document.getElementById('live6Ci').textContent = `CI = ${m6.ci} • ${m6.ci === 0 ? 'MRC (Min Fuel)' : 'ECON Cruise'}`;
+      document.getElementById('live6Cg').innerHTML = `CG: <strong>${m6.cg === 'fwd' ? 'Forward' : 'Aft (-3.5% Drag!)'}</strong>`;
+      document.getElementById('live6Step').innerHTML = `1.3g Ceiling: <strong>FL${ceil13}</strong>`;
+
+      document.getElementById('g6Sr').textContent = `${sr.toFixed(3)} NM/kg`;
+      document.getElementById('g6ModeSub').textContent = m6.ci === 0 ? 'MRC Mode' : `ECON CI ${m6.ci}`;
+      document.getElementById('g6Fl').textContent = `FL${m6.fl}`;
+      document.getElementById('g6WindSub').textContent = `Wind ${m6.wind > 0 ? '+' : ''}${m6.wind} kt`;
+      document.getElementById('g6Cg').textContent = m6.cg === 'aft' ? '-3.5% Drag' : 'Baseline';
+      document.getElementById('g6Mach').textContent = `M ${targetMach.toFixed(2)}`;
+
+      document.getElementById('g6StepStat').textContent = stepClear ? 'CLEARED' : '1.3g LIMIT!';
+      document.getElementById('g6StepBox').className = `efb-gauge ${stepClear ? 'ok' : 'bad'}`;
+      document.getElementById('g6MarginSub').textContent = `${marginG}g Buffet Margin`;
+      document.getElementById('g6Ceil13').textContent = `FL${ceil13}`;
+      document.getElementById('g6MassSub').textContent = `Mass ${m6.mass} t`;
+      document.getElementById('g6TargetFl').textContent = `FL${m6.stepFl}`;
+
+      setBanner(document.getElementById('m6Banner'), m6.cg === 'aft' ? 'ok' : 'info',
+        m6.cg === 'aft'
+          ? `Aft CG ลด Induced Drag ลง ~3.5% → Specific Range เพิ่มเป็น <strong>${sr.toFixed(3)} NM/kg</strong>!`
+          : `ในเครื่อง Jet ต่ำกว่า Optimum FL (FL370) การไต่สูงขึ้นช่วยเพิ่ม Specific Range!`);
+      setBanner(document.getElementById('m6StepBanner'), stepClear ? 'ok' : 'bad',
+        stepClear
+          ? `ที่ Mass ${m6.mass} t เพดาน 1.3g Buffet Ceiling = FL${ceil13} → บินที่ FL${m6.stepFl} ได้อย่างปลอดภัย (Margin ${marginG}g)!`
+          : `<strong>เกิน 1.3g Buffet Altitude (FL${ceil13})!</strong> น้ำหนัก ${m6.mass} t สูงเกินไปสำหรับ FL${m6.stepFl} — ต้องรอใช้น้ำมันเบาลงก่อนทำ Step Climb!`);
+
+      if (m6.tab === 'sr' && m6.cg === 'aft' && m6.fl >= 350) lab.completeMission(6, 'm6_cg_sr');
+      if (m6.tab === 'step' && m6.mass >= 74 && m6.stepFl >= 390 && !stepClear) lab.completeMission(6, 'm6_step_13g');
+
+      syncAllRangeTracks();
+      lastArgs.m6 = [sr, targetMach, ceil13, stepClear];
+      drawM6(...lastArgs.m6);
+    }
+
+    function drawM6(sr, targetMach, ceil13, stepClear) {
+      if (sr === undefined && lastArgs.m6) [sr, targetMach, ceil13, stepClear] = lastArgs.m6;
+      if (sr === undefined) return;
+      const c = document.getElementById('c6Cruise');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      if (m6.tab === 'sr') {
+        const padL = 52, padR = 24, padT = 28, padB = 34;
+        const gw = w - padL - padR, gh = h - padT - padB;
+        const xM = (m) => padL + ((m - 0.68) / 0.18) * gw;
+        const yS = (s) => padT + gh - (s / 0.18) * gh;
+
+        ctx.strokeStyle = p.grid; ctx.strokeRect(padL, padT, gw, gh);
+        // Specific range bell curve
+        ctx.strokeStyle = p.accent; ctx.lineWidth = 3;
+        ctx.beginPath();
+        for (let m = 0.69; m <= 0.85; m += 0.005) {
+          const val = sr * (1 - Math.pow((m - 0.76) / 0.14, 2) * 0.45);
+          if (m === 0.69) ctx.moveTo(xM(m), yS(val)); else ctx.lineTo(xM(m), yS(val));
+        }
+        ctx.stroke();
+
+        const curVal = sr * (1 - Math.pow((targetMach - 0.76) / 0.14, 2) * 0.45);
+        ctx.fillStyle = p.ok; ctx.beginPath(); ctx.arc(xM(targetMach), yS(curVal), 6.5, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = p.ink; ctx.font = 'bold 11.5px "Inter", sans-serif';
+        ctx.fillText(`MRC Peak (M 0.76)`, xM(0.76) - 44, yS(sr) - 10);
+        ctx.fillStyle = p.ok;
+        ctx.fillText(`Active M ${targetMach.toFixed(2)}`, xM(targetMach) + 8, yS(curVal));
+      } else {
+        // Tab B: Coffin Corner & 1.3g Ceiling
+        const padL = 54, padR = 24, padT = 28, padB = 34;
+        const gw = w - padL - padR, gh = h - padT - padB;
+        const yF = (fl) => padT + gh - ((fl - 280) / 170) * gh;
+
+        // 1.3g limit horizontal bar
+        const y13 = yF(ceil13);
+        ctx.fillStyle = 'rgba(244,63,94,0.16)';
+        ctx.fillRect(padL, padT, gw, Math.max(0, y13 - padT));
+        ctx.strokeStyle = p.bad; ctx.setLineDash([5, 4]); ctx.lineWidth = 2.4;
+        ctx.beginPath(); ctx.moveTo(padL, y13); ctx.lineTo(padL + gw, y13); ctx.stroke();
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = p.bad; ctx.font = 'bold 11.5px "Inter", sans-serif';
+        ctx.fillText(`1.3g Buffet Ceiling = FL${ceil13} (Mass ${m6.mass} t)`, padL + 12, y13 - 8);
+
+        // Aircraft position at stepFl
+        const yReq = yF(m6.stepFl);
+        ctx.fillStyle = stepClear ? p.ok : p.bad;
+        ctx.beginPath(); ctx.arc(padL + gw * 0.5, yReq, 7, 0, Math.PI * 2); ctx.fill();
+        ctx.fillText(`Requested FL${m6.stepFl}`, padL + gw * 0.5 + 12, yReq + 4);
+      }
+    }
+
+    function initM6() {
+      const fl = document.getElementById('m6Fl'), ci = document.getElementById('m6Ci'), wind = document.getElementById('m6Wind');
+      const mass = document.getElementById('m6Mass'), sfl = document.getElementById('m6StepFl');
+      fl.addEventListener('input', () => { m6.fl = Number(fl.value); updateM6(); });
+      ci.addEventListener('input', () => { m6.ci = Number(ci.value); updateM6(); });
+      wind.addEventListener('input', () => { m6.wind = Number(wind.value); updateM6(); });
+      mass.addEventListener('input', () => { m6.mass = Number(mass.value); updateM6(); });
+      sfl.addEventListener('input', () => { m6.stepFl = Number(sfl.value); updateM6(); });
+
+      const setTab = (t) => {
+        m6.tab = t;
+        document.getElementById('btnM6TabSr').classList.toggle('active', t === 'sr');
+        document.getElementById('btnM6TabStep').classList.toggle('active', t === 'step');
+        document.getElementById('m6PanelSr').style.display = t === 'sr' ? 'grid' : 'none';
+        document.getElementById('m6PanelStep').style.display = t === 'step' ? 'grid' : 'none';
+        document.getElementById('m6StripSr').style.display = t === 'sr' ? 'grid' : 'none';
+        document.getElementById('m6StripStep').style.display = t === 'step' ? 'grid' : 'none';
+        document.getElementById('m6CanvasLbl').textContent = t === 'sr' ? 'Specific Range (NM/kg) vs TAS • MRC, LRC (99%) & Headwind Shift' : '1.3g Buffet Altitude & Step Climb Margin Envelope';
+        updateM6();
+      };
+      document.getElementById('btnM6TabSr').addEventListener('click', () => setTab('sr'));
+      document.getElementById('btnM6TabStep').addEventListener('click', () => setTab('step'));
+
+      document.querySelectorAll('[data-m6-cg]').forEach(b => b.addEventListener('click', () => {
+        m6.cg = b.dataset.m6Cg;
+        document.querySelectorAll('[data-m6-cg]').forEach(x => x.classList.toggle('active', x === b));
+        updateM6();
+      }));
+
+      document.getElementById('m6Reset').addEventListener('click', () => {
+        m6.fl = 350; m6.ci = 25; m6.cg = 'fwd'; m6.wind = 0; m6.mass = 68; m6.stepFl = 370;
+        fl.value = 350; ci.value = 25; wind.value = 0; mass.value = 68; sfl.value = 370;
+        document.querySelectorAll('[data-m6-cg]').forEach(x => x.classList.toggle('active', x.dataset.m6Cg === 'fwd'));
+        setTab('sr');
+      });
+      updateM6();
+    }
+
+    /* =========================================================================
+       MODULE 7: OEI DRIFT-DOWN & CONSTANT-MACH GLIDE
+       ========================================================================= */
+    const m7 = { tab: 'drift', eng: 2, mass: 65, terr: 16000, glide: 'mach', descFl: 240 };
+
+    function updateM7() {
+      const ded = m7.eng === 2 ? 1.1 : 1.6;
+      const lvlOff = Math.round(28000 - (m7.mass - 55) * 420 - (m7.eng === 2 ? 0 : 1200));
+      const netAboveRidge = lvlOff + 1600 - (ded * 1000);
+      const clrFt = Math.round(netAboveRidge - m7.terr);
+      const okClr = clrFt >= 2000;
+
+      // Glide physics
+      const pRatio = Math.exp(-(m7.descFl * 100) / 26000);
+      const iasKt = m7.glide === 'mach' ? Math.round(255 * (1 + (360 - m7.descFl) * 0.0022)) : 260;
+      const cl = Number((0.46 * Math.pow(255 / iasKt, 2)).toFixed(2));
+      const aoa = Number((cl * 7.5).toFixed(1));
+
+      document.getElementById('m7EngVal').textContent = `${m7.eng}-Engine (−${ded.toFixed(1)}%)`;
+      document.getElementById('m7MassVal').textContent = `${m7.mass} tonnes`;
+      document.getElementById('m7TerrVal').textContent = `${m7.terr.toLocaleString()} ft`;
+      document.getElementById('m7GlideVal').textContent = m7.glide === 'mach' ? 'Constant Mach 0.78' : 'Constant IAS (V_MD)';
+      document.getElementById('m7DescFlVal').textContent = `FL${m7.descFl}`;
+
+      document.getElementById('live7Clear').innerHTML = `Terrain Clearance: <strong>${clrFt >= 0 ? '+' : ''}${clrFt.toLocaleString()} ft</strong>`;
+      document.getElementById('live7Cl').innerHTML = m7.glide === 'mach' ? `IAS ${iasKt} kt • ${im('C<sub>L</sub>')} = ${cl} (↓)` : `IAS 260 kt • ${im('C<sub>L</sub>')} = ${cl} (Const)`;
+
+      document.getElementById('g7Clr').textContent = `${clrFt >= 0 ? '+' : ''}${clrFt.toLocaleString()} ft`;
+      document.getElementById('g7ClrBox').className = `efb-gauge ${okClr ? 'ok' : 'bad'}`;
+      document.getElementById('g7Lvl').textContent = `${lvlOff.toLocaleString()} ft`;
+      document.getElementById('g7MassSub').textContent = `Mass ${m7.mass} t`;
+      document.getElementById('g7Ded').textContent = `-${ded.toFixed(1)}%`;
+      document.getElementById('g7EngSub').textContent = `${m7.eng}-Engine En-Route`;
+      document.getElementById('g7Ridge').textContent = `${m7.terr.toLocaleString()} ft`;
+
+      document.getElementById('g7Ias').textContent = `${iasKt} kt`;
+      document.getElementById('g7ModeSub').textContent = m7.glide === 'mach' ? 'Const Mach 0.78' : 'Const IAS 260 kt';
+      document.getElementById('g7Cl').textContent = `${cl.toFixed(2)}`;
+      document.getElementById('g7ClTrend').textContent = m7.glide === 'mach' ? 'Decreases as IAS↑!' : 'Constant';
+      document.getElementById('g7Fl').textContent = `FL${m7.descFl}`;
+      document.getElementById('g7Aoa').textContent = `${aoa.toFixed(1)}°`;
+
+      setBanner(document.getElementById('m7Banner'), okClr ? 'ok' : 'bad',
+        okClr
+          ? `Net Drift-Down ผ่านยอดเขาสูงกว่า <strong>+${clrFt.toLocaleString()} ft</strong> (ผ่านเกณฑ์ ≥ 2,000 ft)!`
+          : `<strong>TERRAIN CONFLICT!</strong> ระยะพ้นเหลือเพียง ${clrFt.toLocaleString()} ft (ต่ำกว่าเกณฑ์ขั้นต่ำ 2,000 ft) — ลด Mass หรือหลีกเลี่ยงแนวเขา!`);
+      setBanner(document.getElementById('m7GlideBanner'), 'info',
+        m7.glide === 'mach'
+          ? `Constant Mach 0.78 ลงมาที่ FL${m7.descFl}: ความดันอากาศเพิ่ม → <strong>IAS เพิ่มเป็น ${iasKt} kt → ค่า ${im('C<sub>L</sub>')} ลดเหลือ ${cl.toFixed(2)}</strong>!`
+          : `Constant IAS 260 kt: ค่าความดันไดนามิกคงที่ → C_L และมุมปะทะ AoA มีค่าคงที่ตลอดการร่อน!`);
+
+      if (m7.tab === 'drift' && m7.terr >= 19000) lab.completeMission(7, 'm7_drift_terrain');
+      if (m7.tab === 'glide' && m7.glide === 'mach' && m7.descFl <= 180) lab.completeMission(7, 'm7_mach_glide');
+
+      syncAllRangeTracks();
+      lastArgs.m7 = [lvlOff, netAboveRidge, okClr, iasKt, cl];
+      drawM7(...lastArgs.m7);
+    }
+
+    function drawM7(lvlOff, netAboveRidge, okClr, iasKt, cl) {
+      if (lvlOff === undefined && lastArgs.m7) [lvlOff, netAboveRidge, okClr, iasKt, cl] = lastArgs.m7;
+      if (lvlOff === undefined) return;
+      const c = document.getElementById('c7Drift');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      if (m7.tab === 'drift') {
+        const gndY = h * 0.88;
+        const toY = (ft) => gndY - (ft / 36000) * (gndY - 24);
+
+        // Ridge peak
+        const px = w * 0.54, py = toY(m7.terr);
+        ctx.fillStyle = okClr ? 'rgba(148,163,184,0.3)' : 'rgba(244,63,94,0.3)';
+        ctx.beginPath(); ctx.moveTo(px - 80, gndY); ctx.lineTo(px, py); ctx.lineTo(px + 80, gndY); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = p.ink; ctx.font = 'bold 11px "Inter", sans-serif';
+        ctx.fillText(`Ridge ${m7.terr.toLocaleString()} ft`, px - 36, py + 18);
+
+        // Gross Drift-down
+        ctx.strokeStyle = p.accent; ctx.lineWidth = 2.6;
+        ctx.beginPath(); ctx.moveTo(28, toY(35000)); ctx.quadraticCurveTo(px * 0.65, toY(lvlOff + 3800), w - 30, toY(lvlOff + 1800)); ctx.stroke();
+
+        // Net Drift-down
+        ctx.strokeStyle = okClr ? p.ok : p.bad; ctx.setLineDash([5, 4]); ctx.lineWidth = 2.6;
+        ctx.beginPath(); ctx.moveTo(28, toY(35000)); ctx.quadraticCurveTo(px * 0.65, toY(netAboveRidge + 1800), w - 30, toY(netAboveRidge - 600)); ctx.stroke();
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = p.accent; ctx.fillText('Gross OEI Path', 44, toY(33500));
+        ctx.fillStyle = okClr ? p.ok : p.bad;
+        ctx.fillText('Net Path (Req ≥ 2,000 ft Clear)', px - 20, toY(netAboveRidge) - 10);
+      } else {
+        // Tab B: Glide IAS & CL bars
+        const bx1 = w * 0.28, bx2 = w * 0.64;
+        const barH = h * 0.56, base = h * 0.78;
+        const iasFill = ((iasKt - 200) / 220) * barH;
+        const clFill = (cl / 0.55) * barH;
+
+        ctx.fillStyle = p.accent; ctx.fillRect(bx1 - 24, base - iasFill, 48, iasFill);
+        ctx.fillStyle = p.warn; ctx.fillRect(bx2 - 24, base - clFill, 48, clFill);
+
+        ctx.fillStyle = p.ink; ctx.font = 'bold 12px "Inter", sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText(`IAS: ${iasKt} kt`, bx1, base - iasFill - 10);
+        drawSubLabel(ctx, [{ b: 'C', s: 'L' }, `: ${cl.toFixed(2)}`], bx2 - 18, base - clFill - 10, p.ink, 'bold 12px "Inter", sans-serif');
+        ctx.fillStyle = p.muted;
+        ctx.fillText(`At FL${m7.descFl} (${m7.glide === 'mach' ? 'Const Mach 0.78' : 'Const IAS'})`, w * 0.5, base + 24);
+        ctx.textAlign = 'left';
+      }
+    }
+
+    function initM7() {
+      const mass = document.getElementById('m7Mass'), terr = document.getElementById('m7Terr'), fl = document.getElementById('m7DescFl');
+      mass.addEventListener('input', () => { m7.mass = Number(mass.value); updateM7(); });
+      terr.addEventListener('input', () => { m7.terr = Number(terr.value); updateM7(); });
+      fl.addEventListener('input', () => { m7.descFl = Number(fl.value); updateM7(); });
+
+      const setTab = (t) => {
+        m7.tab = t;
+        document.getElementById('btnM7TabDrift').classList.toggle('active', t === 'drift');
+        document.getElementById('btnM7TabGlide').classList.toggle('active', t === 'glide');
+        document.getElementById('m7PanelDrift').style.display = t === 'drift' ? 'grid' : 'none';
+        document.getElementById('m7PanelGlide').style.display = t === 'glide' ? 'grid' : 'none';
+        document.getElementById('m7StripDrift').style.display = t === 'drift' ? 'grid' : 'none';
+        document.getElementById('m7StripGlide').style.display = t === 'glide' ? 'grid' : 'none';
+        document.getElementById('m7CanvasLbl').textContent = t === 'drift' ? 'OEI En-Route Drift-Down • Gross vs Net Path & 2,000 ft Clearance' : 'Constant Mach vs Constant IAS Glide • Airspeed & Lift Coefficient';
+        updateM7();
+      };
+      document.getElementById('btnM7TabDrift').addEventListener('click', () => setTab('drift'));
+      document.getElementById('btnM7TabGlide').addEventListener('click', () => setTab('glide'));
+
+      document.querySelectorAll('[data-m7-eng]').forEach(b => b.addEventListener('click', () => {
+        m7.eng = Number(b.dataset.m7Eng);
+        document.querySelectorAll('[data-m7-eng]').forEach(x => x.classList.toggle('active', x === b));
+        updateM7();
+      }));
+      document.querySelectorAll('[data-m7-glide]').forEach(b => b.addEventListener('click', () => {
+        m7.glide = b.dataset.m7Glide;
+        document.querySelectorAll('[data-m7-glide]').forEach(x => x.classList.toggle('active', x === b));
+        updateM7();
+      }));
+      document.getElementById('m7Reset').addEventListener('click', () => {
+        m7.eng = 2; m7.mass = 65; m7.terr = 16000; m7.glide = 'mach'; m7.descFl = 240;
+        mass.value = 65; terr.value = 16000; fl.value = 240;
+        document.querySelectorAll('[data-m7-eng]').forEach(x => x.classList.toggle('active', Number(x.dataset.m7Eng) === 2));
+        document.querySelectorAll('[data-m7-glide]').forEach(x => x.classList.toggle('active', x.dataset.m7Glide === 'mach'));
+        setTab('drift');
+      });
+      updateM7();
+    }
+
+    /* =========================================================================
+       MODULE 8: CLASS A LANDING & HYDROPLANING
+       ========================================================================= */
+    const m8 = { type: 'jet', surf: 'dry', ald: 1300, lda: 2400, psi: 178 };
+
+    function updateM8() {
+      const dryFactor = m8.type === 'jet' ? 0.60 : 0.70;
+      const wetMult = m8.surf === 'wet' ? 1.15 : 1.0;
+      const rld = Math.round((m8.ald / dryFactor) * wetMult);
+      const maxAld = Math.round((m8.lda * dryFactor) / wetMult);
+      const legal = rld <= m8.lda;
+      const margin = m8.lda - rld;
+      const vp = Math.round(9 * Math.sqrt(m8.psi));
+
+      document.getElementById('m8TypeVal').textContent = m8.type === 'jet' ? 'Turbojet (0.60)' : 'Turboprop (0.70)';
+      document.getElementById('m8SurfVal').textContent = m8.surf === 'dry' ? 'Dry (×1.00)' : 'Wet (×1.15)';
+      document.getElementById('m8AldVal').textContent = `${m8.ald.toLocaleString()} m`;
+      document.getElementById('m8LdaVal').textContent = `${m8.lda.toLocaleString()} m`;
+      document.getElementById('m8PsiVal').textContent = `${m8.psi} psi`;
+
+      document.getElementById('live8Rld').innerHTML = `Required RLD: <strong>${rld.toLocaleString()} m</strong>`;
+      document.getElementById('live8Vp').innerHTML = `Hydroplaning ${im('V<sub>p</sub>')} = <strong>${vp} kt</strong>`;
+
+      document.getElementById('g8Rld').textContent = `${rld.toLocaleString()} m`;
+      document.getElementById('g8StatSub').textContent = legal ? `Margin +${margin.toLocaleString()} m` : `SHORT BY ${Math.abs(margin)} m!`;
+      document.getElementById('g8StatBox').className = `efb-gauge ${legal ? 'ok' : 'bad'}`;
+      document.getElementById('g8MaxAld').textContent = `${maxAld.toLocaleString()} m`;
+      document.getElementById('g8FactorSub').textContent = `${dryFactor.toFixed(2)} LDA${m8.surf === 'wet' ? ' / 1.15' : ''}`;
+      document.getElementById('g8Vp').textContent = `${vp} kt`;
+      document.getElementById('g8PsiSub').textContent = `${m8.psi} psi`;
+
+      setBanner(document.getElementById('m8Banner'), legal ? 'ok' : 'bad',
+        legal
+          ? `Required Landing Distance = <strong>${rld.toLocaleString()} m</strong> ≤ LDA (${m8.lda.toLocaleString()} m) — ลงจอดได้ตามกฎหมาย EU-OPS!`
+          : `<strong>FIELD LIMIT EXCEEDED!</strong> RLD (${rld.toLocaleString()} m) ยาวเกิน LDA (${m8.lda.toLocaleString()} m) อยู่ ${Math.abs(margin)} m — ต้องลดน้ำหนักลงจอดหรือไป Alternate!`);
+
+      if (m8.type === 'jet' && m8.surf === 'wet' && !legal) lab.completeMission(8, 'm8_jet_wet');
+      if (m8.psi >= 196 && m8.type === 'prop') lab.completeMission(8, 'm8_hydroplane');
+
+      syncAllRangeTracks();
+      lastArgs.m8 = [rld, legal, vp];
+      drawM8(...lastArgs.m8);
+    }
+
+    function drawM8(rld, legal, vp) {
+      if (rld === undefined && lastArgs.m8) [rld, legal, vp] = lastArgs.m8;
+      if (rld === undefined) return;
+      const c = document.getElementById('c8Land');
+      const res = prepCanvas(c);
+      if (!res) return;
+      const { ctx, w, h } = res;
+      const p = getPalette();
+      ctx.clearRect(0, 0, w, h);
+
+      const x0 = 40, scale = (w - 80) / 3400;
+      const rwyY = h * 0.52;
+
+      // 50 ft approach descent
+      ctx.strokeStyle = p.muted; ctx.setLineDash([4, 4]); ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(x0, rwyY - 34); ctx.lineTo(x0 + 300 * scale, rwyY); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = p.muted; ctx.font = 'bold 10.5px "Inter", sans-serif';
+      ctx.fillText('50 ft Screen', x0 - 12, rwyY - 40);
+
+      // Available LDA pavement
+      const ldaW = m8.lda * scale;
+      ctx.fillStyle = p.panelAlt;
+      ctx.strokeStyle = p.ink; ctx.lineWidth = 2;
+      ctx.fillRect(x0, rwyY, ldaW, 34);
+      ctx.strokeRect(x0, rwyY, ldaW, 34);
+      ctx.fillStyle = p.ink;
+      ctx.fillText(`Available LDA: ${m8.lda.toLocaleString()} m`, x0 + 10, rwyY + 21);
+
+      // Actual ALD bar
+      ctx.strokeStyle = p.accent; ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.moveTo(x0, rwyY + 54); ctx.lineTo(x0 + m8.ald * scale, rwyY + 54); ctx.stroke();
+      ctx.fillStyle = p.accent;
+      ctx.fillText(`Actual ALD: ${m8.ald.toLocaleString()} m`, x0, rwyY + 70);
+
+      // Factored RLD bar
+      const rldEnd = Math.min(w - 20, x0 + rld * scale);
+      ctx.strokeStyle = legal ? p.ok : p.bad; ctx.lineWidth = 4.5;
+      ctx.beginPath(); ctx.moveTo(x0, rwyY + 88); ctx.lineTo(rldEnd, rwyY + 88); ctx.stroke();
+      ctx.fillStyle = legal ? p.ok : p.bad;
+      ctx.fillText(`Factored RLD: ${rld.toLocaleString()} m ${legal ? '(LEGAL)' : '(EXCEEDS LDA!)'}`, x0, rwyY + 104);
+
+      // Hydroplaning pill top right
+      ctx.fillStyle = p.warn; ctx.font = 'bold 12px "Inter", sans-serif';
+      drawSubLabel(ctx, ['Hydroplaning ', { b: 'V', s: 'p' }, ` = ${vp} kt (@ ${m8.psi} psi)`], w - 265, 28, p.warn, 'bold 12px "Inter", sans-serif');
+    }
+
+    function initM8() {
+      const ald = document.getElementById('m8Ald'), lda = document.getElementById('m8Lda'), psi = document.getElementById('m8Psi');
+      ald.addEventListener('input', () => { m8.ald = Number(ald.value); updateM8(); });
+      lda.addEventListener('input', () => { m8.lda = Number(lda.value); updateM8(); });
+      psi.addEventListener('input', () => { m8.psi = Number(psi.value); updateM8(); });
+      document.querySelectorAll('[data-m8-type]').forEach(b => b.addEventListener('click', () => {
+        m8.type = b.dataset.m8Type;
+        document.querySelectorAll('[data-m8-type]').forEach(x => x.classList.toggle('active', x === b));
+        updateM8();
+      }));
+      document.querySelectorAll('[data-m8-surf]').forEach(b => b.addEventListener('click', () => {
+        m8.surf = b.dataset.m8Surf;
+        document.querySelectorAll('[data-m8-surf]').forEach(x => x.classList.toggle('active', x === b));
+        updateM8();
+      }));
+      document.getElementById('m8Reset').addEventListener('click', () => {
+        m8.type = 'jet'; m8.surf = 'dry'; m8.ald = 1300; m8.lda = 2400; m8.psi = 178;
+        ald.value = 1300; lda.value = 2400; psi.value = 178;
+        document.querySelectorAll('[data-m8-type]').forEach(x => x.classList.toggle('active', x.dataset.m8Type === 'jet'));
+        document.querySelectorAll('[data-m8-surf]').forEach(x => x.classList.toggle('active', x.dataset.m8Surf === 'dry'));
+        updateM8();
+      });
+      updateM8();
+    }
+
+    /* =========================================================================
+       BOOTSTRAP WITH SHARED SHELL
+       ========================================================================= */
+    lab = window.ATPLLabShell.createLab({
+      storageKey: 'lab_perf__state',
+      modulesMeta: MODULES_META,
+      missions: MISSIONS,
+      quizzes: QUIZZES,
+      defaultFlags: DEFAULT_FLAGS,
+      partLabels: {
+        1: { title: 'Part I • Take-off & Climb Performance', badge: 'M1–M4' },
+        2: { title: 'Part II • Cruise, Drift-Down & Landing', badge: 'M5–M8' }
+      },
+      onInit() {
+        initM1(); initM2(); initM3(); initM4();
+        initM5(); initM6(); initM7(); initM8();
+      },
+      onDraw(modId) {
+        switch (modId) {
+          case 1: drawM1(); break;
+          case 2: drawM2(); break;
+          case 3: drawM3(); break;
+          case 4: drawM4(); break;
+          case 5: drawM5(); break;
+          case 6: drawM6(); break;
+          case 7: drawM7(); break;
+          case 8: drawM8(); break;
+        }
+      }
+    });
+
+    lab.bootstrap();
+  })();
+  </script>
+</body>
+</html>
