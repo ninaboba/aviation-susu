@@ -343,6 +343,39 @@ html.font-size-xl {
     box-shadow: var(--shadow-sm);
   }
 
+  /* Global Workspace Switcher (Exam vs Study Labs) */
+  .workspace-switcher {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px;
+    border-radius: 11px;
+    background-color: var(--bg-muted);
+    border: 1px solid var(--border-subtle);
+    gap: 2px;
+  }
+  .workspace-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.32rem 0.68rem;
+    border-radius: 8px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .workspace-tab:hover:not([data-active="true"]) {
+    color: var(--text-primary);
+    background-color: var(--bg-surface);
+  }
+  .workspace-tab[data-active="true"] {
+    background-color: var(--accent-primary);
+    color: var(--accent-on-solid);
+    box-shadow: var(--shadow-sm);
+  }
+
   /* Subject Cards */
   .subject-card {
     background-color: var(--bg-surface);
