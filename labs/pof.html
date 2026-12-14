@@ -3331,7 +3331,7 @@
         const { ctx, w, h } = p2;
         ctx.clearRect(0, 0, w, h);
         const activeCount = Math.max(8, Math.round(d.sigma * 72));
-        const speedScale = Math.sqrt(d.T_K / 288.15) * (0.6 + m1.tas / 280);
+        const speedScale = Math.sqrt(d.T_K / 288.15) * (0.6 + d.tas / 280);
         while (m1.particles.length < 90) {
           m1.particles.push({
             x: Math.random(), y: Math.random(),
@@ -3349,7 +3349,7 @@
 
         for (let i = 0; i < activeCount; i++) {
           const p = m1.particles[i];
-          p.x += (p.vx + 0.35 * (m1.tas / 250)) * dt * speedScale;
+          p.x += (p.vx + 0.35 * (d.tas / 250)) * dt * speedScale;
           p.y += p.vy * dt * speedScale;
           if (p.x > 1) p.x -= 1; if (p.x < 0) p.x += 1;
           if (p.y > 1) p.y -= 1; if (p.y < 0) p.y += 1;
@@ -3879,7 +3879,8 @@
         ctx.clearRect(0, 0, w, h);
         const cx = w * 0.46, cy = h * 0.54;
         const chord = Math.min(200, w * 0.52);
-        const rad = -m3.alpha * Math.PI / 180;
+        const rad = m3.alpha * Math.PI / 180;
+        const sc = Math.min(1, (w - 24) / 300);
 
         for (let row = -3; row <= 3; row++) {
           const yBase = cy + row * 28;
@@ -3890,7 +3891,7 @@
             const u = i / 50;
             const x = u * w;
             const dx = (x - cx) / chord;
-            const upwash = -Math.sin(Math.max(-1, Math.min(1, dx + 0.3)) * Math.PI) * (cl * 14) * Math.exp(-Math.abs(row) * 0.35);
+            const upwash = -Math.exp(-Math.pow((dx + 0.15) / 0.45, 2)) * (cl * 14) * Math.exp(-Math.abs(row) * 0.35);
             const downwash = dx > 0.2 ? Math.min(1, (dx - 0.2)) * cl * 18 * Math.exp(-Math.abs(row) * 0.35) : 0;
             const wake = (stalled && dx > 0 && row <= 0 && row >= -2) ? Math.sin(dx * 16 - timeSec * 12) * 10 : 0;
             const y = yBase + upwash + downwash + wake;
@@ -3901,7 +3902,6 @@
 
         ctx.save();
         ctx.translate(cx, cy);
-        const sc = Math.min(1, (w - 24) / 300);
         ctx.scale(sc, sc);
         ctx.rotate(rad);
         drawAerofoilShape(ctx, chord, m3.foil === 'cambered');
@@ -3938,8 +3938,8 @@
         ctx.restore();
 
         if (m3.showVec) {
-          const cpWorldX = cx + ((cp / 100 - 0.35) * chord) * Math.cos(rad);
-          const cpWorldY = cy + ((cp / 100 - 0.35) * chord) * Math.sin(rad);
+          const cpWorldX = cx + ((cp / 100 - 0.35) * chord) * sc * Math.cos(rad);
+          const cpWorldY = cy + ((cp / 100 - 0.35) * chord) * sc * Math.sin(rad);
           const liftLen = Math.max(18, Math.min(110, cl * 56));
           const dragLen = Math.max(8, (stalled ? 48 : 10 + cl * cl * 14));
           drawArrow(ctx, cpWorldX, cpWorldY, cpWorldX, cpWorldY - liftLen, '#10b981', 3, 8);
@@ -4202,7 +4202,7 @@
             ctx.strokeStyle = m4.ge ? `rgba(52,211,153,${0.8 - ring * 0.18})` : `rgba(56,189,248,${0.85 - ring * 0.18})`;
             ctx.lineWidth = 2;
             ctx.beginPath();
-            const angOff = side * spin + ring;
+            const angOff = -side * spin + ring;
             ctx.arc(vx, vy, r, angOff, angOff + Math.PI * 1.35);
             ctx.stroke();
           }
@@ -4712,7 +4712,7 @@
         ctx.strokeStyle = slopeColor;
         ctx.lineWidth = 3;
         ctx.beginPath();
-        const dy = param.slope * 900;
+        const dy = -param.slope * 900;
         ctx.moveTo(pad.l + 15, yZero - dy);
         ctx.lineTo(w - pad.r - 15, yZero + dy);
         ctx.stroke();
@@ -5219,7 +5219,7 @@
       antibalance: { chMult: 1.48, tabAngle: +0.8, tabDir: 'Same Way',      desc: 'Anti-Balance Tab: หัก "ทางเดียวกับพื้นบังคับ" เพื่อเพิ่ม Stick Feel กันนักบินดึง All-Moving Tailplane แรงเกิน!' },
       servo:       { chMult: 0.25, tabAngle: -1.1, tabDir: 'Drives Surface',desc: 'Servo Tab: คันบังคับต่อตรงกับ Tab เท่านั้น แล้วให้ Tab ใช้แรงลมหมุนพื้นบังคับหลักแทนมือคน' },
       horn:        { chMult: 0.50, tabAngle: 0,    tabDir: 'Set-Back Hinge',desc: 'Horn / Set-Back Hinge: ย้าย Hinge Line ถอยหลัง ให้ลมหน้าแกนช่วยดันผ่อนแรงหมุน' },
-      ths:         { chMult: 0.35, tabAngle: 0,    tabDir: 'Whole Tailplane',desc: 'THS (Variable-Incidence Tailplane): หมุนทั้งแพนหางเพื่อให้ δ_elev = 0° ลด Trim Drag และคง Authority 100%!' }
+      ths:         { chMult: 0.35, tabAngle: 0,    tabDir: 'Whole Tailplane',desc: `THS (Variable-Incidence Tailplane): หมุนทั้งแพนหางเพื่อให้ ${im('<var>δ</var><sub>elev</sub> = 0°')} ลด Trim Drag และคง Authority 100%!` }
     };
 
     function updateM8() {
@@ -5393,8 +5393,8 @@
         ctx.fillStyle = '#38bdf8'; ctx.beginPath(); ctx.arc(0, 0, 9, 0, Math.PI * 2); ctx.fill();
 
         if (cmdDir !== 0) {
-          const leftLift = 48 - effDir * 24;
-          const rightLift = 48 + effDir * 24;
+          const leftLift = 48 + effDir * 24;
+          const rightLift = 48 - effDir * 24;
           drawArrow(ctx, -95, 0, -95, -leftLift, '#10b981', 2.6, 7);
           drawArrow(ctx, 95, 0, 95, -rightLift, '#10b981', 2.6, 7);
           if (m8.ailType === 'spoiler') {
@@ -6328,9 +6328,9 @@
           ctx.font = 'bold 10px monospace';
           ctx.fillText(`CP ${s.cp}%`, cpX - 16, 18);
           if (s.tuck) {
-            drawArrow(ctx, 0.55 * chord, 14, 0.55 * chord, 52, m11.machTrim ? '#10b981' : '#f43f5e', 2.8, 7);
+            drawArrow(ctx, -0.32 * chord, 14, -0.32 * chord, 54, m11.machTrim ? '#10b981' : '#f43f5e', 2.8, 7);
             ctx.fillStyle = m11.machTrim ? '#6ee7b7' : '#fda4af';
-            ctx.fillText(m11.machTrim ? 'Mach Trim Held' : 'Mach Tuck!', 0.25 * chord, 64);
+            ctx.fillText(m11.machTrim ? 'Mach Trim Held' : 'Mach Tuck (Nose Down!)', -0.42 * chord, 70);
           }
           ctx.restore();
         }
@@ -6672,13 +6672,13 @@
           const { ctx, w, h } = p1;
           ctx.clearRect(0, 0, w, h);
           const ox = w * 0.25, oy = h * 0.72;
-          const scale = 1.25;
-          const dx = Math.max(14, pr.vTas * scale);
-          const dy = Math.min(h * 0.54, pr.vRot * scale * 0.85);
+          const scale = Math.min((w * 0.56) / Math.max(40, pr.vRot), (h * 0.52) / Math.max(30, pr.vTas));
+          const dx = Math.max(14, pr.vRot * scale);
+          const dy = Math.max(14, pr.vTas * scale);
 
-          // Triangle: TAS (right), 2piRN (up), Relative Airflow (hypotenuse)
-          drawArrow(ctx, ox, oy, ox + dx, oy, '#38bdf8', 2.4, 7);
-          drawArrow(ctx, ox + dx, oy, ox + dx, oy - dy, '#10b981', 2.4, 7);
+          // Triangle: 2πrN (Plane of Rotation, horizontal), TAS (vertical), Relative Airflow (hypotenuse)
+          drawArrow(ctx, ox, oy, ox + dx, oy, '#10b981', 2.4, 7);
+          drawArrow(ctx, ox + dx, oy, ox + dx, oy - dy, '#38bdf8', 2.4, 7);
           drawArrow(ctx, ox + dx, oy - dy, ox, oy, '#fbbf24', 2.6, 8);
 
           // Blade chord centered at origin
@@ -6694,8 +6694,8 @@
           ctx.restore();
 
           ctx.font = 'bold 10px monospace';
-          ctx.fillStyle = '#38bdf8'; ctx.fillText(`TAS (${m12.tas} kt)`, ox + 4, oy + 16);
-          ctx.fillStyle = '#6ee7b7'; ctx.fillText(`2πrN (${Math.round(pr.vRot)} m/s)`, ox + dx + 8, oy - dy * 0.5);
+          ctx.fillStyle = '#6ee7b7'; ctx.fillText(`2πrN (${Math.round(pr.vRot)} m/s)`, ox + 4, oy + 16);
+          ctx.fillStyle = '#38bdf8'; ctx.fillText(`TAS (${m12.tas} kt)`, ox + dx + 8, oy - dy * 0.5);
           ctx.fillStyle = '#fbbf24'; ctx.fillText(`φ=${pr.phi.toFixed(1)}° | θ=${pr.theta.toFixed(1)}° | α=${pr.alpha.toFixed(1)}°`, 16, 42);
         }
 
