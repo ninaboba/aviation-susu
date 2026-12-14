@@ -117,14 +117,14 @@
       </div>
     </section>
 
-    <!-- TIER 3 MINDMAP, DECISION TABLES & PHRASEOLOGY LABS -->
+    <!-- TIER 3 VISUAL MINDMAPS & 1-PAGE QUICK REFERENCE -->
     <section class="space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-2 px-0.5">
         <div class="flex items-center gap-2">
           <i data-lucide="clipboard-check" class="w-4 h-4 text-accent-ink"></i>
-          <h2 class="text-sm sm:text-base font-bold text-ink">Tier 3: Mindmaps, Decision Tables &amp; Phraseology</h2>
+          <h2 class="text-sm sm:text-base font-bold text-ink">Tier 3: Visual Mindmaps &amp; 1-Page Quick Reference</h2>
         </div>
-        <span class="text-[11px] font-mono text-ink-muted">070 OPS • 090 COMMS (กฎระเบียบ ตัวเลข &amp; วิทยุการบิน)</span>
+        <span class="text-[11px] font-mono text-ink-muted">070 OPS • 090 COMMS (Expand/Collapse + Pan/Zoom + Export PNG)</span>
       </div>
       <div id="hubTier3Grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <!-- Rendered from ATPLLabs.getAll() (tier: tier3) -->
@@ -186,7 +186,8 @@
       // Render Labs & Aggregate Mastery
       const labs = window.ATPLLabs ? window.ATPLLabs.getAll() : [];
 
-      let readyCount = 0;
+      let simCount = 0;
+      let mindmapCount = 0;
       let plannedCount = 0;
       let aggDone = 0;
       let aggTotal = 0;
@@ -196,16 +197,20 @@
         const isTier3 = lab.tier === 'tier3';
         const prog = window.ATPLLabs.getProgress(lab);
         if (isReady) {
-          readyCount++;
-          aggDone += prog.doneAll;
-          aggTotal += prog.totalAll;
+          if (isTier3) {
+            mindmapCount++;
+          } else {
+            simCount++;
+            aggDone += prog.doneAll;
+            aggTotal += prog.totalAll;
+          }
         } else {
           plannedCount++;
         }
 
         const examHref = `./index.html?section=${encodeURIComponent(lab.sectionId || 'cae_oxford')}&subject=${encodeURIComponent(lab.subjectKey)}`;
         const badgeText = isTier3
-          ? (lab.code === '090' ? 'Tier 3 • Phraseology' : 'Tier 3 • Mindmap & Rules')
+          ? 'Mindmap • 1-Page Ref'
           : `Phase ${lab.phase} • Ready`;
         const badgeHtml = isReady
           ? `<span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-bold uppercase status-ok">${esc(badgeText)}</span>`
@@ -216,7 +221,12 @@
           .join('');
 
         const progressBlock = isReady
-          ? `
+          ? (isTier3
+            ? `
+            <div class="pt-1 text-[11px] font-mono text-ink-muted">
+              Visual Mindmap (${lab.moduleCount} กิ่งหลัก • Expand/Collapse • Search • Export PNG) + ตารางสรุป 1 หน้า
+            </div>`
+            : `
             <div class="space-y-1.5 pt-1">
               <div class="flex items-center justify-between text-[11px] font-mono">
                 <span class="text-ink-muted">Missions ${prog.doneM}/${prog.totalM} • Quiz ${prog.doneQ}/${prog.totalQ}</span>
@@ -225,13 +235,13 @@
               <div class="h-1.5 w-full rounded-full bg-muted overflow-hidden">
                 <div class="h-full rounded-full transition-all duration-300" style="width:${prog.pct}%; background-color: var(--accent-primary);"></div>
               </div>
-            </div>`
+            </div>`)
           : `
             <div class="pt-1 text-[11px] font-mono text-ink-muted">
               แผนพัฒนา: ${lab.moduleCount} Interactive Modules • ${lab.missionCount} Missions • ${lab.quizCount} Concept Quizzes
             </div>`;
 
-        const openCta = isTier3 ? 'เปิด Mindmap & Decision Lab' : 'เปิด Interactive Lab';
+        const openCta = isTier3 ? 'เปิด Mindmap &amp; สรุป 1 หน้า' : 'เปิด Interactive Lab';
         const actionButtons = isReady
           ? `
             <a href="${esc(lab.file)}" class="btn-accent flex-1 py-2.5 px-3.5 rounded-xl text-xs inline-flex items-center justify-center gap-1.5">
@@ -305,7 +315,7 @@
       }
       if (pctEl) pctEl.textContent = `${aggPct}%`;
       if (subEl) subEl.textContent = `${aggDone} / ${aggTotal} items`;
-      if (cntEl) cntEl.textContent = plannedCount > 0 ? `${readyCount} Ready • ${plannedCount} Upcoming` : `${readyCount} Ready • All Active`;
+      if (cntEl) cntEl.textContent = plannedCount > 0 ? `${simCount} Simulators • ${mindmapCount} Mindmaps • ${plannedCount} Upcoming` : `${simCount} Simulators • ${mindmapCount} Mindmaps`;
 
       window.QuizIcons.render(document);
       syncThemeUI();

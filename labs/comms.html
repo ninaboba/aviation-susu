@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>090 • Communications — Phraseology &amp; Decision Lab</title>
+  <title>090 • Communications — Visual Mindmap &amp; Quick Reference</title>
   <script>
     (function () {
       try {
@@ -19,1171 +19,276 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="./lab-shell.css">
+  <link rel="stylesheet" href="./mindmap-shell.css">
 </head>
 <body>
-  <a href="#mainContent" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+  <div id="mindmapApp"></div>
 
-  <!-- Inline SVG Symbol Sprite (Zero CDN) -->
-  <svg class="svg-sprite" aria-hidden="true">
-    <symbol id="i-sigma" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7V5H6l6 7-6 7h12v-2"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
-    <symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
-    <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-1.04"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-1.04"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
-    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
-    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
-    <symbol id="i-radio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
-  </svg>
-
-  <!-- Sticky EFB Header -->
-  <header class="efb-header">
-    <div class="efb-header-inner">
-      <div class="brand">
-        <div class="brand-badge" aria-hidden="true">
-          <svg viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 10V7a8 8 0 0 1 16 0v3"/>
-            <rect x="2" y="8" width="4" height="5" rx="1"/>
-            <rect x="18" y="8" width="4" height="5" rx="1"/>
-          </svg>
-          <span>090</span>
-        </div>
-        <div>
-          <div class="brand-title">090 • COMMS Phraseology &amp; Decision Lab</div>
-          <div class="brand-sub">VFR / IFR Communications (ICAO Annex 10 &amp; Doc 9432)</div>
-        </div>
-        <nav class="workspace-switcher" aria-label="สลับโหมดใช้งาน">
-          <a href="../index.html?section=cae_oxford&subject=communications" class="workspace-tab" data-active="false" title="ไปหน้ากดข้อสอบ 090">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>
-            <span>กดข้อสอบ</span>
-          </a>
-          <a href="../labs.html" class="workspace-tab" data-active="true" title="กลับหน้ารวมเนื้อหา &amp; Labs">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
-            <span>เนื้อหา &amp; Lab</span>
-          </a>
-        </nav>
-      </div>
-
-      <div class="header-actions">
-        <div class="progress-pill" id="globalProgressPill" aria-live="polite">
-          <span class="pill-metric">
-            <span>Missions</span>
-            <strong id="missionCountBadge">0/12</strong>
-            <span class="mini-track" aria-hidden="true"><span class="mini-fill ok" id="missionBarFill"></span></span>
-          </span>
-          <span aria-hidden="true">•</span>
-          <span class="pill-metric">
-            <span>Quiz</span>
-            <strong id="quizCountBadge">0/18</strong>
-            <span class="mini-track" aria-hidden="true"><span class="mini-fill" id="quizBarFill"></span></span>
-          </span>
-        </div>
-        <button class="btn" id="btnOpenFormula" type="button" title="Phraseology &amp; Codes Drawer (F)">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sigma"/></svg>
-          <span>Phraseology</span>
-          <span class="kbd-hint">F</span>
-        </button>
-        <button class="btn" id="btnThemeToggle" type="button" title="Toggle Night Deck / Daylight Chart">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sun"/></svg>
-          <span>Daylight</span>
-        </button>
-        <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=communications" title="ฝึกทำข้อสอบ 090 COMMS">
-          <span>ฝึกข้อสอบ 090</span>
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <div class="app-shell">
-    <aside class="sidebar" aria-label="Module Navigation">
-      <div class="mastery-card">
-        <div class="ring-wrap" aria-hidden="true">
-          <svg viewBox="0 0 46 46">
-            <circle class="ring-bg" cx="23" cy="23" r="18"></circle>
-            <circle class="ring-fill" id="masteryRingFill" cx="23" cy="23" r="18" stroke-dasharray="113.1" stroke-dashoffset="113.1"></circle>
-          </svg>
-          <span class="ring-pct" id="masteryPct">0%</span>
-        </div>
-        <div>
-          <div class="mastery-meta-title">090 COMMS Mastery</div>
-          <div class="mastery-meta-sub" id="masterySummary">0 / 30 items completed</div>
-        </div>
-      </div>
-
-      <nav class="nav-list" id="sidebarNav" aria-label="Modules"></nav>
-
-      <div class="sidebar-footer">
-        <a class="btn btn-sm" href="../labs.html">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-book"/></svg>
-          <span>← รวมวิชา &amp; Labs</span>
-        </a>
-        <button class="btn btn-sm" id="btnResetProgress" type="button">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-rotate"/></svg>
-          <span>รีเซ็ตความคืบหน้า</span>
-        </button>
-      </div>
-    </aside>
-
-    <main id="mainContent" tabindex="-1">
-      <div class="mobile-nav" id="mobileNav" aria-label="Mobile Module Navigation"></div>
-
-      <!-- ==================== MODULE 1 ==================== -->
-      <section class="module-view active" id="mod-1" data-module="1">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 1 • Phraseology &amp; Readability</span>
-            <span class="tag tag-neutral" id="m1StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">Callsign Abbreviation, Numbers &amp; Readability Scale (1–5)</h1>
-          <p class="mod-lead">กฎเหล็กการย่อ Callsign: นักบิน <strong>ห้ามย่อเองจนกว่า ATC จะเรียกย่อมาก่อน</strong> (เช่น <code>CHEROKEE XY-ABC</code> → ย่อเป็น <code>CHEROKEE BC</code>, ทะเบียนล้วน <code>G-ABCD</code> → <code>G-CD</code>, ส่วน Flight Number สายการบินเช่น <code>SPEEDBIRD 123</code> <strong>ห้ามย่อเด็ดขาด</strong>), รวมถึงการอ่านเลขความสูง 13,500 ft และสเกล Readability 1–5!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg><span>Interactive Builder: ICAO Callsigns, Altitudes &amp; Readability Scale</span></div>
-              <div class="card-subtitle">เลือกรูปแบบ Callsign และทดสอบระดับ Readability 1–5 เพื่อดูข้อความวิทยุที่ถูกต้อง</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs active" type="button" data-m1-cs="type">CHEROKEE XY-ABC (Type + Reg)</button>
-            <button class="btn btn-xs" type="button" data-m1-cs="reg">XY-ABC (Registration Only)</button>
-            <button class="btn btn-xs" type="button" data-m1-cs="airline">SPEEDBIRD 204 (Airline Designator)</button>
-          </div>
-
-          <div class="ph-radio-box mb-12">
-            <div class="ph-line"><span class="ph-speaker pilot">Initial</span><span class="ph-quote" id="m1InitCall">STEPHENVILLE TOWER, CHEROKEE XY-ABC, REQUEST TAXI.</span></div>
-            <div class="ph-line"><span class="ph-speaker atc">ATC Abbr</span><span class="ph-quote" id="m1AtcCall">CHEROKEE BC, TAXI HOLDING POINT A1.</span></div>
-            <div class="ph-line"><span class="ph-speaker pilot">Readback</span><span class="ph-quote" id="m1RuleNote">ย่อได้เฉพาะหลัง ATC เรียกย่อก่อน: ใช้ <strong>Type + ตัวท้าย 2 ตัว = CHEROKEE BC</strong>!</span></div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs" type="button" data-m1-read="1">Readability 1</button>
-            <button class="btn btn-xs" type="button" data-m1-read="2">Readability 2</button>
-            <button class="btn btn-xs active" type="button" data-m1-read="3">Readability 3</button>
-            <button class="btn btn-xs" type="button" data-m1-read="4">Readability 4</button>
-            <button class="btn btn-xs" type="button" data-m1-read="5">Readability 5</button>
-          </div>
-
-          <div class="dt-wrap">
-            <table class="dt-table">
-              <thead><tr><th>Scale</th><th>ICAO Official Meaning</th><th>Quick Key</th></tr></thead>
-              <tbody id="m1ReadBody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-1">0/2</span></div>
-            <div class="mission-list" id="missions-1"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-1">0/3</span></div>
-            <div id="quiz-1"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" disabled type="button">← Previous</button>
-          <button class="btn btn-primary" data-goto-mod="2" type="button">Next: M2 Frequencies &amp; Readback →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 2 ==================== -->
-      <section class="module-view" id="mod-2" data-module="2">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 2 • Frequencies &amp; Readback</span>
-            <span class="tag tag-neutral" id="m2StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">25 kHz vs 8.33 kHz Channel Pronunciation &amp; Mandatory Readback</h1>
-          <p class="mod-lead">กฎการขานความถี่ VHF: บนระบบ <strong>25 kHz</strong> ขาน 5 หลักเว้นลงท้าย <code>.000</code> หรือเลขตัวที่ 4–5 เป็นศูนย์ (เช่น <code>123.725 → ONE TWO THREE DECIMAL SEVEN TWO</code>), ส่วน <strong>8.33 kHz</strong> ขานครบ 6 หลัก! และต้องจำรายการ <strong>Mandatory Readback</strong> (เช่น เปลี่ยนความถี่ + สถานีที่ติดต่อ, Heading, Altimeter, Clearances)!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><span>Interactive Frequency Pronouncer &amp; Readback Filter</span></div>
-              <div class="card-subtitle">คลิกเลือกความถี่และกรองรายการที่ "บังคับ Readback" vs "ไม่ต้อง Readback เต็ม"</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs active" type="button" data-m2-freq="f1">123.725 (25 kHz)</button>
-            <button class="btn btn-xs" type="button" data-m2-freq="f2">118.100 (25 kHz)</button>
-            <button class="btn btn-xs" type="button" data-m2-freq="f3">118.005 (8.33 kHz)</button>
-            <button class="btn btn-xs" type="button" data-m2-freq="f4">132.025 (8.33 kHz)</button>
-          </div>
-
-          <div class="ph-radio-box mb-12">
-            <div class="ph-line"><span class="ph-speaker atc">Frequency</span><span class="ph-quote" id="m2FreqSpoken">ONE TWO THREE DECIMAL SEVEN TWO (or SEVEN TWO FIVE on 8.33)</span></div>
-            <div class="ph-line"><span class="ph-speaker pilot">25 kHz Rule</span><span class="ph-quote" id="m2FreqDesc">ความถี่ลงท้าย .025 / .075 (123.725, 118.025) บน 25 kHz อ่าน 5 หลักละ 5 ท้าย!</span></div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs active" type="button" data-m2-rb="all">All ATC Items</button>
-            <button class="btn btn-xs" type="button" data-m2-rb="req">Mandatory Readback</button>
-            <button class="btn btn-xs" type="button" data-m2-rb="no">Acknowledge (ROGER/WILCO Enough)</button>
-          </div>
-
-          <div class="dt-wrap">
-            <table class="dt-table">
-              <thead><tr><th>ATC Transmission Item</th><th>Status</th><th>Minimum / Correct Pilot Readback</th></tr></thead>
-              <tbody id="m2RbBody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-2">0/2</span></div>
-            <div class="mission-list" id="missions-2"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-2">0/3</span></div>
-            <div id="quiz-2"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="1" type="button">← M1 Callsigns &amp; Readability</button>
-          <button class="btn btn-primary" data-goto-mod="3" type="button">Next: M3 Standard Phraseology Traps →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 3 ==================== -->
-      <section class="module-view" id="mod-3" data-module="3">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 3 • Trap Contrasts</span>
-            <span class="tag tag-neutral" id="m3StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">ICAO Standard Phraseology: Classic Exam Contrasts</h1>
-          <p class="mod-lead">หมวดที่ออกสอบตรงคำศัพท์มากที่สุดใน 090: แยกให้ออกระหว่าง <strong>ROGER</strong> vs <strong>WILCO</strong>, <strong>MONITOR</strong> vs <strong>STANDBY</strong>, <strong>CORRECTION</strong> vs <strong>DISREGARD</strong>, <strong>CHECK</strong> vs <strong>VERIFY</strong>, และคำจำกัดความ <strong>Clearance Limit</strong> / <strong>Waypoint</strong> / <strong>Orbit</strong>!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><span>Interactive Phraseology Contrast Matrix</span></div>
-              <div class="card-subtitle">คลิกเลือกคู่คำศัพท์ที่มักสับสน เพื่อดูความหมายทางการของ ICAO Doc 9432</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs active" type="button" data-m3-pair="rw">ROGER vs WILCO vs AFFIRM</button>
-            <button class="btn btn-xs" type="button" data-m3-pair="ms">MONITOR vs STANDBY</button>
-            <button class="btn btn-xs" type="button" data-m3-pair="cd">CORRECTION vs DISREGARD</button>
-            <button class="btn btn-xs" type="button" data-m3-pair="cv">CHECK vs VERIFY vs CLEARANCE LIMIT</button>
-          </div>
-
-          <div class="ph-compare-grid mb-12" id="m3ContrastGrid"></div>
-
-          <div class="alert-banner info" id="m3Banner">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-info"/></svg>
-            <div class="alert-text">ห้ามใช้คำว่า "ROGER" ตอบรับคำสั่งที่ต้อง Readback (เช่น Heading/Alt/Clearance) และห้ามพูด "YES/NO" ให้ใช้ AFFIRM / NEGATIVE!</div>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-3">0/2</span></div>
-            <div class="mission-list" id="missions-3"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-3">0/3</span></div>
-            <div id="quiz-3"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="2" type="button">← M2 Frequencies &amp; Readback</button>
-          <button class="btn btn-primary" data-goto-mod="4" type="button">Next: M4 MAYDAY, PAN-PAN &amp; Priority →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 4 ==================== -->
-      <section class="module-view" id="mod-4" data-module="4">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 4 • Distress &amp; Urgency</span>
-            <span class="tag tag-neutral" id="m4StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">Distress (MAYDAY), Urgency (PAN-PAN), Priority &amp; Radio Silence</h1>
-          <p class="mod-lead">แยกความต่างระหว่าง <strong>Distress (MAYDAY ×3)</strong> = อันตรายร้ายแรงฉับพลันต้องการความช่วยเหลือทันที กับ <strong>Urgency (PAN-PAN ×3)</strong> = เกี่ยวข้องกับความปลอดภัยของเครื่องบิน/ผู้โดยสารแต่ยังไม่ถึงขั้นอันตรายฉับพลัน — พร้อมลำดับความสำคัญ 1–6 และวลีสั่งเงียบความถี่ <code>STOP TRANSMITTING — MAYDAY</code>!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Interactive Emergency Callout Builder &amp; Priority Order</span></div>
-              <div class="card-subtitle">สลับระหว่าง MAYDAY, PAN-PAN และคำสั่งควบคุมความถี่ฉุกเฉิน</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs active" type="button" data-m4-em="mayday">Distress: MAYDAY (Squawk 7700)</button>
-            <button class="btn btn-xs" type="button" data-m4-em="pan">Urgency: PAN-PAN (Medical / Non-Imm.)</button>
-            <button class="btn btn-xs" type="button" data-m4-em="silence">Impose Silence &amp; End Distress</button>
-          </div>
-
-          <div class="ph-radio-box mb-12" id="m4CallBox"></div>
-
-          <div class="dt-wrap">
-            <table class="dt-table">
-              <thead><tr><th>Priority</th><th>Category (ICAO Annex 10)</th><th>Prefix / Example</th></tr></thead>
-              <tbody>
-                <tr><td><span class="dt-badge bad">1 (Highest)</span></td><td>Distress Call &amp; Traffic</td><td><strong>MAYDAY MAYDAY MAYDAY</strong></td></tr>
-                <tr><td><span class="dt-badge warn">2</span></td><td>Urgency Message</td><td><strong>PAN-PAN PAN-PAN PAN-PAN</strong></td></tr>
-                <tr><td><span class="dt-badge accent">3</span></td><td>Direction Finding (VDF)</td><td>QDM / QDR Bearing requests</td></tr>
-                <tr><td><span class="dt-badge ok">4</span></td><td>Flight Safety Messages</td><td>ATC Clearances, Position Reports, WX</td></tr>
-                <tr><td><span class="dt-badge ok">5</span></td><td>Meteorological Messages</td><td>VOLMET, TAF, METAR</td></tr>
-                <tr><td><span class="dt-badge ok">6</span></td><td>Flight Regularity Messages</td><td>AOC Company ops / Maintenance</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-4">0/2</span></div>
-            <div class="mission-list" id="missions-4"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-4">0/3</span></div>
-            <div id="quiz-4"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="3" type="button">← M3 Phraseology Traps</button>
-          <button class="btn btn-primary" data-goto-mod="5" type="button">Next: M5 Radio Comms Failure →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 5 ==================== -->
-      <section class="module-view" id="mod-5" data-module="5">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 5 • Comms Failure Flow</span>
-            <span class="tag tag-neutral" id="m5StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">Radio Communications Failure (VFR / VMC / IMC) &amp; Blind Transmissions</h1>
-          <p class="mod-lead">เมื่อตั้ง Squawk <strong>7600</strong>: เส้นทางตัดสินใจแยกเป็น <strong>VMC</strong> (รักษา VMC และลงสนามบินเหมาะสมใกล้สุด) vs <strong>IFR in IMC</strong> (รักษาความเร็ว/ระดับบินสุดท้ายเป็นเวลา <strong>7 นาที</strong> (Radar) หรือ <strong>20 นาที</strong> (Non-Radar) แล้วไต่/บินตาม Flight Plan ไปยัง IAF เพื่อเริ่มลงที่ <strong>EAT หรือ ETA</strong> และลงจอดภายใน <strong>30 นาที</strong>!)</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg><span>Interactive Decision Tree: Comms Failure (Squawk 7600) &amp; Blind TX</span></div>
-              <div class="card-subtitle">เลือกสภาพอากาศ/กฎการบินเพื่อดูขั้นตอนปฏิบัติตาม ICAO Annex 2 และหลักการ Transmitting Blind</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs" type="button" data-m5-cf="vmc">IFR / VFR in VMC</button>
-            <button class="btn btn-xs active" type="button" data-m5-cf="imc_radar">IFR in IMC (Radar / Surveillance)</button>
-            <button class="btn btn-xs" type="button" data-m5-cf="imc_non">IFR in IMC (Non-Radar Procedural)</button>
-            <button class="btn btn-xs" type="button" data-m5-cf="blind">Transmitting Blind Procedure</button>
-          </div>
-
-          <div class="dt-flow-steps mb-12" id="m5FlowSteps"></div>
-
-          <div class="alert-banner warn" id="m5Banner">
-            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-alert"/></svg>
-            <div class="alert-text">เมื่อทำ Transmitting Blind (ผู้รับไม่ตอบ แต่คาดว่าส่งได้): ขึ้นต้นด้วย "TRANSMITTING BLIND", ส่งข้อความซ้ำ 2 ครั้ง, แจ้งเวลาส่งครั้งถัดไป และพิจารณาส่งซ้ำบน Guard 121.5 MHz!</div>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-5">0/2</span></div>
-            <div class="mission-list" id="missions-5"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-5">0/3</span></div>
-            <div id="quiz-5"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="4" type="button">← M4 Distress &amp; Urgency</button>
-          <button class="btn btn-primary" data-goto-mod="6" type="button">Next: M6 VHF, Squelch, ATIS &amp; Q-Codes →</button>
-        </div>
-      </section>
-
-      <!-- ==================== MODULE 6 ==================== -->
-      <section class="module-view" id="mod-6" data-module="6">
-        <div class="card">
-          <div class="hero-top-row">
-            <span class="tag">Module 6 • VHF Propagation &amp; Services</span>
-            <span class="tag tag-neutral" id="m6StatusPill">0/2 Missions • 0/3 Quiz</span>
-          </div>
-          <h1 class="mod-title">VHF Propagation, Squelch, ATIS / VOLMET, SELCAL &amp; Q-Codes</h1>
-          <p class="mod-lead">ใน 090 (และ CH08 VHF Propagation) ออกทั้งความถี่ <strong>118.000–136.975 MHz</strong>, Guard <strong>121.5 MHz</strong>, กฎระยะสายตา <span class="im">1.25(√h<sub>1</sub> + √h<sub>2</sub>)</span>, การใช้ <strong>Squelch OFF</strong> เมื่อรับสถานีไกลสัญญาณอ่อน, ความต่างระหว่าง <strong>ATIS</strong> (สนามบินเดียว) vs <strong>VOLMET</strong> (หลายสนามบินในอากาศ) และ Q-Codes!</p>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div>
-              <div class="card-title-row"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg><span>Interactive Comparison: ATIS vs VOLMET vs SELCAL &amp; Squelch Control</span></div>
-              <div class="card-subtitle">เปรียบเทียบบริการข้อมูลการบิน ทดลอง Squelch ON/OFF และดูตาราง Q-Codes</div>
-            </div>
-          </div>
-
-          <div class="btn-group mb-12">
-            <button class="btn btn-xs active" type="button" data-m6-svc="atis">ATIS (Aerodrome Terminal)</button>
-            <button class="btn btn-xs" type="button" data-m6-svc="volmet">VOLMET (En-Route Multi-Airfield)</button>
-            <button class="btn btn-xs" type="button" data-m6-svc="selcal">SELCAL (HF / Oceanic Alert)</button>
-          </div>
-
-          <div class="ph-radio-box mb-12" id="m6SvcBox"></div>
-
-          <div class="ctrl-row mb-12">
-            <div class="ctrl-head"><span>VHF Receiver Squelch Switch</span><span class="ctrl-val" id="m6SqVal">Squelch ON (Normal)</span></div>
-            <div class="btn-group">
-              <button class="btn btn-xs active" type="button" data-m6-sq="on">Squelch ON (Mute Background Noise)</button>
-              <button class="btn btn-xs" type="button" data-m6-sq="off">Squelch OFF / Test (Hear Weak Stations + Static)</button>
-            </div>
-          </div>
-
-          <div class="dt-wrap">
-            <table class="dt-table">
-              <thead><tr><th>Code / Term</th><th>Exact Meaning</th><th>090 Exam Note</th></tr></thead>
-              <tbody>
-                <tr><td><strong>QNH / QFE</strong></td><td>Altimeter Sub-scale: MSL / Aerodrome Elev</td><td>QFE reads 0 on runway; QNH reads elevation</td></tr>
-                <tr><td><strong>QDM / QDR</strong></td><td>Magnetic Bearing TO / FROM Station</td><td>NDB / VDF Class A (±2°), B (±5°), C (±10°)</td></tr>
-                <tr><td><strong>VHF Guard / LOS</strong></td><td><strong>121.5 MHz</strong> • Range = <span class="im">1.25(√h<sub>1</sub> + √h<sub>2</sub>)</span></td><td>Space wave • No sky wave • Terrain blocks signal</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="assess-grid">
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-target"/></svg><span>Discovery Missions</span><span class="tag tag-neutral" id="mCount-6">0/2</span></div>
-            <div class="mission-list" id="missions-6"></div>
-          </div>
-          <div class="card">
-            <div class="panel-head"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-brain"/></svg><span>Concept Check Quiz</span><span class="tag tag-neutral" id="qCount-6">0/3</span></div>
-            <div id="quiz-6"></div>
-          </div>
-        </div>
-
-        <div class="module-nav">
-          <button class="btn" data-goto-mod="5" type="button">← M5 Radio Comms Failure</button>
-          <div class="btn-group">
-            <a class="btn" href="../labs.html">← รวมวิชา &amp; Labs</a>
-            <a class="btn btn-primary" href="../index.html?section=cae_oxford&subject=communications">
-              <span>ไปฝึกข้อสอบ 090 COMMS (60 ข้อ)</span>
-              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-  </div>
-
-  <!-- Phraseology Quick-Reference Drawer -->
-  <div class="drawer-backdrop" id="formulaDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
-    <div class="drawer-panel">
-      <div class="drawer-head">
-        <div class="card-title-row" id="drawerTitle">
-          <svg class="icon" aria-hidden="true"><use href="#i-sigma"/></svg>
-          <span>090 COMMS Quick Reference</span>
-        </div>
-        <button class="btn btn-sm" id="btnCloseFormula" type="button" aria-label="ปิดหน้าต่าง Phraseology">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-x"/></svg>
-          <span>ปิด</span>
-        </button>
-      </div>
-
-      <div class="drawer-filters" role="group" aria-label="Filter phraseology by topic">
-        <button class="btn btn-sm active" type="button" data-drawer-cat="all">All</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="calls">Callsigns &amp; Freq</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="phrase">Phraseology</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="emerg">MAYDAY / 7600</button>
-        <button class="btn btn-sm" type="button" data-drawer-cat="vhf">VHF &amp; Q-Codes</button>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="calls">
-        <h4>1. Callsigns, Numbers &amp; Frequencies</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>Abbreviate ONLY after ATC does:</strong> CHEROKEE XY-ABC → CHEROKEE BC • Airline callsigns NEVER abbreviated</div>
-        </div>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>25 kHz (.025/.075):</strong> Read 5 digits (123.725 → 12372) • <strong>8.33 kHz:</strong> Read 6 digits • <strong>13,500 ft:</strong> ONE THREE THOUSAND FIVE HUNDRED</div>
-        </div>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="phrase">
-        <h4>2. Standard Phraseology Definitions</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>MONITOR:</strong> Listen out on frequency • <strong>CORRECTION:</strong> Error made, correct version is... • <strong>CHECK:</strong> Examine a system/procedure</div>
-        </div>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>ROGER:</strong> Received all • <strong>WILCO:</strong> Will comply • <strong>CLEARANCE LIMIT:</strong> Point to which ATC clearance is granted</div>
-        </div>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="emerg">
-        <h4>3. Distress, Urgency &amp; Comms Failure (7600)</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>MAYDAY:</strong> Distress (7700) • <strong>PAN-PAN:</strong> Urgency • <strong>DISTRESS TRAFFIC ENDED:</strong> Normal ATC resumed</div>
-        </div>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>IFR IMC 7600:</strong> Maintain 7 min (Radar) / 20 min (Non-radar) → Leave hold at EAT/ETA • <strong>Blind TX:</strong> Transmit twice + 121.5 MHz</div>
-        </div>
-      </div>
-
-      <div class="drawer-card" data-drawer-section="vhf">
-        <h4>4. VHF LOS, Squelch, ATIS &amp; VOLMET</h4>
-        <div class="drawer-eq-row">
-          <div class="drawer-eq-note"><strong>VHF:</strong> 118–136.975 MHz • Guard 121.5 MHz • LOS = <span class="im">1.25(√h<sub>1</sub>+√h<sub>2</sub>)</span> • Squelch OFF for weak distant signals</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="toast-box" id="toastBox" role="status" aria-live="polite">
-    <svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg>
-    <span id="toastText"></span>
-  </div>
-
-  <script src="./lab-shell.js"></script>
+  <script src="./mindmap-shell.js"></script>
   <script>
-  (() => {
-    'use strict';
+    (function () {
+      'use strict';
 
-    const { im } = window.ATPLLabShell;
-
-    const MODULES_META = [
-      { id: 1, part: 1, short: 'Callsigns & Readability', sub: 'Abbrev., Numbers, 1–5' },
-      { id: 2, part: 1, short: 'Freq & Readbacks', sub: '25/8.33 kHz, Mandatory RB' },
-      { id: 3, part: 1, short: 'Phraseology Traps', sub: 'ROGER/WILCO/MONITOR' },
-      { id: 4, part: 2, short: 'Distress & Urgency', sub: 'MAYDAY, PAN-PAN, Priority' },
-      { id: 5, part: 2, short: 'Comms Failure 7600', sub: 'VMC/IMC, 7/20 min, Blind' },
-      { id: 6, part: 2, short: 'VHF, ATIS & Q-Codes', sub: 'LOS, Squelch, VOLMET' }
-    ];
-
-    const MISSIONS = {
-      1: [
-        {
-          id: 'm1_callsign_rule',
-          title: 'ภารกิจ 1.1: เปรียบเทียบการย่อ Callsign ทั้ง 3 รูปแบบ',
-          desc: 'คลิกดูตัวอย่างทั้ง CHEROKEE XY-ABC (Type+Reg), XY-ABC (Reg) และ SPEEDBIRD 204 (Airline)',
-          aha: 'สำเร็จ! CHEROKEE XY-ABC ย่อเป็น CHEROKEE BC (Type + 2 ตัวท้าย) ได้เมื่อ ATC เรียกย่อก่อนเท่านั้น; ส่วน Airline Callsign ห้ามย่อเด็ดขาด!'
+      window.__commsMindmap = window.ATPLMindmap.mount({
+        code: '090',
+        title: 'Communications',
+        subtitle: 'ICAO Annex 10 & Doc 9432 • Visual Mindmap + 1-Page Quick Reference',
+        examHref: '../index.html?section=cae_oxford&subject=communications',
+        exportName: '090-COMMS-Mindmap',
+        defaultExpandDepth: 2,
+        tree: {
+          id: 'root',
+          label: '090 • Communications',
+          sub: 'VFR / IFR Phraseology, 7600 Flow & Distress',
+          children: [
+            {
+              id: 'b_cs',
+              color: 'cyan',
+              badge: 'CALLSIGN & SCALE',
+              label: '1. Callsigns, Numbers & Readability',
+              sub: 'กติกาย่อชื่อเรียก การอ่านตัวเลข & สเกล 1–5',
+              children: [
+                {
+                  label: 'Callsign Abbreviation Rules',
+                  sub: 'นักบินห้ามย่อเองจนกว่า ATC จะเรียกย่อมาก่อน!',
+                  trap: true,
+                  children: [
+                    { label: 'Type + Reg (CHEROKEE XY-ABC)', sub: 'ย่อเป็น CHEROKEE BC (Type + อักษรท้าย 2 ตัว)' },
+                    { label: 'Registration Only (XY-ABC)', sub: 'ย่อเป็น X-BC (ตัวแรก + อักษรท้าย 2 ตัว)' },
+                    { label: 'Airline + Flight No (SPEEDBIRD 204)', sub: 'ห้ามย่อเด็ดขาด! ต้องขานเต็มตลอดเที่ยวบิน', trap: true }
+                  ]
+                },
+                {
+                  label: 'การอ่านตัวเลข & เวลา',
+                  sub: '13,500 ft = ONE THREE THOUSAND FIVE HUNDRED • FL180 = FLIGHT LEVEL ONE EIGHT ZERO • เวลา: ขานแค่นาทีเว้นแต่สับสน'
+                },
+                {
+                  label: 'Readability Scale (1–5)',
+                  sub: 'Scale 2 & 3 ออกสอบบ่อยที่สุด',
+                  children: [
+                    { label: '1 = Unreadable', sub: 'ใช้ไม่ได้เลย ต้องเปลี่ยนความถี่' },
+                    { label: '2 = Readable now and then', sub: 'ได้ยินขาดๆ หายๆ เป็นช่วงๆ (Trap: อย่าสับสนกับ 3!)', trap: true },
+                    { label: '3 = Readable but with difficulty', sub: 'พอฟังรู้เรื่องแต่ลำบาก' },
+                    { label: '4 = Readable / 5 = Perfectly readable', sub: 'ชัดเจนดี / ชัดเจนสมบูรณ์' }
+                  ]
+                }
+              ]
+            },
+            {
+              id: 'b_freq',
+              color: 'indigo',
+              badge: 'FREQ & READBACK',
+              label: '2. 25/8.33 kHz & Mandatory Readback',
+              sub: 'วิธีขานความถี่ 4/5/6 หลัก & รายการบังคับทวนคำ',
+              children: [
+                {
+                  label: 'VHF Frequency Readout',
+                  sub: '25 kHz vs 8.33 kHz Channel Spacing',
+                  children: [
+                    { label: '25 kHz ปกติ (123.725 MHz)', sub: 'อ่าน 5 หลัก: ONE TWO THREE DECIMAL SEVEN TWO (ตัดเลข 5 ท้าย)' },
+                    { label: '25 kHz ท้ายศูนย์คู่ (118.100 MHz)', sub: 'อ่าน 4 หลัก: ONE ONE EIGHT DECIMAL ONE', trap: true },
+                    { label: '8.33 kHz (118.005 / 132.025)', sub: 'ต้องอ่านครบ 6 หลักเสมอ! เพื่อแยกช่องความถี่' }
+                  ]
+                },
+                {
+                  label: 'MANDATORY Readback (ต้องทวนทุกครั้ง)',
+                  sub: 'Route Clearance • RWY Enter/Land/TO/Hold Short • Heading / Speed / Level / QNH • Frequency • SSR Squawk • Radar Service',
+                  badge: 'MUST READBACK'
+                },
+                {
+                  label: 'Non-Mandatory (ไม่ต้องทวนเต็ม)',
+                  sub: 'Surface Wind • Runway Braking Action • Traffic Info • Time Check → แค่ขาน ROGER + Callsign พอ',
+                  trap: true
+                }
+              ]
+            },
+            {
+              id: 'b_phrase',
+              color: 'emerald',
+              badge: 'WORD TRAPS',
+              label: '3. ICAO Phraseology Contrasts',
+              sub: 'ROGER vs WILCO • MONITOR vs STANDBY • CHECK vs VERIFY',
+              children: [
+                { label: 'ROGER vs WILCO', sub: 'ROGER = ได้รับทราบข้อมูล (ห้ามใช้แทน Readback!) | WILCO = เข้าใจและจะปฏิบัติตาม', trap: true },
+                { label: 'AFFIRM vs NEGATIVE', sub: 'AFFIRM = Yes (ห้ามพูด Yes!) | NEGATIVE = No / ไม่อนุญาต / ไม่ถูกต้อง' },
+                { label: 'MONITOR vs STANDBY', sub: 'MONITOR = เปิดฟังความถี่นั้นเงียบๆ | STANDBY = รอเดี๋ยวจะเรียกกลับ (ไม่ใช่คำสั่งอนุมัติ)' },
+                { label: 'CORRECTION vs DISREGARD', sub: 'CORRECTION = แก้ไขข้อความที่เพิ่งพูดผิด | DISREGARD = ยกเลิก/ไม่สนใจข้อความก่อนหน้าทั้งหมด' },
+                { label: 'CHECK vs VERIFY', sub: 'CHECK = ตรวจสอบระบบ/ขั้นตอน (ไม่ต้องรายงานกลับ) | VERIFY = เช็คแล้วยืนยันกับผู้ส่งข่าว' },
+                { label: 'CLEARANCE LIMIT & ORBIT', sub: 'Clearance Limit = จุดสิ้นสุดที่ได้รับอนุญาตให้บินถึง | ORBIT = บินวน 360° ต่อเนื่อง' }
+              ]
+            },
+            {
+              id: 'b_emg',
+              color: 'rose',
+              badge: 'PRIORITY 1–6',
+              label: '4. Distress (MAYDAY) & Urgency (PAN-PAN)',
+              sub: 'ลำดับความสำคัญข่าว • 7700 • Radio Silence',
+              children: [
+                {
+                  label: 'Message Priority Order (1 → 6)',
+                  sub: '1. Distress (MAYDAY) → 2. Urgency (PAN-PAN) → 3. DF → 4. Flight Safety → 5. Met → 6. Regularity',
+                  badge: 'TOP PRIORITY'
+                },
+                {
+                  label: 'MAYDAY ×3 (Distress — Squawk 7700)',
+                  sub: 'อันตรายร้ายแรงฉับพลัน ต้องการช่วยเหลือทันที — ส่งบนความถี่ปัจจุบันก่อน (หรือ 121.5 MHz)'
+                },
+                {
+                  label: 'PAN-PAN ×3 (Urgency)',
+                  sub: 'กระทบความปลอดภัยของเครื่อง/ผู้โดยสาร แต่ยังไม่ถึงขั้นอันตรายร้ายแรงฉับพลัน (เช่น ผู้โดยสารป่วยหนัก)'
+                },
+                {
+                  label: 'Silence & Cancel Distress',
+                  sub: 'STOP TRANSMITTING — MAYDAY | MAYDAY RELAY ×3 | ยุติใช้คำว่า DISTRESS TRAFFIC ENDED',
+                  trap: true
+                }
+              ]
+            },
+            {
+              id: 'b_7600',
+              color: 'amber',
+              badge: 'SQUAWK 7600',
+              label: '5. Comms Failure (7600) & Blind TX',
+              sub: 'VMC vs IMC (7 min Radar / 20 min Non-Radar)',
+              children: [
+                {
+                  label: 'อยู่ในสภาพ VMC',
+                  sub: 'ตั้ง 7600 → รักษา VMC ต่อไป → ลงจอดสนามบินที่เหมาะสมใกล้สุด → แจ้ง ATC ทันทีหลังถึงพื้น (กันเปิด SAR)'
+                },
+                {
+                  label: 'อยู่ในสภาพ IMC (IFR) — Radar vs Non-Radar',
+                  sub: 'จับเวลาตั้ง 7600 / รายงานไม่ได้',
+                  trap: true,
+                  children: [
+                    { label: 'Radar Environment: 7 นาที', sub: 'รักษาความเร็ว & ระดับบินสุดท้ายที่ได้รับ Clear นาน 7 นาที ก่อนปรับตาม Flight Plan', badge: '7 MIN' },
+                    { label: 'Non-Radar (Procedural): 20 นาที', sub: 'รักษาความเร็ว & ระดับบินสุดท้ายที่ได้รับ Clear นาน 20 นาที นับจากจุดรายงานที่ส่งไม่ได้', badge: '20 MIN' },
+                    { label: 'Holding & Approach Timing', sub: 'ออกจาก Hold ที่เวลา EAT ล่าสุด (หรือ ETA ตาม Flight Plan) และลงจอดภายใน 30 นาที!', badge: 'EAT + 30M', trap: true }
+                  ]
+                },
+                {
+                  label: 'Blind Transmission Procedure',
+                  sub: 'ขึ้นต้น "TRANSMITTING BLIND" • ส่งข้อความซ้ำ 2 ครั้ง • ระบุเวลาส่งครั้งถัดไป • ส่งซ้ำบน Guard 121.5 MHz'
+                }
+              ]
+            },
+            {
+              id: 'b_vhf',
+              color: 'violet',
+              badge: 'VHF & SERVICES',
+              label: '6. VHF LOS, Services & Q-Codes',
+              sub: '121.5 MHz • Squelch • ATIS/VOLMET/SELCAL • Light Signals',
+              children: [
+                {
+                  label: 'VHF Band & LOS Range',
+                  sub: '118.000–136.975 MHz (Guard 121.5) • Space Wave LOS = 1.25(√h1 + √h2) NM • Squelch OFF เพื่อฟังสถานีไกลสัญญาณอ่อน',
+                  trap: true
+                },
+                {
+                  label: 'ATIS vs VOLMET vs SELCAL',
+                  sub: 'บริการข้อมูลและระบบเรียก',
+                  children: [
+                    { label: 'ATIS', sub: 'อากาศ & ทางวิ่งของ "สนามบินเดียว" (รหัสอักษร A–Z เช่น Information Bravo)' },
+                    { label: 'VOLMET', sub: 'ออกอากาศ METAR/TAF/SIGMET ของ "หลายสนามบิน" สำหรับเครื่อง En-route', trap: true },
+                    { label: 'SELCAL', sub: 'ส่ง Tone 4 ตัวอักษรเรียกเครื่องบินรายลำบน HF เพื่อไม่ต้องทนฟังเสียงซ่าบนมหาสมุทร' }
+                  ]
+                },
+                {
+                  label: 'Q-Codes & Light Signals',
+                  sub: 'QNH (MSL) vs QFE (Field) • QDM (Mag TO) vs QDR (Mag FROM) • QTE (True FROM) vs QUJ (True TO) • Steady Red (Give Way / Stop)'
+                }
+              ]
+            }
+          ]
         },
-        {
-          id: 'm1_readability',
-          title: 'ภารกิจ 1.2: เทียบ Readability 2 และ Readability 3',
-          desc: 'คลิกเปรียบเทียบความหมายทางการของ Readability 2 กับ Readability 3 บนตาราง',
-          aha: 'สำเร็จ! Readability 2 = Readable now and then (ได้ยินเป็นช่วงๆ), ส่วน Readability 3 = Readable but with difficulty!'
-        }
-      ],
-      2: [
-        {
-          id: 'm2_freq_spacing',
-          title: 'ภารกิจ 2.1: เทียบการขานความถี่ 123.725 (25 kHz) กับ 118.005 (8.33 kHz)',
-          desc: 'คลิกเลือกดูความถี่ 123.725 (25 kHz) และ 118.005 (8.33 kHz) เพื่อเทียบหลักการอ่าน 5 vs 6 หลัก',
-          aha: 'สำเร็จ! บนระบบ 25 kHz ความถี่ 123.725 ขาน 5 หลักเป็น 12372 (ONE TWO THREE DECIMAL SEVEN TWO)!'
-        },
-        {
-          id: 'm2_readback',
-          title: 'ภารกิจ 2.2: แยกรายการ Mandatory Readback',
-          desc: 'กดตัวกรอง "Mandatory Readback" เพื่อเช็ครายการที่กฎหมายบังคับให้ทวนคำทุกครั้ง (รวมถึง Minimum Frequency Change)',
-          aha: 'สำเร็จ! เช่น "X-CD CHANGE FREQUENCY TO STEPHENVILLE TOWER 118.7" อย่างน้อยต้อง Readback ชื่อสถานีใหม่และความถี่/ตัวตน!'
-        }
-      ],
-      3: [
-        {
-          id: 'm3_roger_wilco',
-          title: 'ภารกิจ 3.1: ทบทวนคู่คำ ROGER vs WILCO และ MONITOR vs STANDBY',
-          desc: 'คลิกเปิดดูทั้งแท็บ "ROGER vs WILCO vs AFFIRM" และ "MONITOR vs STANDBY"',
-          aha: 'สำเร็จ! MONITOR = Listen out on frequency, WILCO = เข้าใจและจะปฏิบัติตาม, ส่วน ROGER ใช้รับทราบข้อมูล (ห้ามใช้แทน Readback)!'
-        },
-        {
-          id: 'm3_trap_drill',
-          title: 'ภารกิจ 3.2: ตรวจความหมาย CORRECTION, CHECK และ CLEARANCE LIMIT',
-          desc: 'คลิกดูทั้งคู่ "CORRECTION vs DISREGARD" และ "CHECK vs VERIFY vs CLEARANCE LIMIT"',
-          aha: 'สำเร็จ! ทำผิดพูด CORRECTION • ตรวจสอบระบบพูด CHECK • Clearance Limit คือจุดสุดท้ายที่ ATC อนุญาตให้บินไปถึง!'
-        }
-      ],
-      4: [
-        {
-          id: 'm4_mayday_pan',
-          title: 'ภารกิจ 4.1: เปรียบเทียบโครงสร้างข่าว MAYDAY กับ PAN-PAN',
-          desc: 'คลิกเปิดดูทั้งรูปแบบข่าว Distress (MAYDAY) และ Urgency (PAN-PAN)',
-          aha: 'สำเร็จ! MAYDAY ×3 ใช้เมื่อเครื่องบินตกอยู่ในอันตรายร้ายแรงฉับพลัน ส่วน PAN-PAN ×3 ใช้ในภาวะ Urgency เช่น Medical หรือปัญหาที่ยังไม่ฉับพลัน!'
-        },
-        {
-          id: 'm4_silence_end',
-          title: 'ภารกิจ 4.2: ตรวจวลีสั่งหยุดส่งข่าวและจบภาวะฉุกเฉิน',
-          desc: 'คลิกแท็บ "Impose Silence & End Distress" เพื่อจำวลี DISTRESS TRAFFIC ENDED',
-          aha: 'สำเร็จ! วลี "DISTRESS TRAFFIC ENDED" ใช้ประกาศยุติการควบคุมความถี่ฉุกเฉินเพื่อให้กลับมาใช้ความถี่ ATC ปกติ!'
-        }
-      ],
-      5: [
-        {
-          id: 'm5_ifr_imc',
-          title: 'ภารกิจ 5.1: เปรียบเทียบ Comms Fail Radar (7 min) vs Non-Radar (20 min)',
-          desc: 'คลิกดูขั้นตอน "IFR in IMC (Radar)" และ "IFR in IMC (Non-Radar)" เพื่อจำตัวเลข 7 min / 20 min / EAT or ETA / 30 min',
-          aha: 'สำเร็จ! ตั้ง 7600 → รักษาความเร็ว/ระดับ 7 นาที (Radar) หรือ 20 นาที (Non-Radar) → ออกจาก Holding ตาม EAT หรือ ETA และลงจอดใน ≤ 30 นาที!'
-        },
-        {
-          id: 'm5_blind_tx',
-          title: 'ภารกิจ 5.2: ทบทวนหลักการ Transmitting Blind',
-          desc: 'คลิกดูขั้นตอน "Transmitting Blind Procedure" เพื่อจำการใช้ Guard 121.5 MHz และการส่งซ้ำสองครั้ง',
-          aha: 'สำเร็จ! เมื่อทำ Blind Transmission ให้ส่งข้อความครบ 2 รอบ, แจ้งเวลาส่งถัดไป และพิจารณาส่งซ้ำบน Guard 121.5 MHz!'
-        }
-      ],
-      6: [
-        {
-          id: 'm6_atis_volmet',
-          title: 'ภารกิจ 6.1: แยกความต่าง ATIS vs VOLMET vs SELCAL',
-          desc: 'คลิกเปรียบเทียบข้อมูลทั้ง ATIS, VOLMET และ SELCAL ให้ครบทั้ง 3 ปุ่ม',
-          aha: 'สำเร็จ! ATIS = ข้อมูลสนามบินเดียวต่อเนื่อง (มีอักษร Code A–Z), VOLMET = อากาศหลายสนามบินสำหรับ En-route, SELCAL = กระดิ่งเรียกเฉพาะลำบน HF!'
-        },
-        {
-          id: 'm6_squelch_qcode',
-          title: 'ภารกิจ 6.2: ทดสอบปุ่ม Squelch OFF สำหรับสัญญาณอ่อนระยะไกล',
-          desc: 'สลับปุ่ม Squelch Switch เป็น "Squelch OFF / Test" เพื่อฟังสัญญาณ VHF อ่อนๆ ที่ขอบระยะสายตา',
-          aha: 'สำเร็จ! การปิด Squelch (OFF) ยอมให้เสียงซ่า Background Noise ผ่านเข้ามาได้ ช่วยให้ได้ยินสถานีไกลที่สัญญาณอ่อนเกินจุดตัด Squelch!'
-        }
-      ]
-    };
-
-    const QUIZZES = {
-      1: [
-        {
-          id: 'q1_1',
-          prompt: '1. หาก ATC เรียกย่อกลับมาให้แล้ว การย่อ Callsign ของเครื่องบิน <code>CHEROKEE XY-ABC</code> ที่ถูกต้องตามมาตรฐาน ICAO คือข้อใด?',
-          options: [
-            'A. CHEROKEE ABC',
-            'B. CHEROKEE BC (Type + อักษรท้าย 2 ตัว)',
-            'C. XY-BC'
-          ],
-          answer: 1,
-          exp: 'รูปแบบ Type + Registration (CHEROKEE XY-ABC) เมื่อย่อให้ใช้ Type + อักษร 2 ตัวท้าย = CHEROKEE BC (ส่วนทะเบียนล้วน G-ABCD → G-CD)'
-        },
-        {
-          id: 'q1_2',
-          prompt: '2. ข้อใดคือการขานความสูง <code>13,500 ft</code> ทางวิทยุตามมาตรฐาน ICAO ที่ถูกต้องที่สุด?',
-          options: [
-            'A. THIRTEEN THOUSAND FIVE HUNDRED FEET',
-            'B. ONE THREE THOUSAND FIVE HUNDRED FEET',
-            'C. ONE THREE FIVE ZERO ZERO FEET'
-          ],
-          answer: 1,
-          exp: 'ตัวเลขหลักพัน/ร้อยอ่านทีละหลักหน้า + คำว่า THOUSAND/HUNDRED → 13,500 ft = ONE THREE THOUSAND FIVE HUNDRED FEET'
-        },
-        {
-          id: 'q1_3',
-          prompt: '3. การรายงาน "READABILITY 2" และ "READABILITY 3" ตามมาตรฐาน ICAO หมายความว่าอย่างไร?',
-          options: [
-            'A. 2 = Readable now and then (ฟังได้เป็นบางช่วง) • 3 = Readable but with difficulty (ฟังได้แต่ลำบาก)',
-            'B. 2 = Unreadable • 3 = Perfectly readable',
-            'C. 2 = Loud and clear • 3 = Distorted'
-          ],
-          answer: 0,
-          exp: 'Readability: 1=Unreadable, 2=Readable now and then, 3=Readable but with difficulty, 4=Readable, 5=Perfectly readable'
-        }
-      ],
-      2: [
-        {
-          id: 'q2_1',
-          prompt: '1. บนระบบช่องสัญญาณ 25 kHz หาก ATC สั่งเปลี่ยนความถี่เป็น <code>123.725</code> ค่า Readback ตัวเลขความถี่มาตรฐาน 5 หลักคือข้อใด?',
-          options: [
-            'A. 1237 (ตัดสองตัวท้าย)',
-            'B. 12372 (ONE TWO THREE DECIMAL SEVEN TWO)',
-            'C. 1237250'
-          ],
-          answer: 1,
-          exp: 'บน 25 kHz ช่องที่ลงท้าย .025 / .075 (ตัวที่ 6 เป็น 5) ให้อ่าน 5 หลักแรก คือ 12372 (และระบบ 8.33 kHz อ่านครบ 6 หลัก)'
-        },
-        {
-          id: 'q2_2',
-          prompt: '2. ข้อความ ATC: "X-CD CHANGE FREQUENCY TO STEPHENVILLE TOWER 118.7" อย่างน้อยนักบินต้อง Readback ส่วนใดบ้าง?',
-          options: [
-            'A. "ROGER, X-CD" เพียงอย่างเดียว',
-            'B. "STEPHENVILLE TOWER 118.7, X-CD" (ชื่อสถานี/ความถี่ใหม่ และ Callsign)',
-            'C. อ่านเฉพาะค่า QNH'
-          ],
-          answer: 1,
-          exp: 'คำสั่งเปลี่ยนความถี่/ช่องสัญญาณเป็น Mandatory Readback — ต้องทวนความถี่ใหม่ (และสถานีที่ติดต่อ) พร้อม Callsign เสมอ'
-        },
-        {
-          id: 'q2_3',
-          prompt: '3. รายการใดต่อไปนี้ "บังคับ Readback" (Mandatory Readback) ทุกครั้งตาม ICAO Doc 4444?',
-          options: [
-            'A. ATC Clearances, Runway in use, Altimeter setting, SSR Codes, Level/Heading/Speed instructions และ Change frequency',
-            'B. เฉพาะรายงานสภาพอากาศ Surface Wind และ Traffic Information',
-            'C. ข่าวสารทั่วไปที่ไม่เกี่ยวกับรันเวย์และระดับบิน'
-          ],
-          answer: 0,
-          exp: 'Clearance, Track/Heading/Level/Speed, Runway instructions, QNH/Altimeter, Transition Level, SSR Code และ Freq change ล้วนเป็น Mandatory Readback'
-        }
-      ],
-      3: [
-        {
-          id: 'q3_1',
-          prompt: '1. คำสั่งจาก ATC ว่า "MONITOR TOWER 118.1" และคำแนะนำว่า "CHECK ALTIMETER" หมายถึงอะไรตามลำดับ?',
-          options: [
-            'A. MONITOR = ให้ฟังความถี่นั้นไว้ (Listen out) • CHECK = ให้ตรวจสอบระบบ/ขั้นตอน (Examine system/procedure)',
-            'B. MONITOR = ให้รายงานตัวทันที • CHECK = ให้ติดต่อ Tower ทันที',
-            'C. ทั้งคู่หมายถึงให้เงียบเสียงวิทยุ'
-          ],
-          answer: 0,
-          exp: 'MONITOR = Listen out on (frequency) (ไม่ต้องเรียกซ้ำจนกว่าจำเป็น); CHECK = Examine a system or procedure (ไม่ตอบความถูกต้องจาก ATC เหมือน CONFIRM)'
-        },
-        {
-          id: 'q3_2',
-          prompt: '2. หากคุณกำลังพูดออกอากาศแล้วรู้ตัวว่าอ่านตัวเลขผิด ต้องใช้วลีใดเพื่อแก้ไข และคำว่า "Clearance Limit" หมายถึงอะไร?',
-          options: [
-            'A. พูดว่า "CORRECTION ..." • Clearance Limit คือจุดสุดท้ายที่เครื่องบินได้รับอนุญาตตาม ATC Clearance',
-            'B. พูดว่า "DISREGARD" ทุกครั้ง • Clearance Limit คือความเร็วสูงสุดใน TMA',
-            'C. พูดว่า "WILCO" • Clearance Limit คือเพดานบินสูงสุด'
-          ],
-          answer: 0,
-          exp: 'แก้ไขคำผิดในข้อความที่ส่งอยู่ใช้ "CORRECTION ..."; และ Clearance Limit คือจุดที่กำหนดขอบเขตปลายทางของ ATC Clearance ฉบับนั้น'
-        },
-        {
-          id: 'q3_3',
-          prompt: '3. คำนิยามของ "Waypoint" และคำสั่ง "ORBIT RIGHT" จากหอบังคับการบินหมายถึงข้อใด?',
-          options: [
-            'A. Waypoint = ตำแหน่งภูมิศาสตร์อ้างอิงสำหรับการนำร่อง Area Navigation (RNAV) • ORBIT = บินวน 360° ทางขวาต่อเนื่องจนกว่าจะสั่งหยุด',
-            'B. Waypoint = สนามบินสำรอง • ORBIT = ให้ทำ Go-around',
-            'C. Waypoint = ไฟหัวทางวิ่ง • ORBIT = ให้เร่งความเร็วสูงสุด'
-          ],
-          answer: 0,
-          exp: 'Waypoint คือพิกัดภูมิศาสตร์ที่ใช้กับ RNAV; และคำสั่ง ORBIT หมายถึงให้บินตีวงกลม 360° (ซ้ายหรือขวาตามสั่ง)'
-        }
-      ],
-      4: [
-        {
-          id: 'q4_1',
-          prompt: '1. ข้อความ Urgency (สภาพความเร่งด่วนเกี่ยวกับความปลอดภัยของอากาศยานหรือบุคคลบนเครื่อง แต่ยังไม่ใช่อันตรายฉับพลัน) ต้องขึ้นต้นด้วยวลีใด?',
-          options: [
-            'A. MAYDAY MAYDAY MAYDAY',
-            'B. PAN-PAN PAN-PAN PAN-PAN',
-            'C. SECURITE SECURITE SECURITE'
-          ],
-          answer: 1,
-          exp: 'Distress (อันตรายร้ายแรงฉับพลัน) = MAYDAY ×3; Urgency (เร่งด่วนเกี่ยวกับความปลอดภัย) = PAN-PAN ×3!'
-        },
-        {
-          id: 'q4_2',
-          prompt: '2. ข้อความจาก ATC ว่า "DISTRESS TRAFFIC ENDED" มีความหมายว่าอย่างไร?',
-          options: [
-            'A. ห้ามเครื่องบินทุกลำส่งข้อความใดๆ ต่ออีก 30 นาที',
-            'B. การควบคุมความถี่ฉุกเฉินสิ้นสุดลงแล้ว และระบบจราจรทางอากาศปกติ (Normal ATC) กลับมาทำงานต่อได้',
-            'C. เครื่องบินลำที่ประสบเหตุลงจอดฉุกเฉินไม่สำเร็จ'
-          ],
-          answer: 1,
-          exp: 'DISTRESS TRAFFIC ENDED คือการประกาศว่าสถานะฉุกเฉินและการสั่งเงียบความถี่สิ้นสุดแล้ว กลับมาสื่อสารตามปกติได้'
-        },
-        {
-          id: 'q4_3',
-          prompt: '3. ตามลำดับความสำคัญ (Order of Priority) ของ ICAO Annex 10 ข้อใดมีสิทธิ์บนความถี่สูงกว่า "Direction Finding (VDF)"?',
-          options: [
-            'A. Flight Regularity Messages (AOC) และ Meteorological Messages',
-            'B. เฉพาะ Distress (MAYDAY) และ Urgency (PAN-PAN) เท่านั้น',
-            'C. ATIS Broadcast'
-          ],
-          answer: 1,
-          exp: 'ลำดับ Priority: 1. Distress, 2. Urgency, 3. Direction Finding, 4. Flight Safety, 5. Meteorological, 6. Flight Regularity'
-        }
-      ],
-      5: [
-        {
-          id: 'q5_1',
-          prompt: '1. ในสภาพ IFR ใน IMC หากเกิด Radio Communications Failure (Squawk 7600) เครื่องบินที่เข้าสู่ Holding Point แล้วควรออกจาก Hold เพื่อลงจอดเมื่อเวลาใด?',
-          options: [
-            'A. ทันทีที่น้ำมันเหลือ 30 นาที',
-            'B. ที่เวลา Expected Approach Time (EAT) ล่าสุดที่ได้รับ หรือตาม Estimated Time of Arrival (ETA) ตามแผนการบินหากไม่ได้รับ EAT',
-            'C. รอจนครบ 60 นาทีหลังจาก 7600'
-          ],
-          answer: 1,
-          exp: 'ออกจาก Holding Point เพื่อทำ Instrument Approach ณ เวลา EAT ที่ได้รับไว้ล่าสุด (หรือ ETA จาก Flight Plan) และต้องลงจอดให้เสร็จภายใน 30 นาทีหลัง ETA/EAT'
-        },
-        {
-          id: 'q5_2',
-          prompt: '2. เมื่อเครื่องบินต้องทำ Blind Transmission (คาดว่าเครื่องส่งยังใช้ได้แต่ภาคพื้นไม่ได้ยิน) ข้อใดคือวิธีปฏิบัติที่ถูกต้อง?',
-          options: [
-            'A. ส่งข้อความซ้ำ 2 ครั้งขึ้นต้นด้วย "TRANSMITTING BLIND", แจ้งเวลาส่งครั้งถัดไป และส่งซ้ำบน Guard 121.5 MHz ด้วยความเหมาะสม',
-            'B. หยุดส่งวิทยุทั้งหมดตลอดเส้นทาง',
-            'C. พูดข้อความเพียงครั้งเดียวแล้วปิด Transponder'
-          ],
-          answer: 0,
-          exp: 'การทำ Blind Transmission: ส่งข้อความซ้ำ 2 รอบขึ้นต้นด้วย TRANSMITTING BLIND, ระบุเวลาหรือตำแหน่งที่ส่งครั้งถัดไป และใช้ Guard 121.5 MHz เมื่อจำเป็น'
-        },
-        {
-          id: 'q5_3',
-          prompt: '3. หากเกิด Comms Failure ขณะบิน IFR ในพื้นที่ Non-Radar (ไม่มีเรดาร์) ในสภาพ IMC ต้องรักษาความเร็วและระดับบินสุดท้ายที่ได้รับ Clear นานกี่นาทีก่อนปรับไต่/เปลี่ยนตามแผน?',
-          options: ['A. 7 นาที', 'B. 20 นาที', 'C. 45 นาที'],
-          answer: 1,
-          exp: 'พื้นที่เรดาร์ (Radar) = รักษา 7 นาที; พื้นที่ Non-Radar (Procedural) = รักษา 20 นาที นับจากที่ไม่สามารถรายงานตำแหน่งจุดบังคับได้หรือตั้ง 7600!'
-        }
-      ],
-      6: [
-        {
-          id: 'q6_1',
-          prompt: '1. บริการใดที่ส่งข้อมูลสภาพอากาศ METAR/TAF/SIGMET ของ "หลายสนามบิน" บนความถี่เฉพาะสำหรับเครื่องบินที่กำลังบิน En-route?',
-          options: [
-            'A. ATIS',
-            'B. VOLMET',
-            'C. SELCAL'
-          ],
-          answer: 1,
-          exp: 'VOLMET ออกอากาศข้อมูลอุตุฯ หลายสนามบินสำหรับ En-route; ส่วน ATIS ใช้เฉพาะสนามบินปลายทาง/ต้นทางเดียว และ SELCAL เป็นระบบเรียกตัวเครื่องบินรายลำ'
-        },
-        {
-          id: 'q6_2',
-          prompt: '2. เหตุใดนักบินจึงอาจเลือกปิด Squelch (Squelch OFF / Test) บนเครื่องรับวิทยุ VHF ชั่วคราว?',
-          options: [
-            'A. เพื่อเพิ่มกำลังส่งจาก 25 W เป็น 100 W',
-            'B. เพื่อรับฟังสัญญาณสถานีที่อยู่ไกลมากซึ่งสัญญาณอ่อนเกินจุดตัดของวงจร Squelch',
-            'C. เพื่อเปลี่ยนความถี่เป็น 8.33 kHz อัตโนมัติ'
-          ],
-          answer: 1,
-          exp: 'วงจร Squelch ตัดเสียงซ่าเมื่อสัญญาณอ่อน — ดังนั้นเมื่ออยู่ขอบระยะสายตาหรือรับสถานีไกลๆ การปิด Squelch ช่วยให้ได้ยินสัญญาณอ่อนปนเสียงซ่าได้'
-        },
-        {
-          id: 'q6_3',
-          prompt: '3. ความถี่ฉุกเฉินสากล VHF Guard Frequency และความหมายของ QDM vs QDR ที่ใช้ใน VDF/NDB คือข้อใด?',
-          options: [
-            'A. Guard = 121.5 MHz • QDM = Magnetic Bearing TO Station • QDR = Magnetic Bearing FROM Station',
-            'B. Guard = 122.8 MHz • QDM = True Bearing FROM Station • QDR = Pressure Altitude',
-            'C. Guard = 1090 MHz • QDM = QFE'
-          ],
-          answer: 0,
-          exp: 'VHF Emergency/Guard = 121.5 MHz; QDM = Magnetic heading/bearing TO the station; QDR = Magnetic bearing FROM the station'
-        }
-      ]
-    };
-
-    const DEFAULT_FLAGS = {
-      m1_callsign_rule: false, m1_readability: false,
-      m2_freq_spacing: false, m2_readback: false,
-      m3_roger_wilco: false, m3_trap_drill: false,
-      m4_mayday_pan: false, m4_silence_end: false,
-      m5_ifr_imc: false, m5_blind_tx: false,
-      m6_atis_volmet: false, m6_squelch_qcode: false
-    };
-
-    let lab;
-
-    /* =========================================================================
-       MODULE 1: CALLSIGNS & READABILITY
-       ========================================================================= */
-    const CS_DATA = {
-      type: {
-        init: 'STEPHENVILLE TOWER, CHEROKEE XY-ABC, REQUEST TAXI.',
-        atc:  'CHEROKEE BC, TAXI HOLDING POINT A1.',
-        note: 'Type + Registration (<code>CHEROKEE XY-ABC</code>) → ย่อเป็น <strong>CHEROKEE BC</strong> (Type + อักษรท้าย 2 ตัว) <em>เฉพาะหลัง ATC เรียกย่อก่อน!</em>'
-      },
-      reg: {
-        init: 'BANGKOK APPROACH, XY-ABC, FL120, PASSING DELTA.',
-        atc:  'X-BC, DESCEND FL080.',
-        note: 'Registration Only (<code>XY-ABC</code>) → ย่อเป็น <strong>X-BC</strong> (ตัวแรก + 2 ตัวท้าย) <em>เฉพาะหลัง ATC เรียกย่อก่อน!</em>'
-      },
-      airline: {
-        init: 'LONDON CONTROL, SPEEDBIRD 204, FL360.',
-        atc:  'SPEEDBIRD 204, MAINTAIN FL360.',
-        note: 'Airline + Flight Number (<code>SPEEDBIRD 204</code>) → <strong>ห้ามย่อเด็ดขาด!</strong> ต้องขานเต็มตลอดเที่ยวบิน!'
-      }
-    };
-    const READ_ROWS = [
-      { n: '1', m: 'Unreadable', k: 'ใช้ไม่ได้เลย ต้องแจ้งเปลี่ยนความถี่หรือวิธีอื่น' },
-      { n: '2', m: 'Readable now and then', k: 'ได้ยินขาดๆ หายๆ เป็นช่วงๆ (ข้อสอบออกบ่อย!)' },
-      { n: '3', m: 'Readable but with difficulty', k: 'พอฟังรู้เรื่องแต่ลำบาก/มีเสียงรบกวน' },
-      { n: '4', m: 'Readable', k: 'ฟังชัดเจนดี' },
-      { n: '5', m: 'Perfectly readable', k: 'ชัดเจนสมบูรณ์แบบ' }
-    ];
-    let m1Read = '3';
-    const m1VisitedCs = new Set(['type']);
-    const m1VisitedRead = new Set(['3']);
-
-    function renderM1Read() {
-      document.getElementById('m1ReadBody').innerHTML = READ_ROWS.map(r => `
-        <tr class="${r.n === m1Read ? 'dt-row-active' : ''}">
-          <td><span class="dt-badge ${Number(r.n) >= 4 ? 'ok' : (r.n === '3' ? 'accent' : 'bad')}">Scale ${r.n}</span></td>
-          <td><strong>${r.m}</strong></td>
-          <td>${r.k}</td>
-        </tr>`).join('');
-    }
-
-    function initM1() {
-      document.querySelectorAll('[data-m1-cs]').forEach(b => b.addEventListener('click', () => {
-        const k = b.dataset.m1Cs;
-        m1VisitedCs.add(k);
-        document.querySelectorAll('[data-m1-cs]').forEach(x => x.classList.toggle('active', x === b));
-        const d = CS_DATA[k];
-        document.getElementById('m1InitCall').textContent = d.init;
-        document.getElementById('m1AtcCall').textContent = d.atc;
-        document.getElementById('m1RuleNote').innerHTML = d.note;
-        if (m1VisitedCs.has('type') && m1VisitedCs.has('reg') && m1VisitedCs.has('airline')) lab.completeMission(1, 'm1_callsign_rule');
-      }));
-      document.querySelectorAll('[data-m1-read]').forEach(b => b.addEventListener('click', () => {
-        m1Read = b.dataset.m1Read;
-        m1VisitedRead.add(m1Read);
-        document.querySelectorAll('[data-m1-read]').forEach(x => x.classList.toggle('active', x === b));
-        renderM1Read();
-        if (m1VisitedRead.has('2') && m1VisitedRead.has('3')) lab.completeMission(1, 'm1_readability');
-      }));
-      renderM1Read();
-    }
-
-    /* =========================================================================
-       MODULE 2: FREQUENCIES & MANDATORY READBACK
-       ========================================================================= */
-    const FREQ_DATA = {
-      f1: { s: 'ONE TWO THREE DECIMAL SEVEN TWO (or 12372)', d: '25 kHz spacing: อ่าน 5 หลัก (ตัดเลข 5 ตัวสุดท้ายออก) เว้นแต่ 2 หลักท้ายเป็น 00!' },
-      f2: { s: 'ONE ONE EIGHT DECIMAL ONE', d: '25 kHz spacing: เมื่อทศนิยม 2–3 เป็นศูนย์ อ่านสั้นเพียง 4 หลัก (118.1)!' },
-      f3: { s: 'ONE ONE EIGHT DECIMAL ZERO ZERO FIVE', d: '8.33 kHz spacing: ขานครบทั้ง 6 หลักเสมอ!' },
-      f4: { s: 'ONE THREE TWO DECIMAL ZERO TWO FIVE', d: '8.33 kHz channel: อ่านครบ 6 หลักเพื่อแยกความถี่จาก 132.030 / 132.035' }
-    };
-    const RB_ROWS = [
-      { req: true,  item: 'ATC Route Clearances / Holding / Approach', ex: 'Cleared to ... via ...' },
-      { req: true,  item: 'Frequency Change ("CHANGE FREQ TO TOWER 118.7")', ex: 'TOWER 118.7, X-CD' },
-      { req: true,  item: 'Runway in Use, Enter/Land/Take-off/Hold Short', ex: 'HOLD SHORT RWY 27, X-CD' },
-      { req: true,  item: 'Heading, Speed, Level / Altitude, QNH / Altimeter', ex: 'TURN LEFT HEADING 240, QNH 1013' },
-      { req: true,  item: 'SSR Transponder Codes & Type of Radar Service', ex: 'SQUAWK 4321, X-CD' },
-      { req: false, item: 'Surface Wind, Runway Braking Action, Traffic Info', ex: 'ROGER / TRAFFIC IN SIGHT (No full repeat required)' },
-      { req: false, item: 'Time Check or General Weather Advisories', ex: 'ROGER, X-CD' }
-    ];
-    let m2RbFilter = 'all';
-    const m2VisitedFreq = new Set(['f1']);
-
-    function renderM2Rb() {
-      const rows = RB_ROWS.filter(r => m2RbFilter === 'all' || (m2RbFilter === 'req' ? r.req : !r.req));
-      document.getElementById('m2RbBody').innerHTML = rows.map(r => `
-        <tr class="${r.req && m2RbFilter === 'req' ? 'dt-row-active' : ''}">
-          <td><strong>${r.item}</strong></td>
-          <td><span class="dt-badge ${r.req ? 'warn' : 'ok'}">${r.req ? 'MANDATORY' : 'Acknowledge'}</span></td>
-          <td>${r.ex}</td>
-        </tr>`).join('');
-    }
-
-    function initM2() {
-      document.querySelectorAll('[data-m2-freq]').forEach(b => b.addEventListener('click', () => {
-        const k = b.dataset.m2Freq;
-        m2VisitedFreq.add(k);
-        document.querySelectorAll('[data-m2-freq]').forEach(x => x.classList.toggle('active', x === b));
-        document.getElementById('m2FreqSpoken').textContent = FREQ_DATA[k].s;
-        document.getElementById('m2FreqDesc').textContent = FREQ_DATA[k].d;
-        if (m2VisitedFreq.has('f1') && m2VisitedFreq.has('f3')) lab.completeMission(2, 'm2_freq_spacing');
-      }));
-      document.querySelectorAll('[data-m2-rb]').forEach(b => b.addEventListener('click', () => {
-        m2RbFilter = b.dataset.m2Rb;
-        document.querySelectorAll('[data-m2-rb]').forEach(x => x.classList.toggle('active', x === b));
-        renderM2Rb();
-        if (m2RbFilter === 'req') lab.completeMission(2, 'm2_readback');
-      }));
-      renderM2Rb();
-    }
-
-    /* =========================================================================
-       MODULE 3: PHRASEOLOGY CONTRASTS
-       ========================================================================= */
-    const M3_PAIRS = {
-      rw: [
-        { t: 'ROGER vs WILCO', d: '<strong>ROGER</strong> = I have received all of your last transmission (ใช้ตอบรับข้อมูล ห้ามใช้แทนคำสั่งที่ต้อง Readback!)<br><strong>WILCO</strong> = I understand your message and will comply with it!' },
-        { t: 'AFFIRM vs NEGATIVE', d: '<strong>AFFIRM</strong> = Yes (ห้ามพูด Yes!)<br><strong>NEGATIVE</strong> = No, or permission not granted, or that is not correct' }
-      ],
-      ms: [
-        { t: 'MONITOR', d: '<strong>MONITOR [freq]:</strong> Listen out on (frequency) — เปิดฟังความถี่นั้นไว้เงียบๆ ไม่ต้องเรียกรายงานตัวทันที' },
-        { t: 'STANDBY', d: '<strong>STANDBY:</strong> Wait and I will call you — ให้รอ (ไม่ใช่คำอนุมัติหรือปฏิเสธ ไม่ต้อง Readback)' }
-      ],
-      cd: [
-        { t: 'CORRECTION', d: '<strong>CORRECTION:</strong> An error has been made in this transmission. The correct version is... (ใช้เมื่อพูดผิดระหว่างส่งข่าว)' },
-        { t: 'DISREGARD', d: '<strong>DISREGARD:</strong> Ignore (ยกเลิกข้อความก่อนหน้านี้ทั้งหมด)' }
-      ],
-      cv: [
-        { t: 'CHECK vs VERIFY', d: '<strong>CHECK:</strong> Examine a system or procedure (No answer normally expected from ATC)<br><strong>VERIFY:</strong> Check and confirm with originator' },
-        { t: 'CLEARANCE LIMIT &amp; ORBIT', d: '<strong>Clearance Limit:</strong> The point to which an aircraft is granted an ATC clearance.<br><strong>ORBIT:</strong> Complete a 360° turn continuously (Left/Right).' }
-      ]
-    };
-    const m3Visited = new Set(['rw']);
-
-    function renderM3(pairKey) {
-      document.getElementById('m3ContrastGrid').innerHTML = M3_PAIRS[pairKey].map(c => `
-        <div class="ph-card">
-          <div class="ph-card-title">${c.t}</div>
-          <div class="ph-card-desc">${c.d}</div>
-        </div>`).join('');
-    }
-
-    function initM3() {
-      document.querySelectorAll('[data-m3-pair]').forEach(b => b.addEventListener('click', () => {
-        const k = b.dataset.m3Pair;
-        m3Visited.add(k);
-        document.querySelectorAll('[data-m3-pair]').forEach(x => x.classList.toggle('active', x === b));
-        renderM3(k);
-        if (m3Visited.has('rw') && m3Visited.has('ms')) lab.completeMission(3, 'm3_roger_wilco');
-        if (m3Visited.has('cd') && m3Visited.has('cv')) lab.completeMission(3, 'm3_trap_drill');
-      }));
-      renderM3('rw');
-    }
-
-    /* =========================================================================
-       MODULE 4: DISTRESS & URGENCY CALLOUT
-       ========================================================================= */
-    const M4_CALLS = {
-      mayday: [
-        { cls: 'alert', spk: 'Distress', txt: 'MAYDAY, MAYDAY, MAYDAY — BANGKOK APPROACH — THAI 123 — ENGINE FIRE — DESCENDING FL100 — RADIAL 180 30 NM — 180 POB — ENDURANCE 2 HOURS.' },
-        { cls: 'atc',   spk: 'ATC Ack',  txt: 'THAI 123, BANGKOK APPROACH, ROGER MAYDAY, TURN LEFT HEADING 090, CLEARED DIRECT RWY 19L.' },
-        { cls: 'pilot', spk: 'Rule',     txt: 'ตั้ง Squawk 7700 • ส่งบนความถี่ปัจจุบันก่อน (หรือ 121.5 MHz หากติดต่อไม่ได้)' }
-      ],
-      pan: [
-        { cls: 'alert', spk: 'Urgency',  txt: 'PAN-PAN, PAN-PAN, PAN-PAN — TOKYO CONTROL — SPEEDBIRD 45 — PASSENGER HEART ATTACK — REQUEST PRIORITY LANDING.' },
-        { cls: 'atc',   spk: 'ATC Ack',  txt: 'SPEEDBIRD 45, ROGER PAN-PAN, CLEARED DIRECT NARITA, EXPEDITE DESCENT.' },
-        { cls: 'pilot', spk: 'Rule',     txt: 'Urgency = เกี่ยวข้องกับความปลอดภัยของเครื่อง/คนบนเครื่อง แต่ยังไม่ถึงขั้นอันตรายร้ายแรงฉับพลัน' }
-      ],
-      silence: [
-        { cls: 'alert', spk: 'Silence',  txt: 'ALL STATIONS, BANGKOK APPROACH, STOP TRANSMITTING — MAYDAY! (สั่งสถานีอื่นเงียบเสียงทันที)' },
-        { cls: 'atc',   spk: 'Relay',    txt: 'MAYDAY RELAY, MAYDAY RELAY, MAYDAY RELAY... (ช่วยส่งต่อข่าวฉุกเฉินแทนเครื่องที่ติดต่อไม่ได้)' },
-        { cls: 'pilot', spk: 'End',      txt: 'ALL STATIONS, BANGKOK APPROACH, DISTRESS TRAFFIC ENDED (ยุติภาวะฉุกเฉิน กลับสู่การสื่อสาร ATC ปกติ)' }
-      ]
-    };
-    const m4Visited = new Set(['mayday']);
-
-    function renderM4(key) {
-      document.getElementById('m4CallBox').innerHTML = M4_CALLS[key].map(l => `
-        <div class="ph-line"><span class="ph-speaker ${l.cls}">${l.spk}</span><span class="ph-quote">${l.txt}</span></div>`).join('');
-    }
-
-    function initM4() {
-      document.querySelectorAll('[data-m4-em]').forEach(b => b.addEventListener('click', () => {
-        const k = b.dataset.m4Em;
-        m4Visited.add(k);
-        document.querySelectorAll('[data-m4-em]').forEach(x => x.classList.toggle('active', x === b));
-        renderM4(k);
-        if (m4Visited.has('mayday') && m4Visited.has('pan')) lab.completeMission(4, 'm4_mayday_pan');
-        if (m4Visited.has('silence')) lab.completeMission(4, 'm4_silence_end');
-      }));
-      renderM4('mayday');
-    }
-
-    /* =========================================================================
-       MODULE 5: COMMS FAILURE DECISION FLOW
-       ========================================================================= */
-    const M5_FLOWS = {
-      vmc: [
-        'ตั้ง <strong>Squawk 7600</strong> (และตรวจสอบสาย/ไมค์/ความถี่สำรอง)',
-        'หากอยู่ใน <strong>VMC</strong>: ให้รักษา VMC ต่อไป และลงจอดที่สนามบินที่เหมาะสมที่ใกล้ที่สุด',
-        'แจ้งการลงจอดให้หน่วยงาน ATC ทราบโดยเร็วที่สุดหลังถึงพื้น (เพื่อไม่ให้เริ่ม SAR)'
-      ],
-      imc_radar: [
-        'ตั้ง <strong>Squawk 7600</strong> • ตรวจสอบบน Guard 121.5 MHz ว่าติดต่อได้หรือไม่',
-        'รักษา <strong>ระดับบินและความเร็วสุดท้ายที่ได้รับ Clear</strong> เป็นเวลา <strong>7 นาที</strong> (Radar Environment) จากเวลาที่ไม่สามารถรายงานหรือตั้ง 7600',
-        'จากนั้นปรับระดับบินและเส้นทางตาม <strong>Current Flight Plan</strong> ไปยัง Navigation Aid/Fix ปลายทาง',
-        'ออกจาก Holding Point เพื่อทำ Approach ณ เวลา <strong>EAT ล่าสุด (หรือ ETA ตาม Flight Plan)</strong> และลงจอดให้เสร็จภายใน <strong>30 นาที</strong> หลัง ETA/EAT!'
-      ],
-      imc_non: [
-        'ตั้ง <strong>Squawk 7600</strong> (Non-Radar / Procedural Control)',
-        'รักษา <strong>ระดับบินและความเร็วสุดท้ายที่ได้รับ Clear</strong> เป็นเวลา <strong>20 นาที</strong> นับจากเวลาที่ไม่สามารถส่ง Compulsory Position Report ได้',
-        'จากนั้นปรับตาม Current Flight Plan ไปยัง Holding Fix ของสนามบินปลายทาง และเริ่มลงที่ <strong>EAT หรือ ETA</strong> (ลงจอดภายใน 30 นาที)'
-      ],
-      blind: [
-        'ขึ้นต้นข้อความด้วยวลี: <code>TRANSMITTING BLIND</code> (เมื่อผู้รับไม่ตอบ แต่คาดว่าเครื่องส่งเรายังออกอากาศได้)',
-        '<strong>ส่งข้อความทั้งหมดซ้ำ 2 ครั้ง</strong> บนความถี่ที่ใช้อยู่ (ระบุ Intentions, Position และ Next call time)',
-        'หากจำเป็นหรือเข้าพื้นที่ฉุกเฉิน ให้ <strong>Repeat the message on Guard 121.5 MHz</strong> และทำ Readback/แจ้งเปลี่ยนความถี่ตามแผน!'
-      ]
-    };
-    const m5Visited = new Set(['imc_radar']);
-
-    function renderM5(key) {
-      document.getElementById('m5FlowSteps').innerHTML = M5_FLOWS[key].map((txt, idx) => `
-        <div class="dt-step ${idx === 1 ? 'active' : ''}">
-          <span class="dt-step-num">${idx + 1}</span>
-          <div>${txt}</div>
-        </div>`).join('');
-    }
-
-    function initM5() {
-      document.querySelectorAll('[data-m5-cf]').forEach(b => b.addEventListener('click', () => {
-        const k = b.dataset.m5Cf;
-        m5Visited.add(k);
-        document.querySelectorAll('[data-m5-cf]').forEach(x => x.classList.toggle('active', x === b));
-        renderM5(k);
-        if (m5Visited.has('imc_radar') && m5Visited.has('imc_non')) lab.completeMission(5, 'm5_ifr_imc');
-        if (m5Visited.has('blind')) lab.completeMission(5, 'm5_blind_tx');
-      }));
-      renderM5('imc_radar');
-    }
-
-    /* =========================================================================
-       MODULE 6: VHF, SQUELCH, ATIS & VOLMET
-       ========================================================================= */
-    const M6_SVC = {
-      atis: [
-        { cls: 'atc',   spk: 'ATIS',   txt: 'THIS IS HEATHROW INFORMATION BRAVO, TIME 1020Z — RWY 27R IN USE — WIND 260/12 — VIS 10 KM...' },
-        { cls: 'pilot', spk: 'Purpose', txt: 'Automatic Terminal Information Service: ข้อมูลสภาพอากาศและทางวิ่งของ <strong>สนามบินเดียว</strong> มีอักษรกำกับ A–Z (แจ้ง ATC: "INFORMATION BRAVO")' }
-      ],
-      volmet: [
-        { cls: 'atc',   spk: 'VOLMET', txt: 'SHANNON VOLMET: DUBLIN 1020Z 250/15KT 9999 FEW020 ... CORK ... SHANNON ... LONDON ...' },
-        { cls: 'pilot', spk: 'Purpose', txt: 'Meteorological Information for Aircraft in Flight: ออกอากาศข้อมูลอากาศ (METAR/TAF/SIGMET) ของ <strong>หลายสนามบิน</strong> สำหรับเครื่องที่กำลังบิน En-route' }
-      ],
-      selcal: [
-        { cls: 'atc',   spk: 'SELCAL', txt: 'ATC กดรหัส 4 ตัวอักษร (เช่น A-B-C-D) ส่ง Tone ผ่านย่าน HF → เกิดไฟ/กระดิ่งเตือนในห้องนักบินเฉพาะลำ' },
-        { cls: 'pilot', spk: 'Purpose', txt: 'Selective Calling: ช่วยให้นักบินไม่ต้องทนฟังเสียงซ่าของ HF ตลอดเวลาบนมหาสมุทร (ต้อง SELCAL Check ก่อนเข้า Oceanic Airspace)' }
-      ]
-    };
-    const m6VisitedSvc = new Set(['atis']);
-
-    function renderM6(key) {
-      document.getElementById('m6SvcBox').innerHTML = M6_SVC[key].map(l => `
-        <div class="ph-line"><span class="ph-speaker ${l.cls}">${l.spk}</span><span class="ph-quote">${l.txt}</span></div>`).join('');
-    }
-
-    function initM6() {
-      document.querySelectorAll('[data-m6-svc]').forEach(b => b.addEventListener('click', () => {
-        const k = b.dataset.m6Svc;
-        m6VisitedSvc.add(k);
-        document.querySelectorAll('[data-m6-svc]').forEach(x => x.classList.toggle('active', x === b));
-        renderM6(k);
-        if (m6VisitedSvc.has('atis') && m6VisitedSvc.has('volmet') && m6VisitedSvc.has('selcal')) lab.completeMission(6, 'm6_atis_volmet');
-      }));
-      document.querySelectorAll('[data-m6-sq]').forEach(b => b.addEventListener('click', () => {
-        const sq = b.dataset.m6Sq;
-        document.querySelectorAll('[data-m6-sq]').forEach(x => x.classList.toggle('active', x === b));
-        document.getElementById('m6SqVal').textContent = sq === 'off' ? 'Squelch OFF (Weak Signals Heard!)' : 'Squelch ON (Normal)';
-        if (sq === 'off') lab.completeMission(6, 'm6_squelch_qcode');
-      }));
-      renderM6('atis');
-    }
-
-    /* =========================================================================
-       BOOTSTRAP WITH SHARED SHELL
-       ========================================================================= */
-    lab = window.ATPLLabShell.createLab({
-      storageKey: 'lab_comms__state',
-      modulesMeta: MODULES_META,
-      missions: MISSIONS,
-      quizzes: QUIZZES,
-      defaultFlags: DEFAULT_FLAGS,
-      partLabels: {
-        1: { title: 'Part I • Callsigns, Readback & Phraseology', badge: 'M1–M3' },
-        2: { title: 'Part II • Distress, Comms Fail & VHF/MET', badge: 'M4–M6' }
-      },
-      onInit() {
-        initM1(); initM2(); initM3(); initM4(); initM5(); initM6();
-      }
-    });
-
-    lab.bootstrap();
-  })();
+        quickRef: [
+          {
+            title: '1. Callsign Abbreviation & Readability Scale (1–5)',
+            color: 'cyan',
+            badge: 'CALLSIGNS',
+            table: {
+              headers: ['รูปแบบ Callsign', 'ตัวอย่างเต็ม', 'ย่อได้หรือไม่?', 'กฎสำคัญ'],
+              rows: [
+                ['<strong>Type + Reg</strong>', 'CHEROKEE XY-ABC', '<strong>CHEROKEE BC</strong>', 'Type + 2 ตัวท้าย (หลัง ATC ย่อก่อน)'],
+                ['<strong>Reg Only</strong>', 'XY-ABC', '<strong>X-BC</strong>', 'ตัวแรก + 2 ตัวท้าย (หลัง ATC ย่อก่อน)'],
+                ['<strong>Airline + Flight No</strong>', 'SPEEDBIRD 204', '<span class="ref-badge bad">ห้ามย่อเด็ดขาด!</span>', 'ขานเต็มตลอดเที่ยวบิน']
+              ]
+            },
+            bullets: [
+              '<strong>Readability:</strong> 1 = Unreadable • <strong>2 = Readable now and then</strong> • <strong>3 = Readable with difficulty</strong> • 4 = Readable • 5 = Perfectly readable'
+            ]
+          },
+          {
+            title: '2. 25 / 8.33 kHz Frequency & Mandatory Readback',
+            color: 'indigo',
+            badge: 'READBACK',
+            table: {
+              headers: ['ความถี่', 'วิธีอ่านที่ถูกต้อง', 'เหตุผล'],
+              rows: [
+                ['<strong>123.725</strong> (25 kHz)', 'ONE TWO THREE DECIMAL SEVEN TWO', '5 หลัก (ตัด 5 ตัวสุดท้ายออก)'],
+                ['<strong>118.100</strong> (25 kHz)', 'ONE ONE EIGHT DECIMAL ONE', '4 หลัก (เมื่อทศนิยม 2–3 เป็น 00)'],
+                ['<strong>118.005 / 132.025</strong> (8.33)', 'ONE ONE EIGHT DECIMAL ZERO ZERO FIVE', '<strong>6 หลักเสมอ</strong> สำหรับ 8.33 kHz']
+              ]
+            },
+            bullets: [
+              '<strong>ต้อง Readback เสมอ:</strong> Route clearance, RWY (enter/land/TO/hold short), Heading/Speed/Level/QNH, Frequency, Squawk, Radar Service',
+              '<strong>ไม่ต้องทวนเต็ม (แค่ ROGER):</strong> Surface wind, Runway braking action, Traffic info, Time check'
+            ]
+          },
+          {
+            title: '3. ICAO Phraseology Traps (คำที่ออกสลับบ่อยที่สุด)',
+            color: 'emerald',
+            badge: 'DOC 9432',
+            table: {
+              headers: ['คำที่ 1', 'ความหมาย', 'คำที่ 2', 'ความหมายต่างกันตรงไหน'],
+              rows: [
+                ['<strong>ROGER</strong>', 'ได้รับข้อความครบแล้ว', '<strong>WILCO</strong>', 'เข้าใจและ <strong>จะปฏิบัติตาม</strong> (ห้ามใช้แทน Readback!)'],
+                ['<strong>AFFIRM</strong>', 'ใช่ / Yes', '<strong>NEGATIVE</strong>', 'ไม่ / ไม่อนุญาต / ข้อมูลไม่ถูก'],
+                ['<strong>MONITOR</strong>', 'เปิดฟังความถี่เงียบๆ', '<strong>STANDBY</strong>', 'รอเดี๋ยวจะเรียกกลับ (ไม่ใช่คำอนุมัติ!)'],
+                ['<strong>CORRECTION</strong>', 'แก้ไขคำพูดที่ผิดระหว่างส่ง', '<strong>DISREGARD</strong>', 'ยกเลิกข้อความก่อนหน้าทั้งหมด'],
+                ['<strong>CHECK</strong>', 'ตรวจสอบระบบ (ไม่ต้องตอบ)', '<strong>VERIFY</strong>', 'ตรวจสอบแล้วยืนยันกับผู้ส่งข่าว']
+              ]
+            }
+          },
+          {
+            title: '4. Message Priority (1–6), MAYDAY & PAN-PAN',
+            color: 'rose',
+            badge: 'DISTRESS',
+            bullets: [
+              '<strong>ลำดับ Priority (1→6):</strong> 1. Distress (MAYDAY) → 2. Urgency (PAN-PAN) → 3. Direction Finding → 4. Flight Safety → 5. Meteorological → 6. Flight Regularity',
+              '<strong>MAYDAY ×3 (7700):</strong> อันตรายร้ายแรงฉับพลัน ส่งบนความถี่ปัจจุบันก่อน (หรือ 121.5 MHz)',
+              '<strong>PAN-PAN ×3:</strong> กระทบความปลอดภัยแต่ยังไม่ถึงขั้นอันตรายฉับพลัน',
+              '<strong>สั่งเงียบ:</strong> <code>ALL STATIONS, STOP TRANSMITTING — MAYDAY</code> • <strong>ยุติ:</strong> <code>DISTRESS TRAFFIC ENDED</code>'
+            ]
+          },
+          {
+            title: '5. Comms Failure Flow (Squawk 7600) & Blind TX',
+            color: 'amber',
+            badge: '7600 FLOW',
+            table: {
+              headers: ['สถานการณ์', 'กฎปฏิบัติสำคัญ'],
+              rows: [
+                ['<strong>VMC</strong>', 'ตั้ง 7600 → รักษา VMC → ลงจอดสนามบินที่เหมาะสมใกล้ที่สุด → แจ้ง ATC หลังถึงพื้น'],
+                ['<strong>IMC — Radar</strong>', 'ตั้ง 7600 → รักษา Last Assigned Speed &amp; Level <strong>7 นาที</strong> → ทำตาม Current Flight Plan'],
+                ['<strong>IMC — Non-Radar</strong>', 'ตั้ง 7600 → รักษา Last Assigned Speed &amp; Level <strong>20 นาที</strong> → ทำตาม Current Flight Plan'],
+                ['<strong>Approach / Holding</strong>', 'ออกจาก Hold ที่ <strong>EAT</strong> ล่าสุด (หรือ ETA) และลงจอดให้เสร็จภายใน <strong>30 นาที</strong>']
+              ]
+            },
+            trap: '<strong>Blind Transmission:</strong> ขึ้นต้น <code>TRANSMITTING BLIND</code> • พูดข้อความ <strong>ซ้ำ 2 ครั้ง</strong> • แจ้งเวลาส่งครั้งถัดไป • ส่งซ้ำบน Guard 121.5 MHz'
+          },
+          {
+            title: '6. VHF Propagation, ATIS/VOLMET/SELCAL & Q-Codes',
+            color: 'violet',
+            badge: 'VHF & Q-CODES',
+            bullets: [
+              '<strong>VHF (118–136.975 MHz):</strong> Guard = <strong>121.5 MHz</strong> • Space Wave LOS ≈ 1.25(√h<sub>1</sub> + √h<sub>2</sub>) NM • ปิด <strong>Squelch OFF</strong> เพื่อรับฟังสถานีไกลที่สัญญาณอ่อน',
+              '<strong>ATIS:</strong> ข้อมูลอากาศ/ทางวิ่ง <strong>1 สนามบิน</strong> • <strong>VOLMET:</strong> ข้อมูลอากาศ <strong>หลายสนามบิน</strong> En-route • <strong>SELCAL:</strong> เรียกลำบน HF ด้วยโทน 4 ตัวอักษร',
+              '<strong>Q-Codes:</strong> <strong>QDM</strong> = Mag TO Station • <strong>QDR</strong> = Mag FROM • <strong>QUJ</strong> = True TO • <strong>QTE</strong> = True FROM • <strong>QNH</strong> = MSL • <strong>QFE</strong> = Field',
+              '<strong>Light Signals (Air vs Ground):</strong> Steady Green (Clear Land / TO) • Steady Red (Give Way / Stop) • Flashing Red (Airport Unsafe / Clear RWY) • Flashing White (Return/Land / Back to Apron)'
+            ]
+          }
+        ]
+      });
+    })();
   </script>
 </body>
 </html>
