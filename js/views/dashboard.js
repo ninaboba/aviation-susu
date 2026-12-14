@@ -509,6 +509,11 @@
           <a href="./labs.html" class="btn-surface px-3 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
             <span>รวมเนื้อหา</span>
           </a>
+          ${lab.mindmapFile ? `
+          <a href="${esc(lab.mindmapFile)}" class="btn-surface px-3 py-2 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5">
+            <i data-lucide="git-branch" class="w-3.5 h-3.5 text-accent-ink"></i>
+            <span>Mindmap</span>
+          </a>` : ''}
           <a href="${esc(lab.file)}" class="btn-accent px-3.5 py-2 rounded-xl text-xs inline-flex items-center gap-1.5">
             <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
             <span>${ctaLabel}</span>

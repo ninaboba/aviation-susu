@@ -248,6 +248,11 @@
               <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
               <span>${openCta}</span>
             </a>
+            ${lab.mindmapFile ? `
+            <a href="${esc(lab.mindmapFile)}" class="btn-surface py-2.5 px-3 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5" title="เปิด Visual Mindmap &amp; สรุป 1 หน้า">
+              <i data-lucide="git-branch" class="w-3.5 h-3.5 text-accent-ink"></i>
+              <span>Mindmap</span>
+            </a>` : ''}
             <a href="${esc(examHref)}" class="btn-surface py-2.5 px-3.5 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5">
               <i data-lucide="list-checks" class="w-3.5 h-3.5 text-accent-ink"></i>
               <span>ฝึกข้อสอบ ${esc(lab.code)}</span>
