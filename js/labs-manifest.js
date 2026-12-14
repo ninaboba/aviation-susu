@@ -17,6 +17,7 @@
       shortTitle: 'Principles of Flight',
       subtitle: 'Ch. 1–16 • Fundamentals to Advanced ATPL (High-Speed, V-n, Propellers)',
       file: './labs/pof.html',
+      mindmapFile: './labs/pof-mindmap.html',
       status: 'ready',
       tier: 'sim',
       phase: 1,

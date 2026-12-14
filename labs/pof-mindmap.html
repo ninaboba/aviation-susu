@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="th" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>081 • Principles of Flight — Visual Mindmap &amp; Quick Reference</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('quiz_theme');
+        var pl = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        if (t === 'light' || (!t && pl)) {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.classList.add('light');
+        } else {
+          document.documentElement.classList.remove('light');
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./mindmap-shell.css">
+</head>
+<body>
+  <div id="mindmapApp"></div>
+
+  <script src="./mindmap-shell.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      window.__pofMindmap = window.ATPLMindmap.mount({
+        code: '081',
+        title: 'Principles of Flight (Aeroplanes)',
+        subtitle: 'Ch. 1–16 • Visual Mindmap + 1-Page Quick Reference (คู่กับ Interactive Lab)',
+        examHref: '../index.html?section=cae_oxford&subject=pof',
+        exportName: '081-PoF-Mindmap',
+        defaultExpandDepth: 2,
+        tree: {
+          id: 'root',
+          label: '081 • Principles of Flight',
+          sub: 'Aerodynamics, Stability, High-Speed, V-n & Propellers',
+          children: [
+            {
+              id: 'b_isa',
+              color: 'cyan',
+              badge: 'ATMOSPHERE & SPEED',
+              label: '1. ISA, Airspeed & Lift/Drag',
+              sub: 'q = ½ρV² • IAS/EAS/TAS/Mach • Cl & Cd',
+              children: [
+                {
+                  label: 'ISA & Airspeeds',
+                  sub: 'Tropopause 36,090 ft (−56.5°C) • Lapse Rate −1.98°C/1,000 ft',
+                  children: [
+                    { label: 'IAS / CAS / EAS', sub: 'IAS (Raw) → CAS (Position/Instrument) → EAS (Compressibility)' },
+                    { label: 'TAS & Speed of Sound (a)', sub: 'TAS = EAS / √σ • a = 38.97 × √T(K) kt (ขึ้นกับอุณหภูมิเท่านั้น!)', trap: true },
+                    { label: 'Dynamic Pressure (q)', sub: 'q = ½ρV² = ½ρ0·EAS² — ค่า q และ IAS Stall คงที่ทุกความสูง!', badge: 'CONSTANT q' }
+                  ]
+                },
+                {
+                  label: 'Lift & Airflow (Bernoulli + Newton)',
+                  sub: 'L = ½ρV²·S·CL • Downwash • Upwash หน้า LE • CP เดินหน้าเมื่อ α↑',
+                  children: [
+                    { label: 'Cambered vs Symmetrical', sub: 'Cambered: CL > 0 ที่ α = 0°, CP เคลื่อนที่ • Symmetrical: CL = 0 ที่ α = 0°, CP คงที่' },
+                    { label: 'Boundary Layer', sub: 'Laminar (แรงเสียดทานต่ำ แต่แยกตัวง่าย) vs Turbulent (พลังงานสูง ทน Stall ดีกว่า)' }
+                  ]
+                },
+                {
+                  label: 'Drag & Lift/Drag Polar',
+                  sub: 'Total Drag = Parasite (∝ V²) + Induced (∝ 1/V²)',
+                  children: [
+                    { label: 'Induced Drag (Di)', sub: 'เกิดจาก Wingtip Vortices • สูงสุดที่ความเร็วต่ำ / น้ำหนักมาก / Aspect Ratio ต่ำ', trap: true },
+                    { label: 'VMD (Minimum Drag)', sub: 'Di = Dp • ให้ L/D max → Best Glide (Prop & Jet) & Max Range (Prop)' }
+                  ]
+                }
+              ]
+            },
+            {
+              id: 'b_stall',
+              color: 'indigo',
+              badge: 'STALL & HIGH-LIFT',
+              label: '2. Stall, Spin & High-Lift Devices',
+              sub: 'αcrit คงที่ • VS ∝ √n • Flaps vs Slats',
+              children: [
+                {
+                  label: 'Stall Fundamentals',
+                  sub: 'เกิดเมื่อมุมปะทะเกิน αcrit (~15°–18°) — Airflow แยกตัวจากผิวบน (Separation)',
+                  children: [
+                    { label: 'VS1g & Load Factor', sub: 'VS = VS1g × √n (เช่น Bank 60° → n = 2 → VS เพิ่มขึ้น √2 = 1.414 เท่า!)', trap: true },
+                    { label: 'Mass, CG & Ice Effect', sub: 'Mass↑ → VS↑ • Forward CG → VS↑ (ต้องใช้ Tail Download มาก) • Ice → αcrit↓ และ VS↑' }
+                  ]
+                },
+                {
+                  label: 'Flaps vs Slats',
+                  sub: 'Trailing Edge vs Leading Edge',
+                  children: [
+                    { label: 'Trailing-Edge Flaps', sub: 'CLmax↑ และ αcrit↓ (Stall ที่มุมต่ำลง) • เพิ่ม Camber + Drag (Fowler เพิ่มพื้นที่ปีก)', trap: true },
+                    { label: 'Leading-Edge Slats / Slots', sub: 'CLmax↑ และ αcrit↑ (ยืดมุม Stall ออกไป ~20°+) • เติมพลังงานให้ Boundary Layer' }
+                  ]
+                },
+                {
+                  label: 'Ground Effect & Spin',
+                  sub: 'Ground Effect (< 1 Wingspan): Upwash/Vortex ลด → Di↓, CL↑, หัวทิ่มลงเมื่อพ้นพื้น • Spin = Stall + Yaw (แก้ไข: PARE)'
+                }
+              ]
+            },
+            {
+              id: 'b_stab',
+              color: 'emerald',
+              badge: 'STABILITY',
+              label: '3. Static & Dynamic Stability',
+              sub: 'CG vs NP • dCm/dα < 0 • Dutch Roll & Phugoid',
+              children: [
+                {
+                  label: 'Longitudinal Static Stability',
+                  sub: 'dCm/dα < 0 (กราฟ Cm vs α เอียงลงขวา)',
+                  children: [
+                    { label: 'CG Ahead of Neutral Point (NP)', sub: 'ยิ่ง CG อยู่หน้า (Forward CG) → Static Margin กว้าง → เสถียรสูง แต่ Stick Force หนัก & Drag↑', trap: true },
+                    { label: 'CG Behind NP', sub: 'Unstable! (กราฟเอียงขึ้นขวา) • Tailplane ช่วยสร้าง Nose-Up/Down Restoring Moment' }
+                  ]
+                },
+                {
+                  label: 'Longitudinal Dynamic Modes',
+                  sub: 'Phugoid vs Short Period (SPPO)',
+                  children: [
+                    { label: 'Phugoid Mode', sub: 'คาบยาว (~30–60 s) • Altitude ↔ IAS สลับเฟส • มุมปะทะ α แทบคงที่', badge: 'T ≈ √2·π·V/g' },
+                    { label: 'SPPO (Short Period)', sub: 'คาบสั้น (~1–4 s) • α แกว่งแรง • IAS แทบไม่เปลี่ยน (เสี่ยง PIO หาก Damping ต่ำ)' }
+                  ]
+                },
+                {
+                  label: 'Lateral & Directional (Dutch Roll vs Spiral)',
+                  sub: 'Dihedral Effect (Clβ < 0) vs Fin (Cnβ > 0)',
+                  trap: true,
+                  children: [
+                    { label: 'Dutch Roll', sub: 'Dihedral/Sweep เด่นเกิน Fin → Roll+Yaw แกว่งสลับกัน (แก้ด้วย Yaw Damper)' },
+                    { label: 'Spiral Mode', sub: 'Fin ใหญ่เกิน Dihedral → เครื่องบินหันหัวเข้าและม้วนเอียงลงเรื่อยๆ' }
+                  ]
+                }
+              ]
+            },
+            {
+              id: 'b_ctrl',
+              color: 'amber',
+              badge: 'CONTROLS & TRIM',
+              label: '4. Flight Controls, Tabs & Reversal',
+              sub: 'Balance/Servo vs Anti-Balance • Flutter • Adverse Yaw',
+              children: [
+                {
+                  label: 'Control Tabs & Hinge Moment',
+                  sub: 'Stick Force ∝ q (IAS²)',
+                  children: [
+                    { label: 'Balance / Geared / Servo Tab', sub: 'หัก "ตรงข้าม" พื้นบังคับหลัก → ช่วยลดแรงมือ (Hinge Moment↓)', badge: 'OPPOSITE' },
+                    { label: 'Anti-Balance Tab', sub: 'หัก "ทางเดียวกับ" พื้นบังคับหลัก → เพิ่ม Stick Feel บน All-Moving Tailplane', trap: true, badge: 'SAME WAY' },
+                    { label: 'THS (Trimmable Horizontal Stab)', sub: 'ปรับมุมทั้งแพนหางเพื่อให้ δelev = 0° → ลด Trim Drag และคง Authority 100%' }
+                  ]
+                },
+                {
+                  label: 'Mass Balance & Flutter',
+                  sub: 'ต้องถ่วงน้ำหนักให้ CG ของพื้นบังคับอยู่หน้าหรือตรง Hinge Line (xCG ≤ xhinge) เพื่อป้องกัน Flutter!',
+                  trap: true
+                },
+                {
+                  label: 'Adverse Yaw & Aileron Reversal',
+                  sub: 'Adverse Yaw แก้ด้วย Differential / Frise Ailerons / Roll Spoilers • Reversal ที่ความเร็วสูงแก้ด้วย Inboard Ailerons + Spoilers'
+                }
+              ]
+            },
+            {
+              id: 'b_perf',
+              color: 'rose',
+              badge: 'PERF & V-N',
+              label: '5. Climb, Turns, OEI & V-n Envelope',
+              sub: 'VMP/VMD/VMR • VMC • +2.5g/−1g • Gusts',
+              children: [
+                {
+                  label: 'Characteristic Speeds',
+                  sub: 'VMP (Min Sink / Max Endurance) < VMD (Max L/D / Best Glide) < VMR (Max Range Jet)',
+                  badge: 'VMP < VMD < VMR'
+                },
+                {
+                  label: 'Turns & OEI Yaw',
+                  sub: 'R = V² / (g·tan φ) • OEI: ปีกฝั่งเครื่องดับแรงขับหาย → Rudder สร้างแรงต้านเข้าหาฝั่ง Live Engine (Bank 2–5° เข้าหา Live Engine ลด VMC)'
+                },
+                {
+                  label: 'V-n Manoeuvre & Gust Envelope',
+                  sub: 'Transport Cat: +2.5g ถึง −1.0g (Flaps Down: +2.0g ถึง 0g)',
+                  children: [
+                    { label: 'VA (Manoeuvring Speed)', sub: 'VA = VS × √nmax • ต่ำกว่า VA เครื่อง Stall ก่อนโครงสร้างพัง • VA↑ เมื่อ Mass↑!', trap: true },
+                    { label: 'Gust Load Factor (Δn)', sub: 'Δn เพิ่มขึ้นเมื่อ: Gust แรง, TAS สูง, Wing Loading (W/S) ต่ำ, Slope CL/α ชัน (ปีกตรง)' }
+                  ]
+                }
+              ]
+            },
+            {
+              id: 'b_high',
+              color: 'violet',
+              badge: 'HIGH-SPEED & PROPS',
+              label: '6. Transonic, Swept Wing & Propellers',
+              sub: 'Mcrit • Mach Tuck • Coffin Corner • Blade Angle',
+              children: [
+                {
+                  label: 'Transonic & Swept Wing',
+                  sub: 'Mcrit = Mach แรกที่จุดบนปีกแตะ M 1.0 • Swept Wing (Λ) ใช้ V·cos(Λ) เพื่อชะลอ Mcrit↑',
+                  children: [
+                    { label: 'Shockwave & Mach Tuck', sub: 'Shockwave เกิดหลังจุดสูงสุดและเลื่อนถอย → CP ถอยหลัง + Downwash ที่หางลด → Nose-Down Pitch (Mach Tuck)!', trap: true },
+                    { label: 'Coffin Corner', sub: 'ความสูงมาก: Low-Speed Buffet (VS↑) ชน High-Speed Buffet (MMO) — Margin แคบลงเมื่อ Mass↑' }
+                  ]
+                },
+                {
+                  label: 'Propellers & Blade Twist',
+                  sub: 'Blade Angle (θ) = Helix Angle (φ) + AoA (α) • บิดใบพัด (Washout) จาก Root (θ สูง) ไป Tip (θ ต่ำ) เพื่อให้ α คงที่ตลอดใบ',
+                  children: [
+                    { label: 'CSU (Constant Speed)', sub: 'รักษา RPM คงที่โดยปรับ θ ตาม TAS • Feather (~88°) ลด Drag เครื่องดับ • Reverse (−10°)' },
+                    { label: '4 Left-Turning Tendencies', sub: 'Torque Reaction • Slipstream • Asymmetric Blade (P-Factor) • Gyroscopic Precession' }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        quickRef: [
+          {
+            title: '1. ISA, Airspeeds & Lift/Drag Core Equations',
+            color: 'cyan',
+            badge: 'CH. 1–5',
+            table: {
+              headers: ['ตัวแปร / สูตร', 'ความหมาย / ค่าสำคัญ', 'จุดออกสอบ'],
+              rows: [
+                ['<strong>ISA Tropopause</strong>', '36,090 ft (−56.5°C) • −1.98°C/1,000 ft', 'เหนือ 36,090 ft อุณหภูมิคงที่ −56.5°C'],
+                ['<strong>Speed of Sound (a)</strong>', 'a = 38.97 × √T(K) kt', 'ขึ้นกับ <strong>อุณหภูมิ (OAT) เท่านั้น</strong>'],
+                ['<strong>Dynamic Pressure (q)</strong>', 'q = ½ρV<sup>2</sup> = ½ρ<sub>0</sub>·EAS<sup>2</sup>', '<strong>IAS Stall &amp; q คงที่ทุกความสูง</strong>'],
+                ['<strong>Induced Drag (D<sub>i</sub>)</strong>', 'D<sub>i</sub> ∝ (W/b)<sup>2</sup> / (q·AR)', 'สูงสุดที่ความเร็วต่ำ, Mass↑, Bank↑, AR ต่ำ'],
+                ['<strong>V<sub>MD</sub></strong>', 'D<sub>i</sub> = D<sub>p</sub> (L/D<sub>max</sub>)', 'Best Glide (Jet/Prop) &amp; Max Range (Prop)']
+              ]
+            }
+          },
+          {
+            title: '2. Stall, Load Factor & High-Lift Devices',
+            color: 'indigo',
+            badge: 'CH. 6–8',
+            table: {
+              headers: ['หัวข้อ', 'ผลต่อ C<sub>Lmax</sub> / α<sub>crit</sub>', 'ผลต่อ Stall Speed (V<sub>S</sub>)'],
+              rows: [
+                ['<strong>Bank Angle (φ)</strong>', 'n = 1 / cos φ (60° → n = 2g)', 'V<sub>S</sub> = V<sub>S1g</sub> × √n (60° → +41.4%)'],
+                ['<strong>Trailing-Edge Flaps</strong>', 'C<sub>Lmax</sub>↑ • <strong>α<sub>crit</sub>↓</strong>', 'V<sub>S</sub> ลดลง (แต่ระวัง Stall ที่มุมต่ำลง!)'],
+                ['<strong>Leading-Edge Slats</strong>', 'C<sub>Lmax</sub>↑ • <strong>α<sub>crit</sub>↑</strong>', 'V<sub>S</sub> ลดลงและยืดมุม Stall ออกไป'],
+                ['<strong>Forward CG / Ice</strong>', 'Tail Download↑ / ผิวปีกเสีย', '<strong>V<sub>S</sub> เพิ่มขึ้น</strong>ทั้งคู่']
+              ]
+            },
+            trap: 'Flaps ทำให้ <strong>α<sub>crit</sub> ลดลง</strong> แต่ Slats ทำให้ <strong>α<sub>crit</sub> เพิ่มขึ้น</strong> — ห้ามจำสลับ!'
+          },
+          {
+            title: '3. Static & Dynamic Stability Matrix',
+            color: 'emerald',
+            badge: 'CH. 9–10',
+            table: {
+              headers: ['Mode / Parameter', 'ลักษณะการเคลื่อนที่', 'จุดออกสอบ'],
+              rows: [
+                ['<strong>Longitudinal Static</strong>', 'dC<sub>m</sub>/dα &lt; 0 (CG หน้า Neutral Point)', 'Forward CG = เสถียรสูง, Stick หนัก, Drag↑'],
+                ['<strong>Phugoid Mode</strong>', 'คาบยาว (T ≈ √2·π·V/g) • Alt ↔ IAS', '<strong>α แทบคงที่</strong>'],
+                ['<strong>SPPO</strong>', 'คาบสั้น (1–4 s) • α แกว่งแรง', '<strong>IAS แทบไม่เปลี่ยน</strong> (เสี่ยง PIO)'],
+                ['<strong>Dutch Roll vs Spiral</strong>', 'Roll+Yaw แกว่ง vs ม้วนลง', 'Dihedral เด่น → Dutch Roll (Yaw Damper) | Fin เด่น → Spiral']
+              ]
+            }
+          },
+          {
+            title: '4. Flight Controls, Tabs & Flutter Prevention',
+            color: 'amber',
+            badge: 'CH. 11',
+            table: {
+              headers: ['กลไก / Tab', 'ทิศทางหักเทียบพื้นบังคับ', 'หน้าที่หลัก'],
+              rows: [
+                ['<strong>Balance / Servo Tab</strong>', '<span class="ref-badge ok">ตรงข้าม</span>', 'ลด Stick Force / Hinge Moment'],
+                ['<strong>Anti-Balance Tab</strong>', '<span class="ref-badge warn">ทางเดียวกัน</span>', '<strong>เพิ่ม Stick Feel</strong> (All-Moving Tailplane)'],
+                ['<strong>THS</strong>', 'หมุนทั้งแพนหาง (δ<sub>elev</sub> = 0°)', 'ลด Trim Drag + คง Authority 100%'],
+                ['<strong>Mass Balance</strong>', 'x<sub>CG</sub> ≤ x<sub>hinge</sub> (CG หน้า Hinge)', '<strong>ป้องกัน Flutter</strong> ที่ความเร็วสูง']
+              ]
+            },
+            trap: '<strong>Adverse Yaw:</strong> แก้ด้วย Differential Ailerons, Frise Ailerons, Roll Spoilers • <strong>Aileron Reversal:</strong> แก้ด้วย Inboard Ailerons + Spoilers'
+          },
+          {
+            title: '5. V-n Manoeuvre & Gust Envelope + Turns',
+            color: 'rose',
+            badge: 'CH. 12–13',
+            bullets: [
+              '<strong>Transport Category Limit Load Factors:</strong> Clean = <strong>+2.5g ถึง −1.0g</strong> • Flaps Down = <strong>+2.0g ถึง 0g</strong>',
+              '<strong>Manoeuvring Speed (V<sub>A</sub>):</strong> V<sub>A</sub> = V<sub>S</sub> × √n<sub>max</sub> — <strong>V<sub>A</sub> เพิ่มขึ้นเมื่อ Mass เพิ่มขึ้น!</strong>',
+              '<strong>Gust Δn เพิ่มเมื่อ:</strong> Gust แรง, TAS สูง, <strong>Wing Loading (W/S) ต่ำ</strong>, ปีกตรง (Slope C<sub>L</sub>/α ชัน)',
+              '<strong>Turn &amp; OEI:</strong> R = V<sup>2</sup>/(g·tan φ) (ขึ้นกับ TAS) • OEI Bank 2–5° เข้าหา Live Engine ลด V<sub>MC</sub>'
+            ]
+          },
+          {
+            title: '6. High-Speed (Mach), Swept Wing & Propellers',
+            color: 'violet',
+            badge: 'CH. 14–16',
+            bullets: [
+              '<strong>Swept Wing (Λ):</strong> ใช้ V<sub>eff</sub> = V·cos(Λ) → เพิ่ม M<sub>crit</sub> แต่เสี่ยง <strong>Tip Stall</strong> ก่อน (แก้ด้วย Washout, Wing Fences, Sawtooth LE)',
+              '<strong>Mach Tuck:</strong> Shockwave เลื่อนถอยหลัง → CP ถอย + Downwash ลด → <strong>Nose-Down Pitch</strong> (แก้ด้วย Mach Trim)',
+              '<strong>Propeller Triangle:</strong> Blade Angle (θ) = Helix Angle (φ) + AoA (α) • <strong>Washout</strong> บิดใบจาก Root (θ สูง) → Tip (θ ต่ำ)',
+              '<strong>Feather (~88°)</strong> ลด Drag เครื่องดับ • <strong>4 Left-Turning Tendencies:</strong> Torque, Slipstream, P-Factor, Gyroscopic Precession'
+            ]
+          }
+        ]
+      });
+    })();
+  </script>
+</body>
+</html>
