@@ -2618,6 +2618,7 @@ window.QuizStorage = QuizStorage;
       subtitle: 'Ch. 1–16 • Fundamentals to Advanced ATPL (High-Speed, V-n, Propellers)',
       file: './labs/pof.html',
       status: 'ready',
+      tier: 'sim',
       phase: 1,
       moduleCount: 12,
       missionCount: 24,
@@ -2643,6 +2644,7 @@ window.QuizStorage = QuizStorage;
       subtitle: 'Ch. 1–30 • Earth Geometry, Mercator/Lambert/Polar, Wind Triangle, 1-in-60 & Solar Time',
       file: './labs/gen.html',
       status: 'ready',
+      tier: 'sim',
       phase: 2,
       moduleCount: 8,
       missionCount: 16,
@@ -2668,6 +2670,7 @@ window.QuizStorage = QuizStorage;
       subtitle: 'Ch. 1–18 • VOR/CDI/HSI, ADF/RMI, ILS False Glideslope, DME, Weather Radar & GNSS',
       file: './labs/rnav.html',
       status: 'ready',
+      tier: 'sim',
       phase: 3,
       moduleCount: 8,
       missionCount: 16,
@@ -2693,6 +2696,7 @@ window.QuizStorage = QuizStorage;
       subtitle: 'Ch. 2–18 • Balanced Field Length, V₁/VR/V₂, Climb Segments, Flex vs Derate & Landing',
       file: './labs/perf.html',
       status: 'ready',
+      tier: 'sim',
       phase: 4,
       moduleCount: 8,
       missionCount: 16,
@@ -2708,21 +2712,62 @@ window.QuizStorage = QuizStorage;
         'Drift-Down & CI',
         'Wet/Hydroplaning'
       ]
+    },
+    {
+      code: '070',
+      subjectKey: 'operational_procedures',
+      sectionId: 'cae_oxford',
+      title: 'Operational Procedures',
+      shortTitle: 'Operational Procedures',
+      subtitle: 'OM Part A–D, MEL/MMEL, Approach Cats A–E, AWO Cat I–III, Oxygen, Wake & Fire/Evac',
+      file: './labs/ops.html',
+      status: 'ready',
+      tier: 'tier3',
+      phase: 5,
+      moduleCount: 6,
+      missionCount: 12,
+      quizCount: 18,
+      storageKey: 'lab_ops__state',
+      icon: 'clipboard-check',
+      accent: 'emerald',
+      topics: [
+        'OM A–D & MEL',
+        'Approach Cat A–E',
+        'Cat I–III & App Ban',
+        'Oxygen 10k/13k/FL250',
+        'Wake 4–6 NM & HOT',
+        'Fire, 90s Evac & DG'
+      ]
+    },
+    {
+      code: '090',
+      subjectKey: 'communications',
+      sectionId: 'cae_oxford',
+      title: 'Communications',
+      shortTitle: 'Communications',
+      subtitle: 'Callsigns, 25/8.33 kHz Readback, ICAO Phraseology Traps, MAYDAY/PAN-PAN & 7600 Flow',
+      file: './labs/comms.html',
+      status: 'ready',
+      tier: 'tier3',
+      phase: 6,
+      moduleCount: 6,
+      missionCount: 12,
+      quizCount: 18,
+      storageKey: 'lab_comms__state',
+      icon: 'headphones',
+      accent: 'emerald',
+      topics: [
+        'Callsign Abbrev.',
+        '25/8.33 kHz & Readback',
+        'ROGER/WILCO/MONITOR',
+        'MAYDAY & PAN-PAN',
+        'Comms Fail 7600',
+        'VHF LOS, ATIS/VOLMET'
+      ]
     }
   ];
 
-  const ATPL_EXTRA_GUIDES = [
-    {
-      id: 'met_traps',
-      code: '050',
-      subjectKey: 'meteorology',
-      sectionId: 'caat',
-      title: 'Meteorology — Longest Option Traps',
-      subtitle: 'วิเคราะห์รูปแบบคำตอบและกับดักตัวเลือกยาวในข้อสอบ 050 Meteorology',
-      file: './Meteorology_Longest_Option_Traps.html',
-      icon: 'cloud-sun'
-    }
-  ];
+  const ATPL_EXTRA_GUIDES = [];
 
   const ATPLLabs = {
     getAll() {
